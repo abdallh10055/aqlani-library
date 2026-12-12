@@ -26,3 +26,38 @@
 
 ## تجربة محلية
 `node build.js && npx serve .`
+
+## واجهة REST للمطور والتطبيقات الخارجية
+- GET `/api/library?action=docs`: وصف موجز للواجهة.
+- GET `/api/library`: القصص والقوائم والرغبات المنشورة.
+- POST `/api/library`: يدعم إجراءات الإرسال والمراجعة والنشر المباشر والتعديل والحذف.
+- للمصادقة أرسل `"password":"<UPLOAD_PASSWORD>"` في JSON، أو `Authorization: Bearer <UPLOAD_PASSWORD>`.
+
+أمثلة:
+```bash
+curl /api/library?action=docs
+curl -H "Content-Type: application/json" -d '{"action":"adminData","password":"..."}' /api/library
+```
+
+النشر المباشر للمطور:
+```json
+{"action":"directPublishCollection","password":"...","title":"عنوان القائمة","description":"الوصف","cover":{"type":"image/png","base64":"..."}}
+```
+
+تعديل منشور:
+```json
+{"action":"updateCollection","password":"...","id":"collection-id","title":"عنوان جديد","description":"وصف جديد","removeCover":false}
+{"action":"updateStory","password":"...","id":"story-id","title":"عنوان جديد","description":"وصف جديد","removeCover":false}
+```
+
+## MCP عبر HTTP
+الـEndpoint هو `/api/mcp` ويستخدم JSON-RPC 2.0.
+
+```bash
+curl -H "Authorization: Bearer <UPLOAD_PASSWORD>" \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' \
+  https://YOUR-DOMAIN/api/mcp
+```
+
+يمكن إرفاق MCP بأي عميل يدعم MCP HTTP/Streamable HTTP، مثل عملاء الذكاء الاصطناعي التي تتيح عنوان خادم مخصص وAuthorization Header. الأدوات المتاحة: قراءة المكتبة، إرسال قصة أو قائمة للمراجعة، النشر المباشر، تعديل الروايات والقوائم، الحذف، وقراءة بيانات لوحة المطور. لا تشارك كلمة المرور مع المستخدمين ولا تضعها في واجهة المتصفح غير المحمية.

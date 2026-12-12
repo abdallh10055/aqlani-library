@@ -227,6 +227,91 @@ test('playlists are submitted and approved separately with only title, descripti
   assert.ok(response.data.collections[0].coverUrl.endsWith(`/collections/${encodeURIComponent(id)}/${cover}`));
 });
 
+test('developer can publish directly and edit or remove published content', async () => {
+  let response = await request('POST', {
+    action: 'directPublishCollection',
+    password: 'test-password',
+    title: 'قائمة المطور',
+    description: 'قائمة منشورة فوراً',
+    cover: { type: 'image/png', base64: 'aGVsbG8=' }
+  });
+  assert.equal(response.status, 201);
+  const collectionId = response.data.collection.id;
+
+  response = await request('POST', {
+    action: 'updateCollection',
+    password: 'test-password',
+    id: collectionId,
+    title: 'عنوان معدل',
+    description: 'وصف معدل',
+    removeCover: true
+  });
+  assert.equal(response.status, 200);
+  response = await request('GET');
+  const updatedCollection = response.data.collections.find(item => item.id === collectionId);
+  assert.equal(updatedCollection.title, 'عنوان معدل');
+  assert.equal(updatedCollection.description, 'وصف معدل');
+
+  response = await request('POST', {
+    action: 'directPublishStory',
+    password: 'test-password',
+    name: 'المطور',
+    title: 'رواية مباشرة',
+    story: { title: 'رواية مباشرة', lang: 'ar', chapters: [{ title: 'فصل', units: [{ t: 'نص الرواية' }] }] }
+  });
+  assert.equal(response.status, 201);
+  const storyId = response.data.record.id;
+  assert.equal(files.has(`stories/${storyId}/story.json`), true);
+
+  response = await request('POST', {
+    action: 'updateStory',
+    password: 'test-password',
+    id: storyId,
+    title: 'رواية معدلة',
+    description: 'وصف الرواية المعدل',
+    author: 'كاتب معدل'
+  });
+  assert.equal(response.status, 200);
+  const updatedStory = JSON.parse(files.get(`stories/${storyId}/story.json`));
+  assert.equal(updatedStory.title, 'رواية معدلة');
+  assert.equal(updatedStory.description, 'وصف الرواية المعدل');
+  assert.equal(updatedStory.author, 'كاتب معدل');
+
+  response = await request('POST', {
+    action: 'removeCollection',
+    password: 'test-password',
+    id: collectionId,
+    state: 'published'
+  });
+  assert.equal(response.status, 200);
+  response = await request('POST', {
+    action: 'removeStory',
+    password: 'test-password',
+    id: storyId,
+    state: 'published'
+  });
+  assert.equal(response.status, 200);
+});
+
+test('MCP endpoint lists tools over JSON-RPC', async () => {
+  const mcp = require('../api/mcp');
+  const response = {
+    statusCode: 200,
+    headers: {},
+    setHeader(name, value) { this.headers[name] = value; },
+    end(value) { this.body = value; }
+  };
+  await mcp({
+    method: 'POST',
+    headers: {},
+    body: { jsonrpc: '2.0', id: 1, method: 'tools/list', params: {} }
+  }, response);
+  const result = JSON.parse(response.body);
+  assert.equal(result.jsonrpc, '2.0');
+  assert.ok(result.result.tools.some(tool => tool.name === 'direct_publish_story'));
+  assert.ok(result.result.tools.some(tool => tool.name === 'update_collection'));
+});
+
 test('wish status remains protected by the developer password', async () => {
   let response = await request('POST', { action: 'wish', name: 'قارئ', title: 'كتاب مفقود' });
   assert.equal(response.status, 201);

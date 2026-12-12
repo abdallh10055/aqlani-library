@@ -236,6 +236,62 @@ async function submitCollection(body) {
   return { status: 201, collection: record };
 }
 
+async function directPublishStory(body) {
+  if (!authorized(body.password)) return { status: 401, error: 'كلمة السر غير صحيحة' };
+  const validated = validateStory(body);
+  if (validated.error) return { status: validated.status || 400, error: validated.error };
+  const { name, title, savedStory, storyText, cover, coverBase64 } = validated;
+  const id = `${slug(title)}-${randomUUID().slice(0, 8)}`;
+  const record = storyRecord(name || 'المطور', title, savedStory, id, cover);
+  await saveStoryFiles(id, record, storyText, coverBase64, 'stories');
+  await mutateJsonFile('data/uploads.json', `Direct publish story: ${title}`, data => ({
+    uploads: [...(data.uploads || []), record]
+  }));
+  await mutateJsonFile('data/contributors.json', 'Record developer publication', data => ({
+    contributors: [...(data.contributors || []), {
+      name: record.uploadedBy,
+      storyId: id,
+      title,
+      createdAt: record.createdAt,
+      source: 'developer'
+    }]
+  }));
+  return { status: 201, record };
+}
+
+async function directPublishCollection(body) {
+  if (!authorized(body.password)) return { status: 401, error: 'كلمة السر غير صحيحة' };
+  const title = typeof body.title === 'string' ? body.title.trim().slice(0, 120) : '';
+  const description = typeof body.description === 'string' ? body.description.trim().slice(0, 1000) : '';
+  if (!title || !description || !body.cover) {
+    return { status: 400, error: 'أدخل عنوان القائمة ووصفها وغلافها' };
+  }
+  const extension = COVER_TYPES[body.cover.type];
+  if (!extension || typeof body.cover.base64 !== 'string') {
+    return { status: 400, error: 'غلاف القائمة يجب أن يكون PNG أو JPEG أو WebP أو GIF' };
+  }
+  const bytes = Buffer.from(body.cover.base64, 'base64');
+  if (!bytes.length || bytes.length > MAX_COVER_BYTES) {
+    return { status: 413, error: 'حجم صورة الغلاف يجب ألا يتجاوز 1.5 ميجابايت' };
+  }
+  const id = `${slug(title)}-${randomUUID().slice(0, 8)}`;
+  const record = {
+    id,
+    title,
+    titleAr: title,
+    description,
+    cover: `cover.${extension}`,
+    coverType: 'img',
+    createdAt: new Date().toISOString(),
+    parts: []
+  };
+  await writeRepoFileBase64(`collections/${id}/${record.cover}`, bytes.toString('base64'), `Publish collection: ${title}`);
+  await mutateJsonFile('data/collections.json', `Publish collection directly: ${title}`, data => ({
+    collections: [...(data.collections || []), record]
+  }));
+  return { status: 201, collection: record };
+}
+
 function slug(value) {
   return value.toLowerCase().normalize('NFKC')
     .replace(/[^\p{L}\p{N}]+/gu, '-')
@@ -416,6 +472,35 @@ async function removeCollection(body) {
   return { status: 200, ok: true };
 }
 
+async function updateCollection(body) {
+  if (!authorized(body.password)) return { status: 401, error: 'كلمة السر غير صحيحة' };
+  if (typeof body.id !== 'string') return { status: 400, error: 'القائمة غير صالحة' };
+  const current = await getRepoJson('data/collections.json', { collections: [] });
+  const record = (current.collections || []).find(item => item.id === body.id);
+  if (!record) return { status: 404, error: 'القائمة غير موجودة' };
+  const title = typeof body.title === 'string' ? body.title.trim().slice(0, 120) : record.title;
+  const description = typeof body.description === 'string' ? body.description.trim().slice(0, 1000) : (record.description || '');
+  let cover = record.cover;
+  if (body.removeCover) {
+    if (cover) await deleteRepoFile(`collections/${record.id}/${cover}`, `Remove collection cover: ${record.title}`);
+    cover = null;
+  } else if (body.cover) {
+    const extension = COVER_TYPES[body.cover.type];
+    if (!extension || typeof body.cover.base64 !== 'string') return { status: 400, error: 'غلاف القائمة غير صالح' };
+    const bytes = Buffer.from(body.cover.base64, 'base64');
+    if (!bytes.length || bytes.length > MAX_COVER_BYTES) return { status: 413, error: 'حجم الغلاف أكبر من الحد المسموح' };
+    if (cover) await deleteRepoFile(`collections/${record.id}/${cover}`, `Replace collection cover: ${record.title}`);
+    cover = `cover.${extension}`;
+    await writeRepoFileBase64(`collections/${record.id}/${cover}`, bytes.toString('base64'), `Update collection cover: ${title}`);
+  }
+  await mutateJsonFile('data/collections.json', `Update collection: ${title}`, data => ({
+    collections: (data.collections || []).map(item => item.id === body.id
+      ? { ...item, title, titleAr: title, description, cover: cover || undefined }
+      : item)
+  }));
+  return { status: 200, ok: true };
+}
+
 async function removeStory(body) {
   if (!authorized(body.password)) return { status: 401, error: 'كلمة السر غير صحيحة' };
   if (typeof body.id !== 'string' || !['pending', 'published', 'repository'].includes(body.state)) {
@@ -448,6 +533,46 @@ async function removeStory(body) {
   return { status: 200, ok: true };
 }
 
+async function updateStory(body) {
+  if (!authorized(body.password)) return { status: 401, error: 'كلمة السر غير صحيحة' };
+  if (typeof body.id !== 'string') return { status: 400, error: 'الرواية غير صالحة' };
+  const uploads = await getRepoJson('data/uploads.json', { uploads: [] });
+  const record = (uploads.uploads || []).find(item => item.id === body.id);
+  if (!record) return { status: 404, error: 'الرواية المنشورة غير موجودة' };
+  const storyFile = await getRepoFile(`stories/${record.id}/story.json`);
+  if (!storyFile) return { status: 404, error: 'ملف الرواية غير موجود' };
+  const storyData = JSON.parse(storyFile.text);
+  const title = typeof body.title === 'string' ? body.title.trim().slice(0, 120) : (record.titleAr || record.title);
+  const description = typeof body.description === 'string' ? body.description.trim().slice(0, 1000) : (storyData.description || '');
+  const story = {
+    ...storyData,
+    title,
+    titleAr: title,
+    description,
+    ...(typeof body.author === 'string' ? { author: body.author.trim().slice(0, 80) } : {})
+  };
+  let cover = record.cover;
+  if (body.removeCover) {
+    if (cover) await deleteRepoFile(`stories/${record.id}/${cover}`, `Remove story cover: ${record.title}`);
+    cover = null;
+  } else if (body.cover) {
+    const extension = COVER_TYPES[body.cover.type];
+    if (!extension || typeof body.cover.base64 !== 'string') return { status: 400, error: 'غلاف الرواية غير صالح' };
+    const bytes = Buffer.from(body.cover.base64, 'base64');
+    if (!bytes.length || bytes.length > MAX_COVER_BYTES) return { status: 413, error: 'حجم الغلاف أكبر من الحد المسموح' };
+    if (cover) await deleteRepoFile(`stories/${record.id}/${cover}`, `Replace story cover: ${record.title}`);
+    cover = `cover.${extension}`;
+    await writeRepoFileBase64(`stories/${record.id}/${cover}`, bytes.toString('base64'), `Update story cover: ${title}`);
+  }
+  await writeRepoFile(`stories/${record.id}/story.json`, `${JSON.stringify(story, null, 2)}\n`, `Update story: ${title}`, storyFile.sha);
+  await mutateJsonFile('data/uploads.json', `Update published story: ${title}`, data => ({
+    uploads: (data.uploads || []).map(item => item.id === body.id
+      ? { ...item, title, titleAr: title, description, cover: cover || undefined, author: story.author || item.author }
+      : item)
+  }));
+  return { status: 200, ok: true };
+}
+
 async function addWish(body) {
   const name = typeof body.name === 'string' ? body.name.trim().slice(0, 80) : '';
   const title = typeof body.title === 'string' ? body.title.trim().slice(0, 200) : '';
@@ -476,12 +601,36 @@ async function updateWish(body) {
 
 module.exports = async function handler(req, res) {
   try {
+    if (req.method === 'GET' && req.query?.action === 'docs') {
+      return jsonResponse(res, 200, {
+        name: 'Aqlani Library API',
+        baseUrl: '/api/library',
+        authentication: 'Password in JSON body or Authorization: Bearer <UPLOAD_PASSWORD>',
+        public: {
+          'GET /api/library': 'Published stories, collections, and wishes',
+          'POST /api/library {action:"wish",name,title}': 'Submit a wish',
+          'POST /api/library {action:"submitStory",name,title,story,cover?,collection?}': 'Submit a story for moderation',
+          'POST /api/library {action:"submitCollection",title,description,cover}': 'Submit a playlist for moderation'
+        },
+        developer: [
+          'adminLogin', 'adminData', 'approveStory', 'approveCollection',
+          'directPublishStory', 'directPublishCollection', 'updateStory',
+          'updateCollection', 'removeStory', 'removeCollection', 'updateWish'
+        ],
+        mcp: '/api/mcp',
+        example: 'curl -H "Content-Type: application/json" -d \'{"action":"adminData","password":"..."}\' /api/library'
+      });
+    }
     if (req.method === 'GET') return jsonResponse(res, 200, await readLibrary());
     if (req.method !== 'POST') {
       res.setHeader('Allow', 'GET, POST');
       return jsonResponse(res, 405, { error: 'Method not allowed' });
     }
     const body = parseBody(req.body);
+    if (!body.password) {
+      const authorization = req.headers?.authorization || '';
+      if (authorization.startsWith('Bearer ')) body.password = authorization.slice(7);
+    }
     let result;
     if (body.action === 'adminLogin') {
       result = authorized(body.password)
@@ -490,10 +639,14 @@ module.exports = async function handler(req, res) {
     } else if (body.action === 'adminData') result = await adminData(body);
     else if (body.action === 'submitStory') result = await submitStory(body);
     else if (body.action === 'submitCollection') result = await submitCollection(body);
+    else if (body.action === 'directPublishStory') result = await directPublishStory(body);
+    else if (body.action === 'directPublishCollection') result = await directPublishCollection(body);
     else if (body.action === 'approveStory') result = await approveStory(body);
     else if (body.action === 'approveCollection') result = await approveCollection(body);
     else if (body.action === 'removeCollection') result = await removeCollection(body);
+    else if (body.action === 'updateCollection') result = await updateCollection(body);
     else if (body.action === 'removeStory') result = await removeStory(body);
+    else if (body.action === 'updateStory') result = await updateStory(body);
     else if (body.action === 'wish') result = await addWish(body);
     else if (body.action === 'updateWish') result = await updateWish(body);
     else return jsonResponse(res, 400, { error: 'طلب غير صالح' });

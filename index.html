@@ -255,6 +255,7 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
  </div>
  <div id="developerDashboard" hidden>
   <div class="box"><div class="sw"><div><h3>لوحة المطور</h3><p id="developerGreeting"></p></div><div class="seg"><button class="btn" id="refreshAdmin">تحديث</button><button class="btn d" id="developerLogout">تسجيل الخروج</button></div></div></div>
+  <div class="box"><h3>🚀 نشر مباشر كمطور</h3><p>ينشر هذا النوع فوراً ولا يحتاج موافقة أخرى.</p><div class="seg"><button class="btn p" id="directPublishStory">📚 نشر رواية مباشرة</button><button class="btn p" id="directPublishCollection">🎬 نشر قائمة مباشرة</button></div></div>
   <section class="box"><h3>⏳ المشاركات بانتظار الموافقة</h3><div class="admin-list" id="pendingStories"><p class="note">جاري التحميل…</p></div></section>
   <section class="box"><h3>🎬 قوائم تشغيل بانتظار الموافقة</h3><div class="admin-list" id="pendingCollections"><p class="note">جاري التحميل…</p></div></section>
   <section class="box"><h3>📚 قوائم التشغيل المنشورة</h3><div class="admin-list" id="publishedCollections"><p class="note">جاري التحميل…</p></div></section>
@@ -532,8 +533,8 @@ async function loadAdminData(){
   const pendingCollections=data.pendingCollections||[];
   $('#pendingCollections').innerHTML=pendingCollections.length?pendingCollections.map(item=>`<article class="admin-card"><div><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p><img src="${esc(item.coverUrl||'')}" alt="" style="width:min(100%,260px);aspect-ratio:16/9;object-fit:cover;border-radius:12px"></div><div class="admin-actions"><button class="btn p" data-collection-approve="${esc(item.id)}">موافقة ونشر</button><button class="btn d" data-collection-delete="${esc(item.id)}" data-collection-state="pending">رفض</button></div></article>`).join(''):'<p class="note">لا توجد قوائم بانتظار المراجعة.</p>';
   const publishedCollections=data.collections||[];
-  $('#publishedCollections').innerHTML=publishedCollections.length?publishedCollections.map(item=>`<article class="admin-card"><div><h3>${esc(item.titleAr||item.title)}</h3><p>${esc(item.description||'')}</p><img src="${esc(item.coverUrl||'')}" alt="" style="width:min(100%,260px);aspect-ratio:16/9;object-fit:cover;border-radius:12px"></div><div class="admin-actions"><button class="btn d" data-collection-delete="${esc(item.id)}" data-collection-state="published">حذف القائمة</button></div></article>`).join(''):'<p class="note">لا توجد قوائم منشورة.</p>';
-  $('#publishedStories').innerHTML=data.published.length?data.published.map(item=>`<article class="admin-card"><div><h3>${esc(item.title)}</h3><small>بواسطة ${esc(item.uploadedBy||item.author||'غير معروف')}</small></div><div class="admin-actions"><button class="btn d" data-admin-delete="${esc(item.id)}" data-admin-state="${esc(item.source||'published')}">حذف من المكتبة</button></div></article>`).join(''):'<p class="note">لا توجد روايات منشورة.</p>';
+  $('#publishedCollections').innerHTML=publishedCollections.length?publishedCollections.map(item=>`<article class="admin-card"><div><h3>${esc(item.titleAr||item.title)}</h3><p>${esc(item.description||'')}</p><img src="${esc(item.coverUrl||'')}" alt="" style="width:min(100%,260px);aspect-ratio:16/9;object-fit:cover;border-radius:12px"></div><div class="admin-actions"><button class="btn" data-collection-edit="${esc(item.id)}">تعديل</button><button class="btn d" data-collection-delete="${esc(item.id)}" data-collection-state="published">حذف القائمة</button></div></article>`).join(''):'<p class="note">لا توجد قوائم منشورة.</p>';
+  $('#publishedStories').innerHTML=data.published.length?data.published.map(item=>`<article class="admin-card"><div><h3>${esc(item.title)}</h3><small>بواسطة ${esc(item.uploadedBy||item.author||'غير معروف')}</small></div><div class="admin-actions">${item.source==='published'?`<button class="btn" data-story-edit="${esc(item.id)}">تعديل</button>`:''}<button class="btn d" data-admin-delete="${esc(item.id)}" data-admin-state="${esc(item.source||'published')}">حذف من المكتبة</button></div></article>`).join(''):'<p class="note">لا توجد روايات منشورة.</p>';
   const wishes=data.wishes||[];
   $('#adminWishes').innerHTML=wishes.length?wishes.map(w=>`<article class="admin-card"><div><h3>${esc(w.title)}</h3><small>بواسطة ${esc(w.name)}</small></div><div class="admin-actions"><span class="tag">${w.status==='implemented'?'تم التنفيذ':'لم يتم التنفيذ'}</span>${w.status==='pending'?`<button class="btn p" data-wish-done="${esc(w.id)}">تحديد كمنفذة</button>`:''}</div></article>`).join(''):'<p class="note">لا توجد رغبات مسجلة.</p>';
 }
@@ -576,6 +577,65 @@ async function runCollectionAction(action,id,state){
     toast(approval?'تم نشر القائمة ✓':'تم حذف القائمة ✓');
   }catch(error){console.error('Could not update collection:',error);toast(error.message||'تعذر تنفيذ الإجراء')}
 }
+async function openCollectionEditor(id){
+  const data=await postLibrary({action:'adminData',password:ADMIN.password}).catch(()=>null);
+  const item=(data?.collections||[]).find(x=>x.id===id);
+  if(!item)return toast('تعذر تحميل بيانات القائمة');
+  $('#mbox').innerHTML=`<b style="font-size:18px">تعديل قائمة التشغيل</b><label class="upload-field"><span>العنوان</span><input id="editCollectionTitle" type="text" maxlength="120" value="${esc(item.titleAr||item.title)}"></label><label class="upload-field"><span>الوصف</span><textarea id="editCollectionDescription" maxlength="1000">${esc(item.description||'')}</textarea></label><label class="upload-field"><span>غلاف جديد اختياري</span><input id="editCollectionCover" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label><label class="opt"><input id="editCollectionRemoveCover" type="checkbox"> حذف الغلاف الحالي</label><div class="seg"><button class="btn p" id="saveCollectionEdit">حفظ التعديل</button><button class="btn" id="closeCollectionEdit">إلغاء</button></div>`;
+  $('#dlg').hidden=false;
+  $('#closeCollectionEdit').onclick=()=>$('#dlg').hidden=true;
+  $('#saveCollectionEdit').onclick=async()=>{
+    const coverFile=$('#editCollectionCover').files[0];let cover=null;
+    if(coverFile){const dataUrl=await rd(coverFile,true);cover={type:coverFile.type,base64:dataUrl.split(',')[1]}}
+    try{
+      await postLibrary({action:'updateCollection',id,password:ADMIN.password,title:$('#editCollectionTitle').value.trim(),description:$('#editCollectionDescription').value.trim(),cover,removeCover:$('#editCollectionRemoveCover').checked});
+      $('#dlg').hidden=true;await loadAdminData();await loadLib();toast('تم تعديل القائمة ✓');
+    }catch(error){toast(error.message||'تعذر تعديل القائمة')}
+  };
+}
+async function openStoryEditor(id){
+  const data=await postLibrary({action:'adminData',password:ADMIN.password}).catch(()=>null);
+  const item=(data?.published||[]).find(x=>x.id===id&&x.source==='published');
+  if(!item)return toast('تعذر تحميل بيانات الرواية');
+  let story=null;
+  try{story=await(await fetch(`stories/${encodeURIComponent(id)}/story.json`,{cache:'no-cache'})).json()}catch(e){}
+  $('#mbox').innerHTML=`<b style="font-size:18px">تعديل الرواية المنشورة</b><label class="upload-field"><span>العنوان</span><input id="editStoryTitle" type="text" maxlength="120" value="${esc(item.titleAr||item.title)}"></label><label class="upload-field"><span>الكاتب</span><input id="editStoryAuthor" type="text" maxlength="80" value="${esc(item.author||item.uploadedBy||'')}"></label><label class="upload-field"><span>الوصف</span><textarea id="editStoryDescription" maxlength="1000">${esc(story?.description||item.description||'')}</textarea></label><label class="upload-field"><span>غلاف جديد اختياري</span><input id="editStoryCover" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label><label class="opt"><input id="editStoryRemoveCover" type="checkbox"> حذف الغلاف الحالي</label><div class="seg"><button class="btn p" id="saveStoryEdit">حفظ التعديل</button><button class="btn" id="closeStoryEdit">إلغاء</button></div>`;
+  $('#dlg').hidden=false;
+  $('#closeStoryEdit').onclick=()=>$('#dlg').hidden=true;
+  $('#saveStoryEdit').onclick=async()=>{
+    const coverFile=$('#editStoryCover').files[0];let cover=null;
+    if(coverFile){const dataUrl=await rd(coverFile,true);cover={type:coverFile.type,base64:dataUrl.split(',')[1]}}
+    try{
+      await postLibrary({action:'updateStory',id,password:ADMIN.password,title:$('#editStoryTitle').value.trim(),author:$('#editStoryAuthor').value.trim(),description:$('#editStoryDescription').value.trim(),cover,removeCover:$('#editStoryRemoveCover').checked});
+      $('#dlg').hidden=true;await loadAdminData();await loadLib();toast('تم تعديل الرواية ✓');
+    }catch(error){toast(error.message||'تعذر تعديل الرواية')}
+  };
+}
+function openDirectCollection(){
+  $('#mbox').innerHTML=`<b style="font-size:18px">نشر قائمة مباشرة</b><label class="upload-field"><span>العنوان</span><input id="directCollectionTitle" type="text" maxlength="120"></label><label class="upload-field"><span>الوصف</span><textarea id="directCollectionDescription" maxlength="1000"></textarea></label><label class="upload-field"><span>الغلاف 1280×720 (حتى 1.5 ميجابايت)</span><input id="directCollectionCover" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label><div class="seg"><button class="btn p" id="saveDirectCollection">نشر الآن</button><button class="btn" id="closeDirectCollection">إلغاء</button></div>`;
+  $('#dlg').hidden=false;
+  $('#closeDirectCollection').onclick=()=>$('#dlg').hidden=true;
+  $('#saveDirectCollection').onclick=async()=>{
+    const file=$('#directCollectionCover').files[0];if(!file)return toast('اختر غلافاً');
+    if(file.size>1.5*1024*1024)return toast('حجم الغلاف أكبر من 1.5 ميجابايت');
+    const dataUrl=await rd(file,true);
+    try{await postLibrary({action:'directPublishCollection',password:ADMIN.password,title:$('#directCollectionTitle').value.trim(),description:$('#directCollectionDescription').value.trim(),cover:{type:file.type,base64:dataUrl.split(',')[1]}});$('#dlg').hidden=true;await loadAdminData();await loadLib();toast('تم نشر القائمة مباشرة ✓')}catch(error){toast(error.message||'تعذر النشر')}
+  };
+}
+function openDirectStory(){
+  $('#mbox').innerHTML=`<b style="font-size:18px">نشر رواية مباشرة</b><label class="upload-field"><span>اسم الراوي/المساهم</span><input id="directStoryName" type="text" maxlength="80" value="${esc(ADMIN.name)}"></label><label class="upload-field"><span>العنوان</span><input id="directStoryTitle" type="text" maxlength="120"></label><label class="upload-field"><span>ملف story.json</span><input id="directStoryFile" type="file" accept=".json,application/json"></label><label class="upload-field"><span>الغلاف الاختياري 1280×720</span><input id="directStoryCover" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label><div class="seg"><button class="btn p" id="saveDirectStory">نشر الآن</button><button class="btn" id="closeDirectStory">إلغاء</button></div>`;
+  $('#dlg').hidden=false;
+  $('#closeDirectStory').onclick=()=>$('#dlg').hidden=true;
+  $('#saveDirectStory').onclick=async()=>{
+    const file=$('#directStoryFile').files[0];if(!file)return toast('اختر ملف story.json');
+    let story;
+    try{story=JSON.parse(await rd(file,false))}catch(e){return toast('ملف story.json غير صالح')}
+    const title=$('#directStoryTitle').value.trim();if(!title&&!story.title&&!story.titleAr)return toast('أدخل عنوان الرواية');
+    const coverFile=$('#directStoryCover').files[0];let cover=null;
+    if(coverFile){if(coverFile.size>1.5*1024*1024)return toast('حجم الغلاف أكبر من 1.5 ميجابايت');const dataUrl=await rd(coverFile,true);cover={type:coverFile.type,base64:dataUrl.split(',')[1]}}
+    try{await postLibrary({action:'directPublishStory',password:ADMIN.password,name:$('#directStoryName').value.trim(),title:title||story.titleAr||story.title,story,cover});$('#dlg').hidden=true;await loadAdminData();await loadLib();toast('تم نشر الرواية مباشرة ✓')}catch(error){toast(error.message||'تعذر النشر')}
+  };
+}
 $('#developerLoginButton').onclick=async()=>{
   const name=$('#developerName').value.trim(),password=$('#developerPassword').value;
   if(!name||!password)return toast('أدخل اسم المطور وكلمة المرور');
@@ -589,6 +649,8 @@ $('#developerLoginButton').onclick=async()=>{
 };
 $('#refreshAdmin').onclick=()=>loadAdminData().catch(error=>toast(error.message||'تعذر تحديث لوحة المطور'));
 $('#developerLogout').onclick=()=>{ADMIN=null;LS.removeItem('aq:developer');$('#developerDashboard').hidden=true;$('#developerLogin').hidden=false;$('#developerPassword').value='';toast('تم تسجيل الخروج')};
+$('#directPublishStory').onclick=()=>openDirectStory();
+$('#directPublishCollection').onclick=()=>openDirectCollection();
 $('#developerPassword').addEventListener('keydown',e=>{if(e.key==='Enter')$('#developerLoginButton').click()});
 function askToCompleteWish(id){return updateWishStatus(id,'implemented')}
 /* ===== الاستيراد ===== */
@@ -621,6 +683,8 @@ document.addEventListener('click',e=>{const t=e.target,g=s=>t.closest(s);
   const remove=g('[data-admin-delete]');if(remove)return runAdminAction('deleteStory',remove.dataset.adminDelete,remove.dataset.adminState);
   const approveCollection=g('[data-collection-approve]');if(approveCollection)return runCollectionAction('approveCollection',approveCollection.dataset.collectionApprove);
   const removeCollection=g('[data-collection-delete]');if(removeCollection)return runCollectionAction('removeCollection',removeCollection.dataset.collectionDelete,removeCollection.dataset.collectionState);
+  const editCollection=g('[data-collection-edit]');if(editCollection)return openCollectionEditor(editCollection.dataset.collectionEdit);
+  const editStory=g('[data-story-edit]');if(editStory)return openStoryEditor(editStory.dataset.storyEdit);
   const f=g('[data-f]');if(f){filt=f.dataset.f;return drawHome()}
   const c=g('[data-c]');if(c&&g('#strip')){ci=+c.dataset.c;saveProg();return renderReader(0)}
   const w=g('#text .w'),un=g('#text [data-ui]');if(un)return openSheet(+un.dataset.ui,w?+w.dataset.i:null);
