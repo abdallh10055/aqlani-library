@@ -7,6 +7,7 @@ const files = new Map([
   ['data/wishes.json', JSON.stringify({ wishes: [] })],
   ['data/pending-uploads.json', JSON.stringify({ submissions: [] })],
   ['data/collections.json', JSON.stringify({ collections: [] })],
+  ['data/pending-collections.json', JSON.stringify({ collections: [] })],
   ['stories/index.json', JSON.stringify({ stories: [{
     id: 'manual-story',
     title: 'قصة مضافة للمستودع',
@@ -157,7 +158,12 @@ test('public submissions remain hidden until an authenticated developer approves
   assert.equal(files.has(`pending/${rejectedId}/story.json`), false);
 });
 
-test('approved submissions can create or join a story collection', async () => {
+test('approved submissions can join an existing story collection', async () => {
+  files.set('data/collections.json', JSON.stringify({ collections: [{
+    id: 'large-series',
+    title: 'رواية الموسمين',
+    parts: []
+  }] }));
   const story = {
     title: 'فصل من رواية كبيرة',
     lang: 'ar',
@@ -169,7 +175,7 @@ test('approved submissions can create or join a story collection', async () => {
     name: 'كاتب',
     title: 'فصل من رواية كبيرة',
     story,
-    collection: { mode: 'new', title: 'رواية الموسمين' }
+    collection: { mode: 'existing', id: 'large-series' }
   });
   assert.equal(response.status, 201);
   const id = response.data.record.id;
@@ -181,6 +187,44 @@ test('approved submissions can create or join a story collection', async () => {
   assert.equal(response.data.collections.length, 1);
   assert.equal(response.data.collections[0].title, 'رواية الموسمين');
   assert.equal(response.data.collections[0].parts[0].storyId, id);
+});
+
+test('playlists are submitted and approved separately with only title, description, and cover', async () => {
+  files.set('data/collections.json', JSON.stringify({ collections: [] }));
+  files.set('data/pending-collections.json', JSON.stringify({ collections: [] }));
+  let response = await request('POST', {
+    action: 'submitCollection',
+    title: 'قائمة قراءات',
+    description: 'مجموعة من الروايات المختارة',
+    cover: { type: 'image/png', base64: 'aGVsbG8=' }
+  });
+  assert.equal(response.status, 201);
+  const { id, cover } = response.data.collection;
+  assert.equal(files.has(`pending/collections/${id}/${cover}`), true);
+  assert.equal(files.has(`pending/${id}/story.json`), false);
+
+  response = await request('POST', {
+    action: 'submitCollection',
+    title: 'قائمة ناقصة',
+    description: 'بدون غلاف'
+  });
+  assert.equal(response.status, 400);
+
+  response = await request('GET');
+  assert.equal(response.data.collections.length, 0);
+
+  response = await request('POST', { action: 'adminData', password: 'test-password' });
+  assert.equal(response.data.pendingCollections.length, 1);
+  assert.equal(response.data.pendingCollections[0].title, 'قائمة قراءات');
+
+  response = await request('POST', { action: 'approveCollection', id, password: 'test-password' });
+  assert.equal(response.status, 200);
+  assert.equal(files.has(`collections/${id}/${cover}`), true);
+  assert.equal(files.has(`pending/collections/${id}/${cover}`), false);
+  response = await request('GET');
+  assert.equal(response.data.collections.length, 1);
+  assert.equal(response.data.collections[0].description, 'مجموعة من الروايات المختارة');
+  assert.ok(response.data.collections[0].coverUrl.endsWith(`/collections/${encodeURIComponent(id)}/${cover}`));
 });
 
 test('wish status remains protected by the developer password', async () => {

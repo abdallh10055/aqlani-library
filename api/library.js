@@ -189,18 +189,51 @@ async function submitStory(body) {
   const { name, title, savedStory, storyText, cover, coverBase64 } = validated;
   const record = storyRecord(name, title, savedStory, `${slug(title)}-${randomUUID().slice(0, 8)}`, cover);
   const collection = body.collection;
-  if (collection && ['existing', 'new'].includes(collection.mode)) {
-    record.collection = collection.mode === 'existing'
-      ? { mode: 'existing', id: typeof collection.id === 'string' ? collection.id : '' }
-      : { mode: 'new', title: typeof collection.title === 'string' ? collection.title.trim().slice(0, 120) : '' };
-    if (!record.collection.id && collection.mode === 'existing') return { status: 400, error: 'اختر قائمة موجودة' };
-    if (!record.collection.title && collection.mode === 'new') return { status: 400, error: 'أدخل عنوان الرواية الكبيرة أو القائمة' };
+  if (collection) {
+    record.collection = { mode: 'existing', id: typeof collection.id === 'string' ? collection.id : '' };
+    if (!record.collection.id) return { status: 400, error: 'اختر قائمة موجودة' };
+    const publishedCollections = await getRepoJson('data/collections.json', { collections: [] });
+    if (!(publishedCollections.collections || []).some(item => item.id === record.collection.id)) {
+      return { status: 400, error: 'القائمة المحددة غير موجودة أو لم تعتمد بعد' };
+    }
   }
   await saveStoryFiles(record.id, record, storyText, coverBase64, 'pending');
   await mutateJsonFile('data/pending-uploads.json', `Submit story for review: ${title}`, data => ({
     submissions: [...(data.submissions || []), record]
   }));
   return { status: 201, record };
+}
+
+async function submitCollection(body) {
+  const title = typeof body.title === 'string' ? body.title.trim().slice(0, 120) : '';
+  const description = typeof body.description === 'string' ? body.description.trim().slice(0, 1000) : '';
+  if (!title || !description || !body.cover) {
+    return { status: 400, error: 'أدخل عنوان القائمة ووصفها واختر صورة غلاف' };
+  }
+  const extension = COVER_TYPES[body.cover.type];
+  if (!extension || typeof body.cover.base64 !== 'string') {
+    return { status: 400, error: 'الغلاف يجب أن يكون صورة PNG أو JPEG أو WebP أو GIF' };
+  }
+  const coverBytes = Buffer.from(body.cover.base64, 'base64');
+  if (!coverBytes.length || coverBytes.length > MAX_COVER_BYTES) {
+    return { status: 413, error: 'حجم صورة الغلاف يجب ألا يتجاوز 1.5 ميجابايت' };
+  }
+  const id = `${slug(title)}-${randomUUID().slice(0, 8)}`;
+  const record = {
+    id,
+    title,
+    titleAr: title,
+    description,
+    cover: `cover.${extension}`,
+    coverType: 'img',
+    createdAt: new Date().toISOString()
+  };
+  const coverPath = `pending/collections/${id}/${record.cover}`;
+  await writeRepoFileBase64(coverPath, coverBytes.toString('base64'), `Store pending collection cover: ${title}`);
+  await mutateJsonFile('data/pending-collections.json', `Submit collection for review: ${title}`, data => ({
+    collections: [...(data.collections || []), record]
+  }));
+  return { status: 201, collection: record };
 }
 
 function slug(value) {
@@ -227,13 +260,20 @@ async function readLibrary() {
         : null
     } : null;
   }));
-  return { stories: uploads.filter(Boolean), collections: collectionsFile.collections || [], wishes: wishesFile.wishes || [] };
+  const collections = (collectionsFile.collections || []).map(collection => ({
+    ...collection,
+    coverUrl: collection.cover
+      ? `${RAW_ROOT}/collections/${encodeURIComponent(collection.id)}/${encodeURIComponent(collection.cover)}`
+      : null
+  }));
+  return { stories: uploads.filter(Boolean), collections, wishes: wishesFile.wishes || [] };
 }
 
 async function adminData(body) {
   if (!authorized(body.password)) return { status: 401, error: 'كلمة السر غير صحيحة' };
-  const [pendingData, publishedData, repositoryIndex, wishesData, collectionsData] = await Promise.all([
+  const [pendingData, pendingCollectionsData, publishedData, repositoryIndex, wishesData, collectionsData] = await Promise.all([
     getRepoJson('data/pending-uploads.json', { submissions: [] }),
+    getRepoJson('data/pending-collections.json', { collections: [] }),
     getRepoJson('data/uploads.json', { uploads: [] }),
     getRepoJson('stories/index.json', { stories: [] }),
     getRepoJson('data/wishes.json', { wishes: [] }),
@@ -251,6 +291,12 @@ async function adminData(body) {
         preview: units.slice(0, 3).map(unit => unit.t || (unit.v || []).join(' / ')).filter(Boolean).join('\n')
       };
     })),
+    pendingCollections: (pendingCollectionsData.collections || []).map(collection => ({
+      ...collection,
+      coverUrl: collection.cover
+        ? `${RAW_ROOT}/pending/collections/${encodeURIComponent(collection.id)}/${encodeURIComponent(collection.cover)}`
+        : null
+    })),
     published: [
       ...await Promise.all((publishedData.uploads || []).map(async record => ({
         ...record,
@@ -265,7 +311,12 @@ async function adminData(body) {
         coverUrl: record.cover ? `${RAW_ROOT}/stories/${record.id}/${record.cover}` : null
       })))
     ],
-    collections: collectionsData.collections || [],
+    collections: (collectionsData.collections || []).map(collection => ({
+      ...collection,
+      coverUrl: collection.cover
+        ? `${RAW_ROOT}/collections/${encodeURIComponent(collection.id)}/${encodeURIComponent(collection.cover)}`
+        : null
+    })),
     wishes: wishesData.wishes || []
   };
 }
@@ -289,22 +340,10 @@ async function approveStory(body) {
   await mutateJsonFile('data/uploads.json', `Approve story: ${record.title}`, data => ({
     uploads: [...(data.uploads || []), record]
   }));
-  if (record.collection?.mode === 'existing' || record.collection?.mode === 'new') {
+  if (record.collection?.mode === 'existing') {
     await mutateJsonFile('data/collections.json', `Add story to collection: ${record.title}`, data => {
       const collections = [...(data.collections || [])];
-      let collectionId = record.collection.id;
-      if (record.collection.mode === 'new') {
-        collectionId = `${slug(record.collection.title)}-${randomUUID().slice(0, 8)}`;
-        collections.push({
-          id: collectionId,
-          title: record.collection.title,
-          titleAr: record.collection.title,
-          author: record.uploadedBy,
-          color: '',
-          parts: []
-        });
-      }
-      const collection = collections.find(item => item.id === collectionId);
+      const collection = collections.find(item => item.id === record.collection.id);
       if (collection) {
         collection.parts = [...(collection.parts || []), {
           id: record.id,
@@ -330,6 +369,50 @@ async function approveStory(body) {
   }));
   await deleteRepoFile(`pending/${record.id}/story.json`, `Remove reviewed story: ${record.title}`);
   if (record.cover) await deleteRepoFile(`pending/${record.id}/${record.cover}`, `Remove reviewed cover: ${record.title}`);
+  return { status: 200, ok: true };
+}
+
+async function approveCollection(body) {
+  if (!authorized(body.password)) return { status: 401, error: 'كلمة السر غير صحيحة' };
+  if (typeof body.id !== 'string') return { status: 400, error: 'القائمة غير صالحة' };
+  const pending = await getRepoJson('data/pending-collections.json', { collections: [] });
+  const record = (pending.collections || []).find(item => item.id === body.id);
+  if (!record) return { status: 404, error: 'القائمة المعلقة غير موجودة' };
+  const sourcePath = `pending/collections/${record.id}/${record.cover}`;
+  const coverFile = await getRepoFile(sourcePath);
+  if (!coverFile) return { status: 404, error: 'ملف غلاف القائمة غير موجود' };
+  await writeRepoFileBase64(
+    `collections/${record.id}/${record.cover}`,
+    coverFile.contentBase64,
+    `Approve collection: ${record.title}`
+  );
+  await mutateJsonFile('data/collections.json', `Publish collection: ${record.title}`, data => ({
+    collections: [...(data.collections || []), record]
+  }));
+  await mutateJsonFile('data/pending-collections.json', `Remove approved collection: ${record.title}`, data => ({
+    collections: (data.collections || []).filter(item => item.id !== record.id)
+  }));
+  await deleteRepoFile(sourcePath, `Remove pending collection cover: ${record.title}`);
+  return { status: 200, ok: true };
+}
+
+async function removeCollection(body) {
+  if (!authorized(body.password)) return { status: 401, error: 'كلمة السر غير صحيحة' };
+  if (typeof body.id !== 'string' || !['pending', 'published'].includes(body.state)) {
+    return { status: 400, error: 'القائمة غير صالحة' };
+  }
+  const isPending = body.state === 'pending';
+  const file = isPending ? 'data/pending-collections.json' : 'data/collections.json';
+  const current = await getRepoJson(file, { collections: [] });
+  const record = (current.collections || []).find(item => item.id === body.id);
+  if (!record) return { status: 404, error: 'القائمة غير موجودة' };
+  await mutateJsonFile(file, `Delete collection: ${record.title}`, data => ({
+    collections: (data.collections || []).filter(item => item.id !== record.id)
+  }));
+  if (record.cover) {
+    const prefix = isPending ? 'pending/collections' : 'collections';
+    await deleteRepoFile(`${prefix}/${record.id}/${record.cover}`, `Delete collection cover: ${record.title}`);
+  }
   return { status: 200, ok: true };
 }
 
@@ -406,7 +489,10 @@ module.exports = async function handler(req, res) {
         : { status: 401, error: 'كلمة السر غير صحيحة' };
     } else if (body.action === 'adminData') result = await adminData(body);
     else if (body.action === 'submitStory') result = await submitStory(body);
+    else if (body.action === 'submitCollection') result = await submitCollection(body);
     else if (body.action === 'approveStory') result = await approveStory(body);
+    else if (body.action === 'approveCollection') result = await approveCollection(body);
+    else if (body.action === 'removeCollection') result = await removeCollection(body);
     else if (body.action === 'removeStory') result = await removeStory(body);
     else if (body.action === 'wish') result = await addWish(body);
     else if (body.action === 'updateWish') result = await updateWish(body);
