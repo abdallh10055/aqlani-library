@@ -35,6 +35,9 @@ body.dark .socials a.tt{color:#eee}body.dark .socials a.tt:hover{background:#eee
 .home-hero .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--brand);font-weight:700;font-size:14px}.home-hero h1{max-width:700px;font-size:clamp(30px,6vw,54px);line-height:1.35}.home-hero p{max-width:600px;font-size:16px;line-height:1.9}
 .home-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:22px}.home-actions .btn{min-height:46px;padding-inline:20px}
 .home-search{display:flex;gap:8px;max-width:650px;margin-top:24px;padding:7px;border-radius:16px;background:var(--card);border:1px solid var(--line);box-shadow:0 6px 20px -15px rgba(0,0,0,.4)}
+.drawer-search{display:flex;gap:7px;padding:8px;border-radius:13px;background:var(--card);border:1px solid var(--line)}
+.drawer-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;padding:5px 7px}
+.drawer-search .ib{width:38px;height:38px;border-radius:10px}
 .home-search input{flex:1;min-width:0;padding:9px 12px;border:0;outline:0;background:transparent;color:var(--ink);font:inherit}.home-search:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 16%,transparent)}
 .home-search .btn{flex:none}
 .section-heading{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:26px 2px 6px}.section-heading h2{font-size:23px}.section-heading p{color:var(--soft);font-size:14px}
@@ -105,7 +108,8 @@ body.so .page{padding-bottom:48vh}
 .collection-parts{display:grid;gap:10px}.collection-part{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--card);transition:.15s}.collection-part:hover{transform:translateY(-1px);box-shadow:var(--sh)}.collection-part>.number{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--bg);color:var(--soft);font-weight:800}.collection-part b{display:block}.collection-part small{color:var(--soft)}
 .collection-mode{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px}.collection-option{padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--bg);cursor:pointer}.collection-option.on{border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 12%,transparent)}
 .admin-list{display:grid;gap:10px}.admin-card{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--card)}.admin-card h3{font-size:17px}.admin-card p,.admin-card small{color:var(--soft)}.admin-actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.admin-preview{grid-column:1/-1;padding:12px;border-radius:12px;background:var(--bg);white-space:pre-wrap;max-height:180px;overflow:auto}
-@media(max-width:640px){.home-hero{padding:28px 18px;border-radius:20px}.home-search{display:grid;grid-template-columns:1fr auto}.home-actions .btn{flex:1}.section-heading h2{font-size:21px}.admin-card{grid-template-columns:1fr}.admin-actions{grid-column:1/-1}.sheet{max-height:88dvh;border-radius:22px 22px 0 0}.ctx{max-height:20dvh}}
+@media(max-width:640px){.wrap{padding:8px 10px 76px}.home-hero{padding:12px 2px 10px;margin:4px 0 10px;border:0;border-radius:0;background:none;box-shadow:none}.home-hero .eyebrow{font-size:12px}.home-hero h1{font-size:25px;line-height:1.28}.home-hero p{font-size:13px;line-height:1.65;margin-top:4px}.home-actions,.home-search{display:none}.section-heading{margin:18px 2px 4px}.section-heading p{display:none}.section-heading h2{font-size:20px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 8px}.th{border-radius:12px}.cinfo{padding:7px 2px}.cinfo b{font-size:14px}.cinfo small{font-size:11px}.cont{margin:8px 0;padding:8px;border-radius:14px}.cont .th{width:96px}.badge{top:5px;inset-inline-start:5px;font-size:10px}.collection-head{grid-template-columns:1fr;gap:10px}.collection-cover{max-height:none}.collection-parts{gap:8px}.collection-part{padding:10px}.admin-card{grid-template-columns:1fr}.admin-actions{grid-column:1/-1}.sheet{max-height:88dvh;border-radius:22px 22px 0 0}.ctx{max-height:20dvh}}
+@media(min-width:641px){.home-hero{padding:20px 26px;margin:8px 0 16px;border-radius:20px}.home-hero h1{font-size:36px}.home-actions{display:none}}
 .scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:70;opacity:0;pointer-events:none;transition:.25s}.scrim.on{opacity:1;pointer-events:auto}
 .drawer{position:fixed;top:0;bottom:0;right:0;width:min(88vw,350px);z-index:80;background:var(--bg);border-inline-start:1px solid var(--line);transform:translateX(104%);transition:transform .3s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;padding:14px;gap:12px;overflow:auto}.drawer.open{transform:none}
 .dl{display:flex;gap:10px;align-items:center;padding:6px;border-radius:14px}.dl:hover,.dl.on{background:var(--card)}.dl .th{width:92px;flex:none;border-radius:10px}.dl .ph{padding:6px}.dl .ph b{font-size:13px}.dl b{display:block;font-size:14px;line-height:1.4}.dl small{color:var(--soft)}
@@ -129,7 +133,7 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
   <img src="./logo.png" alt="عقلاني">
 </div>
  <div class="ttl"><b id="tt">مكتبة عقلاني</b><small id="ts">Aqlani Library</small></div>
- <button class="ib" id="bTune" hidden aria-label="خيارات القراءة">Aa</button><button class="ib" id="bMenu" aria-label="القائمة">☰</button>
+ <button class="ib" id="bSearch" aria-label="البحث">⌕</button><button class="ib" id="bTune" hidden aria-label="خيارات القراءة">Aa</button><button class="ib" id="bMenu" aria-label="القائمة">☰</button>
 </header>
 <div class="pop" id="tune" hidden>
  <div class="seg" id="thSeg"><button class="btn" data-th="">☀️ فاتح</button><button class="btn" data-th="sepia">📜 ورقي</button><button class="btn" data-th="dark">🌙 ليلي</button></div>
@@ -137,12 +141,11 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
  <div class="sw" id="tashRow"><span>إظهار التشكيل</span><button class="tg" id="tashT" aria-label="التشكيل"></button></div>
 </div>
 <main id="home" class="wrap">
+ <input id="q" type="hidden">
  <section class="home-hero">
   <span class="eyebrow">📚 مكتبة عقلاني</span>
   <h1>اقرأ، افهم، واكتشف <em>كل كلمة</em></h1>
   <p>قصص وروايات وشعر مع معاني الكلمات والإعراب والبلاغة، في تجربة قراءة تفاعلية بسيطة.</p>
-  <div class="home-search"><input id="q" type="search" placeholder="ابحث عن عنوان أو كاتب…" aria-label="ابحث في المكتبة"><button class="btn p" id="searchGo">ابحث</button></div>
-  <div class="home-actions"><a class="btn" href="#library">تصفّح المكتبة ↓</a><a class="btn" href="#/upload">أضف قصة للمراجعة</a></div>
  </section>
  <div id="cont"></div>
  <section id="library">
@@ -269,7 +272,9 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
 </div>
 <div class="scrim" id="scrim"></div>
 <aside class="drawer" id="drawer"><div class="sw"><b style="font-size:18px">☰ القائمة</b><button class="sm" id="dX">✕</button></div>
- <a class="btn" href="#/">🏠 الرئيسية</a><a class="btn p" href="#/upload">📤 أرسل رواية للمراجعة</a><a class="btn" href="#/developer">🛡️ حساب المطور</a><a class="btn" href="#/settings">⚙️ الإعدادات</a><b>📚 الروايات</b><div id="dList"></div></aside>
+ <div class="drawer-search"><input id="dSearch" type="search" placeholder="ابحث في المكتبة…" aria-label="ابحث في المكتبة"><button class="ib" id="dSearchGo" aria-label="تنفيذ البحث">⌕</button></div>
+ <a class="btn" href="#/">🏠 الرئيسية</a><a class="btn" href="#/developer">🛡️ حساب المطور</a><a class="btn" href="#/settings">⚙️ الإعدادات</a><b>📚 الروايات والقوائم</b><div id="dList"></div>
+ <a class="btn" href="#/upload" style="margin-top:auto">📤 إرسال مساهمة للمراجعة</a></aside>
 <div class="modal" id="dlg" hidden><div class="mbox" id="mbox"></div></div>
 <script>
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -600,7 +605,9 @@ $('#spW').onclick=()=>speak(toks(U(sh.ui))[sh.wi].w);$('#spU').onclick=()=>{cons
 ['#fsr','#fsr2'].forEach(x=>$(x).oninput=e=>set({size:+e.target.value}));$('#rtr').oninput=e=>set({rate:+e.target.value});
 ['#tashT','#tashT2'].forEach(x=>$(x).onclick=()=>set({tash:!S.tash}));$('#spkT').onclick=()=>set({speak:!S.speak});
 $('#q').oninput=drawHome;
-$('#searchGo').onclick=()=>$('#library').scrollIntoView({behavior:'smooth'});
+$('#dSearch').oninput=e=>{$('#q').value=e.target.value;drawHome();$('#library').scrollIntoView({behavior:'smooth',block:'start'})};
+$('#dSearchGo').onclick=()=>{$('#dSearch').dispatchEvent(new Event('input'));closeDrawer()};
+$('#bSearch').onclick=()=>{openDrawer();setTimeout(()=>$('#dSearch').focus(),280)};
 $('#wishForm').onsubmit=async e=>{e.preventDefault();const button=$('#wishForm button[type=submit]');button.disabled=true;
   try{await postLibrary({action:'wish',name:$('#wishName').value,title:$('#wishTitle').value});$('#wishForm').reset();await loadLib();toast('تم تسجيل رغبتك للجميع ✓')}
   catch(error){console.error('Could not submit wish:',error);toast(error.message||'تعذر تسجيل الرغبة')}
