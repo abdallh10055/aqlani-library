@@ -71,6 +71,7 @@ body.dark .socials a.tt{color:#eee}body.dark .socials a.tt:hover{background:#eee
 .txt{font-size:var(--fs)}.txt.en{font-family:Newsreader,Georgia,serif;line-height:1.95;direction:ltr;text-align:left}.txt.ar{font-family:Amiri,"Noto Naskh Arabic",serif;line-height:2.5;direction:rtl}
 .para{margin-bottom:1.1em}
 .w{border-radius:7px;padding:0 1px;cursor:pointer;transition:background .15s,box-shadow .15s;text-decoration-line:underline;text-decoration-thickness:2px;text-underline-offset:5px;text-decoration-color:transparent}.w.meaning-mark{text-decoration-color:#7357d5}.w.rhetoric-mark{text-decoration-color:#d99418;text-decoration-style:wavy}.w.question-mark{text-decoration-color:#d14d65;text-decoration-style:dotted}.w:hover{background:color-mix(in srgb,var(--brand) 14%,transparent)}
+.w.custom-mark{text-decoration-color:var(--mark-color,#7357d5);text-decoration-style:var(--mark-style,solid)}
 .w.sel{background:var(--sel);box-shadow:0 0 0 3px var(--sel)}.w.hl{background:var(--hl);box-shadow:0 0 0 3px var(--hl)}
 .u{border-radius:8px;transition:background .2s}.u.on{background:color-mix(in srgb,var(--sel) 42%,transparent);box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .poem .verse{display:grid;grid-template-columns:1fr 26px 1fr;align-items:center;max-width:860px;margin:6px auto;padding:12px 10px;border-radius:18px;text-align:center;transition:background .2s}
@@ -270,6 +271,15 @@ let LIB=[],ST=null,ci=0,sh={ui:null,wi:null,tab:null,hl:null,open:false},filt='a
 let selectedUploadStory=null,selectedUploadCovers=[];
 const PRE={word:{label:'الكلمة',kind:'word'},translation:{label:'الترجمة',kind:'text',field:'ar'},meaning:{label:'المعنى',kind:'text',field:'m'},irab:{label:'الإعراب',kind:'tokens',field:'irab'},balagha:{label:'البلاغة',kind:'tags',field:'balagha'},questions:{label:'الأسئلة',icon:'❓',kind:'questions',field:'questions'}};
 const panelsOf=s=>{const P=(s.panels||(s.lang==='ar'?['word','meaning','irab','balagha','questions']:['word','translation','questions'])).map(x=>typeof x==='string'?{id:x,...PRE[x]}:{...PRE[x.id],...x});if(!P.some(p=>p.id==='questions'))P.push(PRE.questions);return P};
+const customPanelsOf=s=>panelsOf(s).filter(p=>(p.kind==='tags'||p.kind==='tokens')&&!['word','translation','meaning','irab','balagha','questions'].includes(p.id));
+const markColor=(panel,item)=>item?.color||item?.mark?.color||panel?.color||panel?.mark?.color||'#7357d5';
+const markStyle=(panel,item)=>item?.underline||item?.mark?.underline||panel?.underline||panel?.mark?.underline||'solid';
+const customMark=(u,i)=>{
+  for(const panel of customPanelsOf(ST)){
+    const item=(u[panel.field]||[]).find(x=>covers(x.r??x.i,i));
+    if(item)return {panel,item};
+  }
+  return null};
 const LANG={ar:'ar-SA',en:'en-US'};
 function upgrade(s){ // يدعم الصيغة القديمة (paragraphs + dictionary arrays)
   s.chapters.forEach(c=>{if(!c.units&&c.paragraphs)c.units=c.paragraphs.map((p,i)=>({t:p.text,ar:p.ar,p:i}))});
@@ -289,7 +299,10 @@ function unitHTML(u,ui){
     if(wordMeaning)classes.push('meaning-mark');
     if((u.balagha||[]).some(item=>covers(item.r,i)))classes.push('rhetoric-mark');
     if((u.questions||[]).some(item=>covers(item.r??item.i,i)))classes.push('question-mark');
-    return `<span class="${classes.join(' ')}" data-u="${ui}" data-i="${i}">${esc(show(t.w))}</span>`};
+    const custom=customMark(u,i);
+    let style='';
+    if(custom){classes.push('custom-mark');style=` style="--mark-color:${esc(markColor(custom.panel,custom.item))};--mark-style:${esc(markStyle(custom.panel,custom.item))}"`}
+    return `<span class="${classes.join(' ')}" data-u="${ui}" data-i="${i}"${style}>${esc(show(t.w))}</span>`};
   if(u.v)return `<div class="verse" data-ui="${ui}">${u.v.map((_,h)=>`<span class="hem">${T.map((t,i)=>t.h===h?sp(t,i):null).filter(Boolean).join(' ')}</span>`).join('<span class="vsep">❖</span>')}</div>`;
   return `<span class="u" data-ui="${ui}">${T.map(sp).join(' ')}</span>`}
 function renderReader(y){
@@ -301,9 +314,12 @@ function renderReader(y){
   c.units.forEach((u,i)=>{if(u.v){if(inP){h+='</p>';inP=0}h+=unitHTML(u,i)}else{const p=u.p??0;if(!inP||p!==lp){if(inP)h+='</p>';h+='<p class="para">';inP=1;lp=p}h+=unitHTML(u,i)+' '}});
   if(inP)h+='</p>';
   const t=$('#text');t.className=`txt ${ar?'ar':'en'} ${ST.type==='poetry'?'poem':''}`;if(ST.dir)t.dir=ST.dir;t.innerHTML=h;
-  const hasMarks=ST.chapters[ci].units.some(u=>u.questions?.length||u.balagha?.length||Object.keys(u.words||{}).length)||Object.keys(ST.dictionary||{}).length>0;
+  const customPanels=customPanelsOf(ST).filter(p=>ST.chapters[ci].units.some(u=>(u[p.field]||[]).length));
+  const hasMarks=ST.chapters[ci].units.some(u=>u.questions?.length||u.balagha?.length||Object.keys(u.words||{}).length)||Object.keys(ST.dictionary||{}).length>0||customPanels.length;
   $('#markLegend').hidden=!hasMarks;
-  $('#markLegend').innerHTML='<span><i class="legend-dot"></i>معنى</span><span><i class="legend-dot rhetoric"></i>بلاغة</span><span><i class="legend-dot question"></i>سؤال</span>';
+  let legend='<span><i class="legend-dot"></i>معنى</span><span><i class="legend-dot rhetoric"></i>بلاغة</span><span><i class="legend-dot question"></i>سؤال</span>';
+  legend+=customPanels.map(p=>`<span><i class="legend-dot" style="background:${esc(p.color||p.mark?.color||'#7357d5')}"></i>${esc(p.label||p.id)}</span>`).join('');
+  $('#markLegend').innerHTML=legend;
   $('#bPrev').disabled=ci===0;$('#bNext').disabled=ci===ST.chapters.length-1;$('#bPrev').style.opacity=ci?1:.4;$('#bNext').style.opacity=ci<ST.chapters.length-1?1:.4;
   $('#tashRow').hidden=!ar;$('#tt').textContent=ST.titleAr||ST.title;$('#ts').textContent=ST.author||ST.title;
   history.replaceState(null,'',`#/s/${encodeURIComponent(ST.id)}/${ci}`);closeSheet();
@@ -328,7 +344,9 @@ function body(p,u){
   if(p.kind==='questions')return (u[p.field]||[]).map((item,i)=>`<article class="question-card" data-hl="${hl(item.r??item.i)}"><b>❓ ${esc(item.type||item.question||`سؤال ${i+1}`)}</b>${item.question&&item.type?`<p>${esc(item.question)}</p>`:''}${item.note||item.explanation?`<p>${esc(item.note||item.explanation)}</p>`:''}${item.answer?`<div class="answer"><strong>الإجابة:</strong> ${esc(item.answer)}</div>`:''}</article>`).join('');
   if(p.kind==='tokens'||p.kind==='tags'){
     const L=u[p.field].map(x=>({...x,r:x.i??x.r})),me=L.filter(x=>wi!=null&&covers(x.r,wi)),rest=L.filter(x=>!me.includes(x));
-    return [...me,...rest].map(x=>`<div class="row${me.includes(x)?' me':''}" data-hl="${hl(x.r)}">${p.kind==='tags'?`<span class="tag g">${esc(x.type)}</span>${x.cat?`<span class="tag">${esc(x.cat)}</span>`:''} `:`<b>${esc(phrase(u,x.r))}</b>`}${p.kind==='tags'?`<span class="q">${esc(phrase(u,x.r))}</span>`:''}<p>${esc(p.kind==='tags'?x.note||'':x.r_||x.t||x.text||x.note||x.irab||'')}</p></div>`).join('')}
+    return [...me,...rest].map(x=>{
+      const color=markColor(p,x),style=markStyle(p,x);
+      return `<div class="row${me.includes(x)?' me':''}" data-hl="${hl(x.r)}">${p.kind==='tags'?`<span class="tag g" style="border-color:${esc(color)};background:color-mix(in srgb,${esc(color)} 16%,transparent);color:var(--ink)">${esc(x.type||x.label||p.label)}</span>${x.cat?`<span class="tag">${esc(x.cat)}</span>`:''} `:`<b>${esc(phrase(u,x.r))}</b>`}${p.kind==='tags'?`<span class="q" style="text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-style:${esc(style)};text-decoration-color:${esc(color)}">${esc(phrase(u,x.r))}</span>`:''}<p>${esc(p.kind==='tags'?x.note||'':x.r_||x.t||x.text||x.note||x.irab||'')}</p></div>`}).join('')}
   // الكلمة
   const t=T[wi],e={...(lookup(key(t.w))||{}),...(typeof u.words?.[wi]==='string'?{m:u.words[wi]}:u.words?.[wi]||{})};
   let h=`<div class="mean" dir="auto">${esc(e.m||'لا يوجد معنى مسجل لهذه الكلمة')}</div><div class="meta">${e.pos?`<span class="tag">${esc(e.pos)}</span>`:''}${e.root?`<span class="tag">الجذر: ${esc(e.root)}</span>`:''}${e.p?`<span class="tag" dir="ltr">/${esc(e.p)}/</span>`:''}</div>`;
