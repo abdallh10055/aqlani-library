@@ -1,23 +1,6 @@
 {
   "submissions": [
     {
-      "id": "الفصل-4-إلى-المجهول-436bba88",
-      "title": "الفصل 4/إلى المجهول",
-      "titleAr": "إلى المجهول",
-      "author": "Arthur Conan Doyle (adapted)",
-      "lang": "en",
-      "type": "prose",
-      "kind": "novel",
-      "color": "#2476bd",
-      "collection": {
-        "mode": "existing",
-        "id": "قصة-the-lost-world-تانية-بكالوريا-36e57b1b"
-      },
-      "uploadedBy": "عبدالله قريطم",
-      "createdAt": "2026-12-12T17:50:40.138Z",
-      "cover": "cover.jpg"
-    },
-    {
       "id": "الفصل-5-محاصرون-في-العالم-المفقود-d819f399",
       "title": "الفصل 5/محاصرون في العالم المفقود",
       "titleAr": "محاصرون في العالم المفقود",
