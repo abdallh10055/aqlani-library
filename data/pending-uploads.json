@@ -1,3 +1,21 @@
 {
-  "submissions": []
+  "submissions": [
+    {
+      "id": "الفصل-5-محاصرون-في-العالم-المفقود-d8a46594",
+      "title": "الفصل 5/محاصرون في العالم المفقود",
+      "titleAr": "محاصرون في العالم المفقود",
+      "author": "Arthur Conan Doyle (adapted)",
+      "lang": "en",
+      "type": "prose",
+      "kind": "novel",
+      "color": "#8b4513",
+      "collection": {
+        "mode": "existing",
+        "id": "قصة-the-lost-world-تانية-بكالوريا-36e57b1b"
+      },
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-12T17:59:42.052Z",
+      "cover": "cover.jpg"
+    }
+  ]
 }
