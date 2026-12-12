@@ -300,10 +300,11 @@ function slug(value) {
 }
 
 async function readLibrary() {
-  const [uploadsFile, wishesFile, collectionsFile] = await Promise.all([
+  const [uploadsFile, wishesFile, collectionsFile, storyIndex] = await Promise.all([
     getRepoJson('data/uploads.json', { uploads: [] }),
     getRepoJson('data/wishes.json', { wishes: [] }),
-    getRepoJson('data/collections.json', { collections: [] })
+    getRepoJson('data/collections.json', { collections: [] }),
+    getRepoJson('stories/index.json', { stories: [] })
   ]);
   const uploads = await Promise.all((uploadsFile.uploads || []).map(async item => {
     const storyFile = await getRepoFile(`stories/${item.id}/story.json`);
@@ -316,12 +317,27 @@ async function readLibrary() {
         : null
     } : null;
   }));
-  const collections = (collectionsFile.collections || []).map(collection => ({
+  const repositoryStories = new Map((storyIndex.stories || []).map(story => [story.id, story]));
+  const publishedStories = new Map(uploads.filter(Boolean).map(story => [story.id, story]));
+  const collections = await Promise.all((collectionsFile.collections || []).map(async collection => ({
     ...collection,
     coverUrl: collection.cover
       ? `${RAW_ROOT}/collections/${encodeURIComponent(collection.id)}/${encodeURIComponent(collection.cover)}`
-      : null
-  }));
+      : null,
+    parts: await Promise.all((collection.parts || []).map(async part => {
+      const story = publishedStories.get(part.storyId) || repositoryStories.get(part.storyId);
+      if (!story) return part;
+      return {
+        ...part,
+        title: part.title || story.title,
+        titleAr: part.titleAr || story.titleAr || story.title,
+        author: part.author || story.author || '',
+        coverUrl: story.coverUrl || (story.cover
+          ? `${RAW_ROOT}/stories/${encodeURIComponent(story.id)}/${encodeURIComponent(story.cover)}`
+          : null)
+      };
+    }))
+  })));
   return { stories: uploads.filter(Boolean), collections, wishes: wishesFile.wishes || [] };
 }
 

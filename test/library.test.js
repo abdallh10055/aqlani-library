@@ -175,6 +175,7 @@ test('approved submissions can join an existing story collection', async () => {
     name: 'كاتب',
     title: 'فصل من رواية كبيرة',
     story,
+    cover: { type: 'image/png', base64: 'aGVsbG8=' },
     collection: { mode: 'existing', id: 'large-series' }
   });
   assert.equal(response.status, 201);
@@ -187,6 +188,7 @@ test('approved submissions can join an existing story collection', async () => {
   assert.equal(response.data.collections.length, 1);
   assert.equal(response.data.collections[0].title, 'رواية الموسمين');
   assert.equal(response.data.collections[0].parts[0].storyId, id);
+  assert.ok(response.data.collections[0].parts[0].coverUrl.endsWith(`/stories/${encodeURIComponent(id)}/cover.png`));
 });
 
 test('playlists are submitted and approved separately with only title, description, and cover', async () => {
