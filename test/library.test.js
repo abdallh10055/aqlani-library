@@ -1,5 +1,6 @@
 const assert = require('node:assert/strict');
 const test = require('node:test');
+const fs = require('node:fs');
 
 const files = new Map([
   ['data/uploads.json', JSON.stringify({ uploads: [] })],
@@ -335,4 +336,15 @@ test('wish status remains protected by the developer password', async () => {
   });
   assert.equal(response.status, 200);
   assert.equal(JSON.parse(files.get('data/wishes.json')).wishes[0].status, 'implemented');
+});
+
+test('developer studio exposes tabs and operation progress feedback', () => {
+  const html = fs.readFileSync(`${__dirname}/../index.html`, 'utf8');
+  assert.match(html, /استوديو المطورين/);
+  assert.match(html, /data-studio-tab="review"/);
+  assert.match(html, /data-studio-tab="stories"/);
+  assert.match(html, /data-studio-tab="collections"/);
+  assert.match(html, /data-studio-tab="publish"/);
+  assert.match(html, /id="studioOperation"/);
+  assert.match(html, /function studioMutation/);
 });
