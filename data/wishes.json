@@ -1,3 +1,11 @@
 {
-  "wishes": []
+  "wishes": [
+    {
+      "id": "3c31d214-af5e-47b8-a959-6650d31c29a9",
+      "name": "معاذ راضي",
+      "title": "البخاري",
+      "status": "pending",
+      "createdAt": "2026-12-12T18:07:58.090Z"
+    }
+  ]
 }
