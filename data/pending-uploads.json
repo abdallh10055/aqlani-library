@@ -1,21 +1,3 @@
 {
-  "submissions": [
-    {
-      "id": "الفصل-2-سر-البروفيسور-تشالنجر-e4078826",
-      "title": "الفصل 2/ سر البروفيسور تشالنجر",
-      "titleAr": "سر البروفيسور تشالنجر",
-      "author": "Arthur Conan Doyle (adapted)",
-      "lang": "en",
-      "type": "prose",
-      "kind": "novel",
-      "color": "#2478c2",
-      "collection": {
-        "mode": "existing",
-        "id": "قصة-the-lost-world-تانية-بكالوريا-36e57b1b"
-      },
-      "uploadedBy": "عبدالله قريطم",
-      "createdAt": "2026-12-12T16:11:30.571Z",
-      "cover": "cover.jpg"
-    }
-  ]
+  "submissions": []
 }
