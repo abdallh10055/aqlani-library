@@ -1,6 +1,6 @@
 {
-  "title": "Professor Challenger’s Secret",
-  "titleAr": "سر البروفيسور تشالنجر",
+  "title": "الفصل 2 /سر البروفيسور تشالنجر",
+  "titleAr": "الفصل 2 /سر البروفيسور تشالنجر",
   "author": "Arthur Conan Doyle (adapted)",
   "lang": "en",
   "type": "prose",
@@ -8351,5 +8351,6 @@
       "m": "المقبلة",
       "pos": "كلمة"
     }
-  }
+  },
+  "description": ""
 }
