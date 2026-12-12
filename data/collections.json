@@ -8,7 +8,15 @@
       "cover": "cover.jpg",
       "coverType": "img",
       "createdAt": "2026-12-12T15:56:17.614Z",
-      "parts": []
+      "parts": [
+        {
+          "id": "حلم-المغامرة-ced6d547",
+          "storyId": "حلم-المغامرة-ced6d547",
+          "title": "حلم المغامرة",
+          "titleAr": "حلم المغامرة",
+          "author": "عبدالله قريطم"
+        }
+      ]
     }
   ]
 }
