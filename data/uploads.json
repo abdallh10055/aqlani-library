@@ -38,6 +38,19 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-12T13:08:11.686Z",
       "cover": "cover.jpg"
+    },
+    {
+      "id": "كفاح-طيبة-f72cbd90",
+      "title": "كفاح طيبة",
+      "titleAr": "كفاح طيبة",
+      "author": "نجيب محفوظ",
+      "lang": "ar",
+      "type": "prose",
+      "kind": "novel",
+      "color": "#d4a017",
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-12T13:16:37.973Z",
+      "cover": "cover.jpg"
     }
   ]
 }
