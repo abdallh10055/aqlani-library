@@ -6,6 +6,7 @@ const files = new Map([
   ['data/contributors.json', JSON.stringify({ contributors: [] })],
   ['data/wishes.json', JSON.stringify({ wishes: [] })],
   ['data/pending-uploads.json', JSON.stringify({ submissions: [] })],
+  ['data/collections.json', JSON.stringify({ collections: [] })],
   ['stories/index.json', JSON.stringify({ stories: [{
     id: 'manual-story',
     title: 'قصة مضافة للمستودع',
@@ -154,6 +155,32 @@ test('public submissions remain hidden until an authenticated developer approves
   });
   assert.equal(response.status, 200);
   assert.equal(files.has(`pending/${rejectedId}/story.json`), false);
+});
+
+test('approved submissions can create or join a story collection', async () => {
+  const story = {
+    title: 'فصل من رواية كبيرة',
+    lang: 'ar',
+    kind: 'novel',
+    chapters: [{ title: 'الفصل الأول', units: [{ t: 'نص الفصل الأول' }] }]
+  };
+  let response = await request('POST', {
+    action: 'submitStory',
+    name: 'كاتب',
+    title: 'فصل من رواية كبيرة',
+    story,
+    collection: { mode: 'new', title: 'رواية الموسمين' }
+  });
+  assert.equal(response.status, 201);
+  const id = response.data.record.id;
+  response = await request('POST', { action: 'approveStory', id, password: 'test-password' });
+  assert.equal(response.status, 200);
+
+  response = await request('GET');
+  assert.equal(response.status, 200);
+  assert.equal(response.data.collections.length, 1);
+  assert.equal(response.data.collections[0].title, 'رواية الموسمين');
+  assert.equal(response.data.collections[0].parts[0].storyId, id);
 });
 
 test('wish status remains protected by the developer password', async () => {
