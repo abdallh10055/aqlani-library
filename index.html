@@ -49,6 +49,13 @@ body.dark .socials a.tt{color:#eee}body.dark .socials a.tt:hover{background:#eee
 .pbar{position:absolute;inset-inline:0;bottom:0;height:4px;background:rgba(0,0,0,.3)}.pbar i{display:block;height:100%;background:var(--gold)}
 .cinfo{padding:10px 4px}.cinfo b{display:block;font-weight:700;line-height:1.45}.cinfo small{color:var(--soft)}
 .empty{grid-column:1/-1;text-align:center;padding:56px 12px;color:var(--soft);line-height:2.2}.empty .btn{margin-top:10px}
+.wish-section{margin:28px 0;padding:16px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
+.wish-section h2{font-size:21px}.wish-section>p{color:var(--soft);font-size:14px;margin:2px 0 12px}
+.wish-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;margin-bottom:14px}
+.wish-form input,.wish-form textarea{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+.wish-form textarea{grid-column:1/-1;min-height:72px}
+.wish-list{display:grid;gap:8px}.wish-item{padding:10px 12px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+.wish-item b{display:block}.wish-item small{color:var(--soft)}.wish-item .tag{display:inline-block;margin-inline-start:6px}
 .strip{display:flex;gap:8px;overflow-x:auto;padding:10px 12px;scrollbar-width:none;border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:58px;z-index:20}.strip::-webkit-scrollbar{display:none}
 .strip .chip{white-space:nowrap}
 .prog{position:fixed;top:0;inset-inline:0;height:3px;z-index:50;background:transparent}.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--brand),var(--gold))}
@@ -90,7 +97,7 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
 .box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:14px;display:flex;flex-direction:column;gap:12px}.box h3{font-size:17px}.box p{color:var(--soft);font-size:14px}
 .lrow{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
 .modal{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:16px}.mbox{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;width:min(480px,100%);max-height:88dvh;overflow:auto;display:flex;flex-direction:column;gap:12px}
-.mbox input[type=text],.mbox textarea{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}.mbox textarea{min-height:200px;direction:ltr;font:13px monospace}
+.mbox input[type=text],.mbox input[type=password],.mbox textarea{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}.mbox textarea{min-height:200px;direction:ltr;font:13px monospace}
 .opt{display:flex;gap:8px;align-items:center;font-size:14px}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:120;padding:10px 18px;border-radius:14px;background:#1d1b17;color:#fff;font-size:14px;box-shadow:var(--sh)}
 </style></head><body>
 <div class="prog"><i id="pbar"></i></div>
@@ -111,6 +118,15 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
  <div id="cont"></div>
  <div class="bar"><input id="q" type="search" placeholder="ابحث عن رواية أو شاعر…"><div class="chips" id="chips"></div></div>
  <div class="grid" id="grid"></div>
+ <section class="wish-section" id="wishes">
+  <h2>💭 الرغبات</h2><p>اكتب موضوعاً بحثت عنه ولم تجده في المكتبة؛ ستظهر رغبتك للجميع مع حالتها.</p>
+  <form class="wish-form" id="wishForm">
+   <input id="wishName" type="text" maxlength="80" placeholder="اسمك" required>
+   <textarea id="wishTitle" maxlength="200" placeholder="ما الموضوع أو الكتاب الذي تبحث عنه؟" required></textarea>
+   <button class="btn p" type="submit">إرسال الرغبة</button>
+  </form>
+  <div class="wish-list" id="wishList"><p class="note">جاري تحميل الرغبات…</p></div>
+ </section>
  <div class="social-bar">
   <div class="label">تابعني على</div>
   <div class="socials">
@@ -143,11 +159,11 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
   <div class="sw"><span>نطق الكلمة تلقائياً عند الضغط</span><button class="tg" id="spkT"></button></div>
   <div><div class="sw"><span>سرعة النطق</span><b id="rtv"></b></div><input type="range" id="rtr" min="0.5" max="1.4" step="0.1"></div>
  </div>
- <div class="box"><h3>📥 إضافة رواية</h3><p>بتتحفظ على الجهاز ده. لو عايزها تظهر لكل الناس حط مجلدها في <b>stories/</b> وانشر الموقع.</p>
+ <div class="box"><h3>📥 رفع رواية للجميع</h3><p>اختر مجلد الرواية أو ملف JSON. سيُطلب اسمك وكلمة السر، ويمكنك اختيار صورة غلاف؛ بعدها تُحفظ الرواية في GitHub وتظهر لجميع المستخدمين.</p>
   <div class="seg"><button class="btn p" id="iDir">📁 مجلد</button><button class="btn" id="iFile">📄 ملف JSON</button><button class="btn" id="iPaste">✍️ لصق</button></div>
   <input type="file" id="fDir" webkitdirectory multiple hidden><input type="file" id="fFile" multiple hidden>
   <button class="btn" id="iDemo">✨ تحميل أمثلة تجريبية (إنجليزي + شعر + نثر عربي)</button>
-  <h3 style="margin-top:6px">📚 المستورد على الجهاز</h3><div id="loc"></div></div>
+  <h3 style="margin-top:6px">📚 المستورد على هذا الجهاز</h3><div id="loc"></div></div>
  <div class="box"><h3>🛠️ للمطوّر</h3><p>المهارة (Skill) اللي بتخلّي أي ذكاء اصطناعي يحوّل نص أو صورة لمجلد جاهز.</p>
   <div class="seg"><button class="btn p" id="skCopy">📋 نسخ المهارة</button><a class="btn" href="skill/aqlani-story-maker/SKILL.md" target="_blank">📄 فتح</a></div>
   <button class="btn d" id="rstProg">↺ إعادة تعيين التقدم</button></div>
@@ -243,11 +259,18 @@ function applyHL(){
 function speak(t){if(!('speechSynthesis' in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=LANG[ST.lang]||ST.lang;u.rate=S.rate;speechSynthesis.speak(u)}
 /* ===== المكتبة والرئيسية ===== */
 async function loadLib(){
-  let r=[];try{r=(await(await fetch('stories/index.json',{cache:'no-cache'})).json()).stories||[]}catch(e){}
+  let r=[],shared=[],wishes=[],wishesUnavailable=false;
+  try{r=(await(await fetch('stories/index.json',{cache:'no-cache'})).json()).stories||[]}catch(e){console.error('Could not load repository stories:',e)}
+  try{const response=await fetch('/api/library',{cache:'no-store'});if(!response.ok)throw new Error(`HTTP ${response.status}`);
+    const data=await response.json();shared=data.stories||[];wishes=data.wishes||[]}
+  catch(e){console.error('Could not load shared library data:',e);wishesUnavailable=true}
   const l=await db('readonly',s=>s.getAll()).catch(()=>[]);
-  LIB=[...r.map(x=>({...x,src:'repo'})),...l.map(s=>({id:s.id,title:s.title,titleAr:s.titleAr,author:s.author,lang:s.lang,type:s.type,kind:s.kind,color:s.color,cover:s.cover,coverType:s.coverType,count:s.chapters.length,src:'local',data:s}))];
-  drawHome();drawDrawer();drawLoc()}
-const cover=m=>{const u=m.src==='repo'?`stories/${encodeURI(m.id)}/${encodeURI(m.cover||'')}`:m.cover;
+  const uploadedIds=new Set(shared.map(x=>x.id));
+  LIB=[...r.filter(x=>!uploadedIds.has(x.id)).map(x=>({...x,src:'repo'})),
+    ...shared.map(x=>({...x,src:'cloud',count:x.data.chapters.length})),
+    ...l.map(s=>({id:s.id,title:s.title,titleAr:s.titleAr,author:s.author,lang:s.lang,type:s.type,kind:s.kind,color:s.color,cover:s.cover,coverType:s.coverType,count:s.chapters.length,src:'local',data:s}))];
+  drawHome();drawDrawer();drawLoc();drawWishes(wishes,wishesUnavailable)}
+const cover=m=>{const u=m.src==='cloud'?m.coverUrl:m.src==='repo'?`stories/${encodeURI(m.id)}/${encodeURI(m.cover||'')}`:m.cover;
   if(m.cover&&m.coverType==='html')return m.src==='repo'?`<iframe src="${u}" sandbox="allow-scripts" loading="lazy" tabindex="-1"></iframe>`:`<iframe sandbox srcdoc="${esc(m.cover)}" tabindex="-1"></iframe>`;
   if(m.cover)return `<img loading="lazy" alt="" src="${u}">`;
   return `<div class="ph" style="--c:${esc(m.color||'#2b50e0')}"><b>${esc(m.titleAr||m.title)}</b><small>${esc(m.author||m.title)}</small></div>`};
@@ -260,12 +283,15 @@ function drawHome(){
   $('#chips').innerHTML=F.map(([k,v])=>`<button class="chip${filt===k?' on':''}" data-f="${k}">${v}</button>`).join('');
   const q=$('#q').value.trim().toLowerCase(),A=LIB.filter(m=>(filt==='all'||m.lang===filt||m.type===filt)&&(!q||[m.title,m.titleAr,m.author].join(' ').toLowerCase().includes(q)));
   $('#grid').innerHTML=A.map((m,i)=>`<a class="card" style="animation-delay:${i*40}ms" href="#/s/${encodeURIComponent(m.id)}"><div class="th">${cover(m)}<span class="badge">${label(m)}</span><div class="pbar"><i style="width:${prog(m.id).pct||0}%"></i></div></div><div class="cinfo"><b>${esc(m.titleAr||m.title)}</b><small>${esc(m.author||m.title)} • ${m.count} ${m.kind==='story'?'قسم':'فصل'}${prog(m.id).pct?' • '+prog(m.id).pct+'%':''}</small></div></a>`).join('')
-   ||`<div class="empty">📚 ${LIB.length?'مفيش نتائج':'المكتبة فاضية'}<br>${LIB.length?'':'حط مجلد رواية في <b>stories/</b> أو استورد رواية من الإعدادات'}<br>${LIB.length?'':'<button class="btn p" data-demo>✨ جرّب أمثلة تجريبية</button>'}</div>`}
+   ||`<div class="empty">📚 ${LIB.length?'مفيش نتائج':'المكتبة فاضية'}<br>${LIB.length?'':'حط مجلد رواية في <b>stories/</b> أو استورد رواية من الإعدادات'}<br>${q?`<button class="btn p" data-wish-search="${esc(q)}">💭 أضف البحث إلى الرغبات</button>`:''}${LIB.length?'':'<br><button class="btn p" data-demo>✨ جرّب أمثلة تجريبية</button>'}</div>`}
+function drawWishes(wishes,unavailable=false){
+  if(unavailable){$('#wishList').innerHTML='<p class="note">تعذر تحميل الرغبات الآن.</p>';return}
+  $('#wishList').innerHTML=wishes.length?wishes.map(w=>`<div class="wish-item"><b>${esc(w.title)}<span class="tag">${w.status==='implemented'?'✅ تم التنفيذ':'⏳ لم يتم التنفيذ'}</span></b><small>بواسطة ${esc(w.name)}</small>${w.status==='pending'?` <button class="btn" data-wish-done="${esc(w.id)}">تحديد كمنفذة</button>`:''}</div>`).join(''):'<p class="note">لا توجد رغبات بعد.</p>'}
 function drawDrawer(){$('#dList').innerHTML=LIB.map(m=>`<a class="dl${ST&&ST.id===m.id?' on':''}" href="#/s/${encodeURIComponent(m.id)}"><div class="th">${cover(m)}</div><div><b>${esc(m.titleAr||m.title)}</b><small>${esc(m.author||'')}</small></div></a>`).join('')||'<small>لا توجد روايات بعد</small>'}
 async function openStory(id,c){
   const m=LIB.find(x=>x.id===id);if(!m){if(!LIB.length)return;return nav('/')}
   view('reader');$('#text').innerHTML='<p class="note" style="text-align:center">جاري التحميل…</p>';
-  try{ST=upgrade(m.src==='repo'?await(await fetch(`stories/${encodeURIComponent(id)}/story.json`)).json():m.data)}catch(e){$('#text').textContent='تعذر تحميل الرواية';return}
+  try{ST=upgrade(m.src==='repo'?await(await fetch(`stories/${encodeURIComponent(id)}/story.json`)).json():m.data)}catch(e){console.error('Could not open story:',e);$('#text').textContent='تعذر تحميل الرواية';return}
   ST.id=id;buildDict(ST);const p=prog(id);ci=Math.min(c??p.ch??0,ST.chapters.length-1);
   renderReader(c==null?p.y:0);js('aq:last',id);drawDrawer()}
 function saveProg(){if(!ST||$('#reader').hidden)return;const h=document.documentElement.scrollHeight-innerHeight,f=h>0?Math.min(1,scrollY/h):0;
@@ -285,6 +311,19 @@ function applyS(){document.body.className=S.theme+(document.body.classList.conta
   document.querySelector('meta[name=theme-color]').content=S.theme==='dark'?'#0d0f14':S.theme==='sepia'?'#ecdfc3':'#f6f1e6';js('aq:set',S)}
 function set(o){Object.assign(S,o);applyS();if(ST&&!$('#reader').hidden){const y=scrollY;renderReader(y);if(sh.open){}}}
 const toast=t=>{const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),2600)};
+async function postLibrary(data){
+  const response=await fetch('/api/library',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+  const result=await response.json();
+  if(!response.ok)throw new Error(result.error||`HTTP ${response.status}`);
+  return result}
+function askToCompleteWish(id){
+  $('#mbox').innerHTML=`<b style="font-size:18px">✅ تحديث حالة الرغبة</b><label class="note">كلمة السر</label><input type="password" id="wishPassword" autocomplete="current-password"><div class="seg"><button class="btn p" id="wishComplete">تحديد كمنفذة</button><button class="btn" id="wishCancel">إلغاء</button></div>`;
+  $('#dlg').hidden=false;$('#wishCancel').onclick=()=>$('#dlg').hidden=true;
+  $('#wishComplete').onclick=async()=>{try{
+    await postLibrary({action:'updateWish',id,password:$('#wishPassword').value,status:'implemented'});
+    $('#dlg').hidden=true;await loadLib();toast('تم تحديث حالة الرغبة ✓');
+  }catch(error){console.error('Could not update wish:',error);toast(error.message||'تعذر تحديث الحالة')}}
+}
 /* ===== الاستيراد ===== */
 const rd=(f,u)=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;u?r.readAsDataURL(f):r.readAsText(f)});
 const fp=f=>f.webkitRelativePath||f.name;
@@ -293,22 +332,37 @@ async function importFiles(files){
   const js_=files.filter(f=>/\.json$/i.test(f.name)),sj=js_.find(f=>/^story\.json$/i.test(f.name))||js_[0];
   if(!sj)return toast('مفيش ملف story.json في اللي اخترته');
   let s;try{s=JSON.parse(await rd(sj))}catch(e){return toast('ملف JSON فيه خطأ في الصياغة')}
-  return saveStory(s,files.filter(f=>/\.(png|jpe?g|webp|gif|svg|html?)$/i.test(f.name)&&!/^index\.html?$/i.test(f.name)),fp(sj).includes('/')?fp(sj).split('/')[0]:'')}
+  return saveStory(s,files.filter(f=>/^image\/(png|jpeg|webp|gif)$/i.test(f.type)),fp(sj).includes('/')?fp(sj).split('/')[0]:'')}
 function saveStory(s,covers,folder){
   if(!s||!Array.isArray(s.chapters)||!s.chapters.length)return toast('الملف لازم فيه chapters');
   const def=covers.find(f=>/^cover\./i.test(f.name))||covers.find(f=>f.type.startsWith('image/'));
-  $('#mbox').innerHTML=`<b style="font-size:18px">📥 استيراد رواية</b><label class="note">اسم الرواية (هيتعمل لها مجلد باسمها)</label><input type="text" id="iN" value="${esc(s.titleAr||s.title||folder)}">
-   <label class="note">الصورة المصغّرة (Thumbnail): صورة أو ملف HTML</label><label class="opt"><input type="radio" name="cv" value="-1" ${def?'':'checked'}> بدون صورة</label>
-   ${covers.map((f,i)=>`<label class="opt"><input type="radio" name="cv" value="${i}" ${f===def?'checked':''}> ${/html?$/i.test(f.name)?'🌐 HTML':'🖼️ صورة'} — ${esc(fp(f))}</label>`).join('')}
-   <div class="seg"><button class="btn p" id="iGo">حفظ</button><button class="btn" id="iNo">إلغاء</button></div>`;$('#dlg').hidden=false;
+  $('#mbox').innerHTML=`<b style="font-size:18px">📥 رفع رواية للجميع</b>
+   <label class="note">عنوان الرواية</label><input type="text" id="iN" value="${esc(s.titleAr||s.title||folder)}" maxlength="120">
+   <label class="note">اسمك</label><input type="text" id="uploader" maxlength="80" autocomplete="name" required>
+   <label class="note">كلمة السر</label><input type="password" id="uploadPassword" autocomplete="current-password" required>
+   <label class="note">صورة الغلاف (اختيارية، حتى 2 ميجابايت)</label><input type="file" id="coverUpload" accept="image/png,image/jpeg,image/webp,image/gif">
+   ${covers.length?`<label class="note">أو اختر صورة من مجلد الرواية</label><label class="opt"><input type="radio" name="cv" value="-1" ${def?'':'checked'}> بدون صورة من المجلد</label>
+   ${covers.map((f,i)=>`<label class="opt"><input type="radio" name="cv" value="${i}" ${f===def?'checked':''}> 🖼️ ${esc(fp(f))}</label>`).join('')}`:''}
+   <div class="seg"><button class="btn p" id="iGo">رفع وحفظ للجميع</button><button class="btn" id="iNo">إلغاء</button></div>`;$('#dlg').hidden=false;
   $('#iNo').onclick=()=>$('#dlg').hidden=true;
-  $('#iGo').onclick=async()=>{const name=$('#iN').value.trim();if(!name)return;const ci_=+document.querySelector('input[name=cv]:checked').value,cf=ci_>=0?covers[ci_]:null,ish=cf&&/html?$/i.test(cf.name);
-    s=upgrade(s);const rec={...s,id:'local-'+Date.now().toString(36),title:s.title||name,titleAr:s.titleAr||name,kind:s.kind||(s.chapters.length>1?'novel':'story'),cover:cf?await rd(cf,!ish):null,coverType:ish?'html':'img'};
-    await db('readwrite',x=>x.put(rec));$('#dlg').hidden=true;await loadLib();toast('تمت إضافة الرواية ✓')}}
+  $('#iGo').onclick=async()=>{const title=$('#iN').value.trim(),name=$('#uploader').value.trim(),password=$('#uploadPassword').value,selected=document.querySelector('input[name=cv]:checked');
+    if(!title||!name||!password)return toast('أدخل عنوان الرواية واسمك وكلمة السر');
+    const coverFile=$('#coverUpload').files[0]||(selected&&+selected.value>=0?covers[+selected.value]:null);
+    try{
+      s=upgrade(s);
+      let cover=null;
+      if(coverFile){const dataUrl=await rd(coverFile,true);cover={type:coverFile.type,base64:dataUrl.split(',')[1]}}
+      $('#iGo').disabled=true;
+      await postLibrary({action:'upload',title,name,password,story:s,cover});
+      $('#dlg').hidden=true;await loadLib();toast('تم رفع الرواية للجميع ✓');
+    }catch(error){console.error('Could not upload story:',error);toast(error.message||'تعذر رفع الرواية')}
+    finally{$('#iGo').disabled=false}}}
 async function loadDemos(){for(const n of['demo-poetry','demo-prose-ar','demo-en']){try{const s=upgrade(await(await fetch(`skill/aqlani-story-maker/assets/${n}.json`)).json());await db('readwrite',x=>x.put({...s,id:'demo-'+n,kind:s.kind||'story',cover:null,coverType:'img'}))}catch(e){}}await loadLib();toast('تم تحميل الأمثلة ✓')}
 /* ===== الأحداث ===== */
 document.addEventListener('click',e=>{const t=e.target,g=s=>t.closest(s);
   if(g('[data-demo]'))return loadDemos();
+  const wishSearch=g('[data-wish-search]');if(wishSearch){$('#wishTitle').value=wishSearch.dataset.wishSearch;$('#wishes').scrollIntoView({behavior:'smooth'});$('#wishName').focus();return}
+  const wishDone=g('[data-wish-done]');if(wishDone)return askToCompleteWish(wishDone.dataset.wishDone);
   const f=g('[data-f]');if(f){filt=f.dataset.f;return drawHome()}
   const c=g('[data-c]');if(c&&g('#strip')){ci=+c.dataset.c;saveProg();return renderReader(0)}
   const w=g('#text .w'),un=g('#text [data-ui]');if(un)return openSheet(+un.dataset.ui,w?+w.dataset.i:null);
@@ -328,6 +382,10 @@ $('#spW').onclick=()=>speak(toks(U(sh.ui))[sh.wi].w);$('#spU').onclick=()=>{cons
 ['#fsr','#fsr2'].forEach(x=>$(x).oninput=e=>set({size:+e.target.value}));$('#rtr').oninput=e=>set({rate:+e.target.value});
 ['#tashT','#tashT2'].forEach(x=>$(x).onclick=()=>set({tash:!S.tash}));$('#spkT').onclick=()=>set({speak:!S.speak});
 $('#q').oninput=drawHome;
+$('#wishForm').onsubmit=async e=>{e.preventDefault();const button=$('#wishForm button[type=submit]');button.disabled=true;
+  try{await postLibrary({action:'wish',name:$('#wishName').value,title:$('#wishTitle').value});$('#wishForm').reset();await loadLib();toast('تم تسجيل رغبتك للجميع ✓')}
+  catch(error){console.error('Could not submit wish:',error);toast(error.message||'تعذر تسجيل الرغبة')}
+  finally{button.disabled=false}};
 $('#iDir').onclick=()=>$('#fDir').click();$('#iFile').onclick=()=>$('#fFile').click();
 $('#fDir').onchange=$('#fFile').onchange=e=>{const f=[...e.target.files];e.target.value='';f.length&&importFiles(f)};
 $('#iPaste').onclick=()=>{$('#mbox').innerHTML=`<b style="font-size:18px">✍️ الصق محتوى story.json</b><textarea id="pT" placeholder='{"title":"…","chapters":[…]}'></textarea><div class="seg"><button class="btn p" id="pGo">متابعة</button><button class="btn" id="pNo">إلغاء</button></div>`;$('#dlg').hidden=false;$('#pNo').onclick=()=>$('#dlg').hidden=true;
