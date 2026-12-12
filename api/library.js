@@ -133,6 +133,7 @@ function storyRecord(name, title, story, id, cover) {
     type: story.type || 'prose',
     kind: story.kind || (story.chapters.length > 1 ? 'novel' : 'story'),
     color: story.color || '',
+    collection: null,
     uploadedBy: name,
     createdAt: new Date().toISOString(),
     cover
@@ -187,6 +188,14 @@ async function submitStory(body) {
   if (validated.error) return { status: validated.status || 400, error: validated.error };
   const { name, title, savedStory, storyText, cover, coverBase64 } = validated;
   const record = storyRecord(name, title, savedStory, `${slug(title)}-${randomUUID().slice(0, 8)}`, cover);
+  const collection = body.collection;
+  if (collection && ['existing', 'new'].includes(collection.mode)) {
+    record.collection = collection.mode === 'existing'
+      ? { mode: 'existing', id: typeof collection.id === 'string' ? collection.id : '' }
+      : { mode: 'new', title: typeof collection.title === 'string' ? collection.title.trim().slice(0, 120) : '' };
+    if (!record.collection.id && collection.mode === 'existing') return { status: 400, error: 'اختر قائمة موجودة' };
+    if (!record.collection.title && collection.mode === 'new') return { status: 400, error: 'أدخل عنوان الرواية الكبيرة أو القائمة' };
+  }
   await saveStoryFiles(record.id, record, storyText, coverBase64, 'pending');
   await mutateJsonFile('data/pending-uploads.json', `Submit story for review: ${title}`, data => ({
     submissions: [...(data.submissions || []), record]
@@ -202,9 +211,10 @@ function slug(value) {
 }
 
 async function readLibrary() {
-  const [uploadsFile, wishesFile] = await Promise.all([
+  const [uploadsFile, wishesFile, collectionsFile] = await Promise.all([
     getRepoJson('data/uploads.json', { uploads: [] }),
-    getRepoJson('data/wishes.json', { wishes: [] })
+    getRepoJson('data/wishes.json', { wishes: [] }),
+    getRepoJson('data/collections.json', { collections: [] })
   ]);
   const uploads = await Promise.all((uploadsFile.uploads || []).map(async item => {
     const storyFile = await getRepoFile(`stories/${item.id}/story.json`);
@@ -217,16 +227,17 @@ async function readLibrary() {
         : null
     } : null;
   }));
-  return { stories: uploads.filter(Boolean), wishes: wishesFile.wishes || [] };
+  return { stories: uploads.filter(Boolean), collections: collectionsFile.collections || [], wishes: wishesFile.wishes || [] };
 }
 
 async function adminData(body) {
   if (!authorized(body.password)) return { status: 401, error: 'كلمة السر غير صحيحة' };
-  const [pendingData, publishedData, repositoryIndex, wishesData] = await Promise.all([
+  const [pendingData, publishedData, repositoryIndex, wishesData, collectionsData] = await Promise.all([
     getRepoJson('data/pending-uploads.json', { submissions: [] }),
     getRepoJson('data/uploads.json', { uploads: [] }),
     getRepoJson('stories/index.json', { stories: [] }),
-    getRepoJson('data/wishes.json', { wishes: [] })
+    getRepoJson('data/wishes.json', { wishes: [] }),
+    getRepoJson('data/collections.json', { collections: [] })
   ]);
   const uploadedIds = new Set((publishedData.uploads || []).map(record => record.id));
   return {
@@ -254,6 +265,7 @@ async function adminData(body) {
         coverUrl: record.cover ? `${RAW_ROOT}/stories/${record.id}/${record.cover}` : null
       })))
     ],
+    collections: collectionsData.collections || [],
     wishes: wishesData.wishes || []
   };
 }
@@ -277,6 +289,34 @@ async function approveStory(body) {
   await mutateJsonFile('data/uploads.json', `Approve story: ${record.title}`, data => ({
     uploads: [...(data.uploads || []), record]
   }));
+  if (record.collection?.mode === 'existing' || record.collection?.mode === 'new') {
+    await mutateJsonFile('data/collections.json', `Add story to collection: ${record.title}`, data => {
+      const collections = [...(data.collections || [])];
+      let collectionId = record.collection.id;
+      if (record.collection.mode === 'new') {
+        collectionId = `${slug(record.collection.title)}-${randomUUID().slice(0, 8)}`;
+        collections.push({
+          id: collectionId,
+          title: record.collection.title,
+          titleAr: record.collection.title,
+          author: record.uploadedBy,
+          color: '',
+          parts: []
+        });
+      }
+      const collection = collections.find(item => item.id === collectionId);
+      if (collection) {
+        collection.parts = [...(collection.parts || []), {
+          id: record.id,
+          storyId: record.id,
+          title: record.title,
+          titleAr: record.titleAr,
+          author: record.uploadedBy
+        }];
+      }
+      return { collections };
+    });
+  }
   await mutateJsonFile('data/contributors.json', 'Record approved contributor', data => ({
     contributors: [...(data.contributors || []), {
       name: record.uploadedBy,
@@ -314,6 +354,12 @@ async function removeStory(body) {
   if (body.state === 'published') {
     await mutateJsonFile('data/contributors.json', `Remove contributor record: ${record.title}`, data => ({
       contributors: (data.contributors || []).filter(item => item.storyId !== record.id)
+    }));
+    await mutateJsonFile('data/collections.json', `Remove story from collections: ${record.title}`, data => ({
+      collections: (data.collections || []).map(collection => ({
+        ...collection,
+        parts: (collection.parts || []).filter(part => part.storyId !== record.id)
+      }))
     }));
   }
   return { status: 200, ok: true };

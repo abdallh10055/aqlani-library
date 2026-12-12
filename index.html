@@ -71,6 +71,7 @@ body.dark .socials a.tt{color:#eee}body.dark .socials a.tt:hover{background:#eee
 .txt{font-size:var(--fs)}.txt.en{font-family:Newsreader,Georgia,serif;line-height:1.95;direction:ltr;text-align:left}.txt.ar{font-family:Amiri,"Noto Naskh Arabic",serif;line-height:2.5;direction:rtl}
 .para{margin-bottom:1.1em}
 .w{border-radius:7px;padding:0 1px;cursor:pointer;transition:background .15s,box-shadow .15s;text-decoration-line:underline;text-decoration-thickness:2px;text-underline-offset:5px;text-decoration-color:transparent}.w.meaning-mark{text-decoration-color:#7357d5}.w.rhetoric-mark{text-decoration-color:#d99418;text-decoration-style:wavy}.w.question-mark{text-decoration-color:#d14d65;text-decoration-style:dotted}.w:hover{background:color-mix(in srgb,var(--brand) 14%,transparent)}
+.w.custom-mark{text-decoration-color:var(--mark-color,#7357d5);text-decoration-style:var(--mark-style,solid)}
 .w.sel{background:var(--sel);box-shadow:0 0 0 3px var(--sel)}.w.hl{background:var(--hl);box-shadow:0 0 0 3px var(--hl)}
 .u{border-radius:8px;transition:background .2s}.u.on{background:color-mix(in srgb,var(--sel) 42%,transparent);box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .poem .verse{display:grid;grid-template-columns:1fr 26px 1fr;align-items:center;max-width:860px;margin:6px auto;padding:12px 10px;border-radius:18px;text-align:center;transition:background .2s}
@@ -98,6 +99,11 @@ body.so .page{padding-bottom:48vh}
 .question-card b{display:block;color:#b43b55;font-size:16px}.question-card p{margin-top:6px;line-height:1.9}.question-card .answer{padding:10px 12px;margin-top:10px;border-radius:12px;background:var(--bg)}
 .mark-legend{display:flex;gap:8px 14px;flex-wrap:wrap;padding:9px 12px;margin:0 14px 6px;border-radius:12px;background:var(--bg);font-size:12px;color:var(--soft)}
 .mark-legend span{display:inline-flex;align-items:center;gap:6px}.legend-dot{width:9px;height:9px;border-radius:50%;background:#7357d5}.legend-dot.rhetoric{background:#d99418}.legend-dot.question{background:#d14d65}
+.collection-head{display:grid;grid-template-columns:minmax(220px,320px) 1fr;gap:18px;align-items:center;margin:8px 0 22px}
+.collection-cover{aspect-ratio:16/9;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh)}
+.collection-head h1{font-size:clamp(25px,5vw,38px);line-height:1.35}.collection-head p{color:var(--soft);margin-top:7px}
+.collection-parts{display:grid;gap:10px}.collection-part{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--card);transition:.15s}.collection-part:hover{transform:translateY(-1px);box-shadow:var(--sh)}.collection-part>.number{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--bg);color:var(--soft);font-weight:800}.collection-part b{display:block}.collection-part small{color:var(--soft)}
+.collection-mode{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px}.collection-option{padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--bg);cursor:pointer}.collection-option.on{border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 12%,transparent)}
 .admin-list{display:grid;gap:10px}.admin-card{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--card)}.admin-card h3{font-size:17px}.admin-card p,.admin-card small{color:var(--soft)}.admin-actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.admin-preview{grid-column:1/-1;padding:12px;border-radius:12px;background:var(--bg);white-space:pre-wrap;max-height:180px;overflow:auto}
 @media(max-width:640px){.home-hero{padding:28px 18px;border-radius:20px}.home-search{display:grid;grid-template-columns:1fr auto}.home-actions .btn{flex:1}.section-heading h2{font-size:21px}.admin-card{grid-template-columns:1fr}.admin-actions{grid-column:1/-1}.sheet{max-height:88dvh;border-radius:22px 22px 0 0}.ctx{max-height:20dvh}}
 .scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:70;opacity:0;pointer-events:none;transition:.25s}.scrim.on{opacity:1;pointer-events:auto}
@@ -199,6 +205,16 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
    <label class="upload-field"><span>اسمك</span><input type="text" id="upName" maxlength="80" autocomplete="name" placeholder="الاسم الذي سيُسجل"></label>
    <label class="upload-field"><span>صورة الغلاف (اختيارية، حتى 1.5 ميجابايت)</span><input type="file" id="upCover" accept="image/png,image/jpeg,image/webp,image/gif"></label>
   </div>
+  <h3 style="margin-top:12px">نوع المحتوى</h3>
+  <div class="collection-mode" id="collectionMode">
+   <label class="collection-option on"><input type="radio" name="collectionMode" value="standalone" checked> رواية مستقلة</label>
+   <label class="collection-option"><input type="radio" name="collectionMode" value="existing"> فصل في قائمة موجودة</label>
+   <label class="collection-option"><input type="radio" name="collectionMode" value="new"> إنشاء قائمة تشغيل جديدة</label>
+  </div>
+  <div class="upload-grid" id="collectionFields" hidden>
+   <label class="upload-field" id="existingCollectionField" hidden><span>اختر القائمة أو الرواية الكبيرة</span><select id="upCollectionExisting"></select></label>
+   <label class="upload-field" id="newCollectionField" hidden><span>عنوان الرواية الكبيرة أو القائمة</span><input type="text" id="upCollectionTitle" maxlength="120" placeholder="مثال: الموسم الأول أو رواية كفاح طيبة"></label>
+  </div>
   <button class="btn p" id="upSubmit" disabled>📤 إرسال للمراجعة</button>
   <div class="upload-progress" id="uploadProgress" hidden aria-live="polite">
    <div class="upload-progress-head"><span id="uploadProgressText">جارٍ تجهيز الملف…</span><b id="uploadPercent">0%</b></div>
@@ -206,6 +222,9 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
    <small id="uploadDetail">يرجى عدم إغلاق الصفحة حتى اكتمال الرفع.</small>
   </div>
  </div>
+</main>
+<main id="collection" class="wrap" hidden style="max-width:900px">
+ <section id="collectionView"></section>
 </main>
 <main id="developer" class="wrap" hidden style="max-width:900px">
  <section class="hero"><h1>🛡️ حساب المطور</h1><p>راجع المشاركات قبل نشرها، وأدر محتوى المكتبة والرغبات.</p></section>
@@ -266,10 +285,19 @@ const show=w=>S.tash?w:w.replace(TASH,'');
 const idb=()=>new Promise((ok,no)=>{const r=indexedDB.open('aqlani2',1);r.onupgradeneeded=()=>r.result.createObjectStore('s',{keyPath:'id'});r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const db=async(m,f)=>{const d=await idb();return new Promise((ok,no)=>{const q=f(d.transaction('s',m).objectStore('s'));q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)})};
 /* ===== الحالة ===== */
-let LIB=[],ST=null,ci=0,sh={ui:null,wi:null,tab:null,hl:null,open:false},filt='all',D={},ADMIN=null;
+let LIB=[],COLLECTIONS=[],ST=null,ci=0,sh={ui:null,wi:null,tab:null,hl:null,open:false},filt='all',D={},ADMIN=null;
 let selectedUploadStory=null,selectedUploadCovers=[];
 const PRE={word:{label:'الكلمة',kind:'word'},translation:{label:'الترجمة',kind:'text',field:'ar'},meaning:{label:'المعنى',kind:'text',field:'m'},irab:{label:'الإعراب',kind:'tokens',field:'irab'},balagha:{label:'البلاغة',kind:'tags',field:'balagha'},questions:{label:'الأسئلة',icon:'❓',kind:'questions',field:'questions'}};
 const panelsOf=s=>{const P=(s.panels||(s.lang==='ar'?['word','meaning','irab','balagha','questions']:['word','translation','questions'])).map(x=>typeof x==='string'?{id:x,...PRE[x]}:{...PRE[x.id],...x});if(!P.some(p=>p.id==='questions'))P.push(PRE.questions);return P};
+const customPanelsOf=s=>panelsOf(s).filter(p=>(p.kind==='tags'||p.kind==='tokens')&&!['word','translation','meaning','irab','balagha','questions'].includes(p.id));
+const markColor=(panel,item)=>item?.color||item?.mark?.color||panel?.color||panel?.mark?.color||'#7357d5';
+const markStyle=(panel,item)=>item?.underline||item?.mark?.underline||panel?.underline||panel?.mark?.underline||'solid';
+const customMark=(u,i)=>{
+  for(const panel of customPanelsOf(ST)){
+    const item=(u[panel.field]||[]).find(x=>covers(x.r??x.i,i));
+    if(item)return {panel,item};
+  }
+  return null};
 const LANG={ar:'ar-SA',en:'en-US'};
 function upgrade(s){ // يدعم الصيغة القديمة (paragraphs + dictionary arrays)
   s.chapters.forEach(c=>{if(!c.units&&c.paragraphs)c.units=c.paragraphs.map((p,i)=>({t:p.text,ar:p.ar,p:i}))});
@@ -289,7 +317,10 @@ function unitHTML(u,ui){
     if(wordMeaning)classes.push('meaning-mark');
     if((u.balagha||[]).some(item=>covers(item.r,i)))classes.push('rhetoric-mark');
     if((u.questions||[]).some(item=>covers(item.r??item.i,i)))classes.push('question-mark');
-    return `<span class="${classes.join(' ')}" data-u="${ui}" data-i="${i}">${esc(show(t.w))}</span>`};
+    const custom=customMark(u,i);
+    let style='';
+    if(custom){classes.push('custom-mark');style=` style="--mark-color:${esc(markColor(custom.panel,custom.item))};--mark-style:${esc(markStyle(custom.panel,custom.item))}"`}
+    return `<span class="${classes.join(' ')}" data-u="${ui}" data-i="${i}"${style}>${esc(show(t.w))}</span>`};
   if(u.v)return `<div class="verse" data-ui="${ui}">${u.v.map((_,h)=>`<span class="hem">${T.map((t,i)=>t.h===h?sp(t,i):null).filter(Boolean).join(' ')}</span>`).join('<span class="vsep">❖</span>')}</div>`;
   return `<span class="u" data-ui="${ui}">${T.map(sp).join(' ')}</span>`}
 function renderReader(y){
@@ -301,9 +332,12 @@ function renderReader(y){
   c.units.forEach((u,i)=>{if(u.v){if(inP){h+='</p>';inP=0}h+=unitHTML(u,i)}else{const p=u.p??0;if(!inP||p!==lp){if(inP)h+='</p>';h+='<p class="para">';inP=1;lp=p}h+=unitHTML(u,i)+' '}});
   if(inP)h+='</p>';
   const t=$('#text');t.className=`txt ${ar?'ar':'en'} ${ST.type==='poetry'?'poem':''}`;if(ST.dir)t.dir=ST.dir;t.innerHTML=h;
-  const hasMarks=ST.chapters[ci].units.some(u=>u.questions?.length||u.balagha?.length||Object.keys(u.words||{}).length)||Object.keys(ST.dictionary||{}).length>0;
+  const customPanels=customPanelsOf(ST).filter(p=>ST.chapters[ci].units.some(u=>(u[p.field]||[]).length));
+  const hasMarks=ST.chapters[ci].units.some(u=>u.questions?.length||u.balagha?.length||Object.keys(u.words||{}).length)||Object.keys(ST.dictionary||{}).length>0||customPanels.length;
   $('#markLegend').hidden=!hasMarks;
-  $('#markLegend').innerHTML='<span><i class="legend-dot"></i>معنى</span><span><i class="legend-dot rhetoric"></i>بلاغة</span><span><i class="legend-dot question"></i>سؤال</span>';
+  let legend='<span><i class="legend-dot"></i>معنى</span><span><i class="legend-dot rhetoric"></i>بلاغة</span><span><i class="legend-dot question"></i>سؤال</span>';
+  legend+=customPanels.map(p=>`<span><i class="legend-dot" style="background:${esc(p.color||p.mark?.color||'#7357d5')}"></i>${esc(p.label||p.id)}</span>`).join('');
+  $('#markLegend').innerHTML=legend;
   $('#bPrev').disabled=ci===0;$('#bNext').disabled=ci===ST.chapters.length-1;$('#bPrev').style.opacity=ci?1:.4;$('#bNext').style.opacity=ci<ST.chapters.length-1?1:.4;
   $('#tashRow').hidden=!ar;$('#tt').textContent=ST.titleAr||ST.title;$('#ts').textContent=ST.author||ST.title;
   history.replaceState(null,'',`#/s/${encodeURIComponent(ST.id)}/${ci}`);closeSheet();
@@ -328,7 +362,9 @@ function body(p,u){
   if(p.kind==='questions')return (u[p.field]||[]).map((item,i)=>`<article class="question-card" data-hl="${hl(item.r??item.i)}"><b>❓ ${esc(item.type||item.question||`سؤال ${i+1}`)}</b>${item.question&&item.type?`<p>${esc(item.question)}</p>`:''}${item.note||item.explanation?`<p>${esc(item.note||item.explanation)}</p>`:''}${item.answer?`<div class="answer"><strong>الإجابة:</strong> ${esc(item.answer)}</div>`:''}</article>`).join('');
   if(p.kind==='tokens'||p.kind==='tags'){
     const L=u[p.field].map(x=>({...x,r:x.i??x.r})),me=L.filter(x=>wi!=null&&covers(x.r,wi)),rest=L.filter(x=>!me.includes(x));
-    return [...me,...rest].map(x=>`<div class="row${me.includes(x)?' me':''}" data-hl="${hl(x.r)}">${p.kind==='tags'?`<span class="tag g">${esc(x.type)}</span>${x.cat?`<span class="tag">${esc(x.cat)}</span>`:''} `:`<b>${esc(phrase(u,x.r))}</b>`}${p.kind==='tags'?`<span class="q">${esc(phrase(u,x.r))}</span>`:''}<p>${esc(p.kind==='tags'?x.note||'':x.r_||x.t||x.text||x.note||x.irab||'')}</p></div>`).join('')}
+    return [...me,...rest].map(x=>{
+      const color=markColor(p,x),style=markStyle(p,x);
+      return `<div class="row${me.includes(x)?' me':''}" data-hl="${hl(x.r)}">${p.kind==='tags'?`<span class="tag g" style="border-color:${esc(color)};background:color-mix(in srgb,${esc(color)} 16%,transparent);color:var(--ink)">${esc(x.type||x.label||p.label)}</span>${x.cat?`<span class="tag">${esc(x.cat)}</span>`:''} `:`<b>${esc(phrase(u,x.r))}</b>`}${p.kind==='tags'?`<span class="q" style="text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-style:${esc(style)};text-decoration-color:${esc(color)}">${esc(phrase(u,x.r))}</span>`:''}<p>${esc(p.kind==='tags'?x.note||'':x.r_||x.t||x.text||x.note||x.irab||'')}</p></div>`}).join('')}
   // الكلمة
   const t=T[wi],e={...(lookup(key(t.w))||{}),...(typeof u.words?.[wi]==='string'?{m:u.words[wi]}:u.words?.[wi]||{})};
   let h=`<div class="mean" dir="auto">${esc(e.m||'لا يوجد معنى مسجل لهذه الكلمة')}</div><div class="meta">${e.pos?`<span class="tag">${esc(e.pos)}</span>`:''}${e.root?`<span class="tag">الجذر: ${esc(e.root)}</span>`:''}${e.p?`<span class="tag" dir="ltr">/${esc(e.p)}/</span>`:''}</div>`;
@@ -346,16 +382,21 @@ function applyHL(){
 function speak(t){if(!('speechSynthesis' in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=LANG[ST.lang]||ST.lang;u.rate=S.rate;speechSynthesis.speak(u)}
 /* ===== المكتبة والرئيسية ===== */
 async function loadLib(){
-  let r=[],shared=[],wishes=[],wishesUnavailable=false;
+  let r=[],shared=[],collections=[],wishes=[],wishesUnavailable=false;
   try{r=(await(await fetch('stories/index.json',{cache:'no-cache'})).json()).stories||[]}catch(e){console.error('Could not load repository stories:',e)}
   try{const response=await fetch('/api/library',{cache:'no-store'});if(!response.ok)throw new Error(`HTTP ${response.status}`);
-    const data=await response.json();shared=data.stories||[];wishes=data.wishes||[]}
+    const data=await response.json();shared=data.stories||[];collections=data.collections||[];wishes=data.wishes||[]}
   catch(e){console.error('Could not load shared library data:',e);wishesUnavailable=true}
   const l=await db('readonly',s=>s.getAll()).catch(()=>[]);
   const uploadedIds=new Set(shared.map(x=>x.id));
-  LIB=[...r.filter(x=>!uploadedIds.has(x.id)).map(x=>({...x,src:'repo'})),
+  LIB=[...r.filter(x=>!uploadedIds.has(x.id)&&x.kind!=='collection').map(x=>({...x,src:'repo'})),
     ...shared.map(x=>({...x,src:'cloud',count:x.data.chapters.length})),
     ...l.map(s=>({id:s.id,title:s.title,titleAr:s.titleAr,author:s.author,lang:s.lang,type:s.type,kind:s.kind,color:s.color,cover:s.cover,coverType:s.coverType,count:s.chapters.length,src:'local',data:s}))];
+  COLLECTIONS=[
+    ...r.filter(x=>x.kind==='collection').map(x=>({...x,src:'repo'})),
+    ...collections.map(x=>({...x,src:'cloud'}))
+  ];
+  drawCollectionOptions();
   drawHome();drawDrawer();drawLoc();drawWishes(wishes,wishesUnavailable)}
 const cover=m=>{const u=m.src==='cloud'?m.coverUrl:m.src==='repo'?`stories/${encodeURI(m.id)}/${encodeURI(m.cover||'')}`:m.cover;
   if(m.cover&&m.coverType==='html')return m.src==='repo'?`<iframe src="${u}" sandbox="allow-scripts" loading="lazy" tabindex="-1"></iframe>`:`<iframe sandbox srcdoc="${esc(m.cover)}" tabindex="-1"></iframe>`;
@@ -363,13 +404,24 @@ const cover=m=>{const u=m.src==='cloud'?m.coverUrl:m.src==='repo'?`stories/${enc
   return `<div class="ph" style="--c:${esc(m.color||'#2b50e0')}"><b>${esc(m.titleAr||m.title)}</b><small>${esc(m.author||m.title)}</small></div>`};
 const prog=id=>jg('aq:p:'+id,{});
 const label=m=>[m.lang==='ar'?'عربي':'English',m.type==='poetry'?'شعر':'نثر'].join(' • ');
+function drawCollectionOptions(){
+  const select=$('#upCollectionExisting');
+  if(!select)return;
+  select.innerHTML=COLLECTIONS.length
+    ?COLLECTIONS.map(m=>`<option value="${esc(m.id)}">${esc(m.titleAr||m.title)}</option>`).join('')
+    :'<option value="">لا توجد قوائم منشأة بعد</option>';
+}
 function drawHome(){
   const L=jg('aq:last'),lm=LIB.find(x=>x.id===L);
   $('#cont').innerHTML=lm?`<a class="cont" href="#/s/${encodeURIComponent(lm.id)}"><div class="th">${cover(lm)}</div><div><small>كمّل من حيث وقفت</small><b>${esc(lm.titleAr||lm.title)}</b><small>تقدّمك ${prog(lm.id).pct||0}%</small></div></a>`:'';
   const F=[['all','الكل'],['en','إنجليزي'],['ar','عربي'],['poetry','شعر'],['prose','نثر']];
   $('#chips').innerHTML=F.map(([k,v])=>`<button class="chip${filt===k?' on':''}" data-f="${k}">${v}</button>`).join('');
-  const q=$('#q').value.trim().toLowerCase(),A=LIB.filter(m=>(filt==='all'||m.lang===filt||m.type===filt)&&(!q||[m.title,m.titleAr,m.author].join(' ').toLowerCase().includes(q)));
-  $('#grid').innerHTML=A.map((m,i)=>`<a class="card" style="animation-delay:${i*40}ms" href="#/s/${encodeURIComponent(m.id)}"><div class="th">${cover(m)}<span class="badge">${label(m)}</span><div class="pbar"><i style="width:${prog(m.id).pct||0}%"></i></div></div><div class="cinfo"><b>${esc(m.titleAr||m.title)}</b><small>${esc(m.author||m.title)} • ${m.count} ${m.kind==='story'?'قسم':'فصل'}${prog(m.id).pct?' • '+prog(m.id).pct+'%':''}</small></div></a>`).join('')
+  const q=$('#q').value.trim().toLowerCase();
+  const C=COLLECTIONS.filter(m=>(filt==='all'||m.lang===filt||m.type===filt)&&(!q||[m.title,m.titleAr,m.author].join(' ').toLowerCase().includes(q)));
+  const A=LIB.filter(m=>(filt==='all'||m.lang===filt||m.type===filt)&&(!q||[m.title,m.titleAr,m.author].join(' ').toLowerCase().includes(q)));
+  const collectionCards=C.map((m,i)=>`<a class="card" style="animation-delay:${i*40}ms" href="#/collection/${encodeURIComponent(m.id)}"><div class="th">${cover(m)}<span class="badge">قائمة تشغيل • ${(m.parts||m.chapters||[]).length} فصل</span></div><div class="cinfo"><b>${esc(m.titleAr||m.title)}</b><small>${esc(m.author||'مكتبة عقلاني')} • رواية كبيرة</small></div></a>`).join('');
+  const storyCards=A.map((m,i)=>`<a class="card" style="animation-delay:${(C.length+i)*40}ms" href="#/s/${encodeURIComponent(m.id)}"><div class="th">${cover(m)}<span class="badge">${label(m)}</span><div class="pbar"><i style="width:${prog(m.id).pct||0}%"></i></div></div><div class="cinfo"><b>${esc(m.titleAr||m.title)}</b><small>${esc(m.author||m.title)} • ${m.count} ${m.kind==='story'?'قسم':'فصل'}${prog(m.id).pct?' • '+prog(m.id).pct+'%':''}</small></div></a>`).join('');
+  $('#grid').innerHTML=collectionCards+storyCards
    ||`   <div class="empty">📚 ${LIB.length?'لا توجد نتائج لهذا البحث':'المكتبة فارغة حالياً'}<br>${q?`<button class="btn p" data-wish-search="${esc(q)}">💭 أضف البحث إلى الرغبات</button>`:''}${LIB.length?'':'<br><button class="btn p" data-demo>✨ استكشف أمثلة تجريبية</button>'}</div>`}
 function drawWishes(wishes,unavailable=false){
   if(unavailable){$('#wishList').innerHTML='<p class="note">تعذر تحميل الرغبات الآن.</p>';return}
@@ -381,15 +433,40 @@ async function openStory(id,c){
   try{ST=upgrade(m.src==='repo'?await(await fetch(`stories/${encodeURIComponent(id)}/story.json`)).json():m.data)}catch(e){console.error('Could not open story:',e);$('#text').textContent='تعذر تحميل الرواية';return}
   ST.id=id;buildDict(ST);const p=prog(id);ci=Math.min(c??p.ch??0,ST.chapters.length-1);
   renderReader(c==null?p.y:0);js('aq:last',id);drawDrawer()}
+async function openCollection(id){
+  const m=COLLECTIONS.find(x=>x.id===id);
+  if(!m)return nav('/');
+  view('collection');scrollTo(0,0);
+  let data=m.data||m;
+  if(m.src==='repo'&&(!data.parts&&!data.chapters)){
+    try{data=await(await fetch(`stories/${encodeURIComponent(id)}/story.json`)).json()}catch(e){data=m}
+  }
+  const parts=data.parts||data.chapters||[];
+  $('#collectionView').innerHTML=`
+    <a class="btn" href="#/">🏠 الرئيسية</a>
+    <section class="collection-head">
+      <div class="collection-cover">${cover(m)}</div>
+      <div><small>قائمة تشغيل • ${parts.length} فصل</small><h1>${esc(data.titleAr||data.title||m.titleAr||m.title)}</h1><p>${esc(data.description||m.description||'رواية كبيرة مقسمة إلى فصول وأجزاء مرتبطة.')}</p></div>
+    </section>
+    <div class="collection-parts">${parts.length?parts.map((part,i)=>`
+      <a class="collection-part" href="${part.storyId?`#/s/${encodeURIComponent(part.storyId)}`:`#/collection/${encodeURIComponent(id)}/${i}`}">
+        <span class="number">${i+1}</span>
+        <div><b>${esc(part.titleAr||part.title||`الفصل ${i+1}`)}</b><small>${esc(part.author||data.author||m.author||'')}</small></div>
+        <span>‹</span>
+      </a>`).join(''):'<p class="note">لا توجد فصول مضافة لهذه القائمة بعد.</p>'}</div>`;
+  document.title=`${data.titleAr||data.title||m.title} • مكتبة عقلاني`;
+}
 function saveProg(){if(!ST||$('#reader').hidden)return;const h=document.documentElement.scrollHeight-innerHeight,f=h>0?Math.min(1,scrollY/h):0;
   js('aq:p:'+ST.id,{ch:ci,y:Math.round(scrollY),pct:Math.min(100,Math.round((ci+f)/ST.chapters.length*100))});$('#pbar').style.width=f*100+'%'}
 /* ===== التوجيه والواجهة ===== */
-function view(v){['home','reader','settings','upload','developer'].forEach(x=>$('#'+x).hidden=x!==v);$('#bHome').hidden=v==='home';$('#logo').hidden=v!=='home';$('#bTune').hidden=v!=='reader';$('#tune').hidden=true;closeSheet();closeDrawer();
+function view(v){['home','reader','settings','upload','developer','collection'].forEach(x=>$('#'+x).hidden=x!==v);$('#bHome').hidden=v==='home';$('#logo').hidden=v!=='home';$('#bTune').hidden=v!=='reader';$('#tune').hidden=true;closeSheet();closeDrawer();
   if(v!=='reader'){const titles={home:['مكتبة عقلاني','Aqlani Library'],settings:['الإعدادات','Aqlani Library'],upload:['إرسال رواية للمراجعة','مشاركة المحتوى'],developer:['حساب المطور','إدارة المكتبة']};const t=titles[v]||titles.home;$('#tt').textContent=t[0];$('#ts').textContent=t[1];$('#pbar').style.width=0;document.title=(v==='upload'?'إرسال رواية • ':v==='developer'?'حساب المطور • ':v==='settings'?'الإعدادات • ':'')+'مكتبة عقلاني'}}
 const nav=h=>location.hash='#'+h;
 function route(){const m=location.hash.match(/^#\/s\/([^/]+)(?:\/(\d+))?$/);
-  if(m){const id=decodeURIComponent(m[1]);if(ST&&ST.id===id&&!$('#reader').hidden)return;openStory(id,m[2]!=null?+m[2]:undefined)}
-  else if(location.hash==='#/settings'){view('settings');scrollTo(0,0)}
+  if(m){const id=decodeURIComponent(m[1]);if(ST&&ST.id===id&&!$('#reader').hidden)return;openStory(id,m[2]!=null?+m[2]:undefined);return}
+  const collection=location.hash.match(/^#\/collection\/([^/]+)/);
+  if(collection){openCollection(decodeURIComponent(collection[1]));return}
+  if(location.hash==='#/settings'){view('settings');scrollTo(0,0)}
   else if(location.hash==='#/upload'){view('upload');const saved=savedDeveloper();if(saved?.name&&!$('#upName').value)$('#upName').value=saved.name;scrollTo(0,0)}
   else if(location.hash==='#/developer'){openDeveloper()}
   else{ST=null;view('home');drawHome();scrollTo(0,0)}}
@@ -531,6 +608,13 @@ $('#wishForm').onsubmit=async e=>{e.preventDefault();const button=$('#wishForm b
 $('#upDir').onclick=()=>$('#upDirInput').click();$('#upFile').onclick=()=>$('#upFileInput').click();
 $('#upDirInput').onchange=e=>{const f=[...e.target.files];e.target.value='';f.length&&importFiles(f)};
 $('#upFileInput').onchange=e=>{const f=[...e.target.files];e.target.value='';f.length&&importFiles(f)};
+$$('[name=collectionMode]').forEach(input=>input.onchange=()=>{
+  $$('[name=collectionMode]').forEach(x=>x.closest('.collection-option').classList.toggle('on',x.checked));
+  const mode=$('[name=collectionMode]:checked').value;
+  $('#collectionFields').hidden=mode==='standalone';
+  $('#existingCollectionField').hidden=mode!== 'existing';
+  $('#newCollectionField').hidden=mode!== 'new';
+});
 $('#upPaste').onclick=()=>{$('#mbox').innerHTML=`<b style="font-size:18px">✍️ الصق محتوى story.json</b><textarea id="pT" placeholder='{"title":"…","chapters":[…]}'></textarea><div class="seg"><button class="btn p" id="pGo">متابعة</button><button class="btn" id="pNo">إلغاء</button></div>`;$('#dlg').hidden=false;$('#pNo').onclick=()=>$('#dlg').hidden=true;
   $('#pGo').onclick=()=>{try{const s=JSON.parse($('#pT').value);$('#dlg').hidden=true;saveStory(s,[],'')}catch(e){toast('الـ JSON فيه خطأ في الصياغة')}}};
 ['dragenter','dragover'].forEach(type=>$('#uploadDrop').addEventListener(type,e=>{e.preventDefault();$('#uploadDrop').classList.add('drag')}));
@@ -556,7 +640,13 @@ $('#upSubmit').onclick=async()=>{
     }
     const setProgress=(pct)=>{const value=Math.max(pct,3);bar.style.width=value+'%';percent.textContent=value+'%';$('#uploadProgress .upload-progress-track').classList.toggle('waiting',value>=45&&value<100);if(value<45){text.textContent='جارٍ إرسال الملف إلى الخادم…'}else if(value<90){text.textContent='جارٍ حفظه وإرساله للمراجعة…'}else{text.textContent='جارٍ إنهاء الإرسال…'}};
     setProgress(8);
-    await postLibraryWithProgress({action:'submitStory',title,name,story:selectedUploadStory,cover},setProgress);
+    const collectionMode=$('[name=collectionMode]:checked')?.value||'standalone';
+    const collection=collectionMode==='standalone'?null:collectionMode==='existing'
+      ?{mode:'existing',id:$('#upCollectionExisting').value}
+      :{mode:'new',title:$('#upCollectionTitle').value.trim()};
+    if(collectionMode==='existing'&&!collection.id)return toast('اختر قائمة موجودة أولاً');
+    if(collectionMode==='new'&&!collection.title)return toast('أدخل عنوان الرواية الكبيرة أو القائمة');
+    await postLibraryWithProgress({action:'submitStory',title,name,story:selectedUploadStory,cover,collection},setProgress);
     $('#uploadProgress .upload-progress-track').classList.remove('waiting');bar.style.width='100%';percent.textContent='100%';text.textContent='تم استلام المشاركة ✓';detail.textContent='ستظهر الرواية في المكتبة بعد مراجعتها والموافقة عليها من المطور.';
     $('#upName').value='';$('#upCover').value='';selectedUploadStory=null;selectedUploadCovers=[];$('#upSubmit').disabled=true;$('#uploadSelection').textContent='تم إرسال الرواية للمراجعة.';
     toast('تم إرسال الرواية للمراجعة ✓');
