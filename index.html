@@ -212,11 +212,9 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
   <div class="collection-mode" id="collectionMode">
    <label class="collection-option on"><input type="radio" name="collectionMode" value="standalone" checked> رواية مستقلة</label>
    <label class="collection-option"><input type="radio" name="collectionMode" value="existing"> فصل في قائمة موجودة</label>
-   <label class="collection-option"><input type="radio" name="collectionMode" value="new"> إنشاء قائمة تشغيل جديدة</label>
   </div>
   <div class="upload-grid" id="collectionFields" hidden>
    <label class="upload-field" id="existingCollectionField" hidden><span>اختر القائمة أو الرواية الكبيرة</span><select id="upCollectionExisting"></select></label>
-   <label class="upload-field" id="newCollectionField" hidden><span>عنوان الرواية الكبيرة أو القائمة</span><input type="text" id="upCollectionTitle" maxlength="120" placeholder="مثال: الموسم الأول أو رواية كفاح طيبة"></label>
   </div>
   <button class="btn p" id="upSubmit" disabled>📤 إرسال للمراجعة</button>
   <div class="upload-progress" id="uploadProgress" hidden aria-live="polite">
@@ -225,6 +223,21 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
    <small id="uploadDetail">يرجى عدم إغلاق الصفحة حتى اكتمال الرفع.</small>
   </div>
  </div>
+</main>
+<main id="createCollection" class="wrap" hidden style="max-width:760px">
+ <section class="hero"><h1>🎬 إنشاء قائمة تشغيل</h1><p>أنشئ صفحة تجمع الفصول أو الروايات المرتبطة. لا تحتاج لرفع أي ملف قصة هنا.</p></section>
+ <form class="box" id="createCollectionForm">
+  <label class="upload-field"><span>عنوان القائمة</span><input type="text" id="collectionTitle" maxlength="120" placeholder="مثال: روايات نجيب محفوظ" required></label>
+  <label class="upload-field"><span>وصف القائمة</span><textarea id="collectionDescription" maxlength="1000" placeholder="اكتب نبذة قصيرة توضّح محتوى القائمة" required style="min-height:110px"></textarea></label>
+  <label class="upload-field"><span>صورة الغلاف (PNG أو JPEG أو WebP أو GIF، حتى 1.5 ميجابايت)</span><input type="file" id="collectionCover" accept="image/png,image/jpeg,image/webp,image/gif" required></label>
+  <img id="collectionCoverPreview" alt="معاينة غلاف القائمة" hidden style="width:min(100%,420px);aspect-ratio:16/9;object-fit:cover;border-radius:16px;border:1px solid var(--line)">
+  <button class="btn p" id="collectionSubmit" type="submit">📤 إرسال القائمة للمراجعة</button>
+  <div class="upload-progress" id="collectionProgress" hidden aria-live="polite">
+   <div class="upload-progress-head"><span id="collectionProgressText">جارٍ تجهيز القائمة…</span><b id="collectionPercent">0%</b></div>
+   <div class="upload-progress-track"><i id="collectionProgressBar"></i></div>
+   <small id="collectionProgressDetail">ستظهر القائمة بعد موافقة المطور.</small>
+  </div>
+ </form>
 </main>
 <main id="collection" class="wrap" hidden style="max-width:900px">
  <section id="collectionView"></section>
@@ -243,6 +256,8 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
  <div id="developerDashboard" hidden>
   <div class="box"><div class="sw"><div><h3>لوحة المطور</h3><p id="developerGreeting"></p></div><div class="seg"><button class="btn" id="refreshAdmin">تحديث</button><button class="btn d" id="developerLogout">تسجيل الخروج</button></div></div></div>
   <section class="box"><h3>⏳ المشاركات بانتظار الموافقة</h3><div class="admin-list" id="pendingStories"><p class="note">جاري التحميل…</p></div></section>
+  <section class="box"><h3>🎬 قوائم تشغيل بانتظار الموافقة</h3><div class="admin-list" id="pendingCollections"><p class="note">جاري التحميل…</p></div></section>
+  <section class="box"><h3>📚 قوائم التشغيل المنشورة</h3><div class="admin-list" id="publishedCollections"><p class="note">جاري التحميل…</p></div></section>
   <section class="box"><h3>📚 المنشور في المكتبة</h3><div class="admin-list" id="publishedStories"><p class="note">جاري التحميل…</p></div></section>
   <section class="box"><h3>💭 إدارة الرغبات</h3><div class="admin-list" id="adminWishes"><p class="note">جاري التحميل…</p></div></section>
  </div>
@@ -258,6 +273,7 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
  </div>
  <div class="box"><h3>📥 مشاركة قصة أو رواية</h3><p>يمكن لأي شخص إرسال محتوى للمراجعة؛ لن يظهر في المكتبة حتى يوافق عليه المطور.</p>
   <a class="btn p" href="#/upload">📤 افتح قسم رفع الملفات</a>
+  <a class="btn" href="#/create-collection">🎬 أنشئ قائمة تشغيل مستقلة</a>
   <button class="btn" id="iDemo">✨ تحميل أمثلة تجريبية (إنجليزي + شعر + نثر عربي)</button>
   <h3 style="margin-top:6px">📚 المستورد على هذا الجهاز</h3><div id="loc"></div></div>
  <div class="box"><h3>🛠️ للمطوّر</h3><p>المهارة (Skill) اللي بتخلّي أي ذكاء اصطناعي يحوّل نص أو صورة لمجلد جاهز.</p>
@@ -273,7 +289,7 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
 <div class="scrim" id="scrim"></div>
 <aside class="drawer" id="drawer"><div class="sw"><b style="font-size:18px">☰ القائمة</b><button class="sm" id="dX">✕</button></div>
  <div class="drawer-search"><input id="dSearch" type="search" placeholder="ابحث في المكتبة…" aria-label="ابحث في المكتبة"><button class="ib" id="dSearchGo" aria-label="تنفيذ البحث">⌕</button></div>
- <a class="btn" href="#/">🏠 الرئيسية</a><a class="btn" href="#/developer">🛡️ حساب المطور</a><a class="btn" href="#/settings">⚙️ الإعدادات</a><b>📚 الروايات والقوائم</b><div id="dList"></div>
+ <a class="btn" href="#/">🏠 الرئيسية</a><a class="btn p" href="#/create-collection">🎬 إنشاء قائمة تشغيل</a><a class="btn" href="#/developer">🛡️ حساب المطور</a><a class="btn" href="#/settings">⚙️ الإعدادات</a><b>📚 الروايات والقوائم</b><div id="dList"></div>
  <a class="btn" href="#/upload" style="margin-top:auto">📤 إرسال مساهمة للمراجعة</a></aside>
 <div class="modal" id="dlg" hidden><div class="mbox" id="mbox"></div></div>
 <script>
@@ -464,8 +480,8 @@ async function openCollection(id){
 function saveProg(){if(!ST||$('#reader').hidden)return;const h=document.documentElement.scrollHeight-innerHeight,f=h>0?Math.min(1,scrollY/h):0;
   js('aq:p:'+ST.id,{ch:ci,y:Math.round(scrollY),pct:Math.min(100,Math.round((ci+f)/ST.chapters.length*100))});$('#pbar').style.width=f*100+'%'}
 /* ===== التوجيه والواجهة ===== */
-function view(v){['home','reader','settings','upload','developer','collection'].forEach(x=>$('#'+x).hidden=x!==v);$('#bHome').hidden=v==='home';$('#logo').hidden=v!=='home';$('#bTune').hidden=v!=='reader';$('#tune').hidden=true;closeSheet();closeDrawer();
-  if(v!=='reader'){const titles={home:['مكتبة عقلاني','Aqlani Library'],settings:['الإعدادات','Aqlani Library'],upload:['إرسال رواية للمراجعة','مشاركة المحتوى'],developer:['حساب المطور','إدارة المكتبة']};const t=titles[v]||titles.home;$('#tt').textContent=t[0];$('#ts').textContent=t[1];$('#pbar').style.width=0;document.title=(v==='upload'?'إرسال رواية • ':v==='developer'?'حساب المطور • ':v==='settings'?'الإعدادات • ':'')+'مكتبة عقلاني'}}
+function view(v){['home','reader','settings','upload','createCollection','developer','collection'].forEach(x=>$('#'+x).hidden=x!==v);$('#bHome').hidden=v==='home';$('#logo').hidden=v!=='home';$('#bTune').hidden=v!=='reader';$('#tune').hidden=true;closeSheet();closeDrawer();
+  if(v!=='reader'){const titles={home:['مكتبة عقلاني','Aqlani Library'],settings:['الإعدادات','Aqlani Library'],upload:['إرسال رواية للمراجعة','مشاركة المحتوى'],createCollection:['إنشاء قائمة تشغيل','عنوان ووصف وغلاف فقط'],developer:['حساب المطور','إدارة المكتبة']};const t=titles[v]||titles.home;$('#tt').textContent=t[0];$('#ts').textContent=t[1];$('#pbar').style.width=0;document.title=(v==='upload'?'إرسال رواية • ':v==='createCollection'?'إنشاء قائمة • ':v==='developer'?'حساب المطور • ':v==='settings'?'الإعدادات • ':'')+'مكتبة عقلاني'}}
 const nav=h=>location.hash='#'+h;
 function route(){const m=location.hash.match(/^#\/s\/([^/]+)(?:\/(\d+))?$/);
   if(m){const id=decodeURIComponent(m[1]);if(ST&&ST.id===id&&!$('#reader').hidden)return;openStory(id,m[2]!=null?+m[2]:undefined);return}
@@ -473,6 +489,7 @@ function route(){const m=location.hash.match(/^#\/s\/([^/]+)(?:\/(\d+))?$/);
   if(collection){openCollection(decodeURIComponent(collection[1]));return}
   if(location.hash==='#/settings'){view('settings');scrollTo(0,0)}
   else if(location.hash==='#/upload'){view('upload');const saved=savedDeveloper();if(saved?.name&&!$('#upName').value)$('#upName').value=saved.name;scrollTo(0,0)}
+  else if(location.hash==='#/create-collection'){view('createCollection');scrollTo(0,0)}
   else if(location.hash==='#/developer'){openDeveloper()}
   else{ST=null;view('home');drawHome();scrollTo(0,0)}}
 const openDrawer=()=>{$('#drawer').classList.add('open');$('#scrim').classList.add('on')},closeDrawer=()=>{$('#drawer').classList.remove('open');$('#scrim').classList.remove('on')};
@@ -506,10 +523,16 @@ function savedDeveloper(){return jg('aq:developer',null)}
 async function loadAdminData(){
   if(!ADMIN)return;
   $('#pendingStories').innerHTML='<p class="note">جاري تحميل المشاركات…</p>';
+  $('#pendingCollections').innerHTML='<p class="note">جاري تحميل قوائم التشغيل…</p>';
   $('#publishedStories').innerHTML='<p class="note">جاري تحميل المكتبة…</p>';
+  $('#publishedCollections').innerHTML='<p class="note">جاري تحميل قوائم التشغيل…</p>';
   $('#adminWishes').innerHTML='<p class="note">جاري تحميل الرغبات…</p>';
   const data=await postLibrary({action:'adminData',password:ADMIN.password});
   $('#pendingStories').innerHTML=data.pending.length?data.pending.map(item=>`<article class="admin-card"><div><h3>${esc(item.title)}</h3><small>بواسطة ${esc(item.uploadedBy)} · ${new Date(item.createdAt).toLocaleDateString('ar')}</small><p>${item.chapterCount||0} فصل/قسم</p></div><div class="admin-actions"><button class="btn p" data-admin-approve="${esc(item.id)}">موافقة ونشر</button><button class="btn d" data-admin-reject="${esc(item.id)}">رفض</button></div><div class="admin-preview">${esc(item.preview||'لا يوجد معاينة نصية.')}</div></article>`).join(''):'<p class="note">لا توجد مشاركات بانتظار المراجعة.</p>';
+  const pendingCollections=data.pendingCollections||[];
+  $('#pendingCollections').innerHTML=pendingCollections.length?pendingCollections.map(item=>`<article class="admin-card"><div><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p><img src="${esc(item.coverUrl||'')}" alt="" style="width:min(100%,260px);aspect-ratio:16/9;object-fit:cover;border-radius:12px"></div><div class="admin-actions"><button class="btn p" data-collection-approve="${esc(item.id)}">موافقة ونشر</button><button class="btn d" data-collection-delete="${esc(item.id)}" data-collection-state="pending">رفض</button></div></article>`).join(''):'<p class="note">لا توجد قوائم بانتظار المراجعة.</p>';
+  const publishedCollections=data.collections||[];
+  $('#publishedCollections').innerHTML=publishedCollections.length?publishedCollections.map(item=>`<article class="admin-card"><div><h3>${esc(item.titleAr||item.title)}</h3><p>${esc(item.description||'')}</p><img src="${esc(item.coverUrl||'')}" alt="" style="width:min(100%,260px);aspect-ratio:16/9;object-fit:cover;border-radius:12px"></div><div class="admin-actions"><button class="btn d" data-collection-delete="${esc(item.id)}" data-collection-state="published">حذف القائمة</button></div></article>`).join(''):'<p class="note">لا توجد قوائم منشورة.</p>';
   $('#publishedStories').innerHTML=data.published.length?data.published.map(item=>`<article class="admin-card"><div><h3>${esc(item.title)}</h3><small>بواسطة ${esc(item.uploadedBy||item.author||'غير معروف')}</small></div><div class="admin-actions"><button class="btn d" data-admin-delete="${esc(item.id)}" data-admin-state="${esc(item.source||'published')}">حذف من المكتبة</button></div></article>`).join(''):'<p class="note">لا توجد روايات منشورة.</p>';
   const wishes=data.wishes||[];
   $('#adminWishes').innerHTML=wishes.length?wishes.map(w=>`<article class="admin-card"><div><h3>${esc(w.title)}</h3><small>بواسطة ${esc(w.name)}</small></div><div class="admin-actions"><span class="tag">${w.status==='implemented'?'تم التنفيذ':'لم يتم التنفيذ'}</span>${w.status==='pending'?`<button class="btn p" data-wish-done="${esc(w.id)}">تحديد كمنفذة</button>`:''}</div></article>`).join(''):'<p class="note">لا توجد رغبات مسجلة.</p>';
@@ -542,6 +565,16 @@ async function runAdminAction(action,id,state){
     await loadAdminData();await loadLib();
     toast(isApproval?'تمت الموافقة ونُشرت الرواية ✓':'تم حذف المشاركة ✓');
   }catch(error){console.error('Could not update submitted story:',error);toast(error.message||'تعذر تنفيذ الإجراء')}
+}
+async function runCollectionAction(action,id,state){
+  if(!ADMIN)return nav('/developer');
+  const approval=action==='approveCollection';
+  if(!approval&&!confirm(state==='pending'?'هل تريد رفض وحذف القائمة؟':'هل تريد حذف القائمة المنشورة؟'))return;
+  try{
+    await postLibrary({action,id,state,password:ADMIN.password});
+    await loadAdminData();await loadLib();
+    toast(approval?'تم نشر القائمة ✓':'تم حذف القائمة ✓');
+  }catch(error){console.error('Could not update collection:',error);toast(error.message||'تعذر تنفيذ الإجراء')}
 }
 $('#developerLoginButton').onclick=async()=>{
   const name=$('#developerName').value.trim(),password=$('#developerPassword').value;
@@ -586,6 +619,8 @@ document.addEventListener('click',e=>{const t=e.target,g=s=>t.closest(s);
   const approve=g('[data-admin-approve]');if(approve)return runAdminAction('approveStory',approve.dataset.adminApprove);
   const reject=g('[data-admin-reject]');if(reject)return runAdminAction('rejectStory',reject.dataset.adminReject,'pending');
   const remove=g('[data-admin-delete]');if(remove)return runAdminAction('deleteStory',remove.dataset.adminDelete,remove.dataset.adminState);
+  const approveCollection=g('[data-collection-approve]');if(approveCollection)return runCollectionAction('approveCollection',approveCollection.dataset.collectionApprove);
+  const removeCollection=g('[data-collection-delete]');if(removeCollection)return runCollectionAction('removeCollection',removeCollection.dataset.collectionDelete,removeCollection.dataset.collectionState);
   const f=g('[data-f]');if(f){filt=f.dataset.f;return drawHome()}
   const c=g('[data-c]');if(c&&g('#strip')){ci=+c.dataset.c;saveProg();return renderReader(0)}
   const w=g('#text .w'),un=g('#text [data-ui]');if(un)return openSheet(+un.dataset.ui,w?+w.dataset.i:null);
@@ -612,6 +647,47 @@ $('#wishForm').onsubmit=async e=>{e.preventDefault();const button=$('#wishForm b
   try{await postLibrary({action:'wish',name:$('#wishName').value,title:$('#wishTitle').value});$('#wishForm').reset();await loadLib();toast('تم تسجيل رغبتك للجميع ✓')}
   catch(error){console.error('Could not submit wish:',error);toast(error.message||'تعذر تسجيل الرغبة')}
   finally{button.disabled=false}};
+$('#collectionCover').onchange=async e=>{
+  const file=e.target.files[0];
+  if(!file){$('#collectionCoverPreview').hidden=true;return}
+  if(!/^image\/(png|jpeg|webp|gif)$/.test(file.type)||file.size>1.5*1024*1024){
+    e.target.value='';$('#collectionCoverPreview').hidden=true;
+    return toast('اختر صورة PNG أو JPEG أو WebP أو GIF لا يتجاوز حجمها 1.5 ميجابايت');
+  }
+  $('#collectionCoverPreview').src=await rd(file,true);
+  $('#collectionCoverPreview').hidden=false;
+};
+$('#createCollectionForm').onsubmit=async e=>{
+  e.preventDefault();
+  const form=e.currentTarget,button=$('#collectionSubmit'),file=$('#collectionCover').files[0];
+  if(!file)return toast('اختر صورة غلاف للقائمة');
+  button.disabled=true;
+  const progress=$('#collectionProgress'),bar=$('#collectionProgressBar'),percent=$('#collectionPercent');
+  const text=$('#collectionProgressText'),detail=$('#collectionProgressDetail');
+  progress.hidden=false;bar.style.width='4%';percent.textContent='4%';text.textContent='جارٍ تجهيز القائمة…';
+  try{
+    const dataUrl=await rd(file,true);
+    const cover={type:file.type,base64:dataUrl.split(',')[1]};
+    const update=pct=>{
+      bar.style.width=Math.max(4,pct)+'%';percent.textContent=Math.max(4,pct)+'%';
+      text.textContent=pct<45?'جارٍ رفع صورة الغلاف…':pct<90?'جارٍ إرسال القائمة للمراجعة…':'جارٍ إنهاء الإرسال…';
+    };
+    await postLibraryWithProgress({
+      action:'submitCollection',
+      title:$('#collectionTitle').value.trim(),
+      description:$('#collectionDescription').value.trim(),
+      cover
+    },update);
+    bar.style.width='100%';percent.textContent='100%';text.textContent='تم استلام القائمة ✓';
+    detail.textContent='ستظهر القائمة في المكتبة بعد مراجعة المطور والموافقة عليها.';
+    form.reset();$('#collectionCoverPreview').hidden=true;
+    toast('تم إرسال القائمة للمراجعة ✓');
+  }catch(error){
+    console.error('Could not submit collection:',error);
+    text.textContent='تعذر إرسال القائمة';detail.textContent=error.message||'حاول مرة أخرى';
+    toast(error.message||'تعذر إرسال القائمة');
+  }finally{button.disabled=false}
+};
 $('#upDir').onclick=()=>$('#upDirInput').click();$('#upFile').onclick=()=>$('#upFileInput').click();
 $('#upDirInput').onchange=e=>{const f=[...e.target.files];e.target.value='';f.length&&importFiles(f)};
 $('#upFileInput').onchange=e=>{const f=[...e.target.files];e.target.value='';f.length&&importFiles(f)};
@@ -619,8 +695,7 @@ $$('[name=collectionMode]').forEach(input=>input.onchange=()=>{
   $$('[name=collectionMode]').forEach(x=>x.closest('.collection-option').classList.toggle('on',x.checked));
   const mode=$('[name=collectionMode]:checked').value;
   $('#collectionFields').hidden=mode==='standalone';
-  $('#existingCollectionField').hidden=mode!== 'existing';
-  $('#newCollectionField').hidden=mode!== 'new';
+  $('#existingCollectionField').hidden=mode!=='existing';
 });
 $('#upPaste').onclick=()=>{$('#mbox').innerHTML=`<b style="font-size:18px">✍️ الصق محتوى story.json</b><textarea id="pT" placeholder='{"title":"…","chapters":[…]}'></textarea><div class="seg"><button class="btn p" id="pGo">متابعة</button><button class="btn" id="pNo">إلغاء</button></div>`;$('#dlg').hidden=false;$('#pNo').onclick=()=>$('#dlg').hidden=true;
   $('#pGo').onclick=()=>{try{const s=JSON.parse($('#pT').value);$('#dlg').hidden=true;saveStory(s,[],'')}catch(e){toast('الـ JSON فيه خطأ في الصياغة')}}};
@@ -648,11 +723,8 @@ $('#upSubmit').onclick=async()=>{
     const setProgress=(pct)=>{const value=Math.max(pct,3);bar.style.width=value+'%';percent.textContent=value+'%';$('#uploadProgress .upload-progress-track').classList.toggle('waiting',value>=45&&value<100);if(value<45){text.textContent='جارٍ إرسال الملف إلى الخادم…'}else if(value<90){text.textContent='جارٍ حفظه وإرساله للمراجعة…'}else{text.textContent='جارٍ إنهاء الإرسال…'}};
     setProgress(8);
     const collectionMode=$('[name=collectionMode]:checked')?.value||'standalone';
-    const collection=collectionMode==='standalone'?null:collectionMode==='existing'
-      ?{mode:'existing',id:$('#upCollectionExisting').value}
-      :{mode:'new',title:$('#upCollectionTitle').value.trim()};
-    if(collectionMode==='existing'&&!collection.id)return toast('اختر قائمة موجودة أولاً');
-    if(collectionMode==='new'&&!collection.title)return toast('أدخل عنوان الرواية الكبيرة أو القائمة');
+    const collection=collectionMode==='existing'?{mode:'existing',id:$('#upCollectionExisting').value}:null;
+    if(collectionMode==='existing'&&!collection.id)throw new Error('أنشئ قائمة تشغيل أولاً أو اختر قائمة موجودة');
     await postLibraryWithProgress({action:'submitStory',title,name,story:selectedUploadStory,cover,collection},setProgress);
     $('#uploadProgress .upload-progress-track').classList.remove('waiting');bar.style.width='100%';percent.textContent='100%';text.textContent='تم استلام المشاركة ✓';detail.textContent='ستظهر الرواية في المكتبة بعد مراجعتها والموافقة عليها من المطور.';
     $('#upName').value='';$('#upCover').value='';selectedUploadStory=null;selectedUploadCovers=[];$('#upSubmit').disabled=true;$('#uploadSelection').textContent='تم إرسال الرواية للمراجعة.';
