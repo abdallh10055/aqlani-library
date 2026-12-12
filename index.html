@@ -103,12 +103,13 @@ body.so .page{padding-bottom:48vh}
 .mark-legend{display:flex;gap:8px 14px;flex-wrap:wrap;padding:9px 12px;margin:0 14px 6px;border-radius:12px;background:var(--bg);font-size:12px;color:var(--soft)}
 .mark-legend span{display:inline-flex;align-items:center;gap:6px}.legend-dot{width:9px;height:9px;border-radius:50%;background:#7357d5}.legend-dot.rhetoric{background:#d99418}.legend-dot.question{background:#d14d65}
 .collection-head{display:grid;grid-template-columns:minmax(220px,320px) 1fr;gap:18px;align-items:center;margin:8px 0 22px}
-.collection-cover{aspect-ratio:16/9;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh)}
-.collection-head h1{font-size:clamp(25px,5vw,38px);line-height:1.35}.collection-head p{color:var(--soft);margin-top:7px}
-.collection-parts{display:grid;gap:10px}.collection-part{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--card);transition:.15s}.collection-part:hover{transform:translateY(-1px);box-shadow:var(--sh)}.collection-part>.number{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--bg);color:var(--soft);font-weight:800}.collection-part b{display:block}.collection-part small{color:var(--soft)}
+.collection-cover{aspect-ratio:16/9;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh);background:var(--card)}
+.collection-cover img,.collection-cover iframe{display:block;width:100%;height:100%;object-fit:cover;border:0}
+.collection-head h1{font-size:clamp(25px,5vw,38px);line-height:1.35}.collection-desc{color:var(--soft);margin-top:7px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden;overflow-wrap:anywhere}.collection-desc.expanded{display:block;-webkit-line-clamp:unset}.description-toggle{padding:3px 0;color:var(--brand);font-weight:700;font-size:13px}.word-only{padding:5px 8px;font-size:1.25em}
+.collection-parts{display:grid;gap:14px}.collection-part{display:grid;grid-template-columns:minmax(120px,210px) minmax(0,1fr);gap:12px;align-items:start;transition:.15s}.collection-part:hover{transform:translateY(-1px)}.collection-part-thumb{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--card);border:1px solid var(--line)}.collection-part-thumb img{display:block;width:100%;height:100%;object-fit:cover}.collection-part-placeholder{display:grid;place-items:center;width:100%;height:100%;color:#fff;font-size:25px;background:linear-gradient(135deg,var(--brand),#171923)}.collection-part-info{padding:4px 0}.collection-part b{display:block;font-size:16px;line-height:1.5}.collection-part small{display:block;color:var(--soft);margin-top:3px}
 .collection-mode{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px}.collection-option{padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--bg);cursor:pointer}.collection-option.on{border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 12%,transparent)}
 .admin-list{display:grid;gap:10px}.admin-card{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--card)}.admin-card h3{font-size:17px}.admin-card p,.admin-card small{color:var(--soft)}.admin-actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.admin-preview{grid-column:1/-1;padding:12px;border-radius:12px;background:var(--bg);white-space:pre-wrap;max-height:180px;overflow:auto}
-@media(max-width:640px){.wrap{padding:8px 10px 76px}.home-hero{padding:12px 2px 10px;margin:4px 0 10px;border:0;border-radius:0;background:none;box-shadow:none}.home-hero .eyebrow{font-size:12px}.home-hero h1{font-size:25px;line-height:1.28}.home-hero p{font-size:13px;line-height:1.65;margin-top:4px}.home-actions,.home-search{display:none}.section-heading{margin:18px 2px 4px}.section-heading p{display:none}.section-heading h2{font-size:20px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 8px}.th{border-radius:12px}.cinfo{padding:7px 2px}.cinfo b{font-size:14px}.cinfo small{font-size:11px}.cont{margin:8px 0;padding:8px;border-radius:14px}.cont .th{width:96px}.badge{top:5px;inset-inline-start:5px;font-size:10px}.collection-head{grid-template-columns:1fr;gap:10px}.collection-cover{max-height:none}.collection-parts{gap:8px}.collection-part{padding:10px}.admin-card{grid-template-columns:1fr}.admin-actions{grid-column:1/-1}.sheet{max-height:88dvh;border-radius:22px 22px 0 0}.ctx{max-height:20dvh}}
+@media(max-width:640px){.wrap{padding:8px 10px 76px}.home-hero{padding:12px 2px 10px;margin:4px 0 10px;border:0;border-radius:0;background:none;box-shadow:none}.home-hero .eyebrow{font-size:12px}.home-hero h1{font-size:25px;line-height:1.28}.home-hero p{font-size:13px;line-height:1.65;margin-top:4px}.home-actions,.home-search{display:none}.section-heading{margin:18px 2px 4px}.section-heading p{display:none}.section-heading h2{font-size:20px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 8px}.th{border-radius:12px}.cinfo{padding:7px 2px}.cinfo b{font-size:14px}.cinfo small{font-size:11px}.cont{margin:8px 0;padding:8px;border-radius:14px}.cont .th{width:96px}.badge{top:5px;inset-inline-start:5px;font-size:10px}.collection-head{grid-template-columns:1fr;gap:10px}.collection-cover{max-height:none}.collection-parts{gap:12px}.collection-part{grid-template-columns:minmax(108px,38%) minmax(0,1fr);gap:10px}.collection-part b{font-size:14px;line-height:1.45}.collection-part small{font-size:12px}.admin-card{grid-template-columns:1fr}.admin-actions{grid-column:1/-1}.sheet{max-height:88dvh;border-radius:22px 22px 0 0}.ctx{max-height:20dvh}}
 @media(min-width:641px){.home-hero{padding:20px 26px;margin:8px 0 16px;border-radius:20px}.home-hero h1{font-size:36px}.home-actions{display:none}}
 .scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:70;opacity:0;pointer-events:none;transition:.25s}.scrim.on{opacity:1;pointer-events:auto}
 .drawer{position:fixed;top:0;bottom:0;right:0;width:min(88vw,350px);z-index:80;background:var(--bg);border-inline-start:1px solid var(--line);transform:translateX(104%);transition:transform .3s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;padding:14px;gap:12px;overflow:auto}.drawer.open{transform:none}
@@ -206,7 +207,7 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
   <div class="upload-grid">
    <label class="upload-field"><span>عنوان الرواية</span><input type="text" id="upTitle" maxlength="120" placeholder="عنوان الرواية"></label>
    <label class="upload-field"><span>اسمك</span><input type="text" id="upName" maxlength="80" autocomplete="name" placeholder="الاسم الذي سيُسجل"></label>
-   <label class="upload-field"><span>صورة الغلاف (اختيارية، حتى 1.5 ميجابايت)</span><input type="file" id="upCover" accept="image/png,image/jpeg,image/webp,image/gif"></label>
+   <label class="upload-field"><span>غلاف الرواية، الأفضل 1280×720 بكسل (16:9)، حتى 1.5 ميجابايت</span><input type="file" id="upCover" accept="image/png,image/jpeg,image/webp,image/gif"></label>
   </div>
   <h3 style="margin-top:12px">نوع المحتوى</h3>
   <div class="collection-mode" id="collectionMode">
@@ -229,7 +230,7 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
  <form class="box" id="createCollectionForm">
   <label class="upload-field"><span>عنوان القائمة</span><input type="text" id="collectionTitle" maxlength="120" placeholder="مثال: روايات نجيب محفوظ" required></label>
   <label class="upload-field"><span>وصف القائمة</span><textarea id="collectionDescription" maxlength="1000" placeholder="اكتب نبذة قصيرة توضّح محتوى القائمة" required style="min-height:110px"></textarea></label>
-  <label class="upload-field"><span>صورة الغلاف (PNG أو JPEG أو WebP أو GIF، حتى 1.5 ميجابايت)</span><input type="file" id="collectionCover" accept="image/png,image/jpeg,image/webp,image/gif" required></label>
+  <label class="upload-field"><span>غلاف القائمة: 1280×720 بكسل (16:9) للحصول على أفضل عرض، حتى 1.5 ميجابايت</span><input type="file" id="collectionCover" accept="image/png,image/jpeg,image/webp,image/gif" required></label>
   <img id="collectionCoverPreview" alt="معاينة غلاف القائمة" hidden style="width:min(100%,420px);aspect-ratio:16/9;object-fit:cover;border-radius:16px;border:1px solid var(--line)">
   <button class="btn p" id="collectionSubmit" type="submit">📤 إرسال القائمة للمراجعة</button>
   <div class="upload-progress" id="collectionProgress" hidden aria-live="polite">
@@ -309,6 +310,7 @@ const db=async(m,f)=>{const d=await idb();return new Promise((ok,no)=>{const q=f
 /* ===== الحالة ===== */
 let LIB=[],COLLECTIONS=[],ST=null,ci=0,sh={ui:null,wi:null,tab:null,hl:null,open:false},filt='all',D={},ADMIN=null;
 let selectedUploadStory=null,selectedUploadCovers=[];
+let speechPreference=jg('aq:speak-pref',null);
 const PRE={word:{label:'الكلمة',kind:'word'},translation:{label:'الترجمة',kind:'text',field:'ar'},meaning:{label:'المعنى',kind:'text',field:'m'},irab:{label:'الإعراب',kind:'tokens',field:'irab'},balagha:{label:'البلاغة',kind:'tags',field:'balagha'},questions:{label:'الأسئلة',icon:'❓',kind:'questions',field:'questions'}};
 const panelsOf=s=>{const P=(s.panels||(s.lang==='ar'?['word','meaning','irab','balagha','questions']:['word','translation','questions'])).map(x=>typeof x==='string'?{id:x,...PRE[x]}:{...PRE[x.id],...x});if(!P.some(p=>p.id==='questions'))P.push(PRE.questions);return P};
 const customPanelsOf=s=>panelsOf(s).filter(p=>(p.kind==='tags'||p.kind==='tokens')&&!['word','translation','meaning','irab','balagha','questions'].includes(p.id));
@@ -331,8 +333,8 @@ const toks=u=>u._t||(u._t=(u.v||[u.t||'']).flatMap((p,h)=>p.split(/\s+/).filter(
 const U=ui=>ST.chapters[ci].units[ui];
 const phrase=(u,r)=>rngs(r).map(([s,e])=>toks(u).slice(s,e+1).map(t=>show(t.w)).join(' ')).join(' … ');
 /* ===== عرض الوحدة (جملة أو بيت) ===== */
-function unitHTML(u,ui){
-  const T=toks(u),sp=(t,i)=>{
+function wordHTML(u,ui,i){
+    const t=toks(u)[i];
     if(!key(t.w))return esc(show(t.w));
     const wordMeaning=typeof u.words?.[i]==='string'?u.words[i]:u.words?.[i]?.m||lookup(key(t.w))?.m;
     const classes=['w'];
@@ -343,6 +345,8 @@ function unitHTML(u,ui){
     let style='';
     if(custom){classes.push('custom-mark');style=` style="--mark-color:${esc(markColor(custom.panel,custom.item))};--mark-style:${esc(markStyle(custom.panel,custom.item))}"`}
     return `<span class="${classes.join(' ')}" data-u="${ui}" data-i="${i}"${style}>${esc(show(t.w))}</span>`};
+function unitHTML(u,ui){
+  const T=toks(u),sp=(t,i)=>wordHTML(u,ui,i);
   if(u.v)return `<div class="verse" data-ui="${ui}">${u.v.map((_,h)=>`<span class="hem">${T.map((t,i)=>t.h===h?sp(t,i):null).filter(Boolean).join(' ')}</span>`).join('<span class="vsep">❖</span>')}</div>`;
   return `<span class="u" data-ui="${ui}">${T.map(sp).join(' ')}</span>`}
 function renderReader(y){
@@ -365,19 +369,46 @@ function renderReader(y){
   history.replaceState(null,'',`#/s/${encodeURIComponent(ST.id)}/${ci}`);closeSheet();
   scrollTo(0,y||0);const a=$('.chip.on',$('#strip'));a&&a.scrollIntoView({inline:'center',block:'nearest'})}
 /* ===== النافذة السفلية الديناميكية ===== */
-const avail=(p,u,wi)=>p.kind==='word'?wi!=null:(Array.isArray(u[p.field])?u[p.field].length:!!u[p.field]);
-function openSheet(ui,wi){sh={ui,wi,tab:null,hl:null,open:true};if(wi!=null&&S.speak)speak(toks(U(ui))[wi].w);renderSheet();$('#sheet').classList.add('open');document.body.classList.add('so')}
+const avail=(p,u,wi)=>{
+  if(p.kind==='word')return wi!=null;
+  const value=u[p.field];
+  if(Array.isArray(value)){
+    if(!value.length)return false;
+    if(wi==null)return true;
+    if(['questions','tags','tokens'].includes(p.kind))return value.some(item=>{
+      const range=item.r??item.i;
+      return range==null||covers(range,wi);
+    });
+    return requiresSentenceContext(u,wi);
+  }
+  return !!value&&(wi==null||requiresSentenceContext(u,wi));
+};
+function openSheet(ui,wi){const u=U(ui);sh={ui,wi,tab:null,hl:null,context:requiresSentenceContext(u,wi),open:true};if(wi!=null&&S.speak)speak(toks(u)[wi].w);renderSheet();$('#sheet').classList.add('open');document.body.classList.add('so')}
 function closeSheet(){sh.open=false;$('#sheet').classList.remove('open');document.body.classList.remove('so');applyHL()}
 function renderSheet(){
   const u=U(sh.ui),T=toks(u),ar=ST.lang==='ar',P=panelsOf(ST).filter(p=>avail(p,u,sh.wi));
   if(!P.find(p=>p.id===sh.tab))sh.tab=(P[0]||{}).id;
   $('#shT').innerHTML=sh.wi!=null?`<span class="big ${ar?'':'en'}">${esc(show(T[sh.wi].w))}</span>`:`<span class="big">${u.v?'البيت':'الجملة'}</span>`;
   $('#spW').hidden=sh.wi==null;
-  const c=$('#ctx');c.className='ctx '+(ar?'ar':'en');c.innerHTML=unitHTML(u,sh.ui);
+  const c=$('#ctx');c.className='ctx '+(ar?'ar':'en');c.innerHTML=sh.wi==null||sh.context?unitHTML(u,sh.ui):`<div class="word-only">${wordHTML(u,sh.ui,sh.wi)}</div>`;
   $('#tabs').innerHTML=P.map(p=>`<button class="tab${p.id===sh.tab?' on':''}" data-t="${p.id}">${p.icon||''} ${esc(p.label)}</button>`).join('');
   const p=P.find(x=>x.id===sh.tab);$('#sb').innerHTML=p?body(p,u):'<p class="note">لا توجد بيانات تحليل لهذه الجملة.</p>';
   $('#uPrev').disabled=sh.ui===0;$('#uNext').disabled=sh.ui>=ST.chapters[ci].units.length-1;applyHL()}
 const covers=(r,i)=>rngs(r).some(([s,e])=>i>=s&&i<=e);
+function requiresSentenceContext(u,wi){
+  if(wi==null)return true;
+  const related=(items,range=x=>x.r??x.i)=>items?.some(item=>range(item)==null||covers(range(item),wi));
+  if(related(u.questions)||related(u.balagha))return true;
+  if(customPanelsOf(ST).some(panel=>related(u[panel.field],item=>item.r??item.i)))return true;
+  const wordData=Object.prototype.hasOwnProperty.call(u.words||{},wi)
+    ||!!lookup(key(toks(u)[wi].w))
+    ||(u.irab||[]).some(item=>item.i!=null||item.r!=null?covers(item.i??item.r,wi):false);
+  const sentenceData=!!(u.m||u.ar||u.translation)
+    ||(u.irab||[]).some(item=>item.i==null&&item.r==null)
+    ||(u.balagha||[]).some(item=>item.r==null)
+    ||(u.questions||[]).some(item=>item.r==null&&item.i==null);
+  return !wordData&&sentenceData;
+}
 function body(p,u){
   const T=toks(u),wi=sh.wi,hl=r=>esc(JSON.stringify(rngs(r)));
   if(p.kind==='text')return `<div class="ptxt" dir="auto">${esc(u[p.field])}</div>`;
@@ -399,7 +430,7 @@ function body(p,u){
   return h}
 function applyHL(){
   $$('.w').forEach(el=>{const i=+el.dataset.i,on=sh.open&&sh.ui===+el.dataset.u;el.classList.toggle('sel',on&&sh.wi===i);el.classList.toggle('hl',on&&!!sh.hl&&covers(sh.hl,i))});
-  $$('#text [data-ui]').forEach(el=>el.classList.toggle('on',sh.open&&+el.dataset.ui===sh.ui));
+  $$('#text [data-ui]').forEach(el=>el.classList.toggle('on',sh.open&&+el.dataset.ui===sh.ui&&(sh.wi==null||sh.context)));
   $$('#sb [data-hl]').forEach(el=>el.classList.toggle('on',!!sh.hl&&el.dataset.hl===JSON.stringify(sh.hl)))}
 function speak(t){if(!('speechSynthesis' in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=LANG[ST.lang]||ST.lang;u.rate=S.rate;speechSynthesis.speak(u)}
 /* ===== المكتبة والرئيسية ===== */
@@ -453,7 +484,9 @@ async function openStory(id,c){
   const m=LIB.find(x=>x.id===id);if(!m){if(!LIB.length)return;return nav('/')}
   view('reader');$('#text').innerHTML='<p class="note" style="text-align:center">جاري التحميل…</p>';
   try{ST=upgrade(m.src==='repo'?await(await fetch(`stories/${encodeURIComponent(id)}/story.json`)).json():m.data)}catch(e){console.error('Could not open story:',e);$('#text').textContent='تعذر تحميل الرواية';return}
-  ST.id=id;buildDict(ST);const p=prog(id);ci=Math.min(c??p.ch??0,ST.chapters.length-1);
+  ST.id=id;buildDict(ST);
+  S.speak=speechPreference===null?ST.lang==='en':speechPreference;applyS();
+  const p=prog(id);ci=Math.min(c??p.ch??0,ST.chapters.length-1);
   renderReader(c==null?p.y:0);js('aq:last',id);drawDrawer()}
 async function openCollection(id){
   const m=COLLECTIONS.find(x=>x.id===id);
@@ -464,17 +497,17 @@ async function openCollection(id){
     try{data=await(await fetch(`stories/${encodeURIComponent(id)}/story.json`)).json()}catch(e){data=m}
   }
   const parts=data.parts||data.chapters||[];
+  const description=data.description||m.description||'رواية كبيرة مقسمة إلى فصول وأجزاء مرتبطة.';
   $('#collectionView').innerHTML=`
     <a class="btn" href="#/">🏠 الرئيسية</a>
     <section class="collection-head">
       <div class="collection-cover">${cover(m)}</div>
-      <div><small>قائمة تشغيل • ${parts.length} فصل</small><h1>${esc(data.titleAr||data.title||m.titleAr||m.title)}</h1><p>${esc(data.description||m.description||'رواية كبيرة مقسمة إلى فصول وأجزاء مرتبطة.')}</p></div>
+      <div><small>قائمة تشغيل • ${parts.length} فصل</small><h1>${esc(data.titleAr||data.title||m.titleAr||m.title)}</h1><p class="collection-desc" id="collectionPageDescription">${esc(description)}</p><button class="description-toggle" data-description-toggle aria-expanded="false">عرض المزيد</button></div>
     </section>
     <div class="collection-parts">${parts.length?parts.map((part,i)=>`
       <a class="collection-part" href="${part.storyId?`#/s/${encodeURIComponent(part.storyId)}`:`#/collection/${encodeURIComponent(id)}/${i}`}">
-        <span class="number">${i+1}</span>
-        <div><b>${esc(part.titleAr||part.title||`الفصل ${i+1}`)}</b><small>${esc(part.author||data.author||m.author||'')}</small></div>
-        <span>‹</span>
+        <div class="collection-part-thumb">${part.coverUrl?`<img loading="lazy" src="${esc(part.coverUrl)}" alt="">`:`<div class="collection-part-placeholder">${i+1}</div>`}</div>
+        <div class="collection-part-info"><b>${esc(part.titleAr||part.title||`الفصل ${i+1}`)}</b><small>${esc(part.author||data.author||m.author||'')}</small></div>
       </a>`).join(''):'<p class="note">لا توجد فصول مضافة لهذه القائمة بعد.</p>'}</div>`;
   document.title=`${data.titleAr||data.title||m.title} • مكتبة عقلاني`;
 }
@@ -612,7 +645,7 @@ async function openStoryEditor(id){
   };
 }
 function openDirectCollection(){
-  $('#mbox').innerHTML=`<b style="font-size:18px">نشر قائمة مباشرة</b><label class="upload-field"><span>العنوان</span><input id="directCollectionTitle" type="text" maxlength="120"></label><label class="upload-field"><span>الوصف</span><textarea id="directCollectionDescription" maxlength="1000"></textarea></label><label class="upload-field"><span>الغلاف 1280×720 (حتى 1.5 ميجابايت)</span><input id="directCollectionCover" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label><div class="seg"><button class="btn p" id="saveDirectCollection">نشر الآن</button><button class="btn" id="closeDirectCollection">إلغاء</button></div>`;
+  $('#mbox').innerHTML=`<b style="font-size:18px">نشر قائمة مباشرة</b><label class="upload-field"><span>العنوان</span><input id="directCollectionTitle" type="text" maxlength="120"></label><label class="upload-field"><span>الوصف</span><textarea id="directCollectionDescription" maxlength="1000"></textarea></label><label class="upload-field"><span>الغلاف: 1280×720 بكسل (16:9)، حتى 1.5 ميجابايت</span><input id="directCollectionCover" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label><div class="seg"><button class="btn p" id="saveDirectCollection">نشر الآن</button><button class="btn" id="closeDirectCollection">إلغاء</button></div>`;
   $('#dlg').hidden=false;
   $('#closeDirectCollection').onclick=()=>$('#dlg').hidden=true;
   $('#saveDirectCollection').onclick=async()=>{
@@ -623,7 +656,7 @@ function openDirectCollection(){
   };
 }
 function openDirectStory(){
-  $('#mbox').innerHTML=`<b style="font-size:18px">نشر رواية مباشرة</b><label class="upload-field"><span>اسم الراوي/المساهم</span><input id="directStoryName" type="text" maxlength="80" value="${esc(ADMIN.name)}"></label><label class="upload-field"><span>العنوان</span><input id="directStoryTitle" type="text" maxlength="120"></label><label class="upload-field"><span>ملف story.json</span><input id="directStoryFile" type="file" accept=".json,application/json"></label><label class="upload-field"><span>الغلاف الاختياري 1280×720</span><input id="directStoryCover" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label><div class="seg"><button class="btn p" id="saveDirectStory">نشر الآن</button><button class="btn" id="closeDirectStory">إلغاء</button></div>`;
+  $('#mbox').innerHTML=`<b style="font-size:18px">نشر رواية مباشرة</b><label class="upload-field"><span>اسم الراوي/المساهم</span><input id="directStoryName" type="text" maxlength="80" value="${esc(ADMIN.name)}"></label><label class="upload-field"><span>العنوان</span><input id="directStoryTitle" type="text" maxlength="120"></label><label class="upload-field"><span>ملف story.json</span><input id="directStoryFile" type="file" accept=".json,application/json"></label><label class="upload-field"><span>غلاف اختياري: 1280×720 بكسل (16:9)، حتى 1.5 ميجابايت</span><input id="directStoryCover" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label><div class="seg"><button class="btn p" id="saveDirectStory">نشر الآن</button><button class="btn" id="closeDirectStory">إلغاء</button></div>`;
   $('#dlg').hidden=false;
   $('#closeDirectStory').onclick=()=>$('#dlg').hidden=true;
   $('#saveDirectStory').onclick=async()=>{
@@ -685,10 +718,11 @@ document.addEventListener('click',e=>{const t=e.target,g=s=>t.closest(s);
   const removeCollection=g('[data-collection-delete]');if(removeCollection)return runCollectionAction('removeCollection',removeCollection.dataset.collectionDelete,removeCollection.dataset.collectionState);
   const editCollection=g('[data-collection-edit]');if(editCollection)return openCollectionEditor(editCollection.dataset.collectionEdit);
   const editStory=g('[data-story-edit]');if(editStory)return openStoryEditor(editStory.dataset.storyEdit);
+  const descriptionToggle=g('[data-description-toggle]');if(descriptionToggle){const description=$('#collectionPageDescription'),expanded=descriptionToggle.getAttribute('aria-expanded')==='true';description.classList.toggle('expanded',!expanded);descriptionToggle.setAttribute('aria-expanded',String(!expanded));descriptionToggle.textContent=expanded?'عرض المزيد':'عرض أقل';return}
   const f=g('[data-f]');if(f){filt=f.dataset.f;return drawHome()}
   const c=g('[data-c]');if(c&&g('#strip')){ci=+c.dataset.c;saveProg();return renderReader(0)}
   const w=g('#text .w'),un=g('#text [data-ui]');if(un)return openSheet(+un.dataset.ui,w?+w.dataset.i:null);
-  const cw=g('#ctx .w');if(cw){sh.wi=+cw.dataset.i;sh.hl=null;if(S.speak)speak(toks(U(sh.ui))[sh.wi].w);return renderSheet()}
+  const cw=g('#ctx .w');if(cw){sh.wi=+cw.dataset.i;sh.context=requiresSentenceContext(U(sh.ui),sh.wi);sh.hl=null;if(S.speak)speak(toks(U(sh.ui))[sh.wi].w);return renderSheet()}
   const tb=g('#tabs [data-t]');if(tb){sh.tab=tb.dataset.t;return renderSheet()}
   const hl=g('#sb [data-hl]');if(hl){const r=JSON.parse(hl.dataset.hl),same=sh.hl&&JSON.stringify(sh.hl)===hl.dataset.hl;sh.hl=same?null:r;if(hl.dataset.go&&!same){sh.tab=hl.dataset.go;return renderSheet()}return applyHL()}
   const go=g('#sb [data-go]');if(go){sh.tab=go.dataset.go;return renderSheet()}
@@ -702,7 +736,7 @@ $('#bPrev').onclick=()=>{ci--;saveProg();renderReader(0)};$('#bNext').onclick=()
 $('#uPrev').onclick=()=>{sh.ui--;sh.wi=null;sh.hl=null;renderSheet()};$('#uNext').onclick=()=>{sh.ui++;sh.wi=null;sh.hl=null;renderSheet()};
 $('#spW').onclick=()=>speak(toks(U(sh.ui))[sh.wi].w);$('#spU').onclick=()=>{const u=U(sh.ui);speak((u.v||[u.t]).join(' '))};
 ['#fsr','#fsr2'].forEach(x=>$(x).oninput=e=>set({size:+e.target.value}));$('#rtr').oninput=e=>set({rate:+e.target.value});
-['#tashT','#tashT2'].forEach(x=>$(x).onclick=()=>set({tash:!S.tash}));$('#spkT').onclick=()=>set({speak:!S.speak});
+['#tashT','#tashT2'].forEach(x=>$(x).onclick=()=>set({tash:!S.tash}));$('#spkT').onclick=()=>{speechPreference=!S.speak;js('aq:speak-pref',speechPreference);set({speak:speechPreference})};
 $('#q').oninput=drawHome;
 $('#dSearch').oninput=e=>{$('#q').value=e.target.value;drawHome();$('#library').scrollIntoView({behavior:'smooth',block:'start'})};
 $('#dSearchGo').onclick=()=>{$('#dSearch').dispatchEvent(new Event('input'));closeDrawer()};
