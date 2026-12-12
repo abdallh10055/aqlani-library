@@ -1,3 +1,17 @@
 {
-  "uploads": []
+  "uploads": [
+    {
+      "id": "أثر-العلم-في-الفرد-والمجتمع-e47e75a4",
+      "title": "أثر العلم في الفرد والمجتمع",
+      "titleAr": "أثر العلم في الفرد والمجتمع",
+      "author": "غير معروف",
+      "lang": "ar",
+      "type": "poetry",
+      "kind": "story",
+      "color": "#2b50e0",
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-12T12:26:17.559Z",
+      "cover": "cover.jpg"
+    }
+  ]
 }
