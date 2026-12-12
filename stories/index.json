@@ -1,3 +1,74 @@
 {
- "stories": []
+ "stories": [
+  {
+   "id": "حكايات-الغريب-جمال-الغيطاني-الجزء-من-٩-إلى-٢٣-4d8cae61",
+   "title": "Hikayat al-Gharib",
+   "titleAr": "حكايات الغريب — جمال الغيطاني (الجزء من ٩ إلى ٢٣)",
+   "author": "جمال الغيطاني",
+   "lang": "ar",
+   "type": "prose",
+   "kind": "novel",
+   "color": "#1e3a5f",
+   "order": 999,
+   "cover": "cover.jpg",
+   "coverType": "img",
+   "count": 6
+  },
+  {
+   "id": "أثر-العلم-في-الفرد-والمجتمع-e47e75a4",
+   "title": "أثر العلم في الفرد والمجتمع",
+   "titleAr": "أثر العلم في الفرد والمجتمع",
+   "author": "غير معروف",
+   "lang": "ar",
+   "type": "poetry",
+   "kind": "story",
+   "color": "#2b50e0",
+   "order": 999,
+   "cover": "cover.jpg",
+   "coverType": "img",
+   "count": 1
+  },
+  {
+   "id": "الأرض-6ba3aa02",
+   "title": "الأرض",
+   "titleAr": "الأرض",
+   "author": "عبد الرحمن الشرقاوي",
+   "lang": "ar",
+   "type": "prose",
+   "kind": "novel",
+   "color": "#8b5e34",
+   "order": 999,
+   "cover": "cover.jpg",
+   "coverType": "img",
+   "count": 11
+  },
+  {
+   "id": "عودة-الروح-f89add55",
+   "title": "عودة الروح",
+   "titleAr": "عودة الروح",
+   "author": "توفيق الحكيم",
+   "lang": "ar",
+   "type": "prose",
+   "kind": "novel",
+   "color": "#c8892b",
+   "order": 999,
+   "cover": "cover.jpg",
+   "coverType": "img",
+   "count": 11
+  },
+  {
+   "id": "كفاح-طيبة-f72cbd90",
+   "title": "كفاح طيبة",
+   "titleAr": "كفاح طيبة",
+   "author": "نجيب محفوظ",
+   "lang": "ar",
+   "type": "prose",
+   "kind": "novel",
+   "color": "#d4a017",
+   "order": 999,
+   "cover": "cover.jpg",
+   "coverType": "img",
+   "count": 13
+  }
+ ]
 }

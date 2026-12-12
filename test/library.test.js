@@ -4,7 +4,16 @@ const test = require('node:test');
 const files = new Map([
   ['data/uploads.json', JSON.stringify({ uploads: [] })],
   ['data/contributors.json', JSON.stringify({ contributors: [] })],
-  ['data/wishes.json', JSON.stringify({ wishes: [] })]
+  ['data/wishes.json', JSON.stringify({ wishes: [] })],
+  ['data/pending-uploads.json', JSON.stringify({ submissions: [] })],
+  ['stories/index.json', JSON.stringify({ stories: [{
+    id: 'manual-story',
+    title: 'قصة مضافة للمستودع',
+    titleAr: 'قصة مضافة للمستودع',
+    author: 'المطور',
+    cover: null
+  }] })],
+  ['stories/manual-story/story.json', JSON.stringify({ chapters: [{ units: [{ t: 'نص منشور' }] }] })]
 ]);
 let nextSha = 1;
 
@@ -26,6 +35,10 @@ global.fetch = async (input, options = {}) => {
     if (!previous && body.sha) return githubResponse(422, { message: 'unexpected sha' });
     files.set(path, Buffer.from(body.content, 'base64').toString('utf8'));
     return githubResponse(201, { content: { sha: `sha-${nextSha++}` } });
+  }
+  if (options.method === 'DELETE') {
+    files.delete(path);
+    return githubResponse(200, {});
   }
   const content = files.get(path);
   if (!content) return githubResponse(404, { message: 'not found' });
@@ -49,20 +62,104 @@ async function request(method, body) {
   return { status: response.statusCode, data: JSON.parse(response.body) };
 }
 
-test('uploads, contributor records, wishes, and protected status updates are shared', async () => {
+test('public submissions remain hidden until an authenticated developer approves them', async () => {
   let response = await request('POST', {
     action: 'upload',
     name: 'مساهم',
-    title: 'قصة',
-    password: 'wrong',
+    title: 'نشر مباشر غير مسموح',
+    password: 'test-password',
     story: { chapters: [{}] }
   });
-  assert.equal(response.status, 401);
+  assert.equal(response.status, 400);
 
-  response = await request('POST', { action: 'wish', name: 'قارئ', title: 'كتاب مفقود' });
+  const story = {
+    title: 'قصة تجريبية',
+    lang: 'ar',
+    chapters: [{ title: 'الفصل الأول', units: [{ t: 'نص تجريبي' }] }]
+  };
+  response = await request('POST', {
+    action: 'submitStory',
+    name: 'قارئ',
+    title: 'قصة تجريبية',
+    story,
+    cover: { type: 'image/png', base64: 'aGVsbG8=' }
+  });
+  assert.equal(response.status, 201);
+  const { id } = response.data.record;
+  assert.equal(files.has(`pending/${id}/story.json`), true);
+  assert.equal(files.get(`pending/${id}/cover.png`), 'hello');
+
+  response = await request('GET');
+  assert.equal(response.status, 200);
+  assert.deepEqual(response.data.stories, []);
+
+  response = await request('POST', { action: 'adminData', password: 'wrong' });
+  assert.equal(response.status, 401);
+  response = await request('POST', { action: 'adminData', password: 'test-password' });
+  assert.equal(response.status, 200);
+  assert.equal(response.data.pending.length, 1);
+  assert.equal(response.data.pending[0].chapterCount, 1);
+  assert.equal(response.data.published.length, 1);
+  assert.equal(response.data.published[0].source, 'repository');
+
+  response = await request('POST', { action: 'approveStory', id, password: 'wrong' });
+  assert.equal(response.status, 401);
+  response = await request('POST', { action: 'approveStory', id, password: 'test-password' });
+  assert.equal(response.status, 200);
+  assert.equal(files.has(`stories/${id}/cover.png`), true);
+  assert.equal(files.has(`pending/${id}/story.json`), false);
+  assert.equal(JSON.parse(files.get('data/contributors.json')).contributors[0].name, 'قارئ');
+
+  response = await request('GET');
+  assert.equal(response.data.stories.length, 1);
+  assert.equal(response.data.stories[0].uploadedBy, 'قارئ');
+  assert.equal(response.data.stories[0].data.chapters.length, 1);
+  response = await request('POST', { action: 'adminData', password: 'test-password' });
+  assert.equal(response.data.published.length, 2);
+
+  response = await request('POST', {
+    action: 'removeStory',
+    id,
+    state: 'published',
+    password: 'test-password'
+  });
+  assert.equal(response.status, 200);
+  assert.equal(files.has(`stories/${id}/story.json`), false);
+  assert.equal(files.has(`stories/${id}/cover.png`), false);
+  response = await request('GET');
+  assert.deepEqual(response.data.stories, []);
+
+  response = await request('POST', {
+    action: 'removeStory',
+    id: 'manual-story',
+    state: 'repository',
+    password: 'test-password'
+  });
+  assert.equal(response.status, 200);
+  assert.equal(files.has('stories/manual-story/story.json'), false);
+  assert.equal(JSON.parse(files.get('stories/index.json')).stories.length, 0);
+
+  response = await request('POST', {
+    action: 'submitStory',
+    name: 'قارئ',
+    title: 'قصة مرفوضة',
+    story: { chapters: [{ units: [{ t: 'لن تنشر' }] }] }
+  });
+  const rejectedId = response.data.record.id;
+  response = await request('POST', {
+    action: 'removeStory',
+    id: rejectedId,
+    state: 'pending',
+    password: 'test-password'
+  });
+  assert.equal(response.status, 200);
+  assert.equal(files.has(`pending/${rejectedId}/story.json`), false);
+});
+
+test('wish status remains protected by the developer password', async () => {
+  let response = await request('POST', { action: 'wish', name: 'قارئ', title: 'كتاب مفقود' });
   assert.equal(response.status, 201);
   const wishId = response.data.wish.id;
-  assert.equal(JSON.parse(files.get('data/wishes.json')).wishes[0].status, 'pending');
 
   response = await request('POST', {
     action: 'updateWish',
@@ -80,23 +177,4 @@ test('uploads, contributor records, wishes, and protected status updates are sha
   });
   assert.equal(response.status, 200);
   assert.equal(JSON.parse(files.get('data/wishes.json')).wishes[0].status, 'implemented');
-
-  response = await request('POST', {
-    action: 'upload',
-    name: 'مساهم',
-    title: 'قصة',
-    password: 'test-password',
-    story: { chapters: [{}] },
-    cover: { type: 'image/png', base64: 'aGVsbG8=' }
-  });
-  assert.equal(response.status, 201);
-  assert.equal(response.data.record.uploadedBy, 'مساهم');
-  assert.equal(JSON.parse(files.get('data/contributors.json')).contributors[0].name, 'مساهم');
-  assert.equal(files.get(`stories/${response.data.record.id}/cover.png`), 'hello');
-
-  response = await request('GET');
-  assert.equal(response.status, 200);
-  assert.equal(response.data.wishes[0].status, 'implemented');
-  assert.equal(response.data.stories[0].uploadedBy, 'مساهم');
-  assert.equal(response.data.stories[0].data.chapters.length, 1);
 });

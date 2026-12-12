@@ -4,13 +4,13 @@
 <meta name="theme-color" content="#f6f1e6"><title>مكتبة عقلاني • Aqlani Library</title>
 <meta name="description" content="مكتبة تفاعلية لقراءة الروايات والشعر: اضغط على أي كلمة لتعرف معناها وإعرابها وبلاغتها وترجمتها.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Newsreader:wght@400;600&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Newsreader:wght@400;600&family=Noto+Sans+Arabic:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f6f1e6;--card:#fffdf8;--ink:#1d1b17;--soft:#6d675b;--line:#e8e0cd;--brand:#2b50e0;--on:#fff;--gold:#e8a900;--hl:#ffdf84;--sel:#cddbff;--sh:0 14px 34px -16px rgba(60,40,10,.35);--fs:22px}
 body.dark{--bg:#0d0f14;--card:#151922;--ink:#ece9e1;--soft:#9096a4;--line:#252b38;--brand:#86a2ff;--on:#0d0f14;--gold:#f5c542;--hl:#6b5512;--sel:#27386b;--sh:0 14px 34px -16px #000}
 body.sepia{--bg:#ecdfc3;--card:#f5ebd3;--ink:#3b2f1e;--soft:#7a6a4f;--line:#dccaa0;--brand:#8a4b12;--hl:#f2cb6a;--sel:#e3c791}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-body{background:var(--bg);color:var(--ink);font:400 16px/1.7 Tajawal,system-ui,sans-serif;min-height:100dvh;transition:background .25s,color .25s}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.7 "Noto Sans Arabic",Tajawal,system-ui,sans-serif;min-height:100dvh;transition:background .25s,color .25s}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}a{color:inherit;text-decoration:none}[hidden]{display:none!important}
 .top{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:8px;height:58px;padding:0 12px;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .ib{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:18px;background:var(--card);border:1px solid var(--line);flex:none;transition:transform .12s}.ib:active{transform:scale(.92)}
@@ -30,7 +30,14 @@ body.dark .socials a.tt{color:#eee}body.dark .socials a.tt:hover{background:#eee
 .socials a.ig{color:#e1306c}.socials a.ig:hover{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff;border-color:transparent}
 .foot{margin-top:16px;text-align:center;color:var(--soft);font-size:13px}
 .wrap{max-width:1100px;margin:0 auto;padding:18px 14px 90px}
-.hero{padding:26px 4px 8px}.hero h1{font:800 clamp(26px,5vw,40px)/1.25 Tajawal}.hero h1 em{font-style:normal;color:var(--brand)}.hero p{color:var(--soft);margin-top:6px;max-width:560px}
+.hero{padding:26px 4px 8px}.hero h1{font:800 clamp(26px,5vw,40px)/1.25 "Noto Sans Arabic",Tajawal,sans-serif}.hero h1 em{font-style:normal;color:var(--brand)}.hero p{color:var(--soft);margin-top:6px;max-width:560px}
+.home-hero{position:relative;overflow:hidden;padding:clamp(28px,6vw,64px) clamp(20px,5vw,56px);margin:14px 0 22px;border-radius:28px;background:radial-gradient(ellipse at 12% 0%,color-mix(in srgb,var(--gold) 19%,transparent),transparent 40%),linear-gradient(135deg,color-mix(in srgb,var(--brand) 13%,var(--card)),var(--card));border:1px solid color-mix(in srgb,var(--brand) 20%,var(--line));box-shadow:var(--sh)}
+.home-hero .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--brand);font-weight:700;font-size:14px}.home-hero h1{max-width:700px;font-size:clamp(30px,6vw,54px);line-height:1.35}.home-hero p{max-width:600px;font-size:16px;line-height:1.9}
+.home-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:22px}.home-actions .btn{min-height:46px;padding-inline:20px}
+.home-search{display:flex;gap:8px;max-width:650px;margin-top:24px;padding:7px;border-radius:16px;background:var(--card);border:1px solid var(--line);box-shadow:0 6px 20px -15px rgba(0,0,0,.4)}
+.home-search input{flex:1;min-width:0;padding:9px 12px;border:0;outline:0;background:transparent;color:var(--ink);font:inherit}.home-search:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 16%,transparent)}
+.home-search .btn{flex:none}
+.section-heading{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:26px 2px 6px}.section-heading h2{font-size:23px}.section-heading p{color:var(--soft);font-size:14px}
 .cont{display:flex;gap:14px;align-items:center;margin:16px 0;padding:12px;border-radius:20px;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh)}
 .cont .th{width:128px;flex:none}.cont b{font-size:17px}.cont small{display:block;color:var(--soft)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-weight:700;transition:transform .12s}.btn:active{transform:scale(.96)}
@@ -63,7 +70,7 @@ body.dark .socials a.tt{color:#eee}body.dark .socials a.tt:hover{background:#eee
 .ch{text-align:center;margin:10px 0 26px}.ch small{color:var(--brand);font-weight:700;letter-spacing:.04em}.ch h2{font:800 28px/1.3 Tajawal;margin-top:2px}.ch p{color:var(--soft);font-size:14px}
 .txt{font-size:var(--fs)}.txt.en{font-family:Newsreader,Georgia,serif;line-height:1.95;direction:ltr;text-align:left}.txt.ar{font-family:Amiri,"Noto Naskh Arabic",serif;line-height:2.5;direction:rtl}
 .para{margin-bottom:1.1em}
-.w{border-radius:7px;padding:0 1px;cursor:pointer;transition:background .15s,box-shadow .15s}.w:hover{background:color-mix(in srgb,var(--brand) 14%,transparent)}
+.w{border-radius:7px;padding:0 1px;cursor:pointer;transition:background .15s,box-shadow .15s;text-decoration-line:underline;text-decoration-thickness:2px;text-underline-offset:5px;text-decoration-color:transparent}.w.meaning-mark{text-decoration-color:#7357d5}.w.rhetoric-mark{text-decoration-color:#d99418;text-decoration-style:wavy}.w.question-mark{text-decoration-color:#d14d65;text-decoration-style:dotted}.w:hover{background:color-mix(in srgb,var(--brand) 14%,transparent)}
 .w.sel{background:var(--sel);box-shadow:0 0 0 3px var(--sel)}.w.hl{background:var(--hl);box-shadow:0 0 0 3px var(--hl)}
 .u{border-radius:8px;transition:background .2s}.u.on{background:color-mix(in srgb,var(--sel) 42%,transparent);box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .poem .verse{display:grid;grid-template-columns:1fr 26px 1fr;align-items:center;max-width:860px;margin:6px auto;padding:12px 10px;border-radius:18px;text-align:center;transition:background .2s}
@@ -72,14 +79,14 @@ body.dark .socials a.tt{color:#eee}body.dark .socials a.tt:hover{background:#eee
 @media(max-width:640px){.poem .verse{grid-template-columns:1fr;padding:10px 6px}.vsep{display:none}.verse .hem:first-child{text-align:start;padding-inline-end:8%}.verse .hem:last-child{text-align:end;padding-inline-start:8%}}
 .nav{display:flex;gap:10px;justify-content:space-between;margin-top:36px}.nav .btn{flex:1}
 body.so .page{padding-bottom:48vh}
-.sheet{position:fixed;left:0;right:0;bottom:0;margin:0 auto;max-width:780px;z-index:60;max-height:74dvh;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-bottom:0;border-radius:26px 26px 0 0;box-shadow:0 -24px 60px -24px rgba(0,0,0,.45);transform:translateY(106%);transition:transform .3s cubic-bezier(.2,.8,.2,1);padding-bottom:env(safe-area-inset-bottom)}
+.sheet{position:fixed;left:0;right:0;bottom:0;margin:0 auto;max-width:780px;max-height:82dvh;z-index:60;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-bottom:0;border-radius:26px 26px 0 0;box-shadow:0 -24px 60px -24px rgba(0,0,0,.45);transform:translateY(106%);transition:transform .3s cubic-bezier(.2,.8,.2,1);padding-bottom:env(safe-area-inset-bottom)}
 .sheet.open{transform:none}.grab{width:42px;height:4px;border-radius:9px;background:var(--line);margin:8px auto 2px;flex:none}
-.sh-h{display:flex;align-items:center;gap:8px;padding:4px 14px 6px;flex:none}.sh-h .t{flex:1;min-width:0}.big{font:700 26px/1.4 Amiri,Newsreader,serif}.big.en{font-family:Newsreader,Georgia,serif;direction:ltr;display:inline-block}
+.sh-h{position:sticky;top:0;display:flex;align-items:center;gap:8px;padding:6px 14px 10px;flex:none;background:var(--card);border-bottom:1px solid var(--line);z-index:2}.sh-h .t{flex:1;min-width:0}.big{font:700 26px/1.4 "Noto Sans Arabic",Amiri,serif}.big.en{font-family:Newsreader,Georgia,serif;direction:ltr;display:inline-block}
 .sm{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--bg);border:1px solid var(--line);font-size:15px}
 .ctx{margin:0 14px;padding:10px 12px;border-radius:14px;background:var(--bg);border:1px solid var(--line);max-height:25dvh;overflow:auto;font-size:calc(var(--fs) * .86);flex:none}.ctx.en{font-family:Newsreader,serif;direction:ltr;line-height:1.8}.ctx.ar{font-family:Amiri,serif;direction:rtl;line-height:2.1}
 .ctx .verse{display:block;text-align:center}.ctx .hem{display:block}.ctx .vsep{display:none}
 .tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 14px 4px;scrollbar-width:none;flex:none}.tabs::-webkit-scrollbar{display:none}
-.tab{padding:7px 14px;border-radius:12px;white-space:nowrap;font-weight:700;font-size:14px;background:var(--bg);border:1px solid var(--line)}.tab.on{background:var(--brand);color:var(--on);border-color:transparent}
+.tab{padding:8px 14px;border-radius:12px;white-space:nowrap;font-weight:700;font-size:14px;background:var(--bg);border:1px solid var(--line);transition:.18s}.tab.on{background:var(--brand);color:var(--on);border-color:transparent;box-shadow:0 4px 12px color-mix(in srgb,var(--brand) 24%,transparent)}
 .sh-b{overflow:auto;padding:8px 14px 18px;flex:1;min-height:90px}
 .mean{font:700 22px/1.6 Tajawal}.meta{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.tag{padding:2px 10px;border-radius:99px;font-size:13px;background:var(--bg);border:1px solid var(--line);color:var(--soft)}
 .g{background:color-mix(in srgb,var(--gold) 22%,transparent);border-color:var(--gold);color:var(--ink);font-weight:700}
@@ -87,6 +94,12 @@ body.so .page{padding-bottom:48vh}
 .sec{margin:12px 0 4px;color:var(--soft);font-size:13px;font-weight:700}.ptxt{line-height:2;font-size:17px}.note{color:var(--soft);font-size:14px;margin-top:6px}
 .row{padding:10px 12px;border-radius:14px;border:1px solid var(--line);margin-bottom:8px;cursor:pointer;background:var(--bg)}.row b{font:700 19px Amiri,serif;color:var(--brand);margin-inline-end:6px}.row.me{border-color:var(--brand);background:color-mix(in srgb,var(--brand) 9%,transparent)}.row.on{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 16%,transparent)}
 .row p{font-size:15px;line-height:1.9}.row .q{font:400 17px Amiri,serif}
+.question-card{padding:14px;border:1px solid color-mix(in srgb,#d14d65 28%,var(--line));border-radius:16px;margin-bottom:10px;background:color-mix(in srgb,#d14d65 6%,var(--card));cursor:pointer}.question-card.on{outline:2px solid #d14d65;background:color-mix(in srgb,#d14d65 18%,var(--card))}
+.question-card b{display:block;color:#b43b55;font-size:16px}.question-card p{margin-top:6px;line-height:1.9}.question-card .answer{padding:10px 12px;margin-top:10px;border-radius:12px;background:var(--bg)}
+.mark-legend{display:flex;gap:8px 14px;flex-wrap:wrap;padding:9px 12px;margin:0 14px 6px;border-radius:12px;background:var(--bg);font-size:12px;color:var(--soft)}
+.mark-legend span{display:inline-flex;align-items:center;gap:6px}.legend-dot{width:9px;height:9px;border-radius:50%;background:#7357d5}.legend-dot.rhetoric{background:#d99418}.legend-dot.question{background:#d14d65}
+.admin-list{display:grid;gap:10px}.admin-card{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--card)}.admin-card h3{font-size:17px}.admin-card p,.admin-card small{color:var(--soft)}.admin-actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.admin-preview{grid-column:1/-1;padding:12px;border-radius:12px;background:var(--bg);white-space:pre-wrap;max-height:180px;overflow:auto}
+@media(max-width:640px){.home-hero{padding:28px 18px;border-radius:20px}.home-search{display:grid;grid-template-columns:1fr auto}.home-actions .btn{flex:1}.section-heading h2{font-size:21px}.admin-card{grid-template-columns:1fr}.admin-actions{grid-column:1/-1}.sheet{max-height:88dvh;border-radius:22px 22px 0 0}.ctx{max-height:20dvh}}
 .scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:70;opacity:0;pointer-events:none;transition:.25s}.scrim.on{opacity:1;pointer-events:auto}
 .drawer{position:fixed;top:0;bottom:0;right:0;width:min(88vw,350px);z-index:80;background:var(--bg);border-inline-start:1px solid var(--line);transform:translateX(104%);transition:transform .3s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;padding:14px;gap:12px;overflow:auto}.drawer.open{transform:none}
 .dl{display:flex;gap:10px;align-items:center;padding:6px;border-radius:14px}.dl:hover,.dl.on{background:var(--card)}.dl .th{width:92px;flex:none;border-radius:10px}.dl .ph{padding:6px}.dl .ph b{font-size:13px}.dl b{display:block;font-size:14px;line-height:1.4}.dl small{color:var(--soft)}
@@ -99,7 +112,7 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
 .upload-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.upload-field{display:flex;flex-direction:column;gap:6px}.upload-field input,.upload-field textarea{width:100%;padding:11px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}.upload-field textarea{min-height:220px;direction:ltr;font:13px monospace}
 .upload-drop{border:2px dashed var(--line);border-radius:18px;padding:22px;text-align:center;background:var(--card)}.upload-drop.drag{border-color:var(--brand);background:color-mix(in srgb,var(--brand) 8%,var(--card))}
 .upload-selection{padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--bg);min-height:56px}
-.upload-progress{margin-top:14px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--card)}.upload-progress-track{height:10px;border-radius:99px;background:var(--line);overflow:hidden}.upload-progress-track i{display:block;width:0;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--brand),var(--gold));transition:width .18s}.upload-progress-head{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;font-weight:700}.upload-progress small{display:block;margin-top:8px;color:var(--soft)}
+.upload-progress{margin-top:14px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--card)}.upload-progress-track{height:10px;border-radius:99px;background:var(--line);overflow:hidden}.upload-progress-track i{display:block;width:0;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--brand),var(--gold));transition:width .18s}.upload-progress-track.waiting i{background:linear-gradient(90deg,var(--brand),#f0c84b,var(--brand));background-size:200% 100%;animation:progress 1.2s linear infinite}@keyframes progress{to{background-position:-200% 0}}.upload-progress-head{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;font-weight:700}.upload-progress small{display:block;margin-top:8px;color:var(--soft)}
 .modal{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:16px}.mbox{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;width:min(480px,100%);max-height:88dvh;overflow:auto;display:flex;flex-direction:column;gap:12px}
 .mbox input[type=text],.mbox input[type=password],.mbox textarea{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}.mbox textarea{min-height:200px;direction:ltr;font:13px monospace}
 .opt{display:flex;gap:8px;align-items:center;font-size:14px}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:120;padding:10px 18px;border-radius:14px;background:#1d1b17;color:#fff;font-size:14px;box-shadow:var(--sh)}
@@ -118,10 +131,19 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
  <div class="sw" id="tashRow"><span>إظهار التشكيل</span><button class="tg" id="tashT" aria-label="التشكيل"></button></div>
 </div>
 <main id="home" class="wrap">
- <section class="hero"><h1>اقرأ بعين <em>تفهم</em> كل كلمة</h1><p>روايات وقصص وشعر: اضغط على أي كلمة لتعرف معناها، وإعرابها، وبلاغتها، وترجمة الجملة كاملة.</p><div style="margin-top:14px"><a class="btn p" href="#/upload">📤 رفع ملف للجميع</a></div></section>
+ <section class="home-hero">
+  <span class="eyebrow">📚 مكتبة عقلاني</span>
+  <h1>اقرأ، افهم، واكتشف <em>كل كلمة</em></h1>
+  <p>قصص وروايات وشعر مع معاني الكلمات والإعراب والبلاغة، في تجربة قراءة تفاعلية بسيطة.</p>
+  <div class="home-search"><input id="q" type="search" placeholder="ابحث عن عنوان أو كاتب…" aria-label="ابحث في المكتبة"><button class="btn p" id="searchGo">ابحث</button></div>
+  <div class="home-actions"><a class="btn" href="#library">تصفّح المكتبة ↓</a><a class="btn" href="#/upload">أضف قصة للمراجعة</a></div>
+ </section>
  <div id="cont"></div>
- <div class="bar"><input id="q" type="search" placeholder="ابحث عن رواية أو شاعر…"><div class="chips" id="chips"></div></div>
+ <section id="library">
+  <div class="section-heading"><div><h2>المكتبة</h2><p>اختر عملاً لبدء القراءة.</p></div></div>
+  <div class="bar"><div class="chips" id="chips"></div></div>
  <div class="grid" id="grid"></div>
+ </section>
  <section class="wish-section" id="wishes">
   <h2>💭 الرغبات</h2><p>اكتب موضوعاً بحثت عنه ولم تجده في المكتبة؛ ستظهر رغبتك للجميع مع حالتها.</p>
   <form class="wish-form" id="wishForm">
@@ -152,10 +174,10 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
 </main>
 <main id="reader" hidden>
  <nav class="strip" id="strip"></nav>
- <article class="page"><header class="ch" id="chh"></header><div id="text"></div><div class="nav"><button class="btn" id="bPrev">➡ السابق</button><button class="btn p" id="bNext">التالي ⬅</button></div></article>
+ <article class="page"><header class="ch" id="chh"></header><div class="mark-legend" id="markLegend" hidden></div><div id="text"></div><div class="nav"><button class="btn" id="bPrev">➡ السابق</button><button class="btn p" id="bNext">التالي ⬅</button></div></article>
 </main>
 <main id="upload" class="wrap" hidden style="max-width:820px">
- <section class="hero"><h1>📤 رفع ملف للجميع</h1><p>ارفع رواية أو قصة بصيغة JSON، مع اسمك وكلمة السر وصورة غلاف اختيارية.</p></section>
+ <section class="hero"><h1>📤 أرسل رواية للمراجعة</h1><p>أرسل قصة أو رواية مع اسمك وغلاف اختياري. ستظهر في المكتبة بعد مراجعة المطور والموافقة عليها.</p></section>
  <div class="box">
   <h3>اختيار الملف</h3>
   <div class="upload-drop" id="uploadDrop">
@@ -175,15 +197,32 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
   <div class="upload-grid">
    <label class="upload-field"><span>عنوان الرواية</span><input type="text" id="upTitle" maxlength="120" placeholder="عنوان الرواية"></label>
    <label class="upload-field"><span>اسمك</span><input type="text" id="upName" maxlength="80" autocomplete="name" placeholder="الاسم الذي سيُسجل"></label>
-   <label class="upload-field"><span>كلمة السر</span><input type="password" id="upPassword" autocomplete="current-password" placeholder="كلمة السر"></label>
    <label class="upload-field"><span>صورة الغلاف (اختيارية، حتى 1.5 ميجابايت)</span><input type="file" id="upCover" accept="image/png,image/jpeg,image/webp,image/gif"></label>
   </div>
-  <button class="btn p" id="upSubmit" disabled>📤 رفع وحفظ للجميع</button>
+  <button class="btn p" id="upSubmit" disabled>📤 إرسال للمراجعة</button>
   <div class="upload-progress" id="uploadProgress" hidden aria-live="polite">
    <div class="upload-progress-head"><span id="uploadProgressText">جارٍ تجهيز الملف…</span><b id="uploadPercent">0%</b></div>
    <div class="upload-progress-track"><i id="uploadProgressBar"></i></div>
    <small id="uploadDetail">يرجى عدم إغلاق الصفحة حتى اكتمال الرفع.</small>
   </div>
+ </div>
+</main>
+<main id="developer" class="wrap" hidden style="max-width:900px">
+ <section class="hero"><h1>🛡️ حساب المطور</h1><p>راجع المشاركات قبل نشرها، وأدر محتوى المكتبة والرغبات.</p></section>
+ <div class="box" id="developerLogin">
+  <h3>تسجيل دخول المطور</h3>
+  <p>كلمة مرور المطور هي كلمة المرور الموجودة في إعدادات Vercel.</p>
+  <label class="upload-field"><span>اسم المطور</span><input id="developerName" type="text" maxlength="80" autocomplete="username" placeholder="اسمك"></label>
+  <label class="upload-field"><span>كلمة المرور</span><input id="developerPassword" type="password" autocomplete="current-password" placeholder="كلمة مرور المطور"></label>
+  <label class="opt"><input id="rememberDeveloper" type="checkbox" checked> تذكّر دخولي على هذا المتصفح</label>
+  <small class="note">على جهازك الشخصي فقط؛ حفظ كلمة المرور في المتصفح يتيح لمن يستخدمه الدخول لحساب المطور.</small>
+  <button class="btn p" id="developerLoginButton">دخول</button>
+ </div>
+ <div id="developerDashboard" hidden>
+  <div class="box"><div class="sw"><div><h3>لوحة المطور</h3><p id="developerGreeting"></p></div><div class="seg"><button class="btn" id="refreshAdmin">تحديث</button><button class="btn d" id="developerLogout">تسجيل الخروج</button></div></div></div>
+  <section class="box"><h3>⏳ المشاركات بانتظار الموافقة</h3><div class="admin-list" id="pendingStories"><p class="note">جاري التحميل…</p></div></section>
+  <section class="box"><h3>📚 المنشور في المكتبة</h3><div class="admin-list" id="publishedStories"><p class="note">جاري التحميل…</p></div></section>
+  <section class="box"><h3>💭 إدارة الرغبات</h3><div class="admin-list" id="adminWishes"><p class="note">جاري التحميل…</p></div></section>
  </div>
 </main>
 <main id="settings" class="wrap" hidden style="max-width:720px">
@@ -195,11 +234,12 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
   <div class="sw"><span>نطق الكلمة تلقائياً عند الضغط</span><button class="tg" id="spkT"></button></div>
   <div><div class="sw"><span>سرعة النطق</span><b id="rtv"></b></div><input type="range" id="rtr" min="0.5" max="1.4" step="0.1"></div>
  </div>
- <div class="box"><h3>📥 رفع رواية للجميع</h3><p>اختر مجلد الرواية أو ملف JSON. سيُطلب اسمك وكلمة السر، ويمكنك اختيار صورة غلاف؛ بعدها تُحفظ الرواية في GitHub وتظهر لجميع المستخدمين.</p>
+ <div class="box"><h3>📥 مشاركة قصة أو رواية</h3><p>يمكن لأي شخص إرسال محتوى للمراجعة؛ لن يظهر في المكتبة حتى يوافق عليه المطور.</p>
   <a class="btn p" href="#/upload">📤 افتح قسم رفع الملفات</a>
   <button class="btn" id="iDemo">✨ تحميل أمثلة تجريبية (إنجليزي + شعر + نثر عربي)</button>
   <h3 style="margin-top:6px">📚 المستورد على هذا الجهاز</h3><div id="loc"></div></div>
  <div class="box"><h3>🛠️ للمطوّر</h3><p>المهارة (Skill) اللي بتخلّي أي ذكاء اصطناعي يحوّل نص أو صورة لمجلد جاهز.</p>
+  <a class="btn" href="#/developer">🛡️ فتح حساب المطور</a>
   <div class="seg"><button class="btn p" id="skCopy">📋 نسخ المهارة</button><a class="btn" href="skill/aqlani-story-maker/SKILL.md" target="_blank">📄 فتح</a></div>
   <button class="btn d" id="rstProg">↺ إعادة تعيين التقدم</button></div>
 </main>
@@ -210,7 +250,7 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
 </div>
 <div class="scrim" id="scrim"></div>
 <aside class="drawer" id="drawer"><div class="sw"><b style="font-size:18px">☰ القائمة</b><button class="sm" id="dX">✕</button></div>
- <a class="btn" href="#/">🏠 الرئيسية</a><a class="btn p" href="#/upload">📤 رفع ملف للجميع</a><a class="btn" href="#/settings">⚙️ الإعدادات</a><b>📚 الروايات</b><div id="dList"></div></aside>
+ <a class="btn" href="#/">🏠 الرئيسية</a><a class="btn p" href="#/upload">📤 أرسل رواية للمراجعة</a><a class="btn" href="#/developer">🛡️ حساب المطور</a><a class="btn" href="#/settings">⚙️ الإعدادات</a><b>📚 الروايات</b><div id="dList"></div></aside>
 <div class="modal" id="dlg" hidden><div class="mbox" id="mbox"></div></div>
 <script>
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -226,10 +266,10 @@ const show=w=>S.tash?w:w.replace(TASH,'');
 const idb=()=>new Promise((ok,no)=>{const r=indexedDB.open('aqlani2',1);r.onupgradeneeded=()=>r.result.createObjectStore('s',{keyPath:'id'});r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const db=async(m,f)=>{const d=await idb();return new Promise((ok,no)=>{const q=f(d.transaction('s',m).objectStore('s'));q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)})};
 /* ===== الحالة ===== */
-let LIB=[],ST=null,ci=0,sh={ui:null,wi:null,tab:null,hl:null,open:false},filt='all',D={};
+let LIB=[],ST=null,ci=0,sh={ui:null,wi:null,tab:null,hl:null,open:false},filt='all',D={},ADMIN=null;
 let selectedUploadStory=null,selectedUploadCovers=[];
-const PRE={word:{label:'الكلمة',kind:'word'},translation:{label:'الترجمة',kind:'text',field:'ar'},meaning:{label:'المعنى',kind:'text',field:'m'},irab:{label:'الإعراب',kind:'tokens',field:'irab'},balagha:{label:'البلاغة',kind:'tags',field:'balagha'}};
-const panelsOf=s=>(s.panels||(s.lang==='ar'?['word','meaning','irab','balagha']:['word','translation'])).map(x=>typeof x==='string'?{id:x,...PRE[x]}:{...PRE[x.id],...x});
+const PRE={word:{label:'الكلمة',kind:'word'},translation:{label:'الترجمة',kind:'text',field:'ar'},meaning:{label:'المعنى',kind:'text',field:'m'},irab:{label:'الإعراب',kind:'tokens',field:'irab'},balagha:{label:'البلاغة',kind:'tags',field:'balagha'},questions:{label:'الأسئلة',icon:'❓',kind:'questions',field:'questions'}};
+const panelsOf=s=>{const P=(s.panels||(s.lang==='ar'?['word','meaning','irab','balagha','questions']:['word','translation','questions'])).map(x=>typeof x==='string'?{id:x,...PRE[x]}:{...PRE[x.id],...x});if(!P.some(p=>p.id==='questions'))P.push(PRE.questions);return P};
 const LANG={ar:'ar-SA',en:'en-US'};
 function upgrade(s){ // يدعم الصيغة القديمة (paragraphs + dictionary arrays)
   s.chapters.forEach(c=>{if(!c.units&&c.paragraphs)c.units=c.paragraphs.map((p,i)=>({t:p.text,ar:p.ar,p:i}))});
@@ -242,7 +282,14 @@ const U=ui=>ST.chapters[ci].units[ui];
 const phrase=(u,r)=>rngs(r).map(([s,e])=>toks(u).slice(s,e+1).map(t=>show(t.w)).join(' ')).join(' … ');
 /* ===== عرض الوحدة (جملة أو بيت) ===== */
 function unitHTML(u,ui){
-  const T=toks(u),sp=(t,i)=>key(t.w)?`<span class="w" data-u="${ui}" data-i="${i}">${esc(show(t.w))}</span>`:esc(show(t.w));
+  const T=toks(u),sp=(t,i)=>{
+    if(!key(t.w))return esc(show(t.w));
+    const wordMeaning=typeof u.words?.[i]==='string'?u.words[i]:u.words?.[i]?.m||lookup(key(t.w))?.m;
+    const classes=['w'];
+    if(wordMeaning)classes.push('meaning-mark');
+    if((u.balagha||[]).some(item=>covers(item.r,i)))classes.push('rhetoric-mark');
+    if((u.questions||[]).some(item=>covers(item.r??item.i,i)))classes.push('question-mark');
+    return `<span class="${classes.join(' ')}" data-u="${ui}" data-i="${i}">${esc(show(t.w))}</span>`};
   if(u.v)return `<div class="verse" data-ui="${ui}">${u.v.map((_,h)=>`<span class="hem">${T.map((t,i)=>t.h===h?sp(t,i):null).filter(Boolean).join(' ')}</span>`).join('<span class="vsep">❖</span>')}</div>`;
   return `<span class="u" data-ui="${ui}">${T.map(sp).join(' ')}</span>`}
 function renderReader(y){
@@ -254,6 +301,9 @@ function renderReader(y){
   c.units.forEach((u,i)=>{if(u.v){if(inP){h+='</p>';inP=0}h+=unitHTML(u,i)}else{const p=u.p??0;if(!inP||p!==lp){if(inP)h+='</p>';h+='<p class="para">';inP=1;lp=p}h+=unitHTML(u,i)+' '}});
   if(inP)h+='</p>';
   const t=$('#text');t.className=`txt ${ar?'ar':'en'} ${ST.type==='poetry'?'poem':''}`;if(ST.dir)t.dir=ST.dir;t.innerHTML=h;
+  const hasMarks=ST.chapters[ci].units.some(u=>u.questions?.length||u.balagha?.length||Object.keys(u.words||{}).length)||Object.keys(ST.dictionary||{}).length>0;
+  $('#markLegend').hidden=!hasMarks;
+  $('#markLegend').innerHTML='<span><i class="legend-dot"></i>معنى</span><span><i class="legend-dot rhetoric"></i>بلاغة</span><span><i class="legend-dot question"></i>سؤال</span>';
   $('#bPrev').disabled=ci===0;$('#bNext').disabled=ci===ST.chapters.length-1;$('#bPrev').style.opacity=ci?1:.4;$('#bNext').style.opacity=ci<ST.chapters.length-1?1:.4;
   $('#tashRow').hidden=!ar;$('#tt').textContent=ST.titleAr||ST.title;$('#ts').textContent=ST.author||ST.title;
   history.replaceState(null,'',`#/s/${encodeURIComponent(ST.id)}/${ci}`);closeSheet();
@@ -275,6 +325,7 @@ const covers=(r,i)=>rngs(r).some(([s,e])=>i>=s&&i<=e);
 function body(p,u){
   const T=toks(u),wi=sh.wi,hl=r=>esc(JSON.stringify(rngs(r)));
   if(p.kind==='text')return `<div class="ptxt" dir="auto">${esc(u[p.field])}</div>`;
+  if(p.kind==='questions')return (u[p.field]||[]).map((item,i)=>`<article class="question-card" data-hl="${hl(item.r??item.i)}"><b>❓ ${esc(item.type||item.question||`سؤال ${i+1}`)}</b>${item.question&&item.type?`<p>${esc(item.question)}</p>`:''}${item.note||item.explanation?`<p>${esc(item.note||item.explanation)}</p>`:''}${item.answer?`<div class="answer"><strong>الإجابة:</strong> ${esc(item.answer)}</div>`:''}</article>`).join('');
   if(p.kind==='tokens'||p.kind==='tags'){
     const L=u[p.field].map(x=>({...x,r:x.i??x.r})),me=L.filter(x=>wi!=null&&covers(x.r,wi)),rest=L.filter(x=>!me.includes(x));
     return [...me,...rest].map(x=>`<div class="row${me.includes(x)?' me':''}" data-hl="${hl(x.r)}">${p.kind==='tags'?`<span class="tag g">${esc(x.type)}</span>${x.cat?`<span class="tag">${esc(x.cat)}</span>`:''} `:`<b>${esc(phrase(u,x.r))}</b>`}${p.kind==='tags'?`<span class="q">${esc(phrase(u,x.r))}</span>`:''}<p>${esc(p.kind==='tags'?x.note||'':x.r_||x.t||x.text||x.note||x.irab||'')}</p></div>`).join('')}
@@ -319,10 +370,10 @@ function drawHome(){
   $('#chips').innerHTML=F.map(([k,v])=>`<button class="chip${filt===k?' on':''}" data-f="${k}">${v}</button>`).join('');
   const q=$('#q').value.trim().toLowerCase(),A=LIB.filter(m=>(filt==='all'||m.lang===filt||m.type===filt)&&(!q||[m.title,m.titleAr,m.author].join(' ').toLowerCase().includes(q)));
   $('#grid').innerHTML=A.map((m,i)=>`<a class="card" style="animation-delay:${i*40}ms" href="#/s/${encodeURIComponent(m.id)}"><div class="th">${cover(m)}<span class="badge">${label(m)}</span><div class="pbar"><i style="width:${prog(m.id).pct||0}%"></i></div></div><div class="cinfo"><b>${esc(m.titleAr||m.title)}</b><small>${esc(m.author||m.title)} • ${m.count} ${m.kind==='story'?'قسم':'فصل'}${prog(m.id).pct?' • '+prog(m.id).pct+'%':''}</small></div></a>`).join('')
-   ||`<div class="empty">📚 ${LIB.length?'مفيش نتائج':'المكتبة فاضية'}<br>${LIB.length?'':'حط مجلد رواية في <b>stories/</b> أو استورد رواية من الإعدادات'}<br>${q?`<button class="btn p" data-wish-search="${esc(q)}">💭 أضف البحث إلى الرغبات</button>`:''}${LIB.length?'':'<br><button class="btn p" data-demo>✨ جرّب أمثلة تجريبية</button>'}</div>`}
+   ||`   <div class="empty">📚 ${LIB.length?'لا توجد نتائج لهذا البحث':'المكتبة فارغة حالياً'}<br>${q?`<button class="btn p" data-wish-search="${esc(q)}">💭 أضف البحث إلى الرغبات</button>`:''}${LIB.length?'':'<br><button class="btn p" data-demo>✨ استكشف أمثلة تجريبية</button>'}</div>`}
 function drawWishes(wishes,unavailable=false){
   if(unavailable){$('#wishList').innerHTML='<p class="note">تعذر تحميل الرغبات الآن.</p>';return}
-  $('#wishList').innerHTML=wishes.length?wishes.map(w=>`<div class="wish-item"><b>${esc(w.title)}<span class="tag">${w.status==='implemented'?'✅ تم التنفيذ':'⏳ لم يتم التنفيذ'}</span></b><small>بواسطة ${esc(w.name)}</small>${w.status==='pending'?` <button class="btn" data-wish-done="${esc(w.id)}">تحديد كمنفذة</button>`:''}</div>`).join(''):'<p class="note">لا توجد رغبات بعد.</p>'}
+  $('#wishList').innerHTML=wishes.length?wishes.map(w=>`<div class="wish-item"><b>${esc(w.title)}<span class="tag">${w.status==='implemented'?'✅ تم التنفيذ':'⏳ لم يتم التنفيذ'}</span></b><small>بواسطة ${esc(w.name)}</small></div>`).join(''):'<p class="note">لا توجد رغبات بعد.</p>'}
 function drawDrawer(){$('#dList').innerHTML=LIB.map(m=>`<a class="dl${ST&&ST.id===m.id?' on':''}" href="#/s/${encodeURIComponent(m.id)}"><div class="th">${cover(m)}</div><div><b>${esc(m.titleAr||m.title)}</b><small>${esc(m.author||'')}</small></div></a>`).join('')||'<small>لا توجد روايات بعد</small>'}
 async function openStory(id,c){
   const m=LIB.find(x=>x.id===id);if(!m){if(!LIB.length)return;return nav('/')}
@@ -333,13 +384,14 @@ async function openStory(id,c){
 function saveProg(){if(!ST||$('#reader').hidden)return;const h=document.documentElement.scrollHeight-innerHeight,f=h>0?Math.min(1,scrollY/h):0;
   js('aq:p:'+ST.id,{ch:ci,y:Math.round(scrollY),pct:Math.min(100,Math.round((ci+f)/ST.chapters.length*100))});$('#pbar').style.width=f*100+'%'}
 /* ===== التوجيه والواجهة ===== */
-function view(v){['home','reader','settings','upload'].forEach(x=>$('#'+x).hidden=x!==v);$('#bHome').hidden=v==='home';$('#logo').hidden=v!=='home';$('#bTune').hidden=v!=='reader';$('#tune').hidden=true;closeSheet();closeDrawer();
-  if(v!=='reader'){const titles={home:['مكتبة عقلاني','Aqlani Library'],settings:['الإعدادات','Aqlani Library'],upload:['رفع ملف للجميع','رفع ومشاركة المحتوى']};const t=titles[v]||titles.home;$('#tt').textContent=t[0];$('#ts').textContent=t[1];$('#pbar').style.width=0;document.title=(v==='upload'?'رفع ملف للجميع • ':v==='settings'?'الإعدادات • ':'')+'مكتبة عقلاني'}}
+function view(v){['home','reader','settings','upload','developer'].forEach(x=>$('#'+x).hidden=x!==v);$('#bHome').hidden=v==='home';$('#logo').hidden=v!=='home';$('#bTune').hidden=v!=='reader';$('#tune').hidden=true;closeSheet();closeDrawer();
+  if(v!=='reader'){const titles={home:['مكتبة عقلاني','Aqlani Library'],settings:['الإعدادات','Aqlani Library'],upload:['إرسال رواية للمراجعة','مشاركة المحتوى'],developer:['حساب المطور','إدارة المكتبة']};const t=titles[v]||titles.home;$('#tt').textContent=t[0];$('#ts').textContent=t[1];$('#pbar').style.width=0;document.title=(v==='upload'?'إرسال رواية • ':v==='developer'?'حساب المطور • ':v==='settings'?'الإعدادات • ':'')+'مكتبة عقلاني'}}
 const nav=h=>location.hash='#'+h;
 function route(){const m=location.hash.match(/^#\/s\/([^/]+)(?:\/(\d+))?$/);
   if(m){const id=decodeURIComponent(m[1]);if(ST&&ST.id===id&&!$('#reader').hidden)return;openStory(id,m[2]!=null?+m[2]:undefined)}
   else if(location.hash==='#/settings'){view('settings');scrollTo(0,0)}
-  else if(location.hash==='#/upload'){view('upload');scrollTo(0,0)}
+  else if(location.hash==='#/upload'){view('upload');const saved=savedDeveloper();if(saved?.name&&!$('#upName').value)$('#upName').value=saved.name;scrollTo(0,0)}
+  else if(location.hash==='#/developer'){openDeveloper()}
   else{ST=null;view('home');drawHome();scrollTo(0,0)}}
 const openDrawer=()=>{$('#drawer').classList.add('open');$('#scrim').classList.add('on')},closeDrawer=()=>{$('#drawer').classList.remove('open');$('#scrim').classList.remove('on')};
 function applyS(){document.body.className=S.theme+(document.body.classList.contains('so')?' so':'');document.documentElement.style.setProperty('--fs',S.size+'px');
@@ -352,7 +404,7 @@ const toast=t=>{const d=document.createElement('div');d.className='toast';d.text
 async function postLibrary(data){
   const response=await fetch('/api/library',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
   const result=await response.json();
-  if(!response.ok)throw new Error(result.error||`HTTP ${response.status}`);
+  if(!response.ok){const error=new Error(result.error||`HTTP ${response.status}`);error.status=response.status;throw error}
   return result}
 function postLibraryWithProgress(data,onProgress){
   return new Promise((resolve,reject)=>{
@@ -368,14 +420,62 @@ function postLibraryWithProgress(data,onProgress){
     xhr.timeout=180000;
     xhr.send(JSON.stringify(data));
   })}
-function askToCompleteWish(id){
-  $('#mbox').innerHTML=`<b style="font-size:18px">✅ تحديث حالة الرغبة</b><label class="note">كلمة السر</label><input type="password" id="wishPassword" autocomplete="current-password"><div class="seg"><button class="btn p" id="wishComplete">تحديد كمنفذة</button><button class="btn" id="wishCancel">إلغاء</button></div>`;
-  $('#dlg').hidden=false;$('#wishCancel').onclick=()=>$('#dlg').hidden=true;
-  $('#wishComplete').onclick=async()=>{try{
-    await postLibrary({action:'updateWish',id,password:$('#wishPassword').value,status:'implemented'});
-    $('#dlg').hidden=true;await loadLib();toast('تم تحديث حالة الرغبة ✓');
-  }catch(error){console.error('Could not update wish:',error);toast(error.message||'تعذر تحديث الحالة')}}
+function savedDeveloper(){return jg('aq:developer',null)}
+async function loadAdminData(){
+  if(!ADMIN)return;
+  $('#pendingStories').innerHTML='<p class="note">جاري تحميل المشاركات…</p>';
+  $('#publishedStories').innerHTML='<p class="note">جاري تحميل المكتبة…</p>';
+  $('#adminWishes').innerHTML='<p class="note">جاري تحميل الرغبات…</p>';
+  const data=await postLibrary({action:'adminData',password:ADMIN.password});
+  $('#pendingStories').innerHTML=data.pending.length?data.pending.map(item=>`<article class="admin-card"><div><h3>${esc(item.title)}</h3><small>بواسطة ${esc(item.uploadedBy)} · ${new Date(item.createdAt).toLocaleDateString('ar')}</small><p>${item.chapterCount||0} فصل/قسم</p></div><div class="admin-actions"><button class="btn p" data-admin-approve="${esc(item.id)}">موافقة ونشر</button><button class="btn d" data-admin-reject="${esc(item.id)}">رفض</button></div><div class="admin-preview">${esc(item.preview||'لا يوجد معاينة نصية.')}</div></article>`).join(''):'<p class="note">لا توجد مشاركات بانتظار المراجعة.</p>';
+  $('#publishedStories').innerHTML=data.published.length?data.published.map(item=>`<article class="admin-card"><div><h3>${esc(item.title)}</h3><small>بواسطة ${esc(item.uploadedBy||item.author||'غير معروف')}</small></div><div class="admin-actions"><button class="btn d" data-admin-delete="${esc(item.id)}" data-admin-state="${esc(item.source||'published')}">حذف من المكتبة</button></div></article>`).join(''):'<p class="note">لا توجد روايات منشورة.</p>';
+  const wishes=data.wishes||[];
+  $('#adminWishes').innerHTML=wishes.length?wishes.map(w=>`<article class="admin-card"><div><h3>${esc(w.title)}</h3><small>بواسطة ${esc(w.name)}</small></div><div class="admin-actions"><span class="tag">${w.status==='implemented'?'تم التنفيذ':'لم يتم التنفيذ'}</span>${w.status==='pending'?`<button class="btn p" data-wish-done="${esc(w.id)}">تحديد كمنفذة</button>`:''}</div></article>`).join(''):'<p class="note">لا توجد رغبات مسجلة.</p>';
 }
+async function openDeveloper(){
+  view('developer');
+  const saved=savedDeveloper();
+  if(saved?.name&&saved?.password){
+    ADMIN=saved;$('#developerName').value=saved.name;$('#developerPassword').value=saved.password;
+    try{await postLibrary({action:'adminLogin',password:ADMIN.password});showAdmin();await loadAdminData();return}
+    catch(error){console.warn('Saved developer login could not be restored:',error);if(error.status===401){LS.removeItem('aq:developer');ADMIN=null}else{toast(error.message||'تعذر فتح لوحة المطور');$('#developerLogin').hidden=false;$('#developerDashboard').hidden=true;return}}
+  }
+  $('#developerLogin').hidden=false;$('#developerDashboard').hidden=true;scrollTo(0,0);
+}
+function showAdmin(){
+  $('#developerLogin').hidden=true;$('#developerDashboard').hidden=false;
+  $('#developerGreeting').textContent=`مرحباً ${ADMIN.name}؛ لا تظهر المشاركات الجديدة للعامة قبل موافقتك.`;
+}
+async function updateWishStatus(id,status){
+  if(!ADMIN){nav('/developer');toast('سجّل دخول المطور لإدارة الرغبات');return}
+  try{await postLibrary({action:'updateWish',id,password:ADMIN.password,status});await loadAdminData();await loadLib();toast('تم تحديث الرغبة ✓')}
+  catch(error){console.error('Could not update wish:',error);toast(error.message||'تعذر تحديث الرغبة')}
+}
+async function runAdminAction(action,id,state){
+  if(!ADMIN)return nav('/developer');
+  const isApproval=action==='approveStory';
+  if(!isApproval&&!confirm(action==='rejectStory'?'هل تريد رفض وحذف المشاركة؟':'هل تريد حذف الرواية نهائياً من المكتبة؟'))return;
+  try{
+    await postLibrary({action:isApproval?'approveStory':'removeStory',id,state,password:ADMIN.password});
+    await loadAdminData();await loadLib();
+    toast(isApproval?'تمت الموافقة ونُشرت الرواية ✓':'تم حذف المشاركة ✓');
+  }catch(error){console.error('Could not update submitted story:',error);toast(error.message||'تعذر تنفيذ الإجراء')}
+}
+$('#developerLoginButton').onclick=async()=>{
+  const name=$('#developerName').value.trim(),password=$('#developerPassword').value;
+  if(!name||!password)return toast('أدخل اسم المطور وكلمة المرور');
+  const button=$('#developerLoginButton');button.disabled=true;
+  try{
+    await postLibrary({action:'adminLogin',password});ADMIN={name,password};
+    if($('#rememberDeveloper').checked)js('aq:developer',ADMIN);else LS.removeItem('aq:developer');
+    showAdmin();await loadAdminData();toast('تم تسجيل الدخول ✓');
+  }catch(error){console.error('Developer login failed:',error);toast(error.message||'تعذر تسجيل الدخول')}
+  finally{button.disabled=false}
+};
+$('#refreshAdmin').onclick=()=>loadAdminData().catch(error=>toast(error.message||'تعذر تحديث لوحة المطور'));
+$('#developerLogout').onclick=()=>{ADMIN=null;LS.removeItem('aq:developer');$('#developerDashboard').hidden=true;$('#developerLogin').hidden=false;$('#developerPassword').value='';toast('تم تسجيل الخروج')};
+$('#developerPassword').addEventListener('keydown',e=>{if(e.key==='Enter')$('#developerLoginButton').click()});
+function askToCompleteWish(id){return updateWishStatus(id,'implemented')}
 /* ===== الاستيراد ===== */
 const rd=(f,u)=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;u?r.readAsDataURL(f):r.readAsText(f)});
 const fp=f=>f.webkitRelativePath||f.name;
@@ -401,6 +501,9 @@ document.addEventListener('click',e=>{const t=e.target,g=s=>t.closest(s);
   if(g('[data-demo]'))return loadDemos();
   const wishSearch=g('[data-wish-search]');if(wishSearch){$('#wishTitle').value=wishSearch.dataset.wishSearch;$('#wishes').scrollIntoView({behavior:'smooth'});$('#wishName').focus();return}
   const wishDone=g('[data-wish-done]');if(wishDone)return askToCompleteWish(wishDone.dataset.wishDone);
+  const approve=g('[data-admin-approve]');if(approve)return runAdminAction('approveStory',approve.dataset.adminApprove);
+  const reject=g('[data-admin-reject]');if(reject)return runAdminAction('rejectStory',reject.dataset.adminReject,'pending');
+  const remove=g('[data-admin-delete]');if(remove)return runAdminAction('deleteStory',remove.dataset.adminDelete,remove.dataset.adminState);
   const f=g('[data-f]');if(f){filt=f.dataset.f;return drawHome()}
   const c=g('[data-c]');if(c&&g('#strip')){ci=+c.dataset.c;saveProg();return renderReader(0)}
   const w=g('#text .w'),un=g('#text [data-ui]');if(un)return openSheet(+un.dataset.ui,w?+w.dataset.i:null);
@@ -420,6 +523,7 @@ $('#spW').onclick=()=>speak(toks(U(sh.ui))[sh.wi].w);$('#spU').onclick=()=>{cons
 ['#fsr','#fsr2'].forEach(x=>$(x).oninput=e=>set({size:+e.target.value}));$('#rtr').oninput=e=>set({rate:+e.target.value});
 ['#tashT','#tashT2'].forEach(x=>$(x).onclick=()=>set({tash:!S.tash}));$('#spkT').onclick=()=>set({speak:!S.speak});
 $('#q').oninput=drawHome;
+$('#searchGo').onclick=()=>$('#library').scrollIntoView({behavior:'smooth'});
 $('#wishForm').onsubmit=async e=>{e.preventDefault();const button=$('#wishForm button[type=submit]');button.disabled=true;
   try{await postLibrary({action:'wish',name:$('#wishName').value,title:$('#wishTitle').value});$('#wishForm').reset();await loadLib();toast('تم تسجيل رغبتك للجميع ✓')}
   catch(error){console.error('Could not submit wish:',error);toast(error.message||'تعذر تسجيل الرغبة')}
@@ -437,9 +541,9 @@ $('#uploadDrop').addEventListener('drop',e=>{
   importFiles(f)
 });
 $('#upSubmit').onclick=async()=>{
-  const title=$('#upTitle').value.trim(),name=$('#upName').value.trim(),password=$('#upPassword').value;
+  const title=$('#upTitle').value.trim(),name=$('#upName').value.trim();
   if(!selectedUploadStory)return toast('اختر رواية أو ألصق محتوى JSON أولاً');
-  if(!title||!name||!password)return toast('أدخل عنوان الرواية واسمك وكلمة السر');
+  if(!title||!name)return toast('أدخل عنوان الرواية واسمك');
   const coverFile=$('#upCover').files[0]||selectedUploadCovers.find(f=>/^cover\./i.test(f.name)||f.type.startsWith('image/'))||null;
   const progress=$('#uploadProgress'),bar=$('#uploadProgressBar'),percent=$('#uploadPercent'),text=$('#uploadProgressText'),detail=$('#uploadDetail');
   progress.hidden=false;$('#upSubmit').disabled=true;bar.style.width='3%';percent.textContent='3%';text.textContent='جارٍ تجهيز الرواية والغلاف…';detail.textContent='يرجى عدم إغلاق الصفحة حتى اكتمال الرفع.';
@@ -450,12 +554,13 @@ $('#upSubmit').onclick=async()=>{
       const dataUrl=await rd(coverFile,true);
       cover={type:coverFile.type,base64:dataUrl.split(',')[1]};
     }
-    const setProgress=(pct)=>{const value=Math.max(pct,3);bar.style.width=value+'%';percent.textContent=value+'%';if(value<45){text.textContent='جارٍ إرسال الملف إلى الخادم…'}else if(value<90){text.textContent='جارٍ الحفظ في GitHub…'}else{text.textContent='جارٍ إنهاء النشر…'}};
+    const setProgress=(pct)=>{const value=Math.max(pct,3);bar.style.width=value+'%';percent.textContent=value+'%';$('#uploadProgress .upload-progress-track').classList.toggle('waiting',value>=45&&value<100);if(value<45){text.textContent='جارٍ إرسال الملف إلى الخادم…'}else if(value<90){text.textContent='جارٍ حفظه وإرساله للمراجعة…'}else{text.textContent='جارٍ إنهاء الإرسال…'}};
     setProgress(8);
-    await postLibraryWithProgress({action:'upload',title,name,password,story:selectedUploadStory,cover},setProgress);
-    bar.style.width='100%';percent.textContent='100%';text.textContent='تم الرفع بنجاح ✓';detail.textContent='الرواية أصبحت متاحة لجميع المستخدمين.';
-    $('#upName').value='';$('#upPassword').value='';$('#upCover').value='';await loadLib();toast('تم رفع الرواية للجميع ✓');
-  }catch(error){console.error('Could not upload story:',error);text.textContent='تعذر إكمال الرفع';detail.textContent=error.message||'حاول مرة أخرى';toast(error.message||'تعذر رفع الرواية')}
+    await postLibraryWithProgress({action:'submitStory',title,name,story:selectedUploadStory,cover},setProgress);
+    $('#uploadProgress .upload-progress-track').classList.remove('waiting');bar.style.width='100%';percent.textContent='100%';text.textContent='تم استلام المشاركة ✓';detail.textContent='ستظهر الرواية في المكتبة بعد مراجعتها والموافقة عليها من المطور.';
+    $('#upName').value='';$('#upCover').value='';selectedUploadStory=null;selectedUploadCovers=[];$('#upSubmit').disabled=true;$('#uploadSelection').textContent='تم إرسال الرواية للمراجعة.';
+    toast('تم إرسال الرواية للمراجعة ✓');
+  }catch(error){console.error('Could not upload story:',error);$('#uploadProgress .upload-progress-track').classList.remove('waiting');text.textContent='تعذر إكمال الإرسال';detail.textContent=error.message||'حاول مرة أخرى';toast(error.message||'تعذر إرسال الرواية')}
   finally{$('#upSubmit').disabled=false}};
 $('#dlg').onclick=e=>{if(e.target.id==='dlg')$('#dlg').hidden=true};
 $('#iDemo').onclick=loadDemos;
