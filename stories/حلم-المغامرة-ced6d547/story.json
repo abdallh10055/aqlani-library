@@ -1,6 +1,6 @@
 {
-  "title": "A Dream of Adventure",
-  "titleAr": "حلم المغامرة",
+  "title": "الفصل1|حلم المغامرة",
+  "titleAr": "الفصل1|حلم المغامرة",
   "author": "Arthur Conan Doyle (adapted)",
   "lang": "en",
   "type": "prose",
@@ -7531,5 +7531,6 @@
       "m": "المقبلة",
       "pos": "كلمة"
     }
-  }
+  },
+  "description": ""
 }
