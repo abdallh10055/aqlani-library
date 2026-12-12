@@ -1,0 +1,192 @@
+{
+ "id": "demo-en",
+ "title": "The Old Door",
+ "titleAr": "الباب القديم",
+ "author": "نص تجريبي",
+ "lang": "en",
+ "type": "prose",
+ "kind": "story",
+ "color": "#2b50e0",
+ "chapters": [
+  {
+   "title": "The Old Door",
+   "titleAr": "الباب القديم",
+   "units": [
+    {
+     "p": 0,
+     "t": "The old professor opened the door and looked outside.",
+     "ar": "فتح الأستاذ العجوز الباب ونظر إلى الخارج."
+    },
+    {
+     "p": 0,
+     "t": "A cold wind carried the smell of rain into the room.",
+     "ar": "حملت ريح باردة رائحة المطر إلى داخل الغرفة."
+    },
+    {
+     "p": 1,
+     "t": "He smiled, because he knew the adventure was beginning.",
+     "ar": "ابتسم لأنه عرف أن المغامرة بدأت."
+    }
+   ]
+  }
+ ],
+ "dictionary": {
+  "old": {
+   "m": "عجوز / قديم",
+   "p": "oʊld",
+   "pos": "صفة"
+  },
+  "professor": {
+   "m": "أستاذ جامعي",
+   "p": "prəˈfes.ər",
+   "pos": "اسم"
+  },
+  "opened": {
+   "m": "فتح",
+   "p": "ˈoʊ.pənd",
+   "pos": "فعل",
+   "forms": [
+    "open",
+    "opened",
+    "opened",
+    "opening"
+   ]
+  },
+  "door": {
+   "m": "باب",
+   "p": "dɔːr",
+   "pos": "اسم"
+  },
+  "looked": {
+   "m": "نظر",
+   "p": "lʊkt",
+   "pos": "فعل",
+   "forms": [
+    "look",
+    "looked",
+    "looked",
+    "looking"
+   ]
+  },
+  "outside": {
+   "m": "الخارج / خارج",
+   "p": "ˌaʊtˈsaɪd",
+   "pos": "ظرف"
+  },
+  "cold": {
+   "m": "بارد",
+   "p": "koʊld",
+   "pos": "صفة"
+  },
+  "wind": {
+   "m": "ريح",
+   "p": "wɪnd",
+   "pos": "اسم"
+  },
+  "carried": {
+   "m": "حمل",
+   "p": "ˈkær.id",
+   "pos": "فعل",
+   "forms": [
+    "carry",
+    "carried",
+    "carried",
+    "carrying"
+   ]
+  },
+  "smell": {
+   "m": "رائحة",
+   "p": "smel",
+   "pos": "اسم"
+  },
+  "rain": {
+   "m": "مطر",
+   "p": "reɪn",
+   "pos": "اسم"
+  },
+  "room": {
+   "m": "غرفة",
+   "p": "ruːm",
+   "pos": "اسم"
+  },
+  "smiled": {
+   "m": "ابتسم",
+   "p": "smaɪld",
+   "pos": "فعل",
+   "forms": [
+    "smile",
+    "smiled",
+    "smiled",
+    "smiling"
+   ]
+  },
+  "knew": {
+   "m": "عرف",
+   "p": "nuː",
+   "pos": "فعل شاذ",
+   "forms": [
+    "know",
+    "knew",
+    "known",
+    "knowing"
+   ],
+   "n": "فعل شاذ: know - knew - known"
+  },
+  "adventure": {
+   "m": "مغامرة",
+   "p": "ədˈven.tʃər",
+   "pos": "اسم"
+  },
+  "beginning": {
+   "m": "يبدأ / بداية",
+   "p": "bɪˈɡɪn.ɪŋ",
+   "pos": "فعل",
+   "forms": [
+    "begin",
+    "began",
+    "begun",
+    "beginning"
+   ]
+  },
+  "the": {
+   "m": "(أداة التعريف)",
+   "p": "ðə",
+   "pos": "كلمة وظيفية"
+  },
+  "a": {
+   "m": "(أداة نكرة) «واحد»",
+   "p": "ə",
+   "pos": "كلمة وظيفية"
+  },
+  "and": {
+   "m": "و",
+   "p": "ænd",
+   "pos": "كلمة وظيفية"
+  },
+  "of": {
+   "m": "من / لـ",
+   "p": "ʌv",
+   "pos": "كلمة وظيفية"
+  },
+  "into": {
+   "m": "إلى داخل",
+   "p": "ˈɪn.tuː",
+   "pos": "كلمة وظيفية"
+  },
+  "he": {
+   "m": "هو",
+   "p": "hiː",
+   "pos": "كلمة وظيفية"
+  },
+  "because": {
+   "m": "لأن",
+   "p": "bɪˈkɒz",
+   "pos": "كلمة وظيفية"
+  },
+  "was": {
+   "m": "كان (ماضي is)",
+   "p": "wɒz",
+   "pos": "كلمة وظيفية"
+  }
+ }
+}

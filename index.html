@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f1e6"><title>مكتبة عقلاني • Aqlani Library</title>
+<meta name="description" content="مكتبة تفاعلية لقراءة الروايات والشعر: اضغط على أي كلمة لتعرف معناها وإعرابها وبلاغتها وترجمتها.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Newsreader:wght@400;600&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1e6;--card:#fffdf8;--ink:#1d1b17;--soft:#6d675b;--line:#e8e0cd;--brand:#2b50e0;--on:#fff;--gold:#e8a900;--hl:#ffdf84;--sel:#cddbff;--sh:0 14px 34px -16px rgba(60,40,10,.35);--fs:22px}
+body.dark{--bg:#0d0f14;--card:#151922;--ink:#ece9e1;--soft:#9096a4;--line:#252b38;--brand:#86a2ff;--on:#0d0f14;--gold:#f5c542;--hl:#6b5512;--sel:#27386b;--sh:0 14px 34px -16px #000}
+body.sepia{--bg:#ecdfc3;--card:#f5ebd3;--ink:#3b2f1e;--soft:#7a6a4f;--line:#dccaa0;--brand:#8a4b12;--hl:#f2cb6a;--sel:#e3c791}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.7 Tajawal,system-ui,sans-serif;min-height:100dvh;transition:background .25s,color .25s}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}a{color:inherit;text-decoration:none}[hidden]{display:none!important}
+.top{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:8px;height:58px;padding:0 12px;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.ib{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:18px;background:var(--card);border:1px solid var(--line);flex:none;transition:transform .12s}.ib:active{transform:scale(.92)}
+.logo{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font:800 20px Tajawal;color:#fff;flex:none;overflow:hidden;cursor:pointer; background: transparent;}
+.logo img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.ttl{flex:1;min-width:0;line-height:1.25}.ttl b{display:block;font-weight:800;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ttl small{color:var(--soft);font-size:12px}
+.social-bar{margin-top:40px;padding:28px 16px 20px;background:color-mix(in srgb,var(--brand) 9%,var(--bg));border-top:2px solid var(--brand);border-radius:20px 20px 0 0}
+.social-bar .label{text-align:center;font-size:13px;font-weight:700;color:var(--soft);margin-bottom:14px;letter-spacing:.03em}
+.socials{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.socials a{display:inline-flex;align-items:center;justify-content:center;width:50px;height:50px;border-radius:14px;background:var(--card);border:1px solid var(--line);transition:transform .15s,background .2s,box-shadow .2s;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.socials a:hover{transform:translateY(-3px);box-shadow:0 6px 16px rgba(0,0,0,.14)}
+.socials a svg{width:22px;height:22px;fill:currentColor}
+.socials a.yt{color:#ff0000}.socials a.yt:hover{background:#ff0000;color:#fff;border-color:#ff0000}
+.socials a.fb{color:#1877f2}.socials a.fb:hover{background:#1877f2;color:#fff;border-color:#1877f2}
+.socials a.tt{color:#111}.socials a.tt:hover{background:#111;color:#fff;border-color:#111}
+body.dark .socials a.tt{color:#eee}body.dark .socials a.tt:hover{background:#eee;color:#111;border-color:#eee}
+.socials a.ig{color:#e1306c}.socials a.ig:hover{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff;border-color:transparent}
+.foot{margin-top:16px;text-align:center;color:var(--soft);font-size:13px}
+.wrap{max-width:1100px;margin:0 auto;padding:18px 14px 90px}
+.hero{padding:26px 4px 8px}.hero h1{font:800 clamp(26px,5vw,40px)/1.25 Tajawal}.hero h1 em{font-style:normal;color:var(--brand)}.hero p{color:var(--soft);margin-top:6px;max-width:560px}
+.cont{display:flex;gap:14px;align-items:center;margin:16px 0;padding:12px;border-radius:20px;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh)}
+.cont .th{width:128px;flex:none}.cont b{font-size:17px}.cont small{display:block;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-weight:700;transition:transform .12s}.btn:active{transform:scale(.96)}
+.btn.p{background:var(--brand);color:var(--on);border-color:transparent}.btn.d{color:#d6334a}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0 18px}
+#q{flex:1;min-width:180px;padding:11px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;outline:none}#q:focus{border-color:var(--brand)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);font-size:14px;font-weight:500}.chip.on{background:var(--brand);color:var(--on);border-color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:24px 18px}
+.card{display:block;animation:up .4s both}.card:hover .th{transform:translateY(-3px);box-shadow:var(--sh)}
+@keyframes up{from{opacity:0;transform:translateY(10px)}}
+.th{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card);transition:.25s}
+.th img,.th iframe{width:100%;height:100%;object-fit:cover;border:0;pointer-events:none;display:block}
+.ph{height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;color:#fff;background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.28),transparent 45%),linear-gradient(135deg,var(--c,#2b50e0),#0c0f1c)}
+.ph b{font:700 24px/1.3 Amiri,serif}.ph small{opacity:.8}
+.badge{position:absolute;top:8px;inset-inline-start:8px;padding:2px 10px;border-radius:99px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;backdrop-filter:blur(6px)}
+.pbar{position:absolute;inset-inline:0;bottom:0;height:4px;background:rgba(0,0,0,.3)}.pbar i{display:block;height:100%;background:var(--gold)}
+.cinfo{padding:10px 4px}.cinfo b{display:block;font-weight:700;line-height:1.45}.cinfo small{color:var(--soft)}
+.empty{grid-column:1/-1;text-align:center;padding:56px 12px;color:var(--soft);line-height:2.2}.empty .btn{margin-top:10px}
+.strip{display:flex;gap:8px;overflow-x:auto;padding:10px 12px;scrollbar-width:none;border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:58px;z-index:20}.strip::-webkit-scrollbar{display:none}
+.strip .chip{white-space:nowrap}
+.prog{position:fixed;top:0;inset-inline:0;height:3px;z-index:50;background:transparent}.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--brand),var(--gold))}
+.page{max-width:780px;margin:0 auto;padding:22px 16px 60px}
+.ch{text-align:center;margin:10px 0 26px}.ch small{color:var(--brand);font-weight:700;letter-spacing:.04em}.ch h2{font:800 28px/1.3 Tajawal;margin-top:2px}.ch p{color:var(--soft);font-size:14px}
+.txt{font-size:var(--fs)}.txt.en{font-family:Newsreader,Georgia,serif;line-height:1.95;direction:ltr;text-align:left}.txt.ar{font-family:Amiri,"Noto Naskh Arabic",serif;line-height:2.5;direction:rtl}
+.para{margin-bottom:1.1em}
+.w{border-radius:7px;padding:0 1px;cursor:pointer;transition:background .15s,box-shadow .15s}.w:hover{background:color-mix(in srgb,var(--brand) 14%,transparent)}
+.w.sel{background:var(--sel);box-shadow:0 0 0 3px var(--sel)}.w.hl{background:var(--hl);box-shadow:0 0 0 3px var(--hl)}
+.u{border-radius:8px;transition:background .2s}.u.on{background:color-mix(in srgb,var(--sel) 42%,transparent);box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.poem .verse{display:grid;grid-template-columns:1fr 26px 1fr;align-items:center;max-width:860px;margin:6px auto;padding:12px 10px;border-radius:18px;text-align:center;transition:background .2s}
+.verse .hem{display:block}.vsep{color:var(--gold);font-size:.55em;opacity:.9}.verse.on{background:color-mix(in srgb,var(--sel) 45%,transparent)}
+.poem .verse:not(.on):hover{background:color-mix(in srgb,var(--line) 40%,transparent)}
+@media(max-width:640px){.poem .verse{grid-template-columns:1fr;padding:10px 6px}.vsep{display:none}.verse .hem:first-child{text-align:start;padding-inline-end:8%}.verse .hem:last-child{text-align:end;padding-inline-start:8%}}
+.nav{display:flex;gap:10px;justify-content:space-between;margin-top:36px}.nav .btn{flex:1}
+body.so .page{padding-bottom:48vh}
+.sheet{position:fixed;left:0;right:0;bottom:0;margin:0 auto;max-width:780px;z-index:60;max-height:74dvh;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-bottom:0;border-radius:26px 26px 0 0;box-shadow:0 -24px 60px -24px rgba(0,0,0,.45);transform:translateY(106%);transition:transform .3s cubic-bezier(.2,.8,.2,1);padding-bottom:env(safe-area-inset-bottom)}
+.sheet.open{transform:none}.grab{width:42px;height:4px;border-radius:9px;background:var(--line);margin:8px auto 2px;flex:none}
+.sh-h{display:flex;align-items:center;gap:8px;padding:4px 14px 6px;flex:none}.sh-h .t{flex:1;min-width:0}.big{font:700 26px/1.4 Amiri,Newsreader,serif}.big.en{font-family:Newsreader,Georgia,serif;direction:ltr;display:inline-block}
+.sm{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--bg);border:1px solid var(--line);font-size:15px}
+.ctx{margin:0 14px;padding:10px 12px;border-radius:14px;background:var(--bg);border:1px solid var(--line);max-height:25dvh;overflow:auto;font-size:calc(var(--fs) * .86);flex:none}.ctx.en{font-family:Newsreader,serif;direction:ltr;line-height:1.8}.ctx.ar{font-family:Amiri,serif;direction:rtl;line-height:2.1}
+.ctx .verse{display:block;text-align:center}.ctx .hem{display:block}.ctx .vsep{display:none}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 14px 4px;scrollbar-width:none;flex:none}.tabs::-webkit-scrollbar{display:none}
+.tab{padding:7px 14px;border-radius:12px;white-space:nowrap;font-weight:700;font-size:14px;background:var(--bg);border:1px solid var(--line)}.tab.on{background:var(--brand);color:var(--on);border-color:transparent}
+.sh-b{overflow:auto;padding:8px 14px 18px;flex:1;min-height:90px}
+.mean{font:700 22px/1.6 Tajawal}.meta{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.tag{padding:2px 10px;border-radius:99px;font-size:13px;background:var(--bg);border:1px solid var(--line);color:var(--soft)}
+.g{background:color-mix(in srgb,var(--gold) 22%,transparent);border-color:var(--gold);color:var(--ink);font-weight:700}
+.forms{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin:8px 0}.forms div{padding:8px;border-radius:12px;background:var(--bg);border:1px solid var(--line);text-align:center;direction:ltr}.forms small{display:block;color:var(--soft);direction:rtl;font-size:12px}
+.sec{margin:12px 0 4px;color:var(--soft);font-size:13px;font-weight:700}.ptxt{line-height:2;font-size:17px}.note{color:var(--soft);font-size:14px;margin-top:6px}
+.row{padding:10px 12px;border-radius:14px;border:1px solid var(--line);margin-bottom:8px;cursor:pointer;background:var(--bg)}.row b{font:700 19px Amiri,serif;color:var(--brand);margin-inline-end:6px}.row.me{border-color:var(--brand);background:color-mix(in srgb,var(--brand) 9%,transparent)}.row.on{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 16%,transparent)}
+.row p{font-size:15px;line-height:1.9}.row .q{font:400 17px Amiri,serif}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:70;opacity:0;pointer-events:none;transition:.25s}.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;bottom:0;right:0;width:min(88vw,350px);z-index:80;background:var(--bg);border-inline-start:1px solid var(--line);transform:translateX(104%);transition:transform .3s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;padding:14px;gap:12px;overflow:auto}.drawer.open{transform:none}
+.dl{display:flex;gap:10px;align-items:center;padding:6px;border-radius:14px}.dl:hover,.dl.on{background:var(--card)}.dl .th{width:92px;flex:none;border-radius:10px}.dl .ph{padding:6px}.dl .ph b{font-size:13px}.dl b{display:block;font-size:14px;line-height:1.4}.dl small{color:var(--soft)}
+.pop{position:fixed;top:64px;inset-inline-end:10px;z-index:45;width:min(92vw,300px);padding:14px;border-radius:18px;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh);display:flex;flex-direction:column;gap:12px}
+.seg{display:flex;gap:6px}.seg .btn{flex:1;padding:8px 6px;font-size:14px}.seg .btn.on{background:var(--brand);color:var(--on);border-color:transparent}
+input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tg{width:48px;height:28px;border-radius:99px;background:var(--line);position:relative;flex:none;transition:.2s}.tg::after{content:"";position:absolute;top:3px;inset-inline-start:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:.2s;box-shadow:0 1px 4px rgba(0,0,0,.3)}.tg.on{background:var(--brand)}.tg.on::after{inset-inline-start:23px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:14px;display:flex;flex-direction:column;gap:12px}.box h3{font-size:17px}.box p{color:var(--soft);font-size:14px}
+.lrow{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
+.modal{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:16px}.mbox{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;width:min(480px,100%);max-height:88dvh;overflow:auto;display:flex;flex-direction:column;gap:12px}
+.mbox input[type=text],.mbox textarea{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}.mbox textarea{min-height:200px;direction:ltr;font:13px monospace}
+.opt{display:flex;gap:8px;align-items:center;font-size:14px}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:120;padding:10px 18px;border-radius:14px;background:#1d1b17;color:#fff;font-size:14px;box-shadow:var(--sh)}
+</style></head><body>
+<div class="prog"><i id="pbar"></i></div>
+<header class="top">
+ <button class="ib" id="bHome" hidden aria-label="الرئيسية">🏠</button><div class="logo" id="logo" title="مكتبة عقلاني">
+  <img src="./logo.png" alt="عقلاني">
+</div>
+ <div class="ttl"><b id="tt">مكتبة عقلاني</b><small id="ts">Aqlani Library</small></div>
+ <button class="ib" id="bTune" hidden aria-label="خيارات القراءة">Aa</button><button class="ib" id="bMenu" aria-label="القائمة">☰</button>
+</header>
+<div class="pop" id="tune" hidden>
+ <div class="seg" id="thSeg"><button class="btn" data-th="">☀️ فاتح</button><button class="btn" data-th="sepia">📜 ورقي</button><button class="btn" data-th="dark">🌙 ليلي</button></div>
+ <div><div class="sw"><span>حجم الخط</span><b id="fsv"></b></div><input type="range" id="fsr" min="16" max="38" step="1"></div>
+ <div class="sw" id="tashRow"><span>إظهار التشكيل</span><button class="tg" id="tashT" aria-label="التشكيل"></button></div>
+</div>
+<main id="home" class="wrap">
+ <section class="hero"><h1>اقرأ بعين <em>تفهم</em> كل كلمة</h1><p>روايات وقصص وشعر: اضغط على أي كلمة لتعرف معناها، وإعرابها، وبلاغتها، وترجمة الجملة كاملة.</p></section>
+ <div id="cont"></div>
+ <div class="bar"><input id="q" type="search" placeholder="ابحث عن رواية أو شاعر…"><div class="chips" id="chips"></div></div>
+ <div class="grid" id="grid"></div>
+ <div class="social-bar">
+  <div class="label">تابعني على</div>
+  <div class="socials">
+   <a class="yt" href="https://youtube.com/@aqlani360" target="_blank" rel="noopener" title="يوتيوب" aria-label="يوتيوب">
+    <svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg>
+   </a>
+   <a class="fb" href="https://www.facebook.com/profile.php?id=61592787632151" target="_blank" rel="noopener" title="فيسبوك" aria-label="فيسبوك">
+    <svg viewBox="0 0 24 24"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+   </a>
+   <a class="tt" href="https://www.tiktok.com/@aqlani_360" target="_blank" rel="noopener" title="تيك توك" aria-label="تيك توك">
+    <svg viewBox="0 0 24 24"><path d="M19.6 6.2a5.5 5.5 0 0 1-3.2-1V15a5.5 5.5 0 1 1-5.5-5.5c.3 0 .6 0 .9.1v2.7a2.8 2.8 0 1 0 2 2.7V2h2.6a5.5 5.5 0 0 0 3.2 3.3v2.9z"/></svg>
+   </a>
+   <a class="ig" href="https://www.instagram.com/aqlani360" target="_blank" rel="noopener" title="إنستجرام" aria-label="إنستجرام">
+    <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 3.2-1.6 4.8-4.9 4.9-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-3.2 1.6-4.8 4.9-4.9 1.3-.1 1.7-.1 4.9-.1zm0 1.8c-3 0-3.3 0-4.5.1-2.2.1-3.2 1.1-3.3 3.3-.1 1.2-.1 1.5-.1 4.5s0 3.3.1 4.5c.1 2.1 1.1 3.2 3.3 3.3 1.2.1 1.5.1 4.5.1s3.3 0 4.5-.1c2.1-.1 3.2-1.2 3.3-3.3.1-1.2.1-1.5.1-4.5s0-3.3-.1-4.5c-.1-2.2-1.2-3.2-3.3-3.3-1.2-.1-1.5-.1-4.5-.1zm0 3.1a5.1 5.1 0 1 1 0 10.2 5.1 5.1 0 0 1 0-10.2zm0 1.8a3.3 3.3 0 1 0 0 6.6 3.3 3.3 0 0 0 0-6.6zm5.3-2.1a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+   </a>
+  </div>
+  <p class="foot">صُنع بحب من <b>عبدالله قريطم</b> • قناة عقلاني | Aqlani</p>
+ </div>
+</main>
+<main id="reader" hidden>
+ <nav class="strip" id="strip"></nav>
+ <article class="page"><header class="ch" id="chh"></header><div id="text"></div><div class="nav"><button class="btn" id="bPrev">➡ السابق</button><button class="btn p" id="bNext">التالي ⬅</button></div></article>
+</main>
+<main id="settings" class="wrap" hidden style="max-width:720px">
+ <section class="hero"><h1>⚙️ الإعدادات</h1></section>
+ <div class="box"><h3>🎨 المظهر والقراءة</h3>
+  <div class="seg" id="thSeg2"><button class="btn" data-th="">☀️ فاتح</button><button class="btn" data-th="sepia">📜 ورقي</button><button class="btn" data-th="dark">🌙 ليلي</button></div>
+  <div><div class="sw"><span>حجم الخط</span><b id="fsv2"></b></div><input type="range" id="fsr2" min="16" max="38"></div>
+  <div class="sw"><span>إظهار التشكيل في النصوص العربية</span><button class="tg" id="tashT2"></button></div>
+  <div class="sw"><span>نطق الكلمة تلقائياً عند الضغط</span><button class="tg" id="spkT"></button></div>
+  <div><div class="sw"><span>سرعة النطق</span><b id="rtv"></b></div><input type="range" id="rtr" min="0.5" max="1.4" step="0.1"></div>
+ </div>
+ <div class="box"><h3>📥 إضافة رواية</h3><p>بتتحفظ على الجهاز ده. لو عايزها تظهر لكل الناس حط مجلدها في <b>stories/</b> وانشر الموقع.</p>
+  <div class="seg"><button class="btn p" id="iDir">📁 مجلد</button><button class="btn" id="iFile">📄 ملف JSON</button><button class="btn" id="iPaste">✍️ لصق</button></div>
+  <input type="file" id="fDir" webkitdirectory multiple hidden><input type="file" id="fFile" multiple hidden>
+  <button class="btn" id="iDemo">✨ تحميل أمثلة تجريبية (إنجليزي + شعر + نثر عربي)</button>
+  <h3 style="margin-top:6px">📚 المستورد على الجهاز</h3><div id="loc"></div></div>
+ <div class="box"><h3>🛠️ للمطوّر</h3><p>المهارة (Skill) اللي بتخلّي أي ذكاء اصطناعي يحوّل نص أو صورة لمجلد جاهز.</p>
+  <div class="seg"><button class="btn p" id="skCopy">📋 نسخ المهارة</button><a class="btn" href="skill/aqlani-story-maker/SKILL.md" target="_blank">📄 فتح</a></div>
+  <button class="btn d" id="rstProg">↺ إعادة تعيين التقدم</button></div>
+</main>
+<div class="sheet" id="sheet" role="dialog" aria-label="تحليل">
+ <div class="grab"></div>
+ <div class="sh-h"><button class="sm" id="uPrev" title="السابق">›</button><button class="sm" id="uNext" title="التالي">‹</button><div class="t" id="shT"></div><button class="sm" id="spW" title="نطق الكلمة">🔊</button><button class="sm" id="spU" title="نطق الجملة">📣</button><button class="sm" id="shX" title="إغلاق">✕</button></div>
+ <div class="ctx" id="ctx"></div><div class="tabs" id="tabs"></div><div class="sh-b" id="sb"></div>
+</div>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer"><div class="sw"><b style="font-size:18px">☰ القائمة</b><button class="sm" id="dX">✕</button></div>
+ <a class="btn" href="#/">🏠 الرئيسية</a><a class="btn" href="#/settings">⚙️ الإعدادات واستيراد رواية</a><b>📚 الروايات</b><div id="dList"></div></aside>
+<div class="modal" id="dlg" hidden><div class="mbox" id="mbox"></div></div>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const LS=localStorage,jg=(k,d)=>{try{const v=JSON.parse(LS.getItem(k));return v==null?d:v}catch(e){return d}},js=(k,v)=>{try{LS.setItem(k,JSON.stringify(v))}catch(e){}};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const S={theme:'',size:22,tash:true,speak:false,rate:.9,...jg('aq:set',{})};
+const TASH=/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED]/g;
+const key=w=>w.replace(TASH,'').replace(/\u0640/g,'').replace(/[^\p{L}\p{N}'’-]/gu,'').replace(/^['’-]+|['’-]+$/g,'').toLowerCase();
+const nz=k=>k.replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه');
+const rngs=x=>x==null?[]:typeof x==='number'?[[x,x]]:typeof x[0]==='number'?[x]:x;
+const show=w=>S.tash?w:w.replace(TASH,'');
+/* ===== التخزين المحلي للروايات المستوردة ===== */
+const idb=()=>new Promise((ok,no)=>{const r=indexedDB.open('aqlani2',1);r.onupgradeneeded=()=>r.result.createObjectStore('s',{keyPath:'id'});r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
+const db=async(m,f)=>{const d=await idb();return new Promise((ok,no)=>{const q=f(d.transaction('s',m).objectStore('s'));q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)})};
+/* ===== الحالة ===== */
+let LIB=[],ST=null,ci=0,sh={ui:null,wi:null,tab:null,hl:null,open:false},filt='all',D={};
+const PRE={word:{label:'الكلمة',kind:'word'},translation:{label:'الترجمة',kind:'text',field:'ar'},meaning:{label:'المعنى',kind:'text',field:'m'},irab:{label:'الإعراب',kind:'tokens',field:'irab'},balagha:{label:'البلاغة',kind:'tags',field:'balagha'}};
+const panelsOf=s=>(s.panels||(s.lang==='ar'?['word','meaning','irab','balagha']:['word','translation'])).map(x=>typeof x==='string'?{id:x,...PRE[x]}:{...PRE[x.id],...x});
+const LANG={ar:'ar-SA',en:'en-US'};
+function upgrade(s){ // يدعم الصيغة القديمة (paragraphs + dictionary arrays)
+  s.chapters.forEach(c=>{if(!c.units&&c.paragraphs)c.units=c.paragraphs.map((p,i)=>({t:p.text,ar:p.ar,p:i}))});
+  Object.entries(s.dictionary||{}).forEach(([k,v])=>{if(Array.isArray(v))s.dictionary[k]={m:v[0],p:v[1],pos:v[2]}});
+  s.lang=s.lang||'en';s.type=s.type||'prose';return s}
+function buildDict(s){D={};Object.entries(s.dictionary||{}).forEach(([k,v])=>{const n=nz(key(k));D[n]=v;D[n.replace(/^ال/,'')]=D[n.replace(/^ال/,'')]||v})}
+function lookup(k){const n=nz(k),c=[n,n.replace(/^ال/,''),n.replace(/^[وفبلك]/,''),n.replace(/^[وفبلك]?ال/,''),n.replace(/^[وف]?لل/,'')];if(ST.lang!=='ar')c.push(n.replace(/(ing|ed|es|s)$/,''),n.replace(/ied$/,'y'));for(const x of c)if(x&&D[x])return D[x];return null}
+const toks=u=>u._t||(u._t=(u.v||[u.t||'']).flatMap((p,h)=>p.split(/\s+/).filter(Boolean).map(w=>({w,h}))));
+const U=ui=>ST.chapters[ci].units[ui];
+const phrase=(u,r)=>rngs(r).map(([s,e])=>toks(u).slice(s,e+1).map(t=>show(t.w)).join(' ')).join(' … ');
+/* ===== عرض الوحدة (جملة أو بيت) ===== */
+function unitHTML(u,ui){
+  const T=toks(u),sp=(t,i)=>key(t.w)?`<span class="w" data-u="${ui}" data-i="${i}">${esc(show(t.w))}</span>`:esc(show(t.w));
+  if(u.v)return `<div class="verse" data-ui="${ui}">${u.v.map((_,h)=>`<span class="hem">${T.map((t,i)=>t.h===h?sp(t,i):null).filter(Boolean).join(' ')}</span>`).join('<span class="vsep">❖</span>')}</div>`;
+  return `<span class="u" data-ui="${ui}">${T.map(sp).join(' ')}</span>`}
+function renderReader(y){
+  const c=ST.chapters[ci],ar=ST.lang==='ar',unit=ST.kind==='story'?'قسم':'فصل';
+  $('#strip').innerHTML=ST.chapters.map((x,i)=>`<button class="chip${i===ci?' on':''}" data-c="${i}">${esc(x.titleAr||x.title||unit+' '+(i+1))}</button>`).join('');
+  $('#strip').hidden=ST.chapters.length<2;
+  $('#chh').innerHTML=`<small>${unit} ${ci+1} من ${ST.chapters.length}</small><h2 class="${ar?'':''}">${esc(c.titleAr||c.title||'')}</h2>${c.title&&c.titleAr?`<p dir="auto">${esc(c.title)}</p>`:''}`;
+  let h='',inP=0,lp=null;
+  c.units.forEach((u,i)=>{if(u.v){if(inP){h+='</p>';inP=0}h+=unitHTML(u,i)}else{const p=u.p??0;if(!inP||p!==lp){if(inP)h+='</p>';h+='<p class="para">';inP=1;lp=p}h+=unitHTML(u,i)+' '}});
+  if(inP)h+='</p>';
+  const t=$('#text');t.className=`txt ${ar?'ar':'en'} ${ST.type==='poetry'?'poem':''}`;if(ST.dir)t.dir=ST.dir;t.innerHTML=h;
+  $('#bPrev').disabled=ci===0;$('#bNext').disabled=ci===ST.chapters.length-1;$('#bPrev').style.opacity=ci?1:.4;$('#bNext').style.opacity=ci<ST.chapters.length-1?1:.4;
+  $('#tashRow').hidden=!ar;$('#tt').textContent=ST.titleAr||ST.title;$('#ts').textContent=ST.author||ST.title;
+  history.replaceState(null,'',`#/s/${encodeURIComponent(ST.id)}/${ci}`);closeSheet();
+  scrollTo(0,y||0);const a=$('.chip.on',$('#strip'));a&&a.scrollIntoView({inline:'center',block:'nearest'})}
+/* ===== النافذة السفلية الديناميكية ===== */
+const avail=(p,u,wi)=>p.kind==='word'?wi!=null:(Array.isArray(u[p.field])?u[p.field].length:!!u[p.field]);
+function openSheet(ui,wi){sh={ui,wi,tab:null,hl:null,open:true};if(wi!=null&&S.speak)speak(toks(U(ui))[wi].w);renderSheet();$('#sheet').classList.add('open');document.body.classList.add('so')}
+function closeSheet(){sh.open=false;$('#sheet').classList.remove('open');document.body.classList.remove('so');applyHL()}
+function renderSheet(){
+  const u=U(sh.ui),T=toks(u),ar=ST.lang==='ar',P=panelsOf(ST).filter(p=>avail(p,u,sh.wi));
+  if(!P.find(p=>p.id===sh.tab))sh.tab=(P[0]||{}).id;
+  $('#shT').innerHTML=sh.wi!=null?`<span class="big ${ar?'':'en'}">${esc(show(T[sh.wi].w))}</span>`:`<span class="big">${u.v?'البيت':'الجملة'}</span>`;
+  $('#spW').hidden=sh.wi==null;
+  const c=$('#ctx');c.className='ctx '+(ar?'ar':'en');c.innerHTML=unitHTML(u,sh.ui);
+  $('#tabs').innerHTML=P.map(p=>`<button class="tab${p.id===sh.tab?' on':''}" data-t="${p.id}">${p.icon||''} ${esc(p.label)}</button>`).join('');
+  const p=P.find(x=>x.id===sh.tab);$('#sb').innerHTML=p?body(p,u):'<p class="note">لا توجد بيانات تحليل لهذه الجملة.</p>';
+  $('#uPrev').disabled=sh.ui===0;$('#uNext').disabled=sh.ui>=ST.chapters[ci].units.length-1;applyHL()}
+const covers=(r,i)=>rngs(r).some(([s,e])=>i>=s&&i<=e);
+function body(p,u){
+  const T=toks(u),wi=sh.wi,hl=r=>esc(JSON.stringify(rngs(r)));
+  if(p.kind==='text')return `<div class="ptxt" dir="auto">${esc(u[p.field])}</div>`;
+  if(p.kind==='tokens'||p.kind==='tags'){
+    const L=u[p.field].map(x=>({...x,r:x.i??x.r})),me=L.filter(x=>wi!=null&&covers(x.r,wi)),rest=L.filter(x=>!me.includes(x));
+    return [...me,...rest].map(x=>`<div class="row${me.includes(x)?' me':''}" data-hl="${hl(x.r)}">${p.kind==='tags'?`<span class="tag g">${esc(x.type)}</span>${x.cat?`<span class="tag">${esc(x.cat)}</span>`:''} `:`<b>${esc(phrase(u,x.r))}</b>`}${p.kind==='tags'?`<span class="q">${esc(phrase(u,x.r))}</span>`:''}<p>${esc(p.kind==='tags'?x.note||'':x.r_||x.t||x.text||x.note||x.irab||'')}</p></div>`).join('')}
+  // الكلمة
+  const t=T[wi],e={...(lookup(key(t.w))||{}),...(typeof u.words?.[wi]==='string'?{m:u.words[wi]}:u.words?.[wi]||{})};
+  let h=`<div class="mean" dir="auto">${esc(e.m||'لا يوجد معنى مسجل لهذه الكلمة')}</div><div class="meta">${e.pos?`<span class="tag">${esc(e.pos)}</span>`:''}${e.root?`<span class="tag">الجذر: ${esc(e.root)}</span>`:''}${e.p?`<span class="tag" dir="ltr">/${esc(e.p)}/</span>`:''}</div>`;
+  if(e.forms){const lb=['المصدر','الماضي','التصريف الثالث','المستمر'];h+=`<div class="forms">${e.forms.map((f,i)=>`<div><small>${e.forms.length===4?lb[i]:''}</small>${esc(f)}</div>`).join('')}</div>`}
+  if(e.n)h+=`<p class="note">💡 ${esc(e.n)}</p>`;
+  const ir=(u.irab||[]).filter(x=>covers(x.i??x.r,wi)),bg=(u.balagha||[]).filter(x=>covers(x.r,wi));
+  if(ir.length)h+=`<div class="sec">🧩 إعراب الكلمة</div>`+ir.map(x=>`<div class="row" data-go="irab"><p>${esc(x.t||x.text||x.note||'')}</p></div>`).join('');
+  if(bg.length)h+=`<div class="sec">🎨 في الجملة</div><div class="meta">${bg.map(x=>`<button class="tag g" data-go="balagha" data-hl="${hl(x.r)}">${esc(x.type)} ↗</button>`).join('')}</div>`;
+  const tp=panelsOf(ST).find(q=>q.kind==='text'&&u[q.field]);if(tp)h+=`<div class="sec">${esc(tp.label)}</div><div class="ptxt" dir="auto">${esc(u[tp.field])}</div>`;
+  return h}
+function applyHL(){
+  $$('.w').forEach(el=>{const i=+el.dataset.i,on=sh.open&&sh.ui===+el.dataset.u;el.classList.toggle('sel',on&&sh.wi===i);el.classList.toggle('hl',on&&!!sh.hl&&covers(sh.hl,i))});
+  $$('#text [data-ui]').forEach(el=>el.classList.toggle('on',sh.open&&+el.dataset.ui===sh.ui));
+  $$('#sb [data-hl]').forEach(el=>el.classList.toggle('on',!!sh.hl&&el.dataset.hl===JSON.stringify(sh.hl)))}
+function speak(t){if(!('speechSynthesis' in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=LANG[ST.lang]||ST.lang;u.rate=S.rate;speechSynthesis.speak(u)}
+/* ===== المكتبة والرئيسية ===== */
+async function loadLib(){
+  let r=[];try{r=(await(await fetch('stories/index.json',{cache:'no-cache'})).json()).stories||[]}catch(e){}
+  const l=await db('readonly',s=>s.getAll()).catch(()=>[]);
+  LIB=[...r.map(x=>({...x,src:'repo'})),...l.map(s=>({id:s.id,title:s.title,titleAr:s.titleAr,author:s.author,lang:s.lang,type:s.type,kind:s.kind,color:s.color,cover:s.cover,coverType:s.coverType,count:s.chapters.length,src:'local',data:s}))];
+  drawHome();drawDrawer();drawLoc()}
+const cover=m=>{const u=m.src==='repo'?`stories/${encodeURI(m.id)}/${encodeURI(m.cover||'')}`:m.cover;
+  if(m.cover&&m.coverType==='html')return m.src==='repo'?`<iframe src="${u}" sandbox="allow-scripts" loading="lazy" tabindex="-1"></iframe>`:`<iframe sandbox srcdoc="${esc(m.cover)}" tabindex="-1"></iframe>`;
+  if(m.cover)return `<img loading="lazy" alt="" src="${u}">`;
+  return `<div class="ph" style="--c:${esc(m.color||'#2b50e0')}"><b>${esc(m.titleAr||m.title)}</b><small>${esc(m.author||m.title)}</small></div>`};
+const prog=id=>jg('aq:p:'+id,{});
+const label=m=>[m.lang==='ar'?'عربي':'English',m.type==='poetry'?'شعر':'نثر'].join(' • ');
+function drawHome(){
+  const L=jg('aq:last'),lm=LIB.find(x=>x.id===L);
+  $('#cont').innerHTML=lm?`<a class="cont" href="#/s/${encodeURIComponent(lm.id)}"><div class="th">${cover(lm)}</div><div><small>كمّل من حيث وقفت</small><b>${esc(lm.titleAr||lm.title)}</b><small>تقدّمك ${prog(lm.id).pct||0}%</small></div></a>`:'';
+  const F=[['all','الكل'],['en','إنجليزي'],['ar','عربي'],['poetry','شعر'],['prose','نثر']];
+  $('#chips').innerHTML=F.map(([k,v])=>`<button class="chip${filt===k?' on':''}" data-f="${k}">${v}</button>`).join('');
+  const q=$('#q').value.trim().toLowerCase(),A=LIB.filter(m=>(filt==='all'||m.lang===filt||m.type===filt)&&(!q||[m.title,m.titleAr,m.author].join(' ').toLowerCase().includes(q)));
+  $('#grid').innerHTML=A.map((m,i)=>`<a class="card" style="animation-delay:${i*40}ms" href="#/s/${encodeURIComponent(m.id)}"><div class="th">${cover(m)}<span class="badge">${label(m)}</span><div class="pbar"><i style="width:${prog(m.id).pct||0}%"></i></div></div><div class="cinfo"><b>${esc(m.titleAr||m.title)}</b><small>${esc(m.author||m.title)} • ${m.count} ${m.kind==='story'?'قسم':'فصل'}${prog(m.id).pct?' • '+prog(m.id).pct+'%':''}</small></div></a>`).join('')
+   ||`<div class="empty">📚 ${LIB.length?'مفيش نتائج':'المكتبة فاضية'}<br>${LIB.length?'':'حط مجلد رواية في <b>stories/</b> أو استورد رواية من الإعدادات'}<br>${LIB.length?'':'<button class="btn p" data-demo>✨ جرّب أمثلة تجريبية</button>'}</div>`}
+function drawDrawer(){$('#dList').innerHTML=LIB.map(m=>`<a class="dl${ST&&ST.id===m.id?' on':''}" href="#/s/${encodeURIComponent(m.id)}"><div class="th">${cover(m)}</div><div><b>${esc(m.titleAr||m.title)}</b><small>${esc(m.author||'')}</small></div></a>`).join('')||'<small>لا توجد روايات بعد</small>'}
+async function openStory(id,c){
+  const m=LIB.find(x=>x.id===id);if(!m){if(!LIB.length)return;return nav('/')}
+  view('reader');$('#text').innerHTML='<p class="note" style="text-align:center">جاري التحميل…</p>';
+  try{ST=upgrade(m.src==='repo'?await(await fetch(`stories/${encodeURIComponent(id)}/story.json`)).json():m.data)}catch(e){$('#text').textContent='تعذر تحميل الرواية';return}
+  ST.id=id;buildDict(ST);const p=prog(id);ci=Math.min(c??p.ch??0,ST.chapters.length-1);
+  renderReader(c==null?p.y:0);js('aq:last',id);drawDrawer()}
+function saveProg(){if(!ST||$('#reader').hidden)return;const h=document.documentElement.scrollHeight-innerHeight,f=h>0?Math.min(1,scrollY/h):0;
+  js('aq:p:'+ST.id,{ch:ci,y:Math.round(scrollY),pct:Math.min(100,Math.round((ci+f)/ST.chapters.length*100))});$('#pbar').style.width=f*100+'%'}
+/* ===== التوجيه والواجهة ===== */
+function view(v){['home','reader','settings'].forEach(x=>$('#'+x).hidden=x!==v);$('#bHome').hidden=v==='home';$('#logo').hidden=v!=='home';$('#bTune').hidden=v!=='reader';$('#tune').hidden=true;closeSheet();closeDrawer();
+  if(v!=='reader'){$('#tt').textContent=v==='home'?'مكتبة عقلاني':'الإعدادات';$('#ts').textContent='Aqlani Library';$('#pbar').style.width=0;document.title='مكتبة عقلاني • Aqlani Library'}}
+const nav=h=>location.hash='#'+h;
+function route(){const m=location.hash.match(/^#\/s\/([^/]+)(?:\/(\d+))?$/);
+  if(m){const id=decodeURIComponent(m[1]);if(ST&&ST.id===id&&!$('#reader').hidden)return;openStory(id,m[2]!=null?+m[2]:undefined)}
+  else if(location.hash==='#/settings'){view('settings');scrollTo(0,0)}else{ST=null;view('home');drawHome();scrollTo(0,0)}}
+const openDrawer=()=>{$('#drawer').classList.add('open');$('#scrim').classList.add('on')},closeDrawer=()=>{$('#drawer').classList.remove('open');$('#scrim').classList.remove('on')};
+function applyS(){document.body.className=S.theme+(document.body.classList.contains('so')?' so':'');document.documentElement.style.setProperty('--fs',S.size+'px');
+  $$('[data-th]').forEach(b=>b.classList.toggle('on',b.dataset.th===S.theme));
+  [['#fsv','#fsr'],['#fsv2','#fsr2']].forEach(([a,b])=>{$(a).textContent=S.size+'px';$(b).value=S.size});
+  $('#rtv').textContent=S.rate+'x';$('#rtr').value=S.rate;['#tashT','#tashT2'].forEach(x=>$(x).classList.toggle('on',S.tash));$('#spkT').classList.toggle('on',S.speak);
+  document.querySelector('meta[name=theme-color]').content=S.theme==='dark'?'#0d0f14':S.theme==='sepia'?'#ecdfc3':'#f6f1e6';js('aq:set',S)}
+function set(o){Object.assign(S,o);applyS();if(ST&&!$('#reader').hidden){const y=scrollY;renderReader(y);if(sh.open){}}}
+const toast=t=>{const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),2600)};
+/* ===== الاستيراد ===== */
+const rd=(f,u)=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;u?r.readAsDataURL(f):r.readAsText(f)});
+const fp=f=>f.webkitRelativePath||f.name;
+function drawLoc(){$('#loc').innerHTML=LIB.filter(m=>m.src==='local').map(m=>`<div class="lrow"><span>${esc(m.titleAr||m.title)}</span><button class="btn d" data-del="${esc(m.id)}">🗑️</button></div>`).join('')||'<p>لا يوجد</p>'}
+async function importFiles(files){
+  const js_=files.filter(f=>/\.json$/i.test(f.name)),sj=js_.find(f=>/^story\.json$/i.test(f.name))||js_[0];
+  if(!sj)return toast('مفيش ملف story.json في اللي اخترته');
+  let s;try{s=JSON.parse(await rd(sj))}catch(e){return toast('ملف JSON فيه خطأ في الصياغة')}
+  return saveStory(s,files.filter(f=>/\.(png|jpe?g|webp|gif|svg|html?)$/i.test(f.name)&&!/^index\.html?$/i.test(f.name)),fp(sj).includes('/')?fp(sj).split('/')[0]:'')}
+function saveStory(s,covers,folder){
+  if(!s||!Array.isArray(s.chapters)||!s.chapters.length)return toast('الملف لازم فيه chapters');
+  const def=covers.find(f=>/^cover\./i.test(f.name))||covers.find(f=>f.type.startsWith('image/'));
+  $('#mbox').innerHTML=`<b style="font-size:18px">📥 استيراد رواية</b><label class="note">اسم الرواية (هيتعمل لها مجلد باسمها)</label><input type="text" id="iN" value="${esc(s.titleAr||s.title||folder)}">
+   <label class="note">الصورة المصغّرة (Thumbnail): صورة أو ملف HTML</label><label class="opt"><input type="radio" name="cv" value="-1" ${def?'':'checked'}> بدون صورة</label>
+   ${covers.map((f,i)=>`<label class="opt"><input type="radio" name="cv" value="${i}" ${f===def?'checked':''}> ${/html?$/i.test(f.name)?'🌐 HTML':'🖼️ صورة'} — ${esc(fp(f))}</label>`).join('')}
+   <div class="seg"><button class="btn p" id="iGo">حفظ</button><button class="btn" id="iNo">إلغاء</button></div>`;$('#dlg').hidden=false;
+  $('#iNo').onclick=()=>$('#dlg').hidden=true;
+  $('#iGo').onclick=async()=>{const name=$('#iN').value.trim();if(!name)return;const ci_=+document.querySelector('input[name=cv]:checked').value,cf=ci_>=0?covers[ci_]:null,ish=cf&&/html?$/i.test(cf.name);
+    s=upgrade(s);const rec={...s,id:'local-'+Date.now().toString(36),title:s.title||name,titleAr:s.titleAr||name,kind:s.kind||(s.chapters.length>1?'novel':'story'),cover:cf?await rd(cf,!ish):null,coverType:ish?'html':'img'};
+    await db('readwrite',x=>x.put(rec));$('#dlg').hidden=true;await loadLib();toast('تمت إضافة الرواية ✓')}}
+async function loadDemos(){for(const n of['demo-poetry','demo-prose-ar','demo-en']){try{const s=upgrade(await(await fetch(`skill/aqlani-story-maker/assets/${n}.json`)).json());await db('readwrite',x=>x.put({...s,id:'demo-'+n,kind:s.kind||'story',cover:null,coverType:'img'}))}catch(e){}}await loadLib();toast('تم تحميل الأمثلة ✓')}
+/* ===== الأحداث ===== */
+document.addEventListener('click',e=>{const t=e.target,g=s=>t.closest(s);
+  if(g('[data-demo]'))return loadDemos();
+  const f=g('[data-f]');if(f){filt=f.dataset.f;return drawHome()}
+  const c=g('[data-c]');if(c&&g('#strip')){ci=+c.dataset.c;saveProg();return renderReader(0)}
+  const w=g('#text .w'),un=g('#text [data-ui]');if(un)return openSheet(+un.dataset.ui,w?+w.dataset.i:null);
+  const cw=g('#ctx .w');if(cw){sh.wi=+cw.dataset.i;sh.hl=null;if(S.speak)speak(toks(U(sh.ui))[sh.wi].w);return renderSheet()}
+  const tb=g('#tabs [data-t]');if(tb){sh.tab=tb.dataset.t;return renderSheet()}
+  const hl=g('#sb [data-hl]');if(hl){const r=JSON.parse(hl.dataset.hl),same=sh.hl&&JSON.stringify(sh.hl)===hl.dataset.hl;sh.hl=same?null:r;if(hl.dataset.go&&!same){sh.tab=hl.dataset.go;return renderSheet()}return applyHL()}
+  const go=g('#sb [data-go]');if(go){sh.tab=go.dataset.go;return renderSheet()}
+  const th=g('[data-th]');if(th)return set({theme:th.dataset.th});
+  const d=g('[data-del]');if(d&&confirm('حذف الرواية من الجهاز ده؟')){db('readwrite',x=>x.delete(d.dataset.del)).then(loadLib);return}
+  if(!g('.sheet')&&!g('#tune')&&!g('#bTune')&&sh.open&&g('#reader')&&!g('.strip'))closeSheet();
+  if(!g('#tune')&&!g('#bTune'))$('#tune').hidden=true});
+$('#bMenu').onclick=openDrawer;$('#dX').onclick=$('#scrim').onclick=closeDrawer;$('#bHome').onclick=()=>nav('/');$('#logo').onclick=()=>nav('/');
+$('#bTune').onclick=()=>$('#tune').hidden=!$('#tune').hidden;$('#shX').onclick=closeSheet;
+$('#bPrev').onclick=()=>{ci--;saveProg();renderReader(0)};$('#bNext').onclick=()=>{ci++;saveProg();renderReader(0)};
+$('#uPrev').onclick=()=>{sh.ui--;sh.wi=null;sh.hl=null;renderSheet()};$('#uNext').onclick=()=>{sh.ui++;sh.wi=null;sh.hl=null;renderSheet()};
+$('#spW').onclick=()=>speak(toks(U(sh.ui))[sh.wi].w);$('#spU').onclick=()=>{const u=U(sh.ui);speak((u.v||[u.t]).join(' '))};
+['#fsr','#fsr2'].forEach(x=>$(x).oninput=e=>set({size:+e.target.value}));$('#rtr').oninput=e=>set({rate:+e.target.value});
+['#tashT','#tashT2'].forEach(x=>$(x).onclick=()=>set({tash:!S.tash}));$('#spkT').onclick=()=>set({speak:!S.speak});
+$('#q').oninput=drawHome;
+$('#iDir').onclick=()=>$('#fDir').click();$('#iFile').onclick=()=>$('#fFile').click();
+$('#fDir').onchange=$('#fFile').onchange=e=>{const f=[...e.target.files];e.target.value='';f.length&&importFiles(f)};
+$('#iPaste').onclick=()=>{$('#mbox').innerHTML=`<b style="font-size:18px">✍️ الصق محتوى story.json</b><textarea id="pT" placeholder='{"title":"…","chapters":[…]}'></textarea><div class="seg"><button class="btn p" id="pGo">متابعة</button><button class="btn" id="pNo">إلغاء</button></div>`;$('#dlg').hidden=false;$('#pNo').onclick=()=>$('#dlg').hidden=true;
+  $('#pGo').onclick=()=>{try{saveStory(JSON.parse($('#pT').value),[],'')}catch(e){toast('الـ JSON فيه خطأ في الصياغة')}}};
+$('#dlg').onclick=e=>{if(e.target.id==='dlg')$('#dlg').hidden=true};
+$('#iDemo').onclick=loadDemos;
+$('#skCopy').onclick=async()=>{try{await navigator.clipboard.writeText(await(await fetch('skill/aqlani-story-maker/SKILL.md')).text());toast('تم نسخ المهارة ✓')}catch(e){toast('تعذر النسخ، افتح الملف وانسخه')}};
+$('#rstProg').onclick=()=>{if(confirm('إعادة تعيين التقدم لكل الروايات؟')){Object.keys(LS).filter(k=>k.startsWith('aq:p:')).forEach(k=>LS.removeItem(k));drawHome();toast('تم')}};
+let tm;addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(saveProg,250);const h=document.documentElement.scrollHeight-innerHeight;if(!$('#reader').hidden)$('#pbar').style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+addEventListener('pagehide',saveProg);addEventListener('hashchange',route);
+applyS();loadLib().then(route);
+</script></body></html>
