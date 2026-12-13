@@ -302,6 +302,20 @@
       "uploadedBy": "Aqlani Library",
       "createdAt": "2026-12-13T20:11:08.789Z",
       "cover": "cover.png"
+    },
+    {
+      "id": "صح-النوم-bda69476",
+      "title": "صح النوم",
+      "titleAr": "صح النوم",
+      "author": "يحيى حقي",
+      "lang": "ar",
+      "type": "prose",
+      "kind": "novel",
+      "color": "#a8622c",
+      "collection": null,
+      "uploadedBy": "Aqlani Library",
+      "createdAt": "2026-12-13T20:11:26.973Z",
+      "cover": "cover.png"
     }
   ]
 }
