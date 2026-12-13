@@ -218,6 +218,20 @@
       "createdAt": "2026-12-13T18:53:21.029Z",
       "cover": "cover.png",
       "description": ""
+    },
+    {
+      "id": "الفاتحة-وحديث-النيات-3016564d",
+      "title": "الفاتحة وحديث النيات",
+      "titleAr": "الفاتحة وحديث النيات",
+      "author": "مكتبة عقلاني",
+      "lang": "ar",
+      "type": "prose",
+      "kind": "story",
+      "color": "#0b5d3b",
+      "collection": null,
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-13T20:07:58.402Z",
+      "cover": null
     }
   ]
 }
