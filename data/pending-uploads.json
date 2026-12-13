@@ -16,6 +16,23 @@
       "uploadedBy": "Aqlani Library",
       "createdAt": "2026-12-13T18:53:17.073Z",
       "cover": "cover.png"
+    },
+    {
+      "id": "vocabulary-study-lesson-3-5dad20cb",
+      "title": "Vocabulary Study Lesson 3",
+      "titleAr": "Vocabulary Study Lesson 3",
+      "author": "Aqlani Library",
+      "lang": "en",
+      "type": "poetry",
+      "kind": "story",
+      "color": "#c24b15",
+      "collection": {
+        "mode": "existing",
+        "id": "unit-3lesson-3-تانية-بكالوريا-0f1e668f"
+      },
+      "uploadedBy": "Aqlani Library",
+      "createdAt": "2026-12-13T18:53:21.029Z",
+      "cover": "cover.png"
     }
   ]
 }
