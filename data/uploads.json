@@ -246,6 +246,20 @@
       "uploadedBy": "Aqlani Library",
       "createdAt": "2026-12-13T20:09:21.375Z",
       "cover": "cover.png"
+    },
+    {
+      "id": "العبرات-fc61b291",
+      "title": "العبرات",
+      "titleAr": "العبرات",
+      "author": "مصطفى لطفي المنفلوطي",
+      "lang": "ar",
+      "type": "prose",
+      "kind": "novel",
+      "color": "#7d5a7a",
+      "collection": null,
+      "uploadedBy": "Aqlani Library",
+      "createdAt": "2026-12-13T20:10:15.934Z",
+      "cover": "cover.png"
     }
   ]
 }
