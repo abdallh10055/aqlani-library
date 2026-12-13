@@ -1,3 +1,21 @@
 {
-  "submissions": []
+  "submissions": [
+    {
+      "id": "دراسة-المفردات-أصداء-الماضي-4dd2c98f",
+      "title": "دراسة المفردات - أصداء الماضي",
+      "titleAr": "دراسة المفردات - أصداء الماضي",
+      "author": "Aqlani Library",
+      "lang": "en",
+      "type": "poetry",
+      "kind": "story",
+      "color": "#c24b15",
+      "collection": {
+        "mode": "existing",
+        "id": "unit-3lesson-3-تانية-بكالوريا-0f1e668f"
+      },
+      "uploadedBy": "Aqlani Library",
+      "createdAt": "2026-12-13T18:42:07.901Z",
+      "cover": null
+    }
+  ]
 }
