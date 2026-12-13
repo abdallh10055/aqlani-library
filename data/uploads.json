@@ -274,6 +274,20 @@
       "uploadedBy": "Aqlani Library",
       "createdAt": "2026-12-13T20:10:42.186Z",
       "cover": "cover.png"
+    },
+    {
+      "id": "عبقرية-عمر-242f67bb",
+      "title": "عبقرية عمر",
+      "titleAr": "عبقرية عمر",
+      "author": "عباس محمود العقاد",
+      "lang": "ar",
+      "type": "prose",
+      "kind": "novel",
+      "color": "#6f5aa8",
+      "collection": null,
+      "uploadedBy": "Aqlani Library",
+      "createdAt": "2026-12-13T20:10:57.293Z",
+      "cover": "cover.png"
     }
   ]
 }
