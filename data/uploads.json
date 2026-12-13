@@ -260,6 +260,20 @@
       "uploadedBy": "Aqlani Library",
       "createdAt": "2026-12-13T20:10:15.934Z",
       "cover": "cover.png"
+    },
+    {
+      "id": "وا-إسلاماه-3ed0f00c",
+      "title": "وا إسلاماه",
+      "titleAr": "وا إسلاماه",
+      "author": "علي أحمد باكثير",
+      "lang": "ar",
+      "type": "prose",
+      "kind": "novel",
+      "color": "#3f7d5a",
+      "collection": null,
+      "uploadedBy": "Aqlani Library",
+      "createdAt": "2026-12-13T20:10:42.186Z",
+      "cover": "cover.png"
     }
   ]
 }
