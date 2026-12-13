@@ -232,6 +232,20 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-13T20:07:58.402Z",
       "cover": null
+    },
+    {
+      "id": "شمس-وليل-367376a2",
+      "title": "شمس وليل",
+      "titleAr": "شمس وليل",
+      "author": "محمود تيمور",
+      "lang": "ar",
+      "type": "prose",
+      "kind": "novel",
+      "color": "#2f6f9f",
+      "collection": null,
+      "uploadedBy": "Aqlani Library",
+      "createdAt": "2026-12-13T20:09:21.375Z",
+      "cover": "cover.png"
     }
   ]
 }
