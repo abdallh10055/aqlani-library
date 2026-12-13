@@ -1,21 +1,3 @@
 {
-  "submissions": [
-    {
-      "id": "درس-المفردات-الأساسية-d706349e",
-      "title": "درس المفردات الأساسية",
-      "titleAr": "درس المفردات الأساسية",
-      "author": "Aqlani Library",
-      "lang": "en",
-      "type": "prose",
-      "kind": "story",
-      "color": "#2b50e0",
-      "collection": {
-        "mode": "existing",
-        "id": "unit3-lesson2-تانية-بكالوريا-8164bfa8"
-      },
-      "uploadedBy": "Aqlani Library",
-      "createdAt": "2026-12-13T12:12:13.840Z",
-      "cover": null
-    }
-  ]
+  "submissions": []
 }
