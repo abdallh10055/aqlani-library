@@ -1,3 +1,13 @@
 {
-  "collections": []
+  "collections": [
+    {
+      "id": "unit-3lesson-3-تانية-بكالوريا-0f1e668f",
+      "title": "unit 3lesson 3 تانية بكالوريا",
+      "titleAr": "unit 3lesson 3 تانية بكالوريا",
+      "description": "مفردات الدرس الثالث من الوحدة الثالثة، للصف الثاني الثانوي بنظام البكالوريا، مع معاني الكلمات وتعريفاتها والمرادفات والمتضادات.",
+      "cover": "cover.png",
+      "coverType": "img",
+      "createdAt": "2026-12-13T18:40:48.936Z"
+    }
+  ]
 }
