@@ -1,3 +1,21 @@
 {
-  "submissions": []
+  "submissions": [
+    {
+      "id": "vocabulary-lesson-3-2b319d5a",
+      "title": "Vocabulary Lesson 3",
+      "titleAr": "Vocabulary Lesson 3",
+      "author": "Aqlani Library",
+      "lang": "en",
+      "type": "poetry",
+      "kind": "story",
+      "color": "#2b50e0",
+      "collection": {
+        "mode": "existing",
+        "id": "unit-3lesson-3-تانية-بكالوريا-0f1e668f"
+      },
+      "uploadedBy": "Aqlani Library",
+      "createdAt": "2026-12-13T18:53:17.073Z",
+      "cover": "cover.png"
+    }
+  ]
 }
