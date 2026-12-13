@@ -1,0 +1,628 @@
+{
+  "title": "Vocabulary Study - Echoes of the Past",
+  "titleAr": "دراسة المفردات - أصداء الماضي",
+  "author": "Aqlani Library",
+  "lang": "en",
+  "type": "poetry",
+  "kind": "story",
+  "color": "#c24b15",
+  "panels": [
+    "word",
+    "meaning"
+  ],
+  "chapters": [
+    {
+      "title": "Verbal Collocations",
+      "titleAr": "المتلازمات اللفظية",
+      "units": [
+        {
+          "v": [
+            "accumulate millions of views",
+            "يحصد ملايين المشاهدات"
+          ],
+          "m": "accumulate = يحصد/يجمع"
+        },
+        {
+          "v": [
+            "consult multiple perspectives",
+            "يرجع إلى وجهات نظر متعددة"
+          ],
+          "m": "consult = يرجع إلى/يستشير"
+        },
+        {
+          "v": [
+            "question sources",
+            "يشكك في / يفحص المصادر"
+          ],
+          "m": "question = يشكك في/يفحص"
+        },
+        {
+          "v": [
+            "reach millions of people",
+            "يصل إلى ملايين الناس"
+          ],
+          "m": "reach = يصل إلى"
+        },
+        {
+          "v": [
+            "distort public understanding",
+            "يشوه الفهم العام"
+          ],
+          "m": "distort = يشوه"
+        },
+        {
+          "v": [
+            "promote engagement",
+            "يعزز التفاعل"
+          ],
+          "m": "promote = يعزز"
+        },
+        {
+          "v": [
+            "provoke strong reaction",
+            "يثير رد فعل قوي"
+          ],
+          "m": "provoke = يثير"
+        },
+        {
+          "v": [
+            "spread historical myths",
+            "ينشر أساطير تاريخية"
+          ],
+          "m": "spread = ينشر"
+        },
+        {
+          "v": [
+            "unfold across decades",
+            "يمتد عبر عقود"
+          ],
+          "m": "unfold = يمتد/يتكشف"
+        },
+        {
+          "v": [
+            "verify accuracy",
+            "يتحقق من الدقة"
+          ],
+          "m": "verify = يتحقق من"
+        }
+      ]
+    },
+    {
+      "title": "Expressions & Idioms",
+      "titleAr": "التعبيرات والمصطلحات",
+      "units": [
+        {
+          "v": [
+            "go viral",
+            "ينتشر بسرعة كبيرة"
+          ],
+          "m": "التعبير الاصطلاحي لانتشار المحتوى"
+        },
+        {
+          "v": [
+            "across continents",
+            "عبر القارات"
+          ],
+          "m": "across = عبر"
+        },
+        {
+          "v": [
+            "before a single historian has the opportunity",
+            "قبل أن تتاح الفرصة لأي مؤرخ"
+          ],
+          "m": "تعبير زمني"
+        },
+        {
+          "v": [
+            "emotional engagement",
+            "تفاعل/ارتباط عاطفي"
+          ],
+          "m": "اسم مركب"
+        },
+        {
+          "v": [
+            "historical accuracy",
+            "الدقة التاريخية"
+          ],
+          "m": "اسم مركب"
+        },
+        {
+          "v": [
+            "in the same direction",
+            "في الاتجاه نفسه"
+          ],
+          "m": "تعبير"
+        },
+        {
+          "v": [
+            "national identity",
+            "الهوية الوطنية"
+          ],
+          "m": "اسم مركب"
+        },
+        {
+          "v": [
+            "no real relationship to truth",
+            "غير حقيقي على الإطلاق (لا علاقة له بالحقيقة)"
+          ],
+          "m": "تعبير"
+        },
+        {
+          "v": [
+            "the past that merely trends",
+            "الماضي الذي يصبح رائجاً فقط"
+          ],
+          "m": "تعبير وصفي"
+        },
+        {
+          "v": [
+            "within twenty-four hours",
+            "خلال أربع وعشرين ساعة"
+          ],
+          "m": "تعبير زمني"
+        }
+      ]
+    },
+    {
+      "title": "Verb + Preposition",
+      "titleAr": "فعل + حرف جر",
+      "units": [
+        {
+          "v": [
+            "come from",
+            "يأتي من / يتحدد من"
+          ],
+          "m": "فعل + حرف جر"
+        },
+        {
+          "v": [
+            "distinguish between",
+            "يميز بين"
+          ],
+          "m": "فعل + حرف جر"
+        },
+        {
+          "v": [
+            "spread to",
+            "ينتشر إلى"
+          ],
+          "m": "فعل + حرف جر"
+        },
+        {
+          "v": [
+            "spread across",
+            "ينتشر عبر"
+          ],
+          "m": "فعل + حرف جر"
+        },
+        {
+          "v": [
+            "move in (the same direction)",
+            "يتحرك في (نفس الاتجاه)"
+          ],
+          "m": "فعل + حرف جر"
+        },
+        {
+          "v": [
+            "share across",
+            "يشارك عبر"
+          ],
+          "m": "فعل + حرف جر"
+        },
+        {
+          "v": [
+            "unfold across",
+            "يمتد عبر"
+          ],
+          "m": "فعل + حرف جر"
+        }
+      ]
+    },
+    {
+      "title": "Language Notes & Word Family",
+      "titleAr": "ملاحظات لغوية وعائلات الكلمات",
+      "units": [
+        {
+          "v": [
+            "claim about",
+            "ادعاء بشأن"
+          ],
+          "m": "Goes with"
+        },
+        {
+          "v": [
+            "claim that",
+            "ادعاء بأن"
+          ],
+          "m": "Goes with"
+        },
+        {
+          "v": [
+            "false claim",
+            "ادعاء زائف"
+          ],
+          "m": "Goes with"
+        },
+        {
+          "v": [
+            "claim (n) = statement",
+            "ادعاء: The post made a false claim."
+          ],
+          "m": "كلمة claim كاسم"
+        },
+        {
+          "v": [
+            "claim (v) = to state as true",
+            "يدعي: He claims that I have broken his tablet."
+          ],
+          "m": "كلمة claim كفعل"
+        },
+        {
+          "v": [
+            "claimant (n) = a person who makes a claim",
+            "مدعٍ (صاحب الدعوى): The claimant had no evidence."
+          ],
+          "m": "اسم فاعل"
+        },
+        {
+          "v": [
+            "claimed (adj) = stated as true (unproven)",
+            "مدعى/مزعوم: The claimed discovery was not verified."
+          ],
+          "m": "صفة"
+        },
+        {
+          "v": [
+            "Don't mix: claim vs fact",
+            "الاسم claim يعني ادعاء يحتاج إلى تحقق؛ أما fact فهي حقيقة مثبتة. A claim needs verification; a fact is already proven."
+          ],
+          "m": "لا تخلط"
+        },
+        {
+          "v": [
+            "consistently show...",
+            "يُظهر... باستمرار"
+          ],
+          "m": "Goes with"
+        },
+        {
+          "v": [
+            "consistently prove...",
+            "يثبت... باستمرار"
+          ],
+          "m": "Goes with"
+        },
+        {
+          "v": [
+            "consist of (v) = be made up of",
+            "يتكون من: The lesson consists of reading and speaking."
+          ],
+          "m": "عائلة الكلمة"
+        },
+        {
+          "v": [
+            "consistent (adj) = always the same",
+            "ثابت/متسق: The evidence is consistent."
+          ],
+          "m": "عائلة الكلمة"
+        },
+        {
+          "v": [
+            "consistency (n) = the quality of being the same",
+            "اتساق/ثبات: Accuracy needs consistency."
+          ],
+          "m": "عائلة الكلمة"
+        },
+        {
+          "v": [
+            "Don't mix: consistently vs constantly",
+            "كلمة consistently تعني نمطاً منتظماً؛ أما constantly فتعني تكراراً مستمراً دون توقف. 'Consistently' suggests a regular pattern; 'constantly' suggests nonstop frequency."
+          ],
+          "m": "لا تخلط"
+        },
+        {
+          "v": [
+            "develop media literacy",
+            "يطور مهارات الثقافة الإعلامية"
+          ],
+          "m": "Goes with"
+        },
+        {
+          "v": [
+            "improve media literacy",
+            "تحسن الثقافة الإعلامية"
+          ],
+          "m": "Goes with"
+        },
+        {
+          "v": [
+            "media (n) = channels of communication",
+            "وسائل الإعلام: Social media spreads information quickly."
+          ],
+          "m": "عائلة الكلمة"
+        },
+        {
+          "v": [
+            "literate (adj) = able to read or understand a field",
+            "ملم/قادر على القراءة: She is media-literate."
+          ],
+          "m": "عائلة الكلمة"
+        },
+        {
+          "v": [
+            "literacy (n) = the ability to understand or use knowledge",
+            "معرفة/إلمام: Digital literacy is essential today."
+          ],
+          "m": "عائلة الكلمة"
+        },
+        {
+          "v": [
+            "Don't mix: media literacy vs digital skills",
+            "الثقافة الإعلامية تتعلق بالتفكير النقدي؛ أما digital skills فتتعلق باستخدام التكنولوجيا. Media literacy is about critical thinking; digital skills are about using technology."
+          ],
+          "m": "لا تخلط"
+        },
+        {
+          "v": [
+            "give priority to",
+            "يعطي الأولوية لـ"
+          ],
+          "m": "Goes with"
+        },
+        {
+          "v": [
+            "top priority",
+            "أولوية قصوى"
+          ],
+          "m": "Goes with"
+        },
+        {
+          "v": [
+            "priority (n) = what is most important",
+            "أولوية: Accuracy should be a priority."
+          ],
+          "m": "عائلة الكلمة"
+        },
+        {
+          "v": [
+            "prioritize (v) = to treat as most important",
+            "يعطي الأولوية: Platforms may prioritize engagement."
+          ],
+          "m": "عائلة الكلمة"
+        },
+        {
+          "v": [
+            "prioritized (adj/participle) = treated as most important",
+            "مقدم/ذو أولوية: Prioritized content spreads quickly."
+          ],
+          "m": "عائلة الكلمة"
+        },
+        {
+          "v": [
+            "Don't mix: priority vs preference",
+            "كلمة priority تتعلق بالأهمية والإلحاح؛ بينما preference تتعلق بالتفضيل الشخصي. Priority involves importance and urgency; preference involves liking or choosing."
+          ],
+          "m": "لا تخلط"
+        },
+        {
+          "v": [
+            "significant increase / significant impact",
+            "زيادة مهمة / تأثير مهم"
+          ],
+          "m": "Goes with"
+        },
+        {
+          "v": [
+            "significant (adj) = important or noticeable",
+            "هام/ملحوظ: The results showed a significant improvement."
+          ],
+          "m": "عائلة الكلمة"
+        },
+        {
+          "v": [
+            "significance (n) = the quality of being important",
+            "الأهمية: Historians still debate the significance of the discovery."
+          ],
+          "m": "عائلة الكلمة"
+        },
+        {
+          "v": [
+            "significantly (adv) = in an important or noticeable way",
+            "بشكل ملحوظ: Sales increased significantly last year."
+          ],
+          "m": "عائلة الكلمة"
+        },
+        {
+          "v": [
+            "Don't mix: significant vs considerable",
+            "كلمة significant تعني مهم أو ملحوظ؛ أما considerable فتعني كبير في الحجم أو الكمية. Significant = important; considerable = large in size or quantity."
+          ],
+          "m": "لا تخلط"
+        },
+        {
+          "v": [
+            "verify accuracy",
+            "يتحقق من الدقة"
+          ],
+          "m": "Goes with"
+        },
+        {
+          "v": [
+            "verify a claim",
+            "يتحقق من الادعاءات"
+          ],
+          "m": "Goes with"
+        },
+        {
+          "v": [
+            "verify a source",
+            "يتحقق من المصدر"
+          ],
+          "m": "Goes with"
+        },
+        {
+          "v": [
+            "verify (v) = to check or prove",
+            "يتحقق من: Historians verify facts."
+          ],
+          "m": "عائلة الكلمة"
+        },
+        {
+          "v": [
+            "verification (n) = the process of checking",
+            "تحقق: Verification is necessary before sharing."
+          ],
+          "m": "عائلة الكلمة"
+        },
+        {
+          "v": [
+            "verified (adj) = proven to be true",
+            "موثق/متحقق منه: A verified source is more reliable."
+          ],
+          "m": "عائلة الكلمة"
+        },
+        {
+          "v": [
+            "Don't mix: verify vs believe",
+            "كلمة verify تتطلب دليلاً وفحصاً؛ بينما believe تعني التقبل الذهني الذي قد يفتقر إلى الدليل. To verify requires evidence and checking; to believe is a mental acceptance that may lack evidence."
+          ],
+          "m": "لا تخلط"
+        }
+      ]
+    }
+  ],
+  "dictionary": {
+    "accumulate": {
+      "m": "يحصد / يجمع",
+      "pos": "v"
+    },
+    "consult": {
+      "m": "يرجع إلى / يستشير",
+      "pos": "v"
+    },
+    "question": {
+      "m": "يشكك في / يفحص",
+      "pos": "v"
+    },
+    "reach": {
+      "m": "يصل إلى",
+      "pos": "v"
+    },
+    "distort": {
+      "m": "يشوه",
+      "pos": "v"
+    },
+    "promote": {
+      "m": "يعزز",
+      "pos": "v"
+    },
+    "provoke": {
+      "m": "يثير",
+      "pos": "v"
+    },
+    "spread": {
+      "m": "ينشر / ينتشر",
+      "pos": "v"
+    },
+    "unfold": {
+      "m": "يمتد / يتكشف",
+      "pos": "v"
+    },
+    "verify": {
+      "m": "يتحقق من",
+      "pos": "v"
+    },
+    "go viral": {
+      "m": "ينتشر بسرعة كبيرة",
+      "pos": "idiom"
+    },
+    "emotional engagement": {
+      "m": "تفاعل عاطفي",
+      "pos": "n"
+    },
+    "historical accuracy": {
+      "m": "الدقة التاريخية",
+      "pos": "n"
+    },
+    "national identity": {
+      "m": "الهوية الوطنية",
+      "pos": "n"
+    },
+    "claim": {
+      "m": "ادعاء / يدعي",
+      "pos": "n, v"
+    },
+    "claimant": {
+      "m": "مدعٍ (صاحب الدعوى)",
+      "pos": "n"
+    },
+    "claimed": {
+      "m": "مدعى / مزعوم",
+      "pos": "adj"
+    },
+    "consistently": {
+      "m": "باستمرار",
+      "pos": "adv"
+    },
+    "consist of": {
+      "m": "يتكون من",
+      "pos": "v"
+    },
+    "consistent": {
+      "m": "ثابت / متسق",
+      "pos": "adj"
+    },
+    "consistency": {
+      "m": "اتساق / ثبات",
+      "pos": "n"
+    },
+    "media": {
+      "m": "وسائل الإعلام",
+      "pos": "n"
+    },
+    "media literacy": {
+      "m": "الثقافة الإعلامية",
+      "pos": "n"
+    },
+    "literate": {
+      "m": "ملم / قادر على القراءة",
+      "pos": "adj"
+    },
+    "literacy": {
+      "m": "معرفة / إلمام",
+      "pos": "n"
+    },
+    "priority": {
+      "m": "أولوية",
+      "pos": "n"
+    },
+    "prioritize": {
+      "m": "يعطي الأولوية",
+      "pos": "v"
+    },
+    "prioritized": {
+      "m": "مقدم / ذو أولوية",
+      "pos": "adj"
+    },
+    "significant": {
+      "m": "هام / ملحوظ",
+      "pos": "adj"
+    },
+    "significance": {
+      "m": "الأهمية",
+      "pos": "n"
+    },
+    "significantly": {
+      "m": "بشكل ملحوظ",
+      "pos": "adv"
+    },
+    "verification": {
+      "m": "تحقق",
+      "pos": "n"
+    },
+    "verified": {
+      "m": "موثق / متحقق منه",
+      "pos": "adj"
+    }
+  }
+}
