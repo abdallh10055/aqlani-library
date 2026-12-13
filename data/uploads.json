@@ -288,6 +288,20 @@
       "uploadedBy": "Aqlani Library",
       "createdAt": "2026-12-13T20:10:57.293Z",
       "cover": "cover.png"
+    },
+    {
+      "id": "رجل-تحت-الصفر-064be2ab",
+      "title": "رجل تحت الصفر",
+      "titleAr": "رجل تحت الصفر",
+      "author": "مصطفى محمود",
+      "lang": "ar",
+      "type": "prose",
+      "kind": "novel",
+      "color": "#2b6f8f",
+      "collection": null,
+      "uploadedBy": "Aqlani Library",
+      "createdAt": "2026-12-13T20:11:08.789Z",
+      "cover": "cover.png"
     }
   ]
 }
