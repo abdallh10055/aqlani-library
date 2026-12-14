@@ -1,5 +1,5 @@
 {
-  "title": "Key Vocabulary Lesson",
+  "title": "درس المفردات الأساسية",
   "titleAr": "درس المفردات الأساسية",
   "author": "Aqlani Library",
   "lang": "en",
@@ -968,5 +968,6 @@
         "restoring"
       ]
     }
-  }
+  },
+  "description": ""
 }
