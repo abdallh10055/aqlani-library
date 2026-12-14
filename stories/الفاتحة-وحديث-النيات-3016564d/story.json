@@ -1,5 +1,5 @@
 {
-  "title": "Al-Fatiha & the Hadith of Intentions",
+  "title": "الفاتحة وحديث النيات",
   "titleAr": "الفاتحة وحديث النيات",
   "author": "مكتبة عقلاني",
   "lang": "ar",
@@ -530,5 +530,6 @@
       "root": "ص ر ط",
       "n": "من تفسير البغوي (معالم التنزيل)"
     }
-  }
+  },
+  "description": ""
 }
