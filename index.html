@@ -102,6 +102,11 @@ body.so .page{padding-bottom:48vh}
 .question-card b{display:block;color:#b43b55;font-size:16px}.question-card p{margin-top:6px;line-height:1.9}.question-card .answer{padding:10px 12px;margin-top:10px;border-radius:12px;background:var(--bg)}
 .mark-legend{display:flex;gap:8px 14px;flex-wrap:wrap;padding:9px 12px;margin:0 14px 6px;border-radius:12px;background:var(--bg);font-size:12px;color:var(--soft)}
 .mark-legend span{display:inline-flex;align-items:center;gap:6px}.legend-dot{width:9px;height:9px;border-radius:50%;background:#7357d5}.legend-dot.rhetoric{background:#d99418}.legend-dot.question{background:#d14d65}
+.legend-filter{display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border:1px solid transparent;border-radius:99px;color:var(--soft);font:inherit}.legend-filter[aria-pressed=true]{border-color:var(--mark-color);background:color-mix(in srgb,var(--mark-color) 20%,transparent);color:var(--ink)}.legend-filter .legend-dot{background:var(--mark-color)}
+.summary-toggle{display:block;margin:10px auto 0}.story-summary{margin:12px auto;padding:12px 14px;max-width:680px;border-inline-start:4px solid var(--brand);border-radius:12px;background:var(--card);line-height:1.9;white-space:pre-wrap}
+.unit-insights{display:inline-flex;align-items:center;gap:4px;margin:0 3px;padding:2px 8px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--brand);font:inherit;font-size:12px;font-weight:600;line-height:1.6;vertical-align:middle}.u.unit-mark-active,.w.color-match{background:color-mix(in srgb,var(--active-mark,#7357d5) 32%,transparent);box-shadow:0 0 0 2px color-mix(in srgb,var(--active-mark,#7357d5) 30%,transparent);border-radius:5px}
+.question-trigger{width:100%;padding:0;text-align:start;color:inherit;font:inherit}.question-card .question-options{display:grid;gap:7px;margin-top:10px}.question-option{padding:9px 11px;text-align:start;border:1px solid var(--line);border-radius:10px;background:var(--bg)}.question-option.selected{border-color:var(--brand);background:color-mix(in srgb,var(--brand) 12%,var(--bg))}.question-answer-toggle{margin-top:9px;color:var(--brand);font-weight:700}.question-answer{padding:9px;margin-top:8px;border-radius:10px;background:var(--bg)}.essay-blank{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}.essay-dots{letter-spacing:2px;color:var(--soft)}
+.vocab-main{display:flex;align-items:center;gap:10px;margin:4px 0 12px;padding:12px 14px;border-radius:12px;background:#7d1d35;color:#fff;font-size:17px;font-weight:800;letter-spacing:.06em}.vocab-main i{display:grid;place-items:center;min-width:30px;height:30px;border-radius:7px;background:rgba(255,255,255,.2);font-style:normal}.vocab-sub{display:flex;align-items:center;gap:9px;margin:12px 0 6px;padding:9px;border-radius:10px;background:#43358e;color:#fff;font-size:13px;font-weight:700;letter-spacing:.025em}.vocab-sub i{display:grid;place-items:center;min-width:24px;height:24px;border-radius:6px;background:rgba(255,255,255,.2);font-style:normal}.vocab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;overflow:hidden}.vocab-word{padding:10px;text-align:start;border-bottom:1px solid var(--line);background:var(--card);font:600 15px/1.45 system-ui,sans-serif;direction:ltr}.vocab-word:nth-child(odd){border-inline-end:1px solid var(--line)}.vocab-word:hover{background:color-mix(in srgb,var(--brand) 8%,var(--card))}.vocab-word small{color:var(--soft);margin-inline-start:5px}.vocab-table{width:100%;border-collapse:collapse;direction:ltr;font:14px/1.6 system-ui,sans-serif}.vocab-table th,.vocab-table td{padding:9px;border:1px solid var(--line);text-align:start}.vocab-table th{background:var(--bg);font-weight:700}.vocab-table td:first-child{font-weight:700}.vocab-detail{position:absolute;inset:50px 10px 10px;z-index:3;overflow:auto;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--card);box-shadow:var(--sh)}.vocab-detail h3{direction:ltr;font:700 20px system-ui,sans-serif}.vocab-detail dl{display:grid;grid-template-columns:105px 1fr;gap:7px;margin-top:10px}.vocab-detail dt{color:var(--soft);font-weight:700}.vocab-detail dd{margin:0;direction:auto}.vocab-detail-related{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .collection-head{display:grid;grid-template-columns:minmax(220px,320px) 1fr;gap:18px;align-items:center;margin:8px 0 22px}
 .collection-cover{aspect-ratio:16/9;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh);background:var(--card)}
 .collection-cover img,.collection-cover iframe{display:block;width:100%;height:100%;object-fit:cover;border:0}
@@ -209,7 +214,7 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
   <div class="upload-grid">
    <label class="upload-field"><span>عنوان الرواية</span><input type="text" id="upTitle" maxlength="120" placeholder="عنوان الرواية"></label>
    <label class="upload-field"><span>اسمك</span><input type="text" id="upName" maxlength="80" autocomplete="name" placeholder="الاسم الذي سيُسجل"></label>
-   <label class="upload-field"><span>غلاف الرواية، الأفضل 1280×720 بكسل (16:9)، حتى 1.5 ميجابايت</span><input type="file" id="upCover" accept="image/png,image/jpeg,image/webp,image/gif"></label>
+   <label class="upload-field"><span>غلاف الرواية، الأفضل 1280×720 بكسل (16:9). تُضغط الصور الكبيرة تلقائياً</span><input type="file" id="upCover" accept="image/png,image/jpeg,image/webp,image/gif"></label>
   </div>
   <h3 style="margin-top:12px">نوع المحتوى</h3>
   <div class="collection-mode" id="collectionMode">
@@ -232,7 +237,7 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
  <form class="box" id="createCollectionForm">
   <label class="upload-field"><span>عنوان القائمة</span><input type="text" id="collectionTitle" maxlength="120" placeholder="مثال: روايات نجيب محفوظ" required></label>
   <label class="upload-field"><span>وصف القائمة</span><textarea id="collectionDescription" maxlength="1000" placeholder="اكتب نبذة قصيرة توضّح محتوى القائمة" required style="min-height:110px"></textarea></label>
-  <label class="upload-field"><span>غلاف القائمة: 1280×720 بكسل (16:9) للحصول على أفضل عرض، حتى 1.5 ميجابايت</span><input type="file" id="collectionCover" accept="image/png,image/jpeg,image/webp,image/gif" required></label>
+  <label class="upload-field"><span>غلاف القائمة: 1280×720 بكسل (16:9) للحصول على أفضل عرض. تُضغط الصور الكبيرة تلقائياً</span><input type="file" id="collectionCover" accept="image/png,image/jpeg,image/webp,image/gif" required></label>
   <img id="collectionCoverPreview" alt="معاينة غلاف القائمة" hidden style="width:min(100%,420px);aspect-ratio:16/9;object-fit:cover;border-radius:16px;border:1px solid var(--line)">
   <button class="btn p" id="collectionSubmit" type="submit">📤 إرسال القائمة للمراجعة</button>
   <div class="upload-progress" id="collectionProgress" hidden aria-live="polite">
@@ -346,20 +351,37 @@ const show=w=>S.tash?w:w.replace(TASH,'');
 const idb=()=>new Promise((ok,no)=>{const r=indexedDB.open('aqlani2',1);r.onupgradeneeded=()=>r.result.createObjectStore('s',{keyPath:'id'});r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const db=async(m,f)=>{const d=await idb();return new Promise((ok,no)=>{const q=f(d.transaction('s',m).objectStore('s'));q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)})};
 /* ===== الحالة ===== */
-let LIB=[],COLLECTIONS=[],ST=null,ci=0,sh={ui:null,wi:null,tab:null,hl:null,open:false},filt='all',D={},ADMIN=null;
+let LIB=[],COLLECTIONS=[],ST=null,ci=0,sh={ui:null,wi:null,tab:null,hl:null,open:false},filt='all',D={},ADMIN=null,activeMarkColor=null,vocabStack=[];
+const STORY_CACHE=new Map();
+const MARK_CACHE=new WeakMap();
 let selectedUploadStory=null,selectedUploadCovers=[];
 let speechPreference=jg('aq:speak-pref',null);
-const PRE={word:{label:'الكلمة',kind:'word'},translation:{label:'الترجمة',kind:'text',field:'ar'},meaning:{label:'المعنى',kind:'text',field:'m'},irab:{label:'الإعراب',kind:'tokens',field:'irab'},balagha:{label:'البلاغة',kind:'tags',field:'balagha'},questions:{label:'الأسئلة',icon:'❓',kind:'questions',field:'questions'}};
-const panelsOf=s=>{const P=(s.panels||(s.lang==='ar'?['word','meaning','irab','balagha','questions']:['word','translation','questions'])).map(x=>typeof x==='string'?{id:x,...PRE[x]}:{...PRE[x.id],...x});if(!P.some(p=>p.id==='questions'))P.push(PRE.questions);return P};
-const customPanelsOf=s=>panelsOf(s).filter(p=>(p.kind==='tags'||p.kind==='tokens')&&!['word','translation','meaning','irab','balagha','questions'].includes(p.id));
-const markColor=(panel,item)=>item?.color||item?.mark?.color||panel?.color||panel?.mark?.color||'#7357d5';
-const markStyle=(panel,item)=>item?.underline||item?.mark?.underline||panel?.underline||panel?.mark?.underline||'solid';
-const customMark=(u,i)=>{
+const PRE={word:{label:'الكلمة',kind:'word'},translation:{label:'الترجمة',kind:'text',field:'ar'},meaning:{label:'المعنى',kind:'text',field:'m'},irab:{label:'الإعراب',kind:'tokens',field:'irab'},balagha:{label:'البلاغة',kind:'tags',field:'balagha'},questions:{label:'الأسئلة',icon:'❓',kind:'questions',field:'questions'},vocabulary:{label:'Vocabulary',icon:'📚',kind:'vocabulary'},vocabularyStudy:{label:'Vocabulary Study',icon:'🧠',kind:'vocabularyStudy'}};
+const panelsOf=s=>{const P=(s.panels||(s.lang==='ar'?['word','meaning','irab','balagha','questions']:['word','translation','questions'])).map(x=>typeof x==='string'?{id:x,...PRE[x]}:{...PRE[x.id],...x});if(!P.some(p=>p.id==='questions'))P.push({...PRE.questions,id:'questions'});for(const id of ['vocabulary','vocabularyStudy'])if(s[id]&&!P.some(p=>p.id===id))P.push({id,...PRE[id],field:id});return P};
+const customPanelsOf=s=>panelsOf(s).filter(p=>(p.kind==='tags'||p.kind==='tokens'||p.kind==='questions')&&!['word','translation','meaning','irab','balagha','questions'].includes(p.id));
+const safeColor=c=>typeof c==='string'&&/^#(?:[\da-f]{3}|[\da-f]{4}|[\da-f]{6}|[\da-f]{8})$/i.test(c)?c:'#7357d5';
+const markColor=(panel,item)=>safeColor(item?.color||item?.mark?.color||panel?.color||panel?.mark?.color);
+const markStyle=(panel,item)=>{const style=item?.underline||item?.mark?.underline||panel?.underline||panel?.mark?.underline;return ['solid','double','dotted','dashed','wavy'].includes(style)?style:'solid'};
+function marksByWord(u){
+  const cached=MARK_CACHE.get(u);if(cached)return cached;
+  const tokens=toks(u),marks=tokens.map((token,i)=>{
+    const word=token.w;
+    return word&&(Object.prototype.hasOwnProperty.call(u.words||{},i)||lookup(key(word)))
+      ?[{id:'meaning',label:'معنى',color:'#7357d5'}]:[];
+  });
+  const addRange=(item,colorData)=>{
+    const range=item.r??item.i;
+    for(let i=0;i<tokens.length;i++)if(range==null||covers(range,i))marks[i].push(colorData);
+  };
+  for(const item of u.balagha||[])addRange(item,{id:'balagha',label:'بلاغة',color:safeColor(item.color||item.mark?.color||'#d99418')});
+  for(const item of u.questions||[])addRange(item,{id:'questions',label:'أسئلة',color:safeColor(item.color||item.mark?.color||'#d14d65')});
   for(const panel of customPanelsOf(ST)){
-    const item=(u[panel.field]||[]).find(x=>covers(x.r??x.i,i));
-    if(item)return {panel,item};
+    for(const item of u[panel.field]||[])addRange(item,{id:panel.id,label:panel.label||panel.id,color:markColor(panel,item),underline:markStyle(panel,item)});
   }
-  return null};
+  MARK_CACHE.set(u,marks);
+  return marks;
+}
+const wordMarks=(u,i)=>marksByWord(u)[i]||[];
 const LANG={ar:'ar-SA',en:'en-US'};
 function upgrade(s){ // يدعم الصيغة القديمة (paragraphs + dictionary arrays)
   s.chapters.forEach(c=>{if(!c.units&&c.paragraphs)c.units=c.paragraphs.map((p,i)=>({t:p.text,ar:p.ar,p:i}))});
@@ -374,34 +396,57 @@ const phrase=(u,r)=>rngs(r).map(([s,e])=>toks(u).slice(s,e+1).map(t=>show(t.w)).
 function wordHTML(u,ui,i){
     const t=toks(u)[i];
     if(!key(t.w))return esc(show(t.w));
-    const wordMeaning=typeof u.words?.[i]==='string'?u.words[i]:u.words?.[i]?.m||lookup(key(t.w))?.m;
+    const marks=wordMarks(u,i);
     const classes=['w'];
-    if(wordMeaning)classes.push('meaning-mark');
-    if((u.balagha||[]).some(item=>covers(item.r,i)))classes.push('rhetoric-mark');
-    if((u.questions||[]).some(item=>covers(item.r??item.i,i)))classes.push('question-mark');
-    const custom=customMark(u,i);
-    let style='';
-    if(custom){classes.push('custom-mark');style=` style="--mark-color:${esc(markColor(custom.panel,custom.item))};--mark-style:${esc(markStyle(custom.panel,custom.item))}"`}
-    return `<span class="${classes.join(' ')}" data-u="${ui}" data-i="${i}"${style}>${esc(show(t.w))}</span>`};
+    if(marks.some(mark=>mark.id==='meaning'))classes.push('meaning-mark');
+    if(marks.some(mark=>mark.id==='balagha'))classes.push('rhetoric-mark');
+    if(marks.some(mark=>mark.id==='questions'))classes.push('question-mark');
+    const colors=[...new Set(marks.map(mark=>mark.color))];
+    const custom=marks.find(mark=>!['meaning','balagha','questions'].includes(mark.id));
+    if(custom)classes.push('custom-mark');
+    const vars=[];
+    if(custom){vars.push(`--mark-color:${esc(custom.color)}`);vars.push(`--mark-style:${esc(custom.underline||'solid')}`)}
+    if(colors.length)vars.push(`--active-mark:${esc(colors[0])}`);
+    const style=vars.length?` style="${vars.join(';')}"`:'';
+    return `<span class="${classes.join(' ')}" data-u="${ui}" data-i="${i}"${style}${colors.length?` data-mark-colors="${esc(colors.join(','))}"`:''}>${esc(show(t.w))}</span>`};
 function unitHTML(u,ui){
   const T=toks(u),sp=(t,i)=>wordHTML(u,ui,i);
-  if(u.v)return `<div class="verse" data-ui="${ui}">${u.v.map((_,h)=>`<span class="hem">${T.map((t,i)=>t.h===h?sp(t,i):null).filter(Boolean).join(' ')}</span>`).join('<span class="vsep">❖</span>')}</div>`;
-  return `<span class="u" data-ui="${ui}">${T.map(sp).join(' ')}</span>`}
+  const content=u.v
+    ?`<div class="verse" data-ui="${ui}">${u.v.map((_,h)=>`<span class="hem">${T.map((t,i)=>t.h===h?sp(t,i):null).filter(Boolean).join(' ')}</span>`).join('<span class="vsep">❖</span>')}</div>`
+    :`<span class="u" data-ui="${ui}">${T.map(sp).join(' ')}</span>`;
+  const hasDetails=panelsOf(ST).some(panel=>{
+    if(!panel.field)return false;
+    const value=u[panel.field];
+    return Array.isArray(value)?value.length>0:typeof value==='string'&&value.trim().length>0;
+  });
+  return content+(hasDetails?` <button class="unit-insights" type="button" data-unit-open="${ui}" aria-label="عرض تحليل ${ui+1}">تفاصيل الجملة</button>`:'')}
+function summaryText(chapter){
+  const summary=chapter.summary??ST.summary;
+  if(typeof summary==='string')return summary.trim();
+  if(summary&&typeof summary==='object')return String(summary[ST.lang]||summary.text||summary.content||summary.ar||summary.en||'').trim();
+  return '';
+}
 function renderReader(y){
   const c=ST.chapters[ci],ar=ST.lang==='ar',unit=ST.kind==='story'?'قسم':'فصل';
   $('#strip').innerHTML=ST.chapters.map((x,i)=>`<button class="chip${i===ci?' on':''}" data-c="${i}">${esc(x.titleAr||x.title||unit+' '+(i+1))}</button>`).join('');
   $('#strip').hidden=ST.chapters.length<2;
-  $('#chh').innerHTML=`<small>${unit} ${ci+1} من ${ST.chapters.length}</small><h2 class="${ar?'':''}">${esc(c.titleAr||c.title||'')}</h2>${c.title&&c.titleAr?`<p dir="auto">${esc(c.title)}</p>`:''}`;
+  const summary=summaryText(c);
+  $('#chh').innerHTML=`<small>${unit} ${ci+1} من ${ST.chapters.length}</small><h2 class="${ar?'':''}">${esc(c.titleAr||c.title||'')}</h2>${c.title&&c.titleAr?`<p dir="auto">${esc(c.title)}</p>`:''}${summary?`<button class="btn summary-toggle" type="button" data-summary-toggle aria-expanded="false">📝 عرض الملخص</button><div class="story-summary" id="storySummary" hidden>${esc(summary)}</div>`:''}`;
   let h='',inP=0,lp=null;
   c.units.forEach((u,i)=>{if(u.v){if(inP){h+='</p>';inP=0}h+=unitHTML(u,i)}else{const p=u.p??0;if(!inP||p!==lp){if(inP)h+='</p>';h+='<p class="para">';inP=1;lp=p}h+=unitHTML(u,i)+' '}});
   if(inP)h+='</p>';
   const t=$('#text');t.className=`txt ${ar?'ar':'en'} ${ST.type==='poetry'?'poem':''}`;if(ST.dir)t.dir=ST.dir;t.innerHTML=h;
-  const customPanels=customPanelsOf(ST).filter(p=>ST.chapters[ci].units.some(u=>(u[p.field]||[]).length));
-  const hasMarks=ST.chapters[ci].units.some(u=>u.questions?.length||u.balagha?.length||Object.keys(u.words||{}).length)||Object.keys(ST.dictionary||{}).length>0||customPanels.length;
-  $('#markLegend').hidden=!hasMarks;
-  let legend='<span><i class="legend-dot"></i>معنى</span><span><i class="legend-dot rhetoric"></i>بلاغة</span><span><i class="legend-dot question"></i>سؤال</span>';
-  legend+=customPanels.map(p=>`<span><i class="legend-dot" style="background:${esc(p.color||p.mark?.color||'#7357d5')}"></i>${esc(p.label||p.id)}</span>`).join('');
-  $('#markLegend').innerHTML=legend;
+  const legendItems=new Map();
+  ST.chapters[ci].units.forEach(u=>toks(u).forEach((_,i)=>wordMarks(u,i).forEach(mark=>{
+    const key=`${mark.color}`;
+    if(!legendItems.has(key))legendItems.set(key,{color:mark.color,labels:new Set()});
+    legendItems.get(key).labels.add(mark.label);
+  })));
+  $('#markLegend').hidden=!legendItems.size;
+  $('#markLegend').innerHTML=[...legendItems.values()].map(item=>{
+    const selected=activeMarkColor===item.color;
+    return `<button class="legend-filter" type="button" data-mark-filter="${esc(item.color)}" style="--mark-color:${esc(item.color)}" aria-pressed="${selected}"><i class="legend-dot"></i>${esc([...item.labels].join(' • '))}</button>`;
+  }).join('');
   $('#bPrev').disabled=ci===0;$('#bNext').disabled=ci===ST.chapters.length-1;$('#bPrev').style.opacity=ci?1:.4;$('#bNext').style.opacity=ci<ST.chapters.length-1?1:.4;
   $('#tashRow').hidden=!ar;$('#tt').textContent=ST.titleAr||ST.title;$('#ts').textContent=ST.author||ST.title;
   history.replaceState(null,'',`#/s/${encodeURIComponent(ST.id)}/${ci}`);closeSheet();
@@ -409,6 +454,7 @@ function renderReader(y){
 /* ===== النافذة السفلية الديناميكية ===== */
 const avail=(p,u,wi)=>{
   if(p.kind==='word')return wi!=null;
+  if(p.kind==='vocabulary'||p.kind==='vocabularyStudy')return vocabularyGroups(ST[p.field]||ST[p.id]).some(group=>(group.items||[]).length);
   const value=u[p.field];
   if(Array.isArray(value)){
     if(!value.length)return false;
@@ -448,9 +494,25 @@ function requiresSentenceContext(u,wi){
   return !wordData&&sentenceData;
 }
 function body(p,u){
-  const T=toks(u),wi=sh.wi,hl=r=>esc(JSON.stringify(rngs(r)));
+  const T=toks(u),wi=sh.wi,hl=r=>esc(JSON.stringify(rngs(r??[0,Math.max(0,T.length-1)])));
   if(p.kind==='text')return `<div class="ptxt" dir="auto">${esc(u[p.field])}</div>`;
-  if(p.kind==='questions')return (u[p.field]||[]).map((item,i)=>`<article class="question-card" data-hl="${hl(item.r??item.i)}"><b>❓ ${esc(item.type||item.question||`سؤال ${i+1}`)}</b>${item.question&&item.type?`<p>${esc(item.question)}</p>`:''}${item.note||item.explanation?`<p>${esc(item.note||item.explanation)}</p>`:''}${item.answer?`<div class="answer"><strong>الإجابة:</strong> ${esc(item.answer)}</div>`:''}</article>`).join('');
+  if(p.kind==='questions')return (u[p.field||'questions']||[]).map((item,i)=>{
+    const options=Array.isArray(item.options)?item.options:[];
+    const essay=/essay|مقالي/i.test(item.kind||item.type||'')||!options.length;
+    const hasAnswer=item.answer!=null||item.correctIndex!=null||item.correct!=null;
+    const answer=item.answer??(item.correctIndex!=null?options[item.correctIndex]:item.correct);
+    const answerText=answer==null?'':typeof answer==='string'?answer:answer.text||answer.label||JSON.stringify(answer);
+    return `<article class="question-card" data-question-card data-hl="${hl(item.r??item.i)}">
+      <button class="question-trigger" type="button" data-question-open="${i}"><b>❓ ${esc(item.type||`سؤال ${i+1}`)}</b><span>${esc(item.question||item.text||'')}</span></button>
+      <div class="question-content" hidden>
+       ${options.length?`<div class="question-options">${options.map((option,index)=>`<button class="question-option" type="button" data-question-choice="${index}">${esc(typeof option==='string'?option:option&&typeof option==='object'?option.text||option.label||'':String(option??''))}</button>`).join('')}</div><p data-question-feedback role="status"></p>`:''}
+       ${essay&&hasAnswer?`<div class="essay-blank"><span class="essay-dots">........................................................</span><button class="question-answer-toggle" type="button" data-question-answer data-essay-answer="${esc(answerText)}">إظهار الإجابة</button></div>`:''}
+       ${hasAnswer?`<div class="question-answer" hidden><strong>الإجابة:</strong> ${esc(answerText)}</div>${options.length?`<button class="question-answer-toggle" type="button" data-question-answer>إظهار الإجابة</button>`:''}`:''}
+       ${item.note||item.explanation?`<p>${esc(item.note||item.explanation)}</p>`:''}
+      </div>
+     </article>`;
+  }).join('');
+  if(p.kind==='vocabulary'||p.kind==='vocabularyStudy')return renderVocabularyPanel(p);
   if(p.kind==='tokens'||p.kind==='tags'){
     const L=u[p.field].map(x=>({...x,r:x.i??x.r})),me=L.filter(x=>wi!=null&&covers(x.r,wi)),rest=L.filter(x=>!me.includes(x));
     return [...me,...rest].map(x=>{
@@ -466,22 +528,83 @@ function body(p,u){
   if(bg.length)h+=`<div class="sec">🎨 في الجملة</div><div class="meta">${bg.map(x=>`<button class="tag g" data-go="balagha" data-hl="${hl(x.r)}">${esc(x.type)} ↗</button>`).join('')}</div>`;
   const tp=panelsOf(ST).find(q=>q.kind==='text'&&u[q.field]);if(tp)h+=`<div class="sec">${esc(tp.label)}</div><div class="ptxt" dir="auto">${esc(u[tp.field])}</div>`;
   return h}
+function vocabularyGroups(data){
+  if(Array.isArray(data))return [{title:'VOCABULARY',items:data}];
+  if(!data||typeof data!=='object')return [];
+  const groups=data.groups||data.sections||data.categories;
+  if(Array.isArray(groups))return groups.map(group=>typeof group==='object'?{...group,items:group.items||group.words||group.entries||[]}:{title:String(group),items:[]});
+  const items=data.items||data.words||data.entries;
+  return Array.isArray(items)?[{title:data.title||'VOCABULARY',items}]:[];
+}
+function vocabWord(item){return String(typeof item==='string'?item:item?.word||item?.term||item?.expression||item?.phrase||item?.text||'')}
+function renderVocabularyPanel(panel){
+  const data=ST[panel.field]||ST[panel.id],groups=vocabularyGroups(data);
+  if(!groups.length)return '<p class="note">لا توجد مفردات مسجلة.</p>';
+  const hierarchy=(panel.kind==='vocabularyStudy'||ST.vocabularyLayout==='hierarchy'||data.layout==='hierarchy');
+  let html=`<div class="vocab-main"><i>Ⅰ</i>${esc(data.title||panel.label||panel.id||'VOCABULARY')}</div>`;
+  groups.forEach((group,groupIndex)=>{
+    const title=group.title||group.label||`Section ${groupIndex+1}`;
+    if(hierarchy){
+      html+=`<div class="vocab-sub"><i>${groupIndex+1}</i>${esc(String(title).toUpperCase())}</div><table class="vocab-table"><thead><tr><th>Word</th><th>${esc(group.column||group.type||'Details')}</th></tr></thead><tbody>`;
+      for(const entry of group.items||[]){
+        const word=vocabWord(entry);
+        const detail=typeof entry==='object'?entry.definition||entry.meaning||entry.translation||entry.synonyms||entry.antonyms||entry.note||entry.notes||'':'';
+        html+=`<tr><td><button class="vocab-word" type="button" data-vocab-word="${esc(word)}">${esc(word)}${entry?.pos?` <small>(${esc(entry.pos)})</small>`:''}</button></td><td>${esc(Array.isArray(detail)?detail.join(', '):detail)}</td></tr>`;
+      }
+      html+='</tbody></table>';
+    }else{
+      html+=groups.length>1?`<div class="vocab-sub"><i>${groupIndex+1}</i>${esc(String(title))}</div>`:'';
+      html+='<div class="vocab-grid">';
+      for(const entry of group.items||[]){
+        const word=vocabWord(entry);
+        html+=`<button class="vocab-word" type="button" data-vocab-word="${esc(word)}">${esc(word)}${entry?.pos?` <small>(${esc(entry.pos)})</small>`:''}</button>`;
+      }
+      html+='</div>';
+    }
+  });
+  return `${html}<div class="vocab-detail" id="vocabDetail" hidden></div>`;
+}
+function findVocabularyEntry(word){
+  for(const panel of panelsOf(ST).filter(p=>p.kind==='vocabulary'||p.kind==='vocabularyStudy')){
+    for(const group of vocabularyGroups(ST[panel.field]||ST[panel.id])){
+      const found=(group.items||[]).find(item=>vocabWord(item).toLowerCase()===word.toLowerCase());
+      if(found)return typeof found==='object'?{...found,word:vocabWord(found)}:{word:found};
+    }
+  }
+  const dictionary=lookup(key(word));
+  return dictionary?{...dictionary,word}:null;
+}
+function renderVocabularyDetail(entry){
+  const fields=[['definition','Definition'],['meaning','Meaning'],['translation','Translation'],['pos','Part of speech'],['pronunciation','Pronunciation'],['synonyms','Synonyms'],['antonyms','Antonyms'],['collocations','Collocations'],['expressions','Expressions & idioms'],['examples','Examples'],['note','Notes'],['notes','Notes']];
+  let html=`<button class="btn" type="button" data-vocab-back>← رجوع</button><h3>${esc(entry.word||entry.term||'')}</h3><dl>`;
+  for(const [field,label] of fields){
+    const value=entry[field];
+    if(value==null||value==='')continue;
+    const values=Array.isArray(value)?value:[value];
+    html+=`<dt>${label}</dt><dd>${values.map(item=>typeof item==='object'?esc(item.text||item.word||JSON.stringify(item)):`<button class="vocab-related" type="button" data-vocab-related="${esc(item)}">${esc(item)}</button>`).join(', ')}</dd>`;
+  }
+  return `${html}</dl></div>`;
+}
 function applyHL(){
-  $$('.w').forEach(el=>{const i=+el.dataset.i,on=sh.open&&sh.ui===+el.dataset.u;el.classList.toggle('sel',on&&sh.wi===i);el.classList.toggle('hl',on&&!!sh.hl&&covers(sh.hl,i))});
-  $$('#text [data-ui]').forEach(el=>el.classList.toggle('on',sh.open&&+el.dataset.ui===sh.ui&&(sh.wi==null||sh.context)));
+  $$('.w').forEach(el=>{const i=+el.dataset.i,on=sh.open&&sh.ui===+el.dataset.u,colors=(el.dataset.markColors||'').split(',');el.classList.toggle('sel',on&&sh.wi===i);el.classList.toggle('hl',on&&!!sh.hl&&covers(sh.hl,i));el.classList.toggle('color-match',!!activeMarkColor&&colors.includes(activeMarkColor))});
+  $$('#text [data-ui]').forEach(el=>{el.classList.toggle('on',sh.open&&+el.dataset.ui===sh.ui&&(sh.wi==null||sh.context));el.classList.toggle('unit-mark-active',!!activeMarkColor&&!!$(`.w.color-match[data-u="${el.dataset.ui}"]`,$('#text')));});
   $$('#sb [data-hl]').forEach(el=>el.classList.toggle('on',!!sh.hl&&el.dataset.hl===JSON.stringify(sh.hl)))}
 function speak(t){if(!('speechSynthesis' in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=LANG[ST.lang]||ST.lang;u.rate=S.rate;speechSynthesis.speak(u)}
 /* ===== المكتبة والرئيسية ===== */
-async function loadLib(){
+async function loadLib(fresh=false){
   let r=[],shared=[],collections=[],wishes=[],wishesUnavailable=false;
-  try{r=(await(await fetch('stories/index.json',{cache:'no-cache'})).json()).stories||[]}catch(e){console.error('Could not load repository stories:',e)}
-  try{const response=await fetch('/api/library',{cache:'no-store'});if(!response.ok)throw new Error(`HTTP ${response.status}`);
-    const data=await response.json();shared=data.stories||[];collections=data.collections||[];wishes=data.wishes||[]}
-  catch(e){console.error('Could not load shared library data:',e);wishesUnavailable=true}
+  const cache=fresh?'no-store':'default';
+  const [repoResult,libraryResult]=await Promise.all([
+    fetch('stories/index.json',{cache}).then(response=>{if(!response.ok)throw new Error(`HTTP ${response.status}`);return response.json()}).catch(error=>({loadError:error})),
+    fetch(`/api/library${fresh?`?t=${Date.now()}`:''}`,{cache}).then(async response=>{if(!response.ok)throw new Error(`HTTP ${response.status}`);return response.json()}).catch(error=>({loadError:error}))
+  ]);
+  if(repoResult.loadError)console.error('Could not load repository stories:',repoResult.loadError);else r=repoResult.stories||[];
+  if(libraryResult.loadError){console.error('Could not load shared library data:',libraryResult.loadError);wishesUnavailable=true}
+  else{shared=libraryResult.stories||[];collections=libraryResult.collections||[];wishes=libraryResult.wishes||[]}
   const l=await db('readonly',s=>s.getAll()).catch(()=>[]);
   const uploadedIds=new Set(shared.map(x=>x.id));
   LIB=[...r.filter(x=>!uploadedIds.has(x.id)&&x.kind!=='collection').map(x=>({...x,src:'repo'})),
-    ...shared.map(x=>({...x,src:'cloud',count:x.data.chapters.length})),
+    ...shared.map(x=>({...x,src:'cloud',count:x.count||1})),
     ...l.map(s=>({id:s.id,title:s.title,titleAr:s.titleAr,author:s.author,lang:s.lang,type:s.type,kind:s.kind,color:s.color,cover:s.cover,coverType:s.coverType,count:s.chapters.length,src:'local',data:s}))];
   COLLECTIONS=[
     ...r.filter(x=>x.kind==='collection').map(x=>({...x,src:'repo'})),
@@ -491,7 +614,7 @@ async function loadLib(){
   drawHome();drawDrawer();drawLoc();drawWishes(wishes,wishesUnavailable)}
 const cover=m=>{const u=m.src==='cloud'?m.coverUrl:m.src==='repo'?`stories/${encodeURI(m.id)}/${encodeURI(m.cover||'')}`:m.cover;
   if(m.cover&&m.coverType==='html')return m.src==='repo'?`<iframe src="${u}" sandbox="allow-scripts" loading="lazy" tabindex="-1"></iframe>`:`<iframe sandbox srcdoc="${esc(m.cover)}" tabindex="-1"></iframe>`;
-  if(m.cover)return `<img loading="lazy" alt="" src="${u}">`;
+  if(m.cover)return `<img loading="lazy" decoding="async" alt="" src="${u}">`;
   return `<div class="ph" style="--c:${esc(m.color||'#2b50e0')}"><b>${esc(m.titleAr||m.title)}</b><small>${esc(m.author||m.title)}</small></div>`};
 const prog=id=>jg('aq:p:'+id,{});
 const label=m=>[m.lang==='ar'?'عربي':'English',m.type==='poetry'?'شعر':'نثر'].join(' • ');
@@ -521,7 +644,22 @@ function drawDrawer(){$('#dList').innerHTML=LIB.map(m=>`<a class="dl${ST&&ST.id=
 async function openStory(id,c){
   const m=LIB.find(x=>x.id===id);if(!m){if(!LIB.length)return;return nav('/')}
   view('reader');$('#text').innerHTML='<p class="note" style="text-align:center">جاري التحميل…</p>';
-  try{ST=upgrade(m.src==='repo'?await(await fetch(`stories/${encodeURIComponent(id)}/story.json`)).json():m.data)}catch(e){console.error('Could not open story:',e);$('#text').textContent='تعذر تحميل الرواية';return}
+  try{
+    let story=STORY_CACHE.get(id);
+    if(!story){
+      if(m.src==='repo')story=await(await fetch(`stories/${encodeURIComponent(id)}/story.json`)).json();
+      else{
+        const response=await fetch(`/api/library?story=${encodeURIComponent(id)}`);
+        const result=await response.json();
+        if(!response.ok)throw new Error(result.error||`HTTP ${response.status}`);
+        story=result.story;
+      }
+      if(!story)throw new Error('ملف الرواية غير موجود');
+      STORY_CACHE.set(id,story);
+    }
+    ST=upgrade(story);
+  }catch(e){console.error('Could not open story:',e);$('#text').textContent='تعذر تحميل الرواية. تحقق من اتصال الإنترنت وحاول مجدداً.';return}
+  activeMarkColor=null;
   ST.id=id;buildDict(ST);
   S.speak=speechPreference===null?ST.lang==='en':speechPreference;applyS();
   const p=prog(id);ci=Math.min(c??p.ch??0,ST.chapters.length-1);
@@ -544,7 +682,7 @@ async function openCollection(id){
     </section>
     <div class="collection-parts">${parts.length?parts.map((part,i)=>`
       <a class="collection-part" href="${part.storyId?`#/s/${encodeURIComponent(part.storyId)}`:`#/collection/${encodeURIComponent(id)}/${i}`}">
-        <div class="collection-part-thumb">${part.coverUrl?`<img loading="lazy" src="${esc(part.coverUrl)}" alt="">`:`<div class="collection-part-placeholder">${i+1}</div>`}</div>
+        <div class="collection-part-thumb">${part.coverUrl?`<img loading="lazy" decoding="async" src="${esc(part.coverUrl)}" alt="">`:`<div class="collection-part-placeholder">${i+1}</div>`}</div>
         <div class="collection-part-info"><b>${esc(part.titleAr||part.title||`الفصل ${i+1}`)}</b><small>${esc(part.author||data.author||m.author||'')}</small></div>
       </a>`).join(''):'<p class="note">لا توجد فصول مضافة لهذه القائمة بعد.</p>'}</div>`;
   document.title=`${data.titleAr||data.title||m.title} • مكتبة عقلاني`;
@@ -620,7 +758,7 @@ async function studioMutation(payload,text,successText){
     const result=await postLibraryWithProgress(payload,pct=>setStudioOperation(pct<45?Math.max(12,pct):pct<90?Math.max(45,pct):Math.max(90,pct)));
     setStudioOperation(96,'جارٍ تحديث بيانات الاستوديو…');
     await loadAdminData(false);
-    await loadLib();
+    await loadLib(true);
     finishStudioOperation(successText,'تم تحديث GitHub والمكتبة بنجاح.');
     return result;
   }catch(error){
@@ -706,8 +844,7 @@ async function openCollectionEditor(id){
   $('#dlg').hidden=false;
   $('#closeCollectionEdit').onclick=()=>$('#dlg').hidden=true;
   $('#saveCollectionEdit').onclick=async()=>{
-    const coverFile=$('#editCollectionCover').files[0];let cover=null;
-    if(coverFile){const dataUrl=await rd(coverFile,true);cover={type:coverFile.type,base64:dataUrl.split(',')[1]}}
+    const coverFile=$('#editCollectionCover').files[0];const cover=coverFile?await optimizeCover(coverFile):null;
     try{
       await studioMutation({action:'updateCollection',id,password:ADMIN.password,title:$('#editCollectionTitle').value.trim(),description:$('#editCollectionDescription').value.trim(),cover,removeCover:$('#editCollectionRemoveCover').checked},'جارٍ حفظ تعديل القائمة…','تم تعديل القائمة ✓');
       $('#dlg').hidden=true;
@@ -724,8 +861,7 @@ async function openStoryEditor(id){
   $('#dlg').hidden=false;
   $('#closeStoryEdit').onclick=()=>$('#dlg').hidden=true;
   $('#saveStoryEdit').onclick=async()=>{
-    const coverFile=$('#editStoryCover').files[0];let cover=null;
-    if(coverFile){const dataUrl=await rd(coverFile,true);cover={type:coverFile.type,base64:dataUrl.split(',')[1]}}
+    const coverFile=$('#editStoryCover').files[0];const cover=coverFile?await optimizeCover(coverFile):null;
     try{
       await studioMutation({action:'updateStory',id,password:ADMIN.password,title:$('#editStoryTitle').value.trim(),author:$('#editStoryAuthor').value.trim(),description:$('#editStoryDescription').value.trim(),cover,removeCover:$('#editStoryRemoveCover').checked},'جارٍ حفظ تعديل الرواية…','تم تعديل الرواية ✓');
       $('#dlg').hidden=true;
@@ -733,18 +869,16 @@ async function openStoryEditor(id){
   };
 }
 function openDirectCollection(){
-  $('#mbox').innerHTML=`<b style="font-size:18px">نشر قائمة مباشرة</b><label class="upload-field"><span>العنوان</span><input id="directCollectionTitle" type="text" maxlength="120"></label><label class="upload-field"><span>الوصف</span><textarea id="directCollectionDescription" maxlength="1000"></textarea></label><label class="upload-field"><span>الغلاف: 1280×720 بكسل (16:9)، حتى 1.5 ميجابايت</span><input id="directCollectionCover" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label><div class="seg"><button class="btn p" id="saveDirectCollection">نشر الآن</button><button class="btn" id="closeDirectCollection">إلغاء</button></div>`;
+  $('#mbox').innerHTML=`<b style="font-size:18px">نشر قائمة مباشرة</b><label class="upload-field"><span>العنوان</span><input id="directCollectionTitle" type="text" maxlength="120"></label><label class="upload-field"><span>الوصف</span><textarea id="directCollectionDescription" maxlength="1000"></textarea></label><label class="upload-field"><span>الغلاف: 1280×720 بكسل (16:9). تُضغط الصور الكبيرة تلقائياً</span><input id="directCollectionCover" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label><div class="seg"><button class="btn p" id="saveDirectCollection">نشر الآن</button><button class="btn" id="closeDirectCollection">إلغاء</button></div>`;
   $('#dlg').hidden=false;
   $('#closeDirectCollection').onclick=()=>$('#dlg').hidden=true;
   $('#saveDirectCollection').onclick=async()=>{
     const file=$('#directCollectionCover').files[0];if(!file)return toast('اختر غلافاً');
-    if(file.size>1.5*1024*1024)return toast('حجم الغلاف أكبر من 1.5 ميجابايت');
-    const dataUrl=await rd(file,true);
-    try{await studioMutation({action:'directPublishCollection',password:ADMIN.password,title:$('#directCollectionTitle').value.trim(),description:$('#directCollectionDescription').value.trim(),cover:{type:file.type,base64:dataUrl.split(',')[1]}},'جارٍ رفع ونشر القائمة…','تم نشر القائمة مباشرة ✓');$('#dlg').hidden=true}catch(error){toast(error.message||'تعذر النشر')}
+    try{const cover=await optimizeCover(file);await studioMutation({action:'directPublishCollection',password:ADMIN.password,title:$('#directCollectionTitle').value.trim(),description:$('#directCollectionDescription').value.trim(),cover},'جارٍ رفع ونشر القائمة…','تم نشر القائمة مباشرة ✓');$('#dlg').hidden=true}catch(error){toast(error.message||'تعذر النشر')}
   };
 }
 function openDirectStory(){
-  $('#mbox').innerHTML=`<b style="font-size:18px">نشر رواية مباشرة</b><label class="upload-field"><span>اسم الراوي/المساهم</span><input id="directStoryName" type="text" maxlength="80" value="${esc(ADMIN.name)}"></label><label class="upload-field"><span>العنوان</span><input id="directStoryTitle" type="text" maxlength="120"></label><label class="upload-field"><span>ملف story.json</span><input id="directStoryFile" type="file" accept=".json,application/json"></label><label class="upload-field"><span>غلاف اختياري: 1280×720 بكسل (16:9)، حتى 1.5 ميجابايت</span><input id="directStoryCover" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label><div class="seg"><button class="btn p" id="saveDirectStory">نشر الآن</button><button class="btn" id="closeDirectStory">إلغاء</button></div>`;
+  $('#mbox').innerHTML=`<b style="font-size:18px">نشر رواية مباشرة</b><label class="upload-field"><span>اسم الراوي/المساهم</span><input id="directStoryName" type="text" maxlength="80" value="${esc(ADMIN.name)}"></label><label class="upload-field"><span>العنوان</span><input id="directStoryTitle" type="text" maxlength="120"></label><label class="upload-field"><span>ملف story.json</span><input id="directStoryFile" type="file" accept=".json,application/json"></label><label class="upload-field"><span>غلاف اختياري: 1280×720 بكسل (16:9). تُضغط الصور الكبيرة تلقائياً</span><input id="directStoryCover" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label><div class="seg"><button class="btn p" id="saveDirectStory">نشر الآن</button><button class="btn" id="closeDirectStory">إلغاء</button></div>`;
   $('#dlg').hidden=false;
   $('#closeDirectStory').onclick=()=>$('#dlg').hidden=true;
   $('#saveDirectStory').onclick=async()=>{
@@ -753,7 +887,7 @@ function openDirectStory(){
     try{story=JSON.parse(await rd(file,false))}catch(e){return toast('ملف story.json غير صالح')}
     const title=$('#directStoryTitle').value.trim();if(!title&&!story.title&&!story.titleAr)return toast('أدخل عنوان الرواية');
     const coverFile=$('#directStoryCover').files[0];let cover=null;
-    if(coverFile){if(coverFile.size>1.5*1024*1024)return toast('حجم الغلاف أكبر من 1.5 ميجابايت');const dataUrl=await rd(coverFile,true);cover={type:coverFile.type,base64:dataUrl.split(',')[1]}}
+    if(coverFile)cover=await optimizeCover(coverFile);
     try{await studioMutation({action:'directPublishStory',password:ADMIN.password,name:$('#directStoryName').value.trim(),title:title||story.titleAr||story.title,story,cover},'جارٍ رفع ونشر الرواية…','تم نشر الرواية مباشرة ✓');$('#dlg').hidden=true}catch(error){toast(error.message||'تعذر النشر')}
   };
 }
@@ -777,7 +911,28 @@ $('#directPublishCollection').onclick=()=>openDirectCollection();
 $('#developerPassword').addEventListener('keydown',e=>{if(e.key==='Enter')$('#developerLoginButton').click()});
 function askToCompleteWish(id){return updateWishStatus(id,'implemented')}
 /* ===== الاستيراد ===== */
-const rd=(f,u)=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;u?r.readAsDataURL(f):r.readAsText(f)});
+const rd=(f,u)=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=()=>no(r.error||new Error('تعذرت قراءة الملف'));u?r.readAsDataURL(f):r.readAsText(f)});
+async function optimizeCover(file){
+  const maxBytes=1.5*1024*1024;
+  if(file.size<=maxBytes)return {type:file.type,base64:(await rd(file,true)).split(',')[1]};
+  let bitmap;
+  try{bitmap=await createImageBitmap(file)}catch(error){throw new Error('تعذر فتح صورة الغلاف لضغطها')}
+  try{
+    const scale=Math.min(1,1600/bitmap.width,900/bitmap.height);
+    let width=Math.max(1,Math.round(bitmap.width*scale)),height=Math.max(1,Math.round(bitmap.height*scale));
+    for(let attempt=0;attempt<7;attempt++){
+      const canvas=document.createElement('canvas');canvas.width=width;canvas.height=height;
+      const context=canvas.getContext('2d');if(!context)throw new Error('المتصفح لا يدعم ضغط صورة الغلاف');
+      context.drawImage(bitmap,0,0,width,height);
+      const quality=[.86,.76,.66,.58][Math.min(attempt,3)];
+      const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/webp',quality));
+      if(!blob)throw new Error('تعذر ضغط صورة الغلاف');
+      if(blob.size<=maxBytes)return {type:blob.type||'image/webp',base64:(await rd(blob,true)).split(',')[1]};
+      width=Math.max(1,Math.round(width*.78));height=Math.max(1,Math.round(height*.78));
+    }
+    throw new Error('الغلاف ما زال كبيراً بعد الضغط؛ اختر صورة أصغر');
+  }finally{bitmap.close?.()}
+}
 const fp=f=>f.webkitRelativePath||f.name;
 function drawLoc(){$('#loc').innerHTML=LIB.filter(m=>m.src==='local').map(m=>`<div class="lrow"><span>${esc(m.titleAr||m.title)}</span><button class="btn d" data-del="${esc(m.id)}">🗑️</button></div>`).join('')||'<p>لا يوجد</p>'}
 async function importFiles(files){
@@ -800,6 +955,14 @@ async function loadDemos(){for(const n of['demo-poetry','demo-prose-ar','demo-en
 document.addEventListener('click',e=>{const t=e.target,g=s=>t.closest(s);
   const studioTab=g('[data-studio-tab]');if(studioTab){openStudioTab(studioTab.dataset.studioTab);return}
   const openStudio=g('[data-open-studio]');if(openStudio){openStudioTab(openStudio.dataset.openStudio);return}
+  const summaryToggle=g('[data-summary-toggle]');if(summaryToggle){const summary=$('#storySummary'),expanded=summaryToggle.getAttribute('aria-expanded')==='true';summary.hidden=expanded;summaryToggle.setAttribute('aria-expanded',String(!expanded));summaryToggle.textContent=expanded?'📝 عرض الملخص':'إخفاء الملخص';return}
+  const markFilter=g('[data-mark-filter]');if(markFilter){activeMarkColor=activeMarkColor===markFilter.dataset.markFilter?null:markFilter.dataset.markFilter;$$('[data-mark-filter]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.markFilter===activeMarkColor)));document.documentElement.style.setProperty('--active-mark',activeMarkColor||'#7357d5');applyHL();return}
+  const unitOpen=g('[data-unit-open]');if(unitOpen){openSheet(+unitOpen.dataset.unitOpen,null);return}
+  const vocabBack=g('[data-vocab-back]');if(vocabBack){vocabStack.pop();const detail=$('#vocabDetail'),entry=vocabStack[vocabStack.length-1];if(entry){detail.innerHTML=renderVocabularyDetail(entry);detail.hidden=false}else detail.hidden=true;return}
+  const vocabRelated=g('[data-vocab-related]')||g('[data-vocab-word]');if(vocabRelated){const entry=findVocabularyEntry(vocabRelated.dataset.vocabRelated||vocabRelated.dataset.vocabWord);if(!entry)return toast('لا توجد تفاصيل إضافية لهذه الكلمة');vocabStack.push(entry);const detail=$('#vocabDetail');if(detail){detail.innerHTML=renderVocabularyDetail(entry);detail.hidden=false}return}
+  const questionOpen=g('[data-question-open]');if(questionOpen){const card=questionOpen.closest('[data-question-card]'),content=$('.question-content',card),open=content.hidden,panel=panelsOf(ST).find(item=>item.id===sh.tab),items=U(sh.ui)[panel?.field||'questions']||[],item=items[+questionOpen.dataset.questionOpen],range=item.r??item.i;content.hidden=!open;card.classList.toggle('on',open);sh.hl=open?(range??[0,Math.max(0,toks(U(sh.ui)).length-1)]):null;applyHL();return}
+  const questionAnswer=g('[data-question-answer]');if(questionAnswer){const card=questionAnswer.closest('[data-question-card]'),answer=$('.question-answer',card),blank=$('.essay-dots',card);answer.hidden=!answer.hidden;if(blank&&questionAnswer.dataset.essayAnswer){blank.textContent=answer.hidden?'........................................................':questionAnswer.dataset.essayAnswer;questionAnswer.hidden=!answer.hidden}return}
+  const questionChoice=g('[data-question-choice]');if(questionChoice){const card=questionChoice.closest('[data-question-card]'),panel=panelsOf(ST).find(item=>item.id===sh.tab),item=(U(sh.ui)[panel?.field||'questions']||[])[+$('[data-question-open]',card).dataset.questionOpen],selected=+questionChoice.dataset.questionChoice;$$('[data-question-choice]',card).forEach(button=>button.classList.toggle('selected',button===questionChoice));const expected=item.correctIndex??item.correct;const answerText=String(item.answer??'');const selectedText=String((item.options||[])[selected]?.text||(item.options||[])[selected]);const isCorrect=expected!=null?String(expected)===String(selected)||String(expected)===selectedText:answerText&&answerText===selectedText;const feedback=$('[data-question-feedback]',card);if(feedback)feedback.textContent=isCorrect?'إجابة صحيحة ✓':expected!=null||answerText?'حاول مرة أخرى':'تم اختيار الإجابة';const answer=$('.question-answer',card);if(isCorrect&&answer)answer.hidden=false;return}
   if(g('[data-demo]'))return loadDemos();
   const wishSearch=g('[data-wish-search]');if(wishSearch){$('#wishTitle').value=wishSearch.dataset.wishSearch;$('#wishes').scrollIntoView({behavior:'smooth'});$('#wishName').focus();return}
   const wishDone=g('[data-wish-done]');if(wishDone)return askToCompleteWish(wishDone.dataset.wishDone);
@@ -834,18 +997,21 @@ $('#dSearch').oninput=e=>{$('#q').value=e.target.value;drawHome();$('#library').
 $('#dSearchGo').onclick=()=>{$('#dSearch').dispatchEvent(new Event('input'));closeDrawer()};
 $('#bSearch').onclick=()=>{openDrawer();setTimeout(()=>$('#dSearch').focus(),280)};
 $('#wishForm').onsubmit=async e=>{e.preventDefault();const button=$('#wishForm button[type=submit]');button.disabled=true;
-  try{await postLibrary({action:'wish',name:$('#wishName').value,title:$('#wishTitle').value});$('#wishForm').reset();await loadLib();toast('تم تسجيل رغبتك للجميع ✓')}
+  try{await postLibrary({action:'wish',name:$('#wishName').value,title:$('#wishTitle').value});$('#wishForm').reset();await loadLib(true);toast('تم تسجيل رغبتك للجميع ✓')}
   catch(error){console.error('Could not submit wish:',error);toast(error.message||'تعذر تسجيل الرغبة')}
   finally{button.disabled=false}};
 $('#collectionCover').onchange=async e=>{
   const file=e.target.files[0];
-  if(!file){$('#collectionCoverPreview').hidden=true;return}
-  if(!/^image\/(png|jpeg|webp|gif)$/.test(file.type)||file.size>1.5*1024*1024){
+  const preview=$('#collectionCoverPreview');
+  if(preview.dataset.objectUrl){URL.revokeObjectURL(preview.dataset.objectUrl);delete preview.dataset.objectUrl}
+  if(!file){preview.hidden=true;return}
+  if(!/^image\/(png|jpeg|webp|gif)$/.test(file.type)){
     e.target.value='';$('#collectionCoverPreview').hidden=true;
-    return toast('اختر صورة PNG أو JPEG أو WebP أو GIF لا يتجاوز حجمها 1.5 ميجابايت');
+    return toast('اختر صورة PNG أو JPEG أو WebP أو GIF');
   }
-  $('#collectionCoverPreview').src=await rd(file,true);
-  $('#collectionCoverPreview').hidden=false;
+  preview.dataset.objectUrl=URL.createObjectURL(file);
+  preview.src=preview.dataset.objectUrl;
+  preview.hidden=false;
 };
 $('#createCollectionForm').onsubmit=async e=>{
   e.preventDefault();
@@ -856,8 +1022,7 @@ $('#createCollectionForm').onsubmit=async e=>{
   const text=$('#collectionProgressText'),detail=$('#collectionProgressDetail');
   progress.hidden=false;bar.style.width='4%';percent.textContent='4%';text.textContent='جارٍ تجهيز القائمة…';
   try{
-    const dataUrl=await rd(file,true);
-    const cover={type:file.type,base64:dataUrl.split(',')[1]};
+    const cover=await optimizeCover(file);
     const update=pct=>{
       bar.style.width=Math.max(4,pct)+'%';percent.textContent=Math.max(4,pct)+'%';
       text.textContent=pct<45?'جارٍ رفع صورة الغلاف…':pct<90?'جارٍ إرسال القائمة للمراجعة…':'جارٍ إنهاء الإرسال…';
@@ -907,8 +1072,7 @@ $('#upSubmit').onclick=async()=>{
     let cover=null;
     if(coverFile){
       text.textContent='جارٍ قراءة صورة الغلاف…';
-      const dataUrl=await rd(coverFile,true);
-      cover={type:coverFile.type,base64:dataUrl.split(',')[1]};
+      cover=await optimizeCover(coverFile);
     }
     const setProgress=(pct)=>{const value=Math.max(pct,3);bar.style.width=value+'%';percent.textContent=value+'%';$('#uploadProgress .upload-progress-track').classList.toggle('waiting',value>=45&&value<100);if(value<45){text.textContent='جارٍ إرسال الملف إلى الخادم…'}else if(value<90){text.textContent='جارٍ حفظه وإرساله للمراجعة…'}else{text.textContent='جارٍ إنهاء الإرسال…'}};
     setProgress(8);
