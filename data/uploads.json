@@ -382,6 +382,20 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-14T07:47:57.952Z",
       "cover": "cover.jpg"
+    },
+    {
+      "id": "آية-الكرسي-البقرة-٢٥٥-a8250e6c",
+      "title": "آية الكرسي — البقرة ٢٥٥",
+      "titleAr": "آية الكرسي — البقرة ٢٥٥",
+      "author": "مكتبة عقلاني",
+      "lang": "ar",
+      "type": "prose",
+      "kind": "story",
+      "color": "#1b2a4a",
+      "collection": null,
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-14T11:28:22.051Z",
+      "cover": "cover.png"
     }
   ]
 }
