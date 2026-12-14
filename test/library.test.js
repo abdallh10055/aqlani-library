@@ -55,14 +55,14 @@ process.env.GITHUB_TOKEN = 'test-token';
 process.env.UPLOAD_PASSWORD = 'test-password';
 const handler = require('../api/library');
 
-async function request(method, body) {
+async function request(method, body, query = {}) {
   const response = {
     headers: {},
     setHeader(name, value) { this.headers[name] = value; },
     end(value) { this.body = value; }
   };
-  await handler({ method, body }, response);
-  return { status: response.statusCode, data: JSON.parse(response.body) };
+  await handler({ method, body, query }, response);
+  return { status: response.statusCode, data: JSON.parse(response.body), headers: response.headers };
 }
 
 test('public submissions remain hidden until an authenticated developer approves them', async () => {
@@ -116,7 +116,11 @@ test('public submissions remain hidden until an authenticated developer approves
   response = await request('GET');
   assert.equal(response.data.stories.length, 1);
   assert.equal(response.data.stories[0].uploadedBy, 'قارئ');
-  assert.equal(response.data.stories[0].data.chapters.length, 1);
+  assert.equal(response.data.stories[0].data, undefined);
+  assert.equal(response.data.stories[0].count, 1);
+  response = await request('GET', undefined, { story: id });
+  assert.equal(response.status, 200);
+  assert.equal(response.data.story.chapters.length, 1);
   response = await request('POST', { action: 'adminData', password: 'test-password' });
   assert.equal(response.data.published.length, 2);
 
@@ -336,6 +340,29 @@ test('wish status remains protected by the developer password', async () => {
   });
   assert.equal(response.status, 200);
   assert.equal(JSON.parse(files.get('data/wishes.json')).wishes[0].status, 'implemented');
+});
+
+test('public library metadata does not include story content and story data is fetched on demand', async () => {
+  const story = { title: 'قصة مفهرسة', chapters: [{ units: [{ t: 'محتوى ثقيل' }] }] };
+  files.set('data/uploads.json', JSON.stringify({ uploads: [{
+    id: 'manual-story',
+    title: 'قصة مفهرسة',
+    titleAr: 'قصة مفهرسة',
+    cover: null
+  }] }));
+  files.set('stories/manual-story/story.json', JSON.stringify(story));
+
+  const libraryResponse = await request('GET');
+  assert.equal(libraryResponse.data.stories[0].data, undefined);
+  assert.equal(libraryResponse.data.stories[0].count, 1);
+  assert.match(libraryResponse.headers['Cache-Control'], /max-age=60/);
+
+  const storyResponse = await request('GET', undefined, { story: 'manual-story' });
+  assert.deepEqual(storyResponse.data.story, story);
+  const missingResponse = await request('GET', undefined, { story: 'unknown-story' });
+  assert.equal(missingResponse.status, 404);
+  const invalidResponse = await request('GET', undefined, { story: '../data/uploads.json' });
+  assert.equal(invalidResponse.status, 400);
 });
 
 test('developer studio exposes tabs and operation progress feedback', () => {

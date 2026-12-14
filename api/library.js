@@ -13,10 +13,10 @@ const COVER_TYPES = {
   'image/gif': 'gif'
 };
 
-function jsonResponse(res, status, value) {
+function jsonResponse(res, status, value, cacheControl = 'no-store') {
   res.statusCode = status;
   res.setHeader('Content-Type', 'application/json; charset=utf-8');
-  res.setHeader('Cache-Control', 'no-store');
+  res.setHeader('Cache-Control', cacheControl);
   res.end(JSON.stringify(value));
 }
 
@@ -133,6 +133,7 @@ function storyRecord(name, title, story, id, cover) {
     type: story.type || 'prose',
     kind: story.kind || (story.chapters.length > 1 ? 'novel' : 'story'),
     color: story.color || '',
+    count: story.chapters.length,
     collection: null,
     uploadedBy: name,
     createdAt: new Date().toISOString(),
@@ -306,19 +307,15 @@ async function readLibrary() {
     getRepoJson('data/collections.json', { collections: [] }),
     getRepoJson('stories/index.json', { stories: [] })
   ]);
-  const uploads = await Promise.all((uploadsFile.uploads || []).map(async item => {
-    const storyFile = await getRepoFile(`stories/${item.id}/story.json`);
-    const story = storyFile ? JSON.parse(storyFile.text) : null;
-    return story ? {
-      ...item,
-      data: story,
-      coverUrl: item.cover
-        ? `${RAW_ROOT}/stories/${encodeURIComponent(item.id)}/${encodeURIComponent(item.cover)}`
-        : null
-    } : null;
-  }));
   const repositoryStories = new Map((storyIndex.stories || []).map(story => [story.id, story]));
-  const publishedStories = new Map(uploads.filter(Boolean).map(story => [story.id, story]));
+  const uploads = (uploadsFile.uploads || []).map(item => ({
+    ...item,
+    count: item.count || repositoryStories.get(item.id)?.count || 1,
+    coverUrl: item.cover
+      ? `${RAW_ROOT}/stories/${encodeURIComponent(item.id)}/${encodeURIComponent(item.cover)}`
+      : null
+  }));
+  const publishedStories = new Map(uploads.map(story => [story.id, story]));
   const collections = await Promise.all((collectionsFile.collections || []).map(async collection => ({
     ...collection,
     coverUrl: collection.cover
@@ -338,7 +335,15 @@ async function readLibrary() {
       };
     }))
   })));
-  return { stories: uploads.filter(Boolean), collections, wishes: wishesFile.wishes || [] };
+  return { stories: uploads, collections, wishes: wishesFile.wishes || [] };
+}
+
+async function readPublishedStory(id) {
+  if (typeof id !== 'string' || !id || id.length > 120 || /[\\/?#]/.test(id) || id.includes('..')) {
+    return { status: 400, error: 'معرّف الرواية غير صالح' };
+  }
+  const story = await getRepoJson(`stories/${id}/story.json`, null);
+  return story ? { status: 200, story } : { status: 404, error: 'الرواية غير موجودة' };
 }
 
 async function adminData(body) {
@@ -637,7 +642,13 @@ module.exports = async function handler(req, res) {
         example: 'curl -H "Content-Type: application/json" -d \'{"action":"adminData","password":"..."}\' /api/library'
       });
     }
-    if (req.method === 'GET') return jsonResponse(res, 200, await readLibrary());
+    if (req.method === 'GET') {
+      if (req.query?.story) {
+        const { status, ...payload } = await readPublishedStory(req.query.story);
+        return jsonResponse(res, status, payload, 'public, max-age=30, stale-while-revalidate=60');
+      }
+      return jsonResponse(res, 200, await readLibrary(), 'public, max-age=60, stale-while-revalidate=300');
+    }
     if (req.method !== 'POST') {
       res.setHeader('Allow', 'GET, POST');
       return jsonResponse(res, 405, { error: 'Method not allowed' });
