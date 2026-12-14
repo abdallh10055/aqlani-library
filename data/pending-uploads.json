@@ -1,21 +1,3 @@
 {
-  "submissions": [
-    {
-      "id": "vocabulary-vocabularystudy-أصداء-الماضي-f726378d",
-      "title": "vocabulary & vocabularystudy - أصداء الماضي",
-      "titleAr": "دراسة المفردات - أصداء الماضي",
-      "author": "Ministry of Education",
-      "lang": "en",
-      "type": "prose",
-      "kind": "story",
-      "color": "#2b50e0",
-      "collection": {
-        "mode": "existing",
-        "id": "قصة-the-lost-world-تانية-بكالوريا-36e57b1b"
-      },
-      "uploadedBy": "عبدالله قريطم",
-      "createdAt": "2026-12-14T07:29:42.827Z",
-      "cover": "cover.jpg"
-    }
-  ]
+  "submissions": []
 }
