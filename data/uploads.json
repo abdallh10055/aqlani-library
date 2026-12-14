@@ -396,6 +396,20 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-14T11:28:22.051Z",
       "cover": "cover.png"
+    },
+    {
+      "id": "آية-النور-النور-٣٥-0adc5845",
+      "title": "آية النور — النور ٣٥",
+      "titleAr": "آية النور — النور ٣٥",
+      "author": "مكتبة عقلاني",
+      "lang": "ar",
+      "type": "prose",
+      "kind": "story",
+      "color": "#0d3b33",
+      "collection": null,
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-14T11:28:45.173Z",
+      "cover": "cover.png"
     }
   ]
 }
