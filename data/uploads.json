@@ -410,6 +410,20 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-14T11:28:45.173Z",
       "cover": "cover.png"
+    },
+    {
+      "id": "آية-الد-ين-البقرة-٢٨٢-02d4dd08",
+      "title": "آية الدَّين — البقرة ٢٨٢",
+      "titleAr": "آية الدَّين — البقرة ٢٨٢",
+      "author": "مكتبة عقلاني",
+      "lang": "ar",
+      "type": "prose",
+      "kind": "story",
+      "color": "#3b0d18",
+      "collection": null,
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-14T11:29:05.383Z",
+      "cover": "cover.png"
     }
   ]
 }
