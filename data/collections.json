@@ -103,7 +103,16 @@
       "description": "english",
       "cover": "cover.jpg",
       "coverType": "img",
-      "createdAt": "2026-12-14T07:44:37.079Z"
+      "createdAt": "2026-12-14T07:44:37.079Z",
+      "parts": [
+        {
+          "id": "vocabulary-vocabulary-study-480648f9",
+          "storyId": "vocabulary-vocabulary-study-480648f9",
+          "title": "vocabulary  &vocabulary study",
+          "titleAr": "كتاب المفردات",
+          "author": "عبدالله قريطم"
+        }
+      ]
     }
   ]
 }
