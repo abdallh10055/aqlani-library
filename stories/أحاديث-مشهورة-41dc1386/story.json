@@ -1,5 +1,5 @@
 {
-  "title": "Famous Hadiths",
+  "title": "أحاديث مشهورة",
   "titleAr": "أحاديث مشهورة",
   "author": "مكتبة عقلاني",
   "lang": "ar",
@@ -295,5 +295,6 @@
       "root": "ع ل م",
       "n": "شرح مبسّط"
     }
-  }
+  },
+  "description": ""
 }
