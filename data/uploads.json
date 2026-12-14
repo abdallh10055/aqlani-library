@@ -181,7 +181,8 @@
       },
       "uploadedBy": "Aqlani Library",
       "createdAt": "2026-12-13T12:12:13.840Z",
-      "cover": null
+      "cover": "cover.png",
+      "description": ""
     },
     {
       "id": "vocabulary-lesson-3-2b319d5a",
