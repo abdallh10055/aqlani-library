@@ -1,3 +1,22 @@
 {
-  "submissions": []
+  "submissions": [
+    {
+      "id": "تدريبات-على-المفردات-الوحدة-الثالثة-l4-5-5c9ece9b",
+      "title": "تدريبات على المفردات - الوحدة الثالثة L4,5",
+      "titleAr": "تدريبات على المفردات - الوحدة الثالثة",
+      "author": "Ministry of Education",
+      "lang": "en",
+      "type": "prose",
+      "kind": "story",
+      "color": "#2b50e0",
+      "count": 3,
+      "collection": {
+        "mode": "existing",
+        "id": "lesson-4-5-unit-3-تانية-بكالوريا-d895fac1"
+      },
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-14T14:34:59.498Z",
+      "cover": null
+    }
+  ]
 }
