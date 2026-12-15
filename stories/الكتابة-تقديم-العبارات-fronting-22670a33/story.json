@@ -1,0 +1,508 @@
+{
+  "title": "Writing in Action: Fronting",
+  "titleAr": "الكتابة: تقديم العبارات (Fronting)",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "درس Writing in Action لوحدة Food Waste: أنواع Fronting مع وبدون قلب الترتيب، وأمثلتها من الكتاب، ثم تدريبات الكتاب الستة عشر.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#2b50e0",
+  "summary": "Fronting هو نقل كلمة أو عبارة إلى بداية الجملة لإبرازها في الكتابة الرسمية والتقارير. يشرح الدرس اثني عشر نوعًا بدون قلب الترتيب وثمانية أنواع مع القلب (Inversion)، ثم تدريبات.",
+  "panels": [
+    "translation",
+    "meaning",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "What is Fronting?",
+      "titleAr": "ما هو Fronting؟",
+      "units": [
+        {
+          "t": "Food waste is a serious problem in Egypt.",
+          "ar": "هدر الطعام مشكلة خطيرة في مصر.",
+          "m": "الجملة في ترتيبها العادي: Subject + Verb + Object / Complement / Adverbial."
+        },
+        {
+          "t": "In Egypt, food waste is a serious problem.",
+          "ar": "في مصر، هدر الطعام مشكلة خطيرة.",
+          "m": "Fronting: نقل عبارة (هنا In Egypt) إلى بداية الجملة لإبرازها. الوظيفة: التأكيد على المكان."
+        },
+        {
+          "t": "Bread goes bad quickly as a result of poor storage.",
+          "ar": "يفسد الخبز سريعًا نتيجة سوء التخزين.",
+          "m": "الترتيب العادي: النتيجة أولًا ثم السبب."
+        },
+        {
+          "t": "As a result of poor storage, bread goes bad quickly.",
+          "ar": "نتيجة لسوء التخزين، يفسد الخبز سريعًا.",
+          "m": "Fronting: تقديم عبارة السبب على النتيجة لإبراز السبب."
+        },
+        {
+          "t": "I have never seen so much food wasted.",
+          "ar": "لم أرَ قط كل هذا الهدر في الطعام.",
+          "m": "ترتيب عادي مع ظرف نفي (never)."
+        },
+        {
+          "t": "Never have I seen so much food wasted.",
+          "ar": "لم أرَ قط كل هذا الهدر في الطعام.",
+          "m": "Fronting with inversion: بعد نقل الظرف المنفي إلى البداية يُقلب ترتيب الفعل المساعد والفاعل (have I)."
+        }
+      ]
+    },
+    {
+      "title": "Fronting without inversion",
+      "titleAr": "Fronting بدون قلب الترتيب",
+      "units": [
+        {
+          "t": "In Egypt, food waste is a serious problem.",
+          "ar": "في مصر، هدر الطعام مشكلة خطيرة.",
+          "m": "النوع: 1. Place phrase — الوظيفة: إبراز مكان الحدث. التركيب: عبارة مكان + فاصلة + فاعل + فعل."
+        },
+        {
+          "t": "During Ramadan, we buy more food than we need.",
+          "ar": "خلال رمضان، نشتري طعامًا أكثر مما نحتاج.",
+          "m": "النوع: 2. Time phrase — الوظيفة: إبراز زمن الحدث. التركيب: عبارة زمن + فاصلة + فاعل + فعل."
+        },
+        {
+          "t": "Because of poor storage, bread goes bad quickly.",
+          "ar": "بسبب سوء التخزين، يفسد الخبز سريعًا.",
+          "m": "النوع: 3. Cause phrase — الوظيفة: تقديم السبب قبل النتيجة. ملاحظة: because of / due to / as a result of + اسم أو gerund، أما because / as / since + جملة كاملة."
+        },
+        {
+          "t": "As a result of the bad weather, the flight was delayed.",
+          "ar": "نتيجة للطقس السيئ، تأخرت الرحلة.",
+          "m": "النوع: 4. Result phrase — الوظيفة: إبراز النتيجة. التركيب: عبارة نتيجة + فاصلة + فاعل + فعل."
+        },
+        {
+          "t": "Unlike some dry countries, Egypt grows many crops.",
+          "ar": "على خلاف بعض الدول الجافة، تزرع مصر محاصيل كثيرة.",
+          "m": "النوع: 5. Contrast phrase — الوظيفة: إظهار التباين من البداية. ملاحظة: Unlike + عبارة اسمية."
+        },
+        {
+          "t": "Despite clear labels, some people misunderstand food dates.",
+          "ar": "رغم وضوح الملصقات، يخطئ بعض الناس في فهم تواريخ الطعام.",
+          "m": "النوع: 6. Concession phrase / clause — الوظيفة: إظهار تناقض غير متوقع. ملاحظة: Despite / in spite of + اسم أو gerund، أما Although / even though + جملة كاملة."
+        },
+        {
+          "t": "This problem, we cannot ignore.",
+          "ar": "هذه المشكلة لا يمكننا تجاهلها.",
+          "m": "النوع: 7. Object fronting — الوظيفة: إبراز المفعول به. التركيب: مفعول + فاعل + فعل. تُستخدم بحذر لأنها درامية."
+        },
+        {
+          "t": "According to the report, food waste can be reduced.",
+          "ar": "وفقًا للتقرير، يمكن تقليل هدر الطعام.",
+          "m": "النوع: 8. Prepositional phrase — الوظيفة: تقديم معلومات خلفية أولًا. التركيب: عبارة جار ومجرور + فاصلة + فاعل + فعل."
+        },
+        {
+          "t": "Stored incorrectly, fresh food goes bad quickly.",
+          "ar": "عند تخزينه بشكل غير صحيح، يفسد الطعام الطازج سريعًا.",
+          "m": "النوع: 9. Participial phrase — الوظيفة: الاختصار والرسمية. التركيب: V-ing أو past participle + فاصلة + فاعل + فعل. شرط: فاعل العبارة هو نفسه فاعل الجملة الرئيسية."
+        },
+        {
+          "t": "To reduce food waste, families should plan meals carefully.",
+          "ar": "لتقليل هدر الطعام، ينبغي أن تخطط الأسر لوجباتها بعناية.",
+          "m": "النوع: 10. Infinitive phrase — الوظيفة: التعبير عن الغرض بوضوح. التركيب: To + مصدر + فاصلة + فاعل + فعل. مفيدة جدًا في التوصيات والتقارير."
+        },
+        {
+          "t": "What many families need is better planning.",
+          "ar": "ما تحتاجه كثير من الأسر هو تخطيط أفضل.",
+          "m": "النوع: 11. What-clause — الوظيفة: إبراز الفكرة المهمة. التركيب: What + فاعل + فعل + be + الجزء المُبرز."
+        },
+        {
+          "t": "It is poor storage that causes food waste.",
+          "ar": "إن سوء التخزين هو ما يسبب هدر الطعام.",
+          "m": "النوع: 12. It-cleft — الوظيفة: إبراز شخص أو شيء أو زمان أو مكان أو سبب. التركيب: It + be + الجزء المُبرز + that/who + بقية الجملة. who للأشخاص و that لغيرهم."
+        }
+      ]
+    },
+    {
+      "title": "Fronting with inversion",
+      "titleAr": "Fronting مع قلب الترتيب",
+      "units": [
+        {
+          "t": "Never have I seen so much food wasted.",
+          "ar": "لم أرَ قط كل هذا الهدر في الطعام.",
+          "m": "النوع: 1. Negative adverbial — الوظيفة: تأكيد رسمي قوي. التركيب: عبارة منفية/قاصرة + فعل مساعد + فاعل + فعل. مع الأفعال البسيطة نستخدم do / does / did."
+        },
+        {
+          "t": "Only after reading the label did she understand the date.",
+          "ar": "فقط بعد قراءة الملصق فهمت التاريخ.",
+          "m": "النوع: 2. Only expressions — الوظيفة: أن الحدث لا يقع إلا بعد شرط أو زمان أو وسيلة. التركيب: Only + عبارة/جملة + فعل مساعد + فاعل + فعل."
+        },
+        {
+          "t": "Not only does food waste cost money, but it also harms the environment.",
+          "ar": "لا يهدر الطعام المال فحسب، بل يضر بالبيئة أيضًا.",
+          "m": "النوع: 3. Not only — الوظيفة: ربط فكرتين بقوة. التركيب: Not only + فعل مساعد + فاعل + فعل، but + فاعل + also + فعل."
+        },
+        {
+          "t": "No sooner had she opened the package than she noticed the smell.",
+          "ar": "ما إن فتحت العلبة حتى لاحظت الرائحة.",
+          "m": "النوع: 4. No sooner / Hardly / Scarcely — الوظيفة: حدث وقع بعد آخر مباشرة. التركيب: No sooner + had + فاعل + p.p. + than، أو Hardly/Scarcely + had + فاعل + p.p. + when/before."
+        },
+        {
+          "t": "So serious is the problem that action is needed.",
+          "ar": "المشكلة خطيرة إلى حد أن العمل مطلوب.",
+          "m": "النوع: 5. So / Such fronting — الوظيفة: إبراز الدرجة أو الشدة. التركيب: So + صفة/ظرف + فعل مساعد + فاعل + فعل + that، أو Such + عبارة اسمية + فعل + فاعل + that."
+        },
+        {
+          "t": "Most important of all is education.",
+          "ar": "الأهم من كل شيء هو التعليم.",
+          "m": "النوع: 6. Complement fronting — الوظيفة: إبراز صفة أو عبارة اسمية تصف المبتدأ. التركيب: Complement + فعل + فاعل."
+        },
+        {
+          "t": "On the table lay several food packages.",
+          "ar": "على الطاولة كانت موضوعة عدة عبوات طعام.",
+          "m": "النوع: 7. Locative inversion — الوظيفة: تركيز وصفي أو أدبي. التركيب: عبارة مكان + فعل + فاعل اسمي. أفعال شائعة: stand, sit, lie, come, go, remain, appear."
+        },
+        {
+          "t": "Here comes the delivery truck.",
+          "ar": "ها هي شاحنة التوصيل قادمة.",
+          "m": "النوع: 8. Here / There inversion — الوظيفة: الإشارة إلى شيء يظهر أو يوجد أو يحدث. التركيب: Here/There + فعل + فاعل اسمي. مع الضمائر نستخدم الترتيب العادي: Here he comes."
+        }
+      ]
+    },
+    {
+      "title": "Exercises on Fronting",
+      "titleAr": "تدريبات على Fronting",
+      "units": [
+        {
+          "t": "IELTS Getting started: ..... feasts, many families buy more food than they need.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على Fronting.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Choose the correct answer",
+              "question": "IELTS Getting started: ..... feasts, many families buy more food than they need.",
+              "options": [
+                "While",
+                "During",
+                "As a result",
+                "Only"
+              ],
+              "correctIndex": 1,
+              "answer": "b. During",
+              "note": "قبل الاسم feasts نستخدم During وليس While (التي تحتاج جملة)."
+            }
+          ]
+        },
+        {
+          "t": "Getting started: ..... our country, food waste is a serious problem.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على Fronting.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Choose the correct answer",
+              "question": "Getting started: ..... our country, food waste is a serious problem.",
+              "options": [
+                "Although",
+                "Because",
+                "In",
+                "Only"
+              ],
+              "correctIndex": 2,
+              "answer": "c. In",
+              "note": "عبارة المكان In our country تُقدَّم في البداية."
+            }
+          ]
+        },
+        {
+          "t": "3. ..... poor storage, bread goes bad quickly.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على Fronting.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Choose the correct answer",
+              "question": "3. ..... poor storage, bread goes bad quickly.",
+              "options": [
+                "Although",
+                "Despite",
+                "As a result",
+                "Because of"
+              ],
+              "correctIndex": 3,
+              "answer": "d. Because of",
+              "note": "قبل العبارة الاسمية poor storage نستخدم Because of. Despite/Although لا تعطي معنى السبب هنا."
+            }
+          ]
+        },
+        {
+          "t": "4. Families often buy more food than they need during celebrations. ....., they may spend more money than necessary.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على Fronting.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Choose the correct answer",
+              "question": "4. Families often buy more food than they need during celebrations. ....., they may spend more money than necessary.",
+              "options": [
+                "As a result",
+                "Despite this reason",
+                "Because of",
+                "Due to"
+              ],
+              "correctIndex": 0,
+              "answer": "a. As a result",
+              "note": "جملة كاملة قبل الفراغ، وبعدها نتيجة تالية، فنستخدم As a result + فاصلة."
+            }
+          ]
+        },
+        {
+          "t": "5. ..... their neighbors, they waste much food at home.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على Fronting.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Choose the correct answer",
+              "question": "5. ..... their neighbors, they waste much food at home.",
+              "options": [
+                "Although",
+                "Unlike",
+                "Because",
+                "As a result"
+              ],
+              "correctIndex": 1,
+              "answer": "b. Unlike",
+              "note": "المعنى تباين بين الأسر وجيرانها، وUnlike + عبارة اسمية."
+            }
+          ]
+        },
+        {
+          "t": "6. ....., some people still misunderstand food dates.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على Fronting.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Choose the correct answer",
+              "question": "6. ....., some people still misunderstand food dates.",
+              "options": [
+                "Despite the labels are clear",
+                "Because of clear labels",
+                "Despite the clear labels",
+                "Due to clear labels"
+              ],
+              "correctIndex": 2,
+              "answer": "c. Despite the clear labels",
+              "note": "المعنى تناقض (رغم)، وDespite تحتاج اسمًا أو gerund لا جملة: Despite the clear labels."
+            }
+          ]
+        },
+        {
+          "t": "7. ....., food waste can be reduced.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على Fronting.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Choose the correct answer",
+              "question": "7. ....., food waste can be reduced.",
+              "options": [
+                "According to the report",
+                "Because the report",
+                "According the report",
+                "Despite the report says"
+              ],
+              "correctIndex": 0,
+              "answer": "a. According to the report",
+              "note": "العبارة الصحيحة هي According to + اسم، وتُستخدم لتقديم مصدر المعلومات."
+            }
+          ]
+        },
+        {
+          "t": "8. ..... food waste, families should plan meals carefully.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على Fronting.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Choose the correct answer",
+              "question": "8. ..... food waste, families should plan meals carefully.",
+              "options": [
+                "For reducing",
+                "Because reduce",
+                "Reduced",
+                "To reduce"
+              ],
+              "correctIndex": 3,
+              "answer": "d. To reduce",
+              "note": "الغرض يُعبَّر عنه بـ To + مصدر في بداية الجملة."
+            }
+          ]
+        },
+        {
+          "t": "9. ..... correctly, fresh vegetables last longer.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على Fronting.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Choose the correct answer",
+              "question": "9. ..... correctly, fresh vegetables last longer.",
+              "options": [
+                "Storing",
+                "To store",
+                "Because stored",
+                "Stored"
+              ],
+              "correctIndex": 3,
+              "answer": "d. Stored",
+              "note": "المعنى: عند تخزينها بشكل صحيح. الفاعل fresh vegetables هو من يُخزَّن، فنستخدم past participle: Stored correctly."
+            }
+          ]
+        },
+        {
+          "t": "10. ....., better planning.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على Fronting.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Choose the correct answer",
+              "question": "10. ....., better planning.",
+              "options": [
+                "What many families need are",
+                "It is what many families need",
+                "What many families need is",
+                "What do many families need is"
+              ],
+              "correctIndex": 2,
+              "answer": "c. What many families need is",
+              "note": "تركيب What-clause: What + فاعل + فعل + is + الجزء المُبرز (فعل مفرد is)."
+            }
+          ]
+        },
+        {
+          "t": "11. ..... so much food wasted at one family gathering.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على Fronting.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Choose the correct answer",
+              "question": "11. ..... so much food wasted at one family gathering.",
+              "options": [
+                "Never I have seen",
+                "Rarely I saw",
+                "Never have I seen",
+                "Not only I have seen"
+              ],
+              "correctIndex": 2,
+              "answer": "c. Never have I seen",
+              "note": "بعد الظرف المنفي Never في البداية يحدث قلب: Never have I seen."
+            }
+          ]
+        },
+        {
+          "t": "12. ..... the label did she understand the date.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على Fronting.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Choose the correct answer",
+              "question": "12. ..... the label did she understand the date.",
+              "options": [
+                "Only after reading",
+                "After she read",
+                "Because she read",
+                "Despite reading"
+              ],
+              "correctIndex": 0,
+              "answer": "a. Only after reading",
+              "note": "التركيب Only + عبارة + فعل مساعد + فاعل: Only after reading the label did she understand."
+            }
+          ]
+        },
+        {
+          "t": "13. ..... cost money, but it also harms the environment.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على Fronting.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Choose the correct answer",
+              "question": "13. ..... cost money, but it also harms the environment.",
+              "options": [
+                "Food waste not only does",
+                "Not only does food waste",
+                "Not only food waste does",
+                "Not only did food waste costs"
+              ],
+              "correctIndex": 1,
+              "answer": "b. Not only does food waste",
+              "note": "Not only في البداية + فعل مساعد + فاعل + فعل مجرد: Not only does food waste cost money."
+            }
+          ]
+        },
+        {
+          "t": "14. ..... the package than he noticed the smell.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على Fronting.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Choose the correct answer",
+              "question": "14. ..... the package than he noticed the smell.",
+              "options": [
+                "No sooner had he opened",
+                "Hardly had he opened",
+                "Only after he opened",
+                "No sooner he opened"
+              ],
+              "correctIndex": 0,
+              "answer": "a. No sooner had he opened",
+              "note": "مع than نستخدم No sooner ... than، والتركيب No sooner + had + فاعل + p.p. ثم than."
+            }
+          ]
+        },
+        {
+          "t": "15. ..... that action is needed.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على Fronting.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Choose the correct answer",
+              "question": "15. ..... that action is needed.",
+              "options": [
+                "Such serious is the problem",
+                "So serious the problem is",
+                "So serious is the problem",
+                "So serious does the problem"
+              ],
+              "correctIndex": 2,
+              "answer": "c. So serious is the problem",
+              "note": "So + صفة + فعل مساعد + فاعل + that: So serious is the problem that action is needed."
+            }
+          ]
+        },
+        {
+          "t": "16. ..... education.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على Fronting.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Choose the correct answer",
+              "question": "16. ..... education.",
+              "options": [
+                "Only important is",
+                "So important does",
+                "Most important of all does",
+                "Most important of all is"
+              ],
+              "correctIndex": 3,
+              "answer": "d. Most important of all is",
+              "note": "Complement fronting: Most important of all is education."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
