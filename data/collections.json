@@ -433,7 +433,15 @@
       "cover": "cover.jpg",
       "coverType": "img",
       "createdAt": "2026-12-15T09:05:35.996Z",
-      "parts": []
+      "parts": [
+        {
+          "id": "مفردات-الدرس-5-3-greening-projects-in-egypt-b1fd7048",
+          "storyId": "مفردات-الدرس-5-3-greening-projects-in-egypt-b1fd7048",
+          "title": "مفردات الدرس 5.3 - Greening Projects in Egypt",
+          "titleAr": "مفردات الدرس 5.3 - Greening Projects in Egypt",
+          "author": "El-Moasser English - Egyptian Baccalaureate"
+        }
+      ]
     }
   ]
 }
