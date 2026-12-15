@@ -1,0 +1,1006 @@
+{
+  "title": "Exercises - Lessons 5.4 & 5.5",
+  "titleAr": "تدريبات الدرس 5.4 و5.5",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "تدريبات المفردات والتعريفات والمترادفات والمتضادات من كتاب المعاصر.",
+  "summary": "تدريبات المفردات والتعريفات والمترادفات والمتضادات من كتاب المعاصر.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Exercise on Vocabulary (1-36)",
+      "titleAr": "تدريب على المفردات",
+      "units": [
+        {
+          "t": "The park is ............. to be the central green area in the compound.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The park is ............. to be the central green area in the compound.",
+              "options": [
+                "memorable",
+                "low-cost",
+                "specially positioned",
+                "ordinary"
+              ],
+              "correctIndex": 2,
+              "answer": "specially positioned"
+            }
+          ]
+        },
+        {
+          "t": "Every ............. who completed the workshop received a certificate.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Every ............. who completed the workshop received a certificate.",
+              "options": [
+                "opportunist",
+                "audience",
+                "participant",
+                "campaign"
+              ],
+              "correctIndex": 2,
+              "answer": "participant"
+            }
+          ]
+        },
+        {
+          "t": "The banner was carefully ............. behind the speakers for the television interview.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The banner was carefully ............. behind the speakers for the television interview.",
+              "options": [
+                "affordable",
+                "ordinary",
+                "memorable",
+                "positioned"
+              ],
+              "correctIndex": 3,
+              "answer": "positioned"
+            }
+          ]
+        },
+        {
+          "t": "The closing speech was so powerful that the whole audience found it ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The closing speech was so powerful that the whole audience found it ............. .",
+              "options": [
+                "affordable",
+                "memorable",
+                "ordinary",
+                "annual"
+              ],
+              "correctIndex": 1,
+              "answer": "memorable"
+            }
+          ]
+        },
+        {
+          "t": "The injured runner reached the finish line through sheer ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The injured runner reached the finish line through sheer ............. .",
+              "options": [
+                "campaign",
+                "change",
+                "determination",
+                "audience"
+              ],
+              "correctIndex": 2,
+              "answer": "determination"
+            }
+          ]
+        },
+        {
+          "t": "The organization asked every member to make a two-year ............. to the program.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The organization asked every member to make a two-year ............. to the program.",
+              "options": [
+                "determination",
+                "commitment",
+                "innovation",
+                "activism"
+              ],
+              "correctIndex": 1,
+              "answer": "commitment"
+            }
+          ]
+        },
+        {
+          "t": "The organizers prepared the front row ............. for delegates with disabilities.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The organizers prepared the front row ............. for delegates with disabilities.",
+              "options": [
+                "rapidly",
+                "specially",
+                "gradually",
+                "annually"
+              ],
+              "correctIndex": 1,
+              "answer": "specially"
+            }
+          ]
+        },
+        {
+          "t": "My video spread ............. through several online networks overnight.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "My video spread ............. through several online networks overnight.",
+              "options": [
+                "rapidly",
+                "specially",
+                "gradually",
+                "annually"
+              ],
+              "correctIndex": 0,
+              "answer": "rapidly"
+            }
+          ]
+        },
+        {
+          "t": "The young ............. behind the low-cost heater later won a national award.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The young ............. behind the low-cost heater later won a national award.",
+              "options": [
+                "innovator",
+                "journalist",
+                "delegate",
+                "coordinator"
+              ],
+              "correctIndex": 0,
+              "answer": "innovator"
+            }
+          ]
+        },
+        {
+          "t": "Turning discarded bottles into strong building blocks was an impressive ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Turning discarded bottles into strong building blocks was an impressive ............. .",
+              "options": [
+                "campaign",
+                "challenge",
+                "participant",
+                "innovation"
+              ],
+              "correctIndex": 3,
+              "answer": "innovation"
+            }
+          ]
+        },
+        {
+          "t": "With only a small budget, Mahmoud looked for a/an ............. laptop for his online course.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "With only a small budget, Mahmoud looked for a/an ............. laptop for his online course.",
+              "options": [
+                "affordable",
+                "memorable",
+                "expensive",
+                "positioned"
+              ],
+              "correctIndex": 0,
+              "answer": "affordable"
+            }
+          ]
+        },
+        {
+          "t": "“Rokaya needed new expensive glasses, but her family had a limited budget. They chose an affordable pair.” Which situation best reflects the meaning of “affordable”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“Rokaya needed new expensive glasses, but her family had a limited budget. They chose an affordable pair.” Which situation best reflects the meaning of “affordable”?",
+              "options": [
+                "Marwan paid a club fee using money his family had saved for an electricity bill.",
+                "Marwan chose a gym whose monthly fee fitted his allowance and left enough for bus fares.",
+                "Marwan used a free trial but stopped when the regular monthly price began.",
+                "Marwan delayed joining because every nearby gym cost more than he could pay."
+              ],
+              "correctIndex": 1,
+              "answer": "Marwan chose a gym whose monthly fee fitted his allowance and left enough for bus fares."
+            }
+          ]
+        },
+        {
+          "t": "“Adam failed to repair his bicycle twice, but he studied the instructions and tried again until it worked. Everyone admired his determination.” In which situation does someone show “determination”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“Adam failed to repair his bicycle twice, but he studied the instructions and tried again until it worked. Everyone admired his determination.” In which situation does someone show “determination”?",
+              "options": [
+                "Hala stopped taking driving lessons after finding the first one difficult.",
+                "Yasmeen continued her lessons only because her family put pressure on her.",
+                "Sandra watched other people practise but never arranged another lesson herself.",
+                "Malak returned after a difficult lesson and worked steadily on each mistake."
+              ],
+              "correctIndex": 3,
+              "answer": "Malak returned after a difficult lesson and worked steadily on each mistake."
+            }
+          ]
+        },
+        {
+          "t": "“A restaurant introduced digital menus that show ingredients and allow customers to adjust their orders. This innovation made the service faster and clearer.” Which situation best illustrates “innovation”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“A restaurant introduced digital menus that show ingredients and allow customers to adjust their orders. This innovation made the service faster and clearer.” Which situation best illustrates “innovation”?",
+              "options": [
+                "A bag shop copied a popular design that another company had already produced.",
+                "A factory designed a schoolbag with a hidden rain cover that could be pulled out when needed.",
+                "A bag shop reduced the price of the same products it had sold for years.",
+                "A tailor repaired the broken zip on a customer’s favourite old schoolbag."
+              ],
+              "correctIndex": 1,
+              "answer": "A factory designed a schoolbag with a hidden rain cover that could be pulled out when needed."
+            }
+          ]
+        },
+        {
+          "t": "“The first-aid box was positioned beside the sports hall entrance, where anyone could reach it quickly.” Which situation illustrates the meaning of “positioned”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The first-aid box was positioned beside the sports hall entrance, where anyone could reach it quickly.” Which situation illustrates the meaning of “positioned”?",
+              "options": [
+                "The noticeboard was carried between different rooms throughout the day.",
+                "The noticeboard stood opposite the main gate, where visitors saw it on arrival.",
+                "The noticeboard remained covered in storage until the public event ended.",
+                "The noticeboard was removed after its wooden frame became badly damaged."
+              ],
+              "correctIndex": 1,
+              "answer": "The noticeboard stood opposite the main gate, where visitors saw it on arrival."
+            }
+          ]
+        },
+        {
+          "t": "“The lifeguard’s chair was specially positioned between the two swimming areas, allowing him to watch both places clearly.” Which situation best illustrates “specially positioned”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The lifeguard’s chair was specially positioned between the two swimming areas, allowing him to watch both places clearly.” Which situation best illustrates “specially positioned”?",
+              "options": [
+                "A security camera was placed behind a large sign that blocked part of its view.",
+                "A security camera remained on a shelf while the owner waited for installation.",
+                "A security camera was fixed in a quiet corner because its color matched the wall.",
+                "A security camera was fixed above the entrance so one lens covered both doors and the queue."
+              ],
+              "correctIndex": 3,
+              "answer": "A security camera was fixed above the entrance so one lens covered both doors and the queue."
+            }
+          ]
+        },
+        {
+          "t": "The festival is ............. , not monthly, and returns every May.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The festival is ............. , not monthly, and returns every May.",
+              "options": [
+                "previous",
+                "annual",
+                "low-cost",
+                "ordinary"
+              ],
+              "correctIndex": 1,
+              "answer": "annual"
+            }
+          ]
+        },
+        {
+          "t": "Dad ............. the new lock with a screwdriver before we left.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Dad ............. the new lock with a screwdriver before we left.",
+              "options": [
+                "installed",
+                "organized",
+                "annotated",
+                "advocated"
+              ],
+              "correctIndex": 0,
+              "answer": "installed"
+            }
+          ]
+        },
+        {
+          "t": "The phone was ............. rather than expensive, costing only 1,500 LE.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The phone was ............. rather than expensive, costing only 1,500 LE.",
+              "options": [
+                "annual",
+                "ordinary",
+                "low-cost",
+                "previous"
+              ],
+              "correctIndex": 2,
+              "answer": "low-cost"
+            }
+          ]
+        },
+        {
+          "t": "She ............. the poem, filling its margins with dates and short comments.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "She ............. the poem, filling its margins with dates and short comments.",
+              "options": [
+                "annotated",
+                "organized",
+                "installed",
+                "advocated"
+              ],
+              "correctIndex": 0,
+              "answer": "annotated"
+            }
+          ]
+        },
+        {
+          "t": "In her video, Mariam ............. protecting lions instead of harming them.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "In her video, Mariam ............. protecting lions instead of harming them.",
+              "options": [
+                "organized",
+                "advocated",
+                "installed",
+                "annotated"
+              ],
+              "correctIndex": 1,
+              "answer": "advocated"
+            }
+          ]
+        },
+        {
+          "t": "The month-long ............. collected rice, sugar, beans and oil for poor families before Ramadan.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The month-long ............. collected rice, sugar, beans and oil for poor families before Ramadan.",
+              "options": [
+                "network",
+                "conference",
+                "campaign",
+                "audience"
+              ],
+              "correctIndex": 2,
+              "answer": "campaign"
+            }
+          ]
+        },
+        {
+          "t": "Cooking alone for ten relatives was a real ............. for mum.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Cooking alone for ten relatives was a real ............. for mum.",
+              "options": [
+                "conference",
+                "audience",
+                "network",
+                "challenge"
+              ],
+              "correctIndex": 3,
+              "answer": "challenge"
+            }
+          ]
+        },
+        {
+          "t": "Our home includes three ............. : grandparents, parents, and children.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Our home includes three ............. : grandparents, parents, and children.",
+              "options": [
+                "generations",
+                "audiences",
+                "communities",
+                "networks"
+              ],
+              "correctIndex": 0,
+              "answer": "generations"
+            }
+          ]
+        },
+        {
+          "t": "The family installed a ............. to cut down electricity bills.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The family installed a ............. to cut down electricity bills.",
+              "options": [
+                "network",
+                "material",
+                "solar water heater",
+                "rooftop"
+              ],
+              "correctIndex": 2,
+              "answer": "solar water heater"
+            }
+          ]
+        },
+        {
+          "t": "Venus is the nearest ............. to Earth.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Venus is the nearest ............. to Earth.",
+              "options": [
+                "rooftop",
+                "network",
+                "summit",
+                "planet"
+              ],
+              "correctIndex": 3,
+              "answer": "planet"
+            }
+          ]
+        },
+        {
+          "t": "The neighborhood clean-up needed twenty ............. to collect rubbish without pay.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The neighborhood clean-up needed twenty ............. to collect rubbish without pay.",
+              "options": [
+                "coordinators",
+                "volunteers",
+                "delegates",
+                "journalists"
+              ],
+              "correctIndex": 1,
+              "answer": "volunteers"
+            }
+          ]
+        },
+        {
+          "t": "A ............. prepares timetables, assigns pitches, and contacts every team.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A ............. prepares timetables, assigns pitches, and contacts every team.",
+              "options": [
+                "coordinator",
+                "journalist",
+                "delegate",
+                "volunteer"
+              ],
+              "correctIndex": 0,
+              "answer": "coordinator"
+            }
+          ]
+        },
+        {
+          "t": "The ............. included TV ads, radio messages, and online posts.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The ............. included TV ads, radio messages, and online posts.",
+              "options": [
+                "conference",
+                "youth movement",
+                "viral speech",
+                "media campaign"
+              ],
+              "correctIndex": 3,
+              "answer": "media campaign"
+            }
+          ]
+        },
+        {
+          "t": "All the passengers pushed together, and their ............. freed the car from the mud.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "All the passengers pushed together, and their ............. freed the car from the mud.",
+              "options": [
+                "activism",
+                "environmental work",
+                "collective action",
+                "material"
+              ],
+              "correctIndex": 2,
+              "answer": "collective action"
+            }
+          ]
+        },
+        {
+          "t": "She started her environmental ............. when she was still at university.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "She started her environmental ............. when she was still at university.",
+              "options": [
+                "activism",
+                "environmental work",
+                "material",
+                "collective action"
+              ],
+              "correctIndex": 0,
+              "answer": "activism"
+            }
+          ]
+        },
+        {
+          "t": "Each club sent one ............. to speak and vote on its behalf.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Each club sent one ............. to speak and vote on its behalf.",
+              "options": [
+                "coordinator",
+                "delegate",
+                "journalist",
+                "volunteer"
+              ],
+              "correctIndex": 1,
+              "answer": "delegate"
+            }
+          ]
+        },
+        {
+          "t": "At the ............. , attendees listened to several talks and questioned the speakers.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "At the ............. , attendees listened to several talks and questioned the speakers.",
+              "options": [
+                "conference",
+                "campaign",
+                "network",
+                "audience"
+              ],
+              "correctIndex": 0,
+              "answer": "conference"
+            }
+          ]
+        },
+        {
+          "t": "Leaders of many countries met at a ............. to discuss cooperation.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Leaders of many countries met at a ............. to discuss cooperation.",
+              "options": [
+                "audience",
+                "campaign",
+                "summit",
+                "network"
+              ],
+              "correctIndex": 2,
+              "answer": "summit"
+            }
+          ]
+        },
+        {
+          "t": "During the three-day ............. , teenagers stayed at the center and practised photography.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "During the three-day ............. , teenagers stayed at the center and practised photography.",
+              "options": [
+                "media campaign",
+                "residential workshop",
+                "youth movement",
+                "viral speech"
+              ],
+              "correctIndex": 1,
+              "answer": "residential workshop"
+            }
+          ]
+        },
+        {
+          "t": "The speaker’s two-minute ............. reached millions after users reposted the video.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The speaker’s two-minute ............. reached millions after users reposted the video.",
+              "options": [
+                "youth movement",
+                "conference",
+                "viral speech",
+                "media campaign"
+              ],
+              "correctIndex": 2,
+              "answer": "viral speech"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exercise on Definitions",
+      "titleAr": "تدريب على التعريفات",
+      "units": [
+        {
+          "t": "“At the local exhibition, Reem presented a water filter; she had created its original design herself. She was praised as an innovator.” Which meaning best matches “innovator” as used here?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“At the local exhibition, Reem presented a water filter; she had created its original design herself. She was praised as an innovator.” Which meaning best matches “innovator” as used here?",
+              "options": [
+                "a person who creates original ideas or products",
+                "a person who repairs products made by others",
+                "a person who sells products in a local market",
+                "a person who promotes products on social media"
+              ],
+              "correctIndex": 0,
+              "answer": "a person who creates original ideas or products"
+            }
+          ]
+        },
+        {
+          "t": "“Aunt Maysa smiled whenever the family talked about their surprise picnic by the Nile. It was a memorable day.” Based on the sentence above, what does “memorable” mean?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“Aunt Maysa smiled whenever the family talked about their surprise picnic by the Nile. It was a memorable day.” Based on the sentence above, what does “memorable” mean?",
+              "options": [
+                "difficult to arrange with a large group",
+                "worth remembering because it was special",
+                "likely to cost more than expected",
+                "similar to many ordinary events"
+              ],
+              "correctIndex": 1,
+              "answer": "worth remembering because it was special"
+            }
+          ]
+        },
+        {
+          "t": "“Hany registered for the five-kilometre walk. He was a participant in the community sports day.” What does “participant” mean in this context?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“Hany registered for the five-kilometre walk. He was a participant in the community sports day.” What does “participant” mean in this context?",
+              "options": [
+                "a person who watches an event without joining",
+                "a person who provides equipment for an event",
+                "a person who takes part in an activity",
+                "a person who controls an event’s rules"
+              ],
+              "correctIndex": 2,
+              "answer": "a person who takes part in an activity"
+            }
+          ]
+        },
+        {
+          "t": "“After the video was posted, its views rose from fifty to two thousand in one hour. The number increased rapidly.” In the sentence above, “rapidly” most nearly means ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“After the video was posted, its views rose from fifty to two thousand in one hour. The number increased rapidly.” In the sentence above, “rapidly” most nearly means ............. .",
+              "options": [
+                "with no change over time",
+                "in small amounts at regular intervals",
+                "only after a long wait",
+                "very quickly over a short period"
+              ],
+              "correctIndex": 3,
+              "answer": "very quickly over a short period"
+            }
+          ]
+        },
+        {
+          "t": "“The new clinic is specially positioned beside the bus stop, so people from nearby villages can reach it easily.” Which definition best describes “specially positioned”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The new clinic is specially positioned beside the bus stop, so people from nearby villages can reach it easily.” Which definition best describes “specially positioned”?",
+              "options": [
+                "built from materials that reduce costs",
+                "placed where it can serve a particular need well",
+                "managed by staff with special training",
+                "designed to provide many different services"
+              ],
+              "correctIndex": 1,
+              "answer": "placed where it can serve a particular need well"
+            }
+          ]
+        },
+        {
+          "t": "“After paying for food and transport, Huda still had enough savings to buy the affordable phone.” Based on the sentence above, what does “affordable” mean?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“After paying for food and transport, Huda still had enough savings to buy the affordable phone.” Based on the sentence above, what does “affordable” mean?",
+              "options": [
+                "priced so that many people can pay for it",
+                "designed so that many people can use it",
+                "available at only one local shop",
+                "made from materials that last longer"
+              ],
+              "correctIndex": 0,
+              "answer": "priced so that many people can pay for it"
+            }
+          ]
+        },
+        {
+          "t": "“Although practice ended late and he lived far away, Karim attended every session. His commitment impressed the team.” Which definition describes the meaning of “commitment”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“Although practice ended late and he lived far away, Karim attended every session. His commitment impressed the team.” Which definition describes the meaning of “commitment”?",
+              "options": [
+                "natural ability to learn a sport quickly",
+                "loyal willingness to continue supporting an activity",
+                "chance to lead a group of people",
+                "need for regular advice from others"
+              ],
+              "correctIndex": 1,
+              "answer": "loyal willingness to continue supporting an activity"
+            }
+          ]
+        },
+        {
+          "t": "“After the first recipe failed, Salma modified it, tried again, and refused to stop until she succeeded. Her determination impressed her family.” In this context, “determination” most nearly means ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“After the first recipe failed, Salma modified it, tried again, and refused to stop until she succeeded. Her determination impressed her family.” In this context, “determination” most nearly means ............. .",
+              "options": [
+                "careful planning before taking action",
+                "fear of making another mistake",
+                "strong will to keep trying",
+                "ability to complete work quickly"
+              ],
+              "correctIndex": 2,
+              "answer": "strong will to keep trying"
+            }
+          ]
+        },
+        {
+          "t": "“The café introduced a refill machine so customers could reuse their water bottles instead of buying new ones. This innovation reduced plastic waste.” What does “innovation” mean in this sentence?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The café introduced a refill machine so customers could reuse their water bottles instead of buying new ones. This innovation reduced plastic waste.” What does “innovation” mean in this sentence?",
+              "options": [
+                "a familiar method used in the same way",
+                "a temporary problem affecting a service",
+                "a rule that prevents people changing a system",
+                "a new idea or method that improves how something is done"
+              ],
+              "correctIndex": 3,
+              "answer": "a new idea or method that improves how something is done"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exercise on Synonyms",
+      "titleAr": "تدريب على المترادفات",
+      "units": [
+        {
+          "t": "‘Rapidly’ is to ‘quickly’ as ‘specially’ is to ‘............. ’.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "‘Rapidly’ is to ‘quickly’ as ‘specially’ is to ‘............. ’.",
+              "options": [
+                "generally",
+                "ordinarily",
+                "slowly",
+                "particularly"
+              ],
+              "correctIndex": 3,
+              "answer": "particularly"
+            }
+          ]
+        },
+        {
+          "t": "“Every participant received a certificate.” In this utterance, participant is near in meaning to ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“Every participant received a certificate.” In this utterance, participant is near in meaning to ............. .",
+              "options": [
+                "spectator",
+                "attendee",
+                "observer",
+                "non-participant"
+              ],
+              "correctIndex": 1,
+              "answer": "attendee"
+            }
+          ]
+        },
+        {
+          "t": "“Her determination helped her complete the difficult project.” The underlined noun determination can be replaced by ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“Her determination helped her complete the difficult project.” The underlined noun determination can be replaced by ............. .",
+              "options": [
+                "resolve",
+                "hesitation",
+                "indecision",
+                "irresolution"
+              ],
+              "correctIndex": 0,
+              "answer": "resolve"
+            }
+          ]
+        },
+        {
+          "t": "“The final conference was a memorable experience.” The underlined adjective memorable has a similar meaning to ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The final conference was a memorable experience.” The underlined adjective memorable has a similar meaning to ............. .",
+              "options": [
+                "ordinary",
+                "forgettable",
+                "unremarkable",
+                "unforgettable"
+              ],
+              "correctIndex": 3,
+              "answer": "unforgettable"
+            }
+          ]
+        },
+        {
+          "t": "“The new heater is affordable for many families.” The underlined adjective affordable is closest in meaning to ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The new heater is affordable for many families.” The underlined adjective affordable is closest in meaning to ............. .",
+              "options": [
+                "costly",
+                "unaffordable",
+                "reasonably priced",
+                "expensive"
+              ],
+              "correctIndex": 2,
+              "answer": "reasonably priced"
+            }
+          ]
+        },
+        {
+          "t": "Find the words or phrases in the text that could meaningfully replace the words below."
+        },
+        {
+          "t": "The youth center selected a reasonably priced solar heater designed by a local pioneer. Her dedication to environmental work impressed the whole community. Even after several unsuccessful tests, her resolve remained strong. The device was demonstrated at an unforgettable annual conference, where participants praised its simple design. News of the project spread swiftly through youth networks, and several schools asked for similar heaters. The project proved that practical ideas and committed young people can make green technology available to ordinary families."
+        },
+        {
+          "t": "1. affordable → reasonably priced"
+        },
+        {
+          "t": "2. commitment → dedication"
+        },
+        {
+          "t": "3. determination → resolve"
+        },
+        {
+          "t": "4. innovator → pioneer"
+        },
+        {
+          "t": "5. memorable → unforgettable"
+        },
+        {
+          "t": "6. rapidly → swiftly"
+        }
+      ]
+    },
+    {
+      "title": "Exercise on Antonyms",
+      "titleAr": "تدريب على المتضادات",
+      "units": [
+        {
+          "t": "Rapidly is to ‘slowly’ as ‘determination’ is to ‘............. ’.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Rapidly is to ‘slowly’ as ‘determination’ is to ‘............. ’.",
+              "options": [
+                "resolve",
+                "persistence",
+                "strong will",
+                "indecision"
+              ],
+              "correctIndex": 3,
+              "answer": "indecision"
+            }
+          ]
+        },
+        {
+          "t": "“The heater is affordable for lower-income families.” The underlined adjective affordable is opposite in meaning to ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The heater is affordable for lower-income families.” The underlined adjective affordable is opposite in meaning to ............. .",
+              "options": [
+                "low-cost",
+                "inexpensive",
+                "reasonably priced",
+                "expensive"
+              ],
+              "correctIndex": 3,
+              "answer": "expensive"
+            }
+          ]
+        },
+        {
+          "t": "“The summit was a memorable event.” The underlined adjective memorable is antonymous with ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The summit was a memorable event.” The underlined adjective memorable is antonymous with ............. .",
+              "options": [
+                "forgettable",
+                "remarkable",
+                "unforgettable",
+                "noteworthy"
+              ],
+              "correctIndex": 0,
+              "answer": "forgettable"
+            }
+          ]
+        },
+        {
+          "t": "“The volunteers showed strong commitment to the program.” The underlined noun commitment is an antonym of ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The volunteers showed strong commitment to the program.” The underlined noun commitment is an antonym of ............. .",
+              "options": [
+                "dedication",
+                "devotion",
+                "indifference",
+                "loyalty"
+              ],
+              "correctIndex": 2,
+              "answer": "indifference"
+            }
+          ]
+        },
+        {
+          "t": "Find the words or phrases in the text that are antonyms of the words below."
+        },
+        {
+          "t": "At first, the imported heater was too expensive for most families. Public indifference also weakened the campaign, while the committee’s indecision delayed important action. The project then entered a period of stagnation, and its first public event was largely forgettable. Later, a committed coordinator reorganized the program and invited young innovators to present low-cost designs. Their work gradually rebuilt public interest and showed that practical environmental change requires planning, participation and a clear willingness to act."
+        },
+        {
+          "t": "1. affordable → too expensive"
+        },
+        {
+          "t": "2. commitment → indifference"
+        },
+        {
+          "t": "3. determination → indecision"
+        },
+        {
+          "t": "4. innovation → stagnation"
+        },
+        {
+          "t": "5. memorable → forgettable"
+        }
+      ]
+    }
+  ],
+  "dictionary": {}
+}
