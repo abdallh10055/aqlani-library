@@ -1,0 +1,349 @@
+{
+  "title": "Writing Skills: Opinion Article",
+  "titleAr": "مهارات الكتابة: مقال الرأي",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "درس Writing Skills في الوحدة الرابعة (Beyond the Brand): مقال الرأي، تعريفه واستخدامه وأجزاؤه الستة بعباراتها وأمثلتها، ثم تدريبات الكتاب ومهام الكتابة.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#2b50e0",
+  "summary": "مقال الرأي يعرض رأي الكاتب ويدعمه بأسباب وأمثلة: عنوان، مقدمة، فقرتان أساسيتان، عرض للرأي الآخر والرد عليه، ثم خاتمة، مع العبارات المفيدة لكل جزء.",
+  "panels": [
+    "translation",
+    "meaning",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "What is an opinion article?",
+      "titleAr": "ما هو مقال الرأي؟",
+      "units": [
+        {
+          "t": "An opinion article is a piece of writing in which the writer gives a clear opinion about a topic and supports it with reasons, examples, or evidence.",
+          "ar": "مقال الرأي نوع من الكتابة يعرض فيه الكاتب رأيه بوضوح حول موضوع ويدعمه بأسباب أو أمثلة أو أدلة.",
+          "m": "التعريف: ما هو مقال الرأي؟"
+        },
+        {
+          "t": "An opinion article is used to persuade readers, explain a viewpoint, and discuss a topic clearly.",
+          "ar": "يُستخدم مقال الرأي لإقناع القراء وشرح وجهة نظر ومناقشة موضوع بوضوح.",
+          "m": "الاستخدام: الإقناع والشرح والمناقشة."
+        },
+        {
+          "t": "When you write an opinion article, turn your insight into an intervention: don't just observe the world, but use your analysis to pinpoint a specific problem and then provide a clear, actionable path forward. Diagnose the issue, then prescribe the cure.",
+          "ar": "عندما تكتب مقال رأي، حوّل رؤيتك إلى تدخّل عملي: لا تكتف بملاحظة ما يحدث في العالم، بل استخدم تحليلك لتحديد مشكلة بعينها، ثم قدّم مسارًا واضحًا وقابلًا للتنفيذ للمضي قدمًا. شخّص المشكلة، ثم اطرح العلاج المناسب.",
+          "m": "نصيحة الكتاب: التشخيص ثم الحل."
+        }
+      ]
+    },
+    {
+      "title": "Main parts of an opinion article",
+      "titleAr": "الأجزاء الرئيسية لمقال الرأي",
+      "units": [
+        {
+          "t": "A headline is a short, clear, and catchy title that introduces the topic and may suggest the writer's opinion.",
+          "ar": "عنوان قصير وواضح وجذاب يقدّم الموضوع، وقد يلمّح إلى رأي الكاتب.",
+          "m": "الجزء: 1. Headline (العنوان)"
+        },
+        {
+          "t": "The introduction presents the topic and states the writer's main opinion clearly. It should be direct, not too detailed.",
+          "ar": "تعرض المقدمة الموضوع وتوضح رأي الكاتب الرئيسي بوضوح، وينبغي أن تكون مباشرة وغير مليئة بالتفاصيل.",
+          "m": "الجزء: 2. Introduction (المقدمة)"
+        },
+        {
+          "t": "The first body paragraph gives the first strong reason that supports the writer's opinion. It should include an explanation, example, or evidence.",
+          "ar": "تعرض الفقرة الأساسية الأولى السبب الأول القوي الذي يدعم رأي الكاتب، ويجب أن تتضمن شرحًا أو مثالًا أو دليلًا.",
+          "m": "الجزء: 3. Body Paragraph 1 (الفقرة الأساسية الأولى)"
+        },
+        {
+          "t": "The second body paragraph gives another reason that supports the writer's opinion. It should add a new idea, not repeat the first reason.",
+          "ar": "تعرض الفقرة الأساسية الثانية سببًا آخر يدعم رأي الكاتب، ويجب أن تضيف فكرة جديدة لا أن تكرر السبب الأول.",
+          "m": "الجزء: 4. Body Paragraph 2 (الفقرة الأساسية الثانية)"
+        },
+        {
+          "t": "The concession presents one reasonable point from the opposite view. Then the writer responds to it and shows why their own opinion is still stronger.",
+          "ar": "تعرض فقرة التنازل نقطة منطقية من الرأي الآخر، ثم يرد عليها الكاتب ويوضح لماذا يظل رأيه أقوى.",
+          "m": "الجزء: 5. Concession (عرض الرأي الآخر والرد عليه)"
+        },
+        {
+          "t": "The conclusion restates the writer's opinion in different words and ends with a strong final message. It should not introduce a new reason.",
+          "ar": "تعيد الخاتمة صياغة رأي الكاتب بكلمات مختلفة وتنتهي برسالة أخيرة قوية، ولا ينبغي أن تضيف سببًا جديدًا.",
+          "m": "الجزء: 6. Conclusion (الخاتمة)"
+        }
+      ]
+    },
+    {
+      "title": "Exercises on Writing",
+      "titleAr": "تدريبات على الكتابة",
+      "units": [
+        {
+          "t": "Which description BEST matches the headline of an opinion article? a. A short title that introduces the topic clearly. b. A detailed paragraph that explains every supporting reason. c. A final sentence that repeats the writer's opinion. d. A balanced section that presents an opposing view.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على مقال الرأي.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Opinion Article",
+              "question": "Which description BEST matches the headline of an opinion article?",
+              "options": [
+                "A short title that introduces the topic clearly.",
+                "A detailed paragraph that explains every supporting reason.",
+                "A final sentence that repeats the writer's opinion.",
+                "A balanced section that presents an opposing view."
+              ],
+              "correctIndex": 0,
+              "answer": "a. A short title that introduces the topic clearly.",
+              "note": "العنوان جملة قصيرة تقدّم الموضوع بوضوح."
+            }
+          ]
+        },
+        {
+          "t": "What is the main purpose of the headline? a. To explain each reason before the article properly begins. b. To attract readers and prepare them for the main idea. c. To introduce fresh evidence after the article has finally ended. d. To answer the opposing view before the article begins.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على مقال الرأي.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Opinion Article",
+              "question": "What is the main purpose of the headline?",
+              "options": [
+                "To explain each reason before the article properly begins.",
+                "To attract readers and prepare them for the main idea.",
+                "To introduce fresh evidence after the article has finally ended.",
+                "To answer the opposing view before the article begins."
+              ],
+              "correctIndex": 1,
+              "answer": "b. To attract readers and prepare them for the main idea.",
+              "note": "الغرض من العنوان جذب القارئ وتهيئته للفكرة الرئيسية."
+            }
+          ]
+        },
+        {
+          "t": "What is the purpose of the concession section? a. To present an opposing point before defending the writer's own view. b. To repeat the strongest reason using slightly different words and examples. c. To introduce several fresh examples in the article's final paragraph. d. To replace the writer's opinion with another person's main position.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على مقال الرأي.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Opinion Article",
+              "question": "What is the purpose of the concession section?",
+              "options": [
+                "To present an opposing point before defending the writer's own view.",
+                "To repeat the strongest reason using slightly different words and examples.",
+                "To introduce several fresh examples in the article's final paragraph.",
+                "To replace the writer's opinion with another person's main position."
+              ],
+              "correctIndex": 0,
+              "answer": "a. To present an opposing point before defending the writer's own view.",
+              "note": "فقرة التنازل تعرض رأيًا مخالفًا ثم يدافع الكاتب عن رأيه."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence would work BEST as an introduction to an opinion article? a. First of all, exercise can improve physical energy and strength. b. Nowadays, many people discuss the importance of healthy daily habits. c. However, some people believe healthier routines are often too difficult. d. In conclusion, small daily changes can produce valuable lasting benefits.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على مقال الرأي.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Opinion Article",
+              "question": "Which sentence would work BEST as an introduction to an opinion article?",
+              "options": [
+                "First of all, exercise can improve physical energy and strength.",
+                "Nowadays, many people discuss the importance of healthy daily habits.",
+                "However, some people believe healthier routines are often too difficult.",
+                "In conclusion, small daily changes can produce valuable lasting benefits."
+              ],
+              "correctIndex": 1,
+              "answer": "b. Nowadays, many people discuss the importance of healthy daily habits.",
+              "note": "المقدمة تبدأ بعبارة تمهيدية مثل Nowadays."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence provides an example supporting the first main reason? a. Overall, healthy habits can greatly improve people's quality of daily life. b. Some people may argue that healthy food costs rather more. c. For instance, regular walking helps us get healthier and more active. d. Another reason is that good sleep can improve people's concentration.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على مقال الرأي.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Opinion Article",
+              "question": "Which sentence provides an example supporting the first main reason?",
+              "options": [
+                "Overall, healthy habits can greatly improve people's quality of daily life.",
+                "Some people may argue that healthy food costs rather more.",
+                "For instance, regular walking helps us get healthier and more active.",
+                "Another reason is that good sleep can improve people's concentration."
+              ],
+              "correctIndex": 2,
+              "answer": "c. For instance, regular walking helps us get healthier and more active.",
+              "note": "For instance يقدّم مثالًا يدعم السبب الأول."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence is most suitable for beginning Body Paragraph 2? a. To begin with, exercise can improve both strength and energy. b. However, some people find healthier daily routines rather inconvenient. c. In conclusion, small daily changes can produce valuable lasting results. d. Moreover, balanced meals improve concentration and physical energy.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على مقال الرأي.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Opinion Article",
+              "question": "Which sentence is most suitable for beginning Body Paragraph 2?",
+              "options": [
+                "To begin with, exercise can improve both strength and energy.",
+                "However, some people find healthier daily routines rather inconvenient.",
+                "In conclusion, small daily changes can produce valuable lasting results.",
+                "Moreover, balanced meals improve concentration and physical energy."
+              ],
+              "correctIndex": 3,
+              "answer": "d. Moreover, balanced meals improve concentration and physical energy.",
+              "note": "الفقرة الثانية تبدأ بـ Moreover لإضافة سبب جديد."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence answers an opposing opinion in the concession section? a. Although this may be true, practical changes remain possible. b. The first reason is that daily walking improves physical fitness. c. In recent years, healthy living has gained much more attention. d. For these reasons, healthy habits deserve much wider public support.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على مقال الرأي.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Opinion Article",
+              "question": "Which sentence answers an opposing opinion in the concession section?",
+              "options": [
+                "Although this may be true, practical changes remain possible.",
+                "The first reason is that daily walking improves physical fitness.",
+                "In recent years, healthy living has gained much more attention.",
+                "For these reasons, healthy habits deserve much wider public support."
+              ],
+              "correctIndex": 0,
+              "answer": "a. Although this may be true, practical changes remain possible.",
+              "note": "Although this may be true, ... هو الرد على الرأي الآخر."
+            }
+          ]
+        },
+        {
+          "t": "Which description best explains the function of the conclusion? a. It introduces the topic and clearly states the writer's main opinion. b. It restates the opinion and gives readers a strong final message. c. It presents a fresh reason with supporting evidence and clear examples. d. It explains an opposing view without properly answering that view.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على مقال الرأي.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Opinion Article",
+              "question": "Which description best explains the function of the conclusion?",
+              "options": [
+                "It introduces the topic and clearly states the writer's main opinion.",
+                "It restates the opinion and gives readers a strong final message.",
+                "It presents a fresh reason with supporting evidence and clear examples.",
+                "It explains an opposing view without properly answering that view."
+              ],
+              "correctIndex": 1,
+              "answer": "b. It restates the opinion and gives readers a strong final message.",
+              "note": "الخاتمة تعيد صياغة الرأي وتترك رسالة أخيرة قوية."
+            }
+          ]
+        },
+        {
+          "t": "Which headline is clearest, most attractive, and most likely to suggest the writer's opinion? a. Healthy Habits and Some Ideas for a Better Daily Life. b. The Complete Guide to Food, Sleep, and Daily Exercise. c. Why Healthy Habits Matter More Than We Think Today. d. Different Opinions About Exercise and Better Food Choices.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على مقال الرأي.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Opinion Article",
+              "question": "Which headline is clearest, most attractive, and most likely to suggest the writer's opinion?",
+              "options": [
+                "Healthy Habits and Some Ideas for a Better Daily Life.",
+                "The Complete Guide to Food, Sleep, and Daily Exercise.",
+                "Why Healthy Habits Matter More Than We Think Today.",
+                "Different Opinions About Exercise and Better Food Choices."
+              ],
+              "correctIndex": 2,
+              "answer": "c. Why Healthy Habits Matter More Than We Think Today.",
+              "note": "العنوان الجذاب يلمّح إلى رأي الكاتب، وهو هنا Why Healthy Habits Matter More Than We Think Today."
+            }
+          ]
+        },
+        {
+          "t": "Which opening most clearly states the opinion that the article will defend? a. Daily exercise is useful, and many people already know this. b. Some people exercise regularly, while others usually prefer resting. c. Exercise has existed in many different forms for many years. d. This article explains why daily exercise deserves greater support.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على مقال الرأي.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Opinion Article",
+              "question": "Which opening most clearly states the opinion that the article will defend?",
+              "options": [
+                "Daily exercise is useful, and many people already know this.",
+                "Some people exercise regularly, while others usually prefer resting.",
+                "Exercise has existed in many different forms for many years.",
+                "This article explains why daily exercise deserves greater support."
+              ],
+              "correctIndex": 3,
+              "answer": "d. This article explains why daily exercise deserves greater support.",
+              "note": "عبارة This article explains why ... تعلن الرأي الذي سيدافع عنه المقال."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence presents a reasonable opposing view and then answers it effectively? a. Some people argue that exercise takes time; however, walking is practical. b. Exercise is useful because regular movement can improve overall physical health. c. Some people avoid exercise because they occasionally feel rather tired afterwards. d. Although exercise is valuable, many people still choose not to exercise regularly.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على مقال الرأي.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Opinion Article",
+              "question": "Which sentence presents a reasonable opposing view and then answers it effectively?",
+              "options": [
+                "Some people argue that exercise takes time; however, walking is practical.",
+                "Exercise is useful because regular movement can improve overall physical health.",
+                "Some people avoid exercise because they occasionally feel rather tired afterwards.",
+                "Although exercise is valuable, many people still choose not to exercise regularly."
+              ],
+              "correctIndex": 0,
+              "answer": "a. Some people argue that exercise takes time; however, walking is practical.",
+              "note": "العبارة تعرض الرأي الآخر ثم ترد عليه بـ however."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence is the most suitable conclusion to an article supporting healthy habits? a. Overall, healthy habits matter because exercise strengthens the heart. b. To sum up, healthy habits are useful, and better sleep also helps. c. In conclusion, healthy habits improve life, so small changes are worthwhile. d. For these reasons, healthy habits deserve support in modern life.",
+          "ar": "اختر الإجابة الصحيحة.",
+          "m": "سؤال على مقال الرأي.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "type": "Opinion Article",
+              "question": "Which sentence is the most suitable conclusion to an article supporting healthy habits?",
+              "options": [
+                "Overall, healthy habits matter because exercise strengthens the heart.",
+                "To sum up, healthy habits are useful, and better sleep also helps.",
+                "In conclusion, healthy habits improve life, so small changes are worthwhile.",
+                "For these reasons, healthy habits deserve support in modern life."
+              ],
+              "correctIndex": 2,
+              "answer": "c. In conclusion, healthy habits improve life, so small changes are worthwhile.",
+              "note": "الخاتمة المناسبة تعيد صياغة الرأي وتختم برسالة قوية."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Writing tasks",
+      "titleAr": "مهام الكتابة",
+      "units": [
+        {
+          "t": "Many people believe that famous brands help young people express their identity and feel that they belong to a group. Others argue that brand culture creates social pressure, encourages unnecessary spending, and makes appearance seem more important than personal qualities. Write a text in which you discuss both views fairly before giving your own opinion on whether brand culture has more negative effects than positive effects on young people.",
+          "ar": "استخدم نوع نص مناسب (Discursive paragraph / Opinion article / Diary entry) واكتب 150-180 كلمة: ناقش الرأيين بعدل ثم أعطِ رأيك في أثر ثقافة العلامات التجارية على الشباب.",
+          "m": "مهمة كتابة من الكتاب (150-180 كلمة)."
+        },
+        {
+          "t": "A youth organization is studying the influence of brand culture on young people. You have been asked to present information about why branded products are popular, explain the main negative effects of brand pressure, and suggest practical ways to help teenagers make more thoughtful buying decisions. Write a text with a clear title, introduction, findings, recommendations, and conclusion.",
+          "ar": "استخدم نوع نص مناسب (News report / Formal report / Opinion article) واكتب 150-180 كلمة بعنوان ومقدمة ونتائج وتوصيات وخاتمة.",
+          "m": "مهمة كتابة من الكتاب (150-180 كلمة)."
+        }
+      ]
+    }
+  ]
+}
