@@ -1,0 +1,1022 @@
+{
+  "title": "Exercises Lesson 4.3",
+  "titleAr": "تدريبات الدرس 4.3 - Digital Consumption",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "تدريبات الدرس الثالث من الوحدة الرابعة كما وردت في الكتاب: مفردات الدرس، التعريفات والمرادفات والمتضادات، ثم تدريبات دراسة المفردات (المتلازمات والتعبيرات وحروف الجر وأسرة الكلمة).",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#2b50e0",
+  "summary": "33 سؤالاً على مفردات الدرس، ثم تدريبات التعريفات والمرادفات والمتضادات، وتدريبات المتلازمات والتعبيرات وأسرة الكلمة.",
+  "panels": [
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Key Vocabulary",
+      "titleAr": "المفردات الرئيسية",
+      "units": [
+        {
+          "t": "Don't ............ for hours before sleeping. It may affect your rest. a. access b. notify c. concentrate d. scroll",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Don't ............ for hours before sleeping. It may affect your rest.",
+              "options": [
+                "access",
+                "notify",
+                "concentrate",
+                "scroll"
+              ],
+              "correctIndex": 3,
+              "answer": "d. scroll",
+              "note": "scroll = يمرر المحتوى على الشاشة."
+            }
+          ]
+        },
+        {
+          "t": "I use a fitness ............ to count my steps every day. a. notification b. concentration c. app d. access",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "I use a fitness ............ to count my steps every day.",
+              "options": [
+                "notification",
+                "concentration",
+                "app",
+                "access"
+              ],
+              "correctIndex": 2,
+              "answer": "c. app",
+              "note": "app = تطبيق."
+            }
+          ]
+        },
+        {
+          "t": "Loud noise can reduce your ............ while you are studying. a. concentration b. notification c. application d. access",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Loud noise can reduce your ............ while you are studying.",
+              "options": [
+                "concentration",
+                "notification",
+                "application",
+                "access"
+              ],
+              "correctIndex": 0,
+              "answer": "a. concentration",
+              "note": "concentration = تركيز."
+            }
+          ]
+        },
+        {
+          "t": "My bank sends me ............ when money is sent to or from my account. a. access b. scroll c. concentration d. notification",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "My bank sends me ............ when money is sent to or from my account.",
+              "options": [
+                "access",
+                "scroll",
+                "concentration",
+                "notification"
+              ],
+              "correctIndex": 3,
+              "answer": "d. notification",
+              "note": "notification = إشعار / تنبيه."
+            }
+          ]
+        },
+        {
+          "t": "While Karim was driving, his phone displayed a notification reminding him about his dentist appointment. Which situation best demonstrates a notification? a. A learner installs a dictionary program on her tablet. b. A traveller receives a phone alert saying that his flight gate has changed. c. A researcher works quietly for two hours without checking her phone. d. A shopper moves down an online page to see more products.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "While Karim was driving, his phone displayed a notification reminding him about his dentist appointment. Which situation best demonstrates a notification?",
+              "options": [
+                "A learner installs a dictionary program on her tablet.",
+                "A traveller receives a phone alert saying that his flight gate has changed.",
+                "A researcher works quietly for two hours without checking her phone.",
+                "A shopper moves down an online page to see more products."
+              ],
+              "correctIndex": 1,
+              "answer": "b. A traveller receives a phone alert saying that his flight gate has changed.",
+              "note": "الإشعار تنبيه يصل إلى جهازك، ومثال الطائر الذي يصله تنبيه بتغيير بوابة الطيران هو الأدق."
+            }
+          ]
+        },
+        {
+          "t": "Because the task required concentration, Dina switched off her phone and worked in a quiet room. Which situation BEST demonstrates concentration? a. A student receives an alert about a new email. b. A passenger downloads a map program before travelling. c. A pharmacist carefully checks a prescription without allowing interruptions. d. A user moves down a long article on a website.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Because the task required concentration, Dina switched off her phone and worked in a quiet room. Which situation BEST demonstrates concentration?",
+              "options": [
+                "A student receives an alert about a new email.",
+                "A passenger downloads a map program before travelling.",
+                "A pharmacist carefully checks a prescription without allowing interruptions.",
+                "A user moves down a long article on a website."
+              ],
+              "correctIndex": 2,
+              "answer": "c. A pharmacist carefully checks a prescription without allowing interruptions.",
+              "note": "التركيز هو الانتباه الذهني الكامل للمهمة دون مقاطعة."
+            }
+          ]
+        },
+        {
+          "t": "Nabil was reading a long news article on his phone, so he scrolled down the screen to continue reading. Which situation BEST demonstrates scroll? a. A manager receives an alert about an urgent meeting. b. A cyclist installs a program to track his routes. c. A candidate focuses fully during an important interview. d. A customer moves down an online store page to view more items.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Nabil was reading a long news article on his phone, so he scrolled down the screen to continue reading. Which situation BEST demonstrates scroll?",
+              "options": [
+                "A manager receives an alert about an urgent meeting.",
+                "A cyclist installs a program to track his routes.",
+                "A candidate focuses fully during an important interview.",
+                "A customer moves down an online store page to view more items."
+              ],
+              "correctIndex": 3,
+              "answer": "d. A customer moves down an online store page to view more items.",
+              "note": "التمرير هو التحرك أعلى وأسفل عبر المحتوى على الشاشة."
+            }
+          ]
+        },
+        {
+          "t": "To manage her daily exercise routine, Reem installed an app on her phone that records her steps and reminds her to drink water. Which situation BEST demonstrates an app? a. A student reads the school rules on a noticeboard. b. A customer uses a banking app on their phone to transfer money. c. A teacher sends a reminder message to parents. d. A reader moves down a web page to find more information.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "To manage her daily exercise routine, Reem installed an app on her phone that records her steps and reminds her to drink water. Which situation BEST demonstrates an app?",
+              "options": [
+                "A student reads the school rules on a noticeboard.",
+                "A customer uses a banking app on their phone to transfer money.",
+                "A teacher sends a reminder message to parents.",
+                "A reader moves down a web page to find more information."
+              ],
+              "correctIndex": 1,
+              "answer": "b. A customer uses a banking app on their phone to transfer money.",
+              "note": "التطبيق برنامج على الجهاز يؤدي وظيفة محددة، مثل تطبيق البنك."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Important Vocabulary",
+      "titleAr": "مفردات مهمة",
+      "units": [
+        {
+          "t": "............ should learn how to manage screen time wisely. a. Features b. Teenagers c. Rewards d. Designers",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "............ should learn how to manage screen time wisely.",
+              "options": [
+                "Features",
+                "Teenagers",
+                "Rewards",
+                "Designers"
+              ],
+              "correctIndex": 1,
+              "answer": "b. Teenagers",
+              "note": "teenagers = المراهقون."
+            }
+          ]
+        },
+        {
+          "t": "A clear design can increase users' ............ in an app. a. reward b. average c. brain d. interest",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A clear design can increase users' ............ in an app.",
+              "options": [
+                "reward",
+                "average",
+                "brain",
+                "interest"
+              ],
+              "correctIndex": 3,
+              "answer": "d. interest",
+              "note": "interest = اهتمام."
+            }
+          ]
+        },
+        {
+          "t": "Good writers keep the reader's ............ until the end. a. benefit b. interest c. reward d. behavior",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Good writers keep the reader's ............ until the end.",
+              "options": [
+                "benefit",
+                "interest",
+                "reward",
+                "behavior"
+              ],
+              "correctIndex": 1,
+              "answer": "b. interest",
+              "note": "keep the reader's interest = يحافظ على اهتمام القارئ."
+            }
+          ]
+        },
+        {
+          "t": "Checking your phone every few minutes is a harmful ............ . a. feature b. value c. digital habit d. benefit",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Checking your phone every few minutes is a harmful ............ .",
+              "options": [
+                "feature",
+                "value",
+                "digital habit",
+                "benefit"
+              ],
+              "correctIndex": 2,
+              "answer": "c. digital habit",
+              "note": "digital habit = عادة رقمية."
+            }
+          ]
+        },
+        {
+          "t": "Games often give players ............ to keep them interested. a. behaviors b. attention c. rewards d. designers",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Games often give players ............ to keep them interested.",
+              "options": [
+                "behaviors",
+                "attention",
+                "rewards",
+                "designers"
+              ],
+              "correctIndex": 2,
+              "answer": "c. rewards",
+              "note": "rewards = مكافآت."
+            }
+          ]
+        },
+        {
+          "t": "I haven't ............ any message from Sama recently. a. collected b. accessed c. received d. featured",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "I haven't ............ any message from Sama recently.",
+              "options": [
+                "collected",
+                "accessed",
+                "received",
+                "featured"
+              ],
+              "correctIndex": 2,
+              "answer": "c. received",
+              "note": "receive = يستقبل."
+            }
+          ]
+        },
+        {
+          "t": "You can stay ............ with others through social media. a. connected b. limited c. professional d. nearby",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "You can stay ............ with others through social media.",
+              "options": [
+                "connected",
+                "limited",
+                "professional",
+                "nearby"
+              ],
+              "correctIndex": 0,
+              "answer": "a. connected",
+              "note": "stay connected = يبقى متصلاً."
+            }
+          ]
+        },
+        {
+          "t": "Many teenagers use ............ to chat, watch videos, and follow news. a. mental energy b. social media c. digital habits d. advertisements",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Many teenagers use ............ to chat, watch videos, and follow news.",
+              "options": [
+                "mental energy",
+                "social media",
+                "digital habits",
+                "advertisements"
+              ],
+              "correctIndex": 1,
+              "answer": "b. social media",
+              "note": "social media = وسائل التواصل الاجتماعي."
+            }
+          ]
+        },
+        {
+          "t": "My little brother ............ strongly when his team scored a goal in the last minute. a. accessed b. collected c. reacted d. received",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "My little brother ............ strongly when his team scored a goal in the last minute.",
+              "options": [
+                "accessed",
+                "collected",
+                "reacted",
+                "received"
+              ],
+              "correctIndex": 2,
+              "answer": "c. reacted",
+              "note": "react = يتفاعل / يرد بفعل."
+            }
+          ]
+        },
+        {
+          "t": "One ............ of educational apps is that students can study anywhere. a. brain b. benefit c. advertisement d. teenager",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "One ............ of educational apps is that students can study anywhere.",
+              "options": [
+                "brain",
+                "benefit",
+                "advertisement",
+                "teenager"
+              ],
+              "correctIndex": 1,
+              "answer": "b. benefit",
+              "note": "benefit = فائدة."
+            }
+          ]
+        },
+        {
+          "t": "The app studies users' online ............ to suggest advertisements they may like. a. behavior b. reward c. designer d. feature",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The app studies users' online ............ to suggest advertisements they may like.",
+              "options": [
+                "behavior",
+                "reward",
+                "designer",
+                "feature"
+              ],
+              "correctIndex": 0,
+              "answer": "a. behavior",
+              "note": "behavior = سلوك."
+            }
+          ]
+        },
+        {
+          "t": "Some apps ............ data about what users watch and like. a. do b. react c. ignore d. collect",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Some apps ............ data about what users watch and like.",
+              "options": [
+                "do",
+                "react",
+                "ignore",
+                "collect"
+              ],
+              "correctIndex": 3,
+              "answer": "d. collect",
+              "note": "collect data = يجمع البيانات."
+            }
+          ]
+        },
+        {
+          "t": "You have ............ time during exams, so you must answer quickly. a. limited b. nearby c. creative d. professional",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "You have ............ time during exams, so you must answer quickly.",
+              "options": [
+                "limited",
+                "nearby",
+                "creative",
+                "professional"
+              ],
+              "correctIndex": 0,
+              "answer": "a. limited",
+              "note": "limited = محدود."
+            }
+          ]
+        },
+        {
+          "t": "The ............ student spends two hours online each day. a. connected b. professional c. creative d. average",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The ............ student spends two hours online each day.",
+              "options": [
+                "connected",
+                "professional",
+                "creative",
+                "average"
+              ],
+              "correctIndex": 3,
+              "answer": "d. average",
+              "note": "average = متوسط."
+            }
+          ]
+        },
+        {
+          "t": "This app shows restaurants ............, so we can choose one close to us. a. average b. limited c. nearby d. ignored",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "This app shows restaurants ............, so we can choose one close to us.",
+              "options": [
+                "average",
+                "limited",
+                "nearby",
+                "ignored"
+              ],
+              "correctIndex": 2,
+              "answer": "c. nearby",
+              "note": "nearby = بالقرب."
+            }
+          ]
+        },
+        {
+          "t": "The company made a short ............ to introduce its new phone. a. advertisement b. behavior c. benefit d. feature",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The company made a short ............ to introduce its new phone.",
+              "options": [
+                "advertisement",
+                "behavior",
+                "benefit",
+                "feature"
+              ],
+              "correctIndex": 0,
+              "answer": "a. advertisement",
+              "note": "advertisement = إعلان."
+            }
+          ]
+        },
+        {
+          "t": "The dark mode is a useful ............ in many apps. a. advertisement b. attention c. feature d. behavior",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The dark mode is a useful ............ in many apps.",
+              "options": [
+                "advertisement",
+                "attention",
+                "feature",
+                "behavior"
+              ],
+              "correctIndex": 2,
+              "answer": "c. feature",
+              "note": "feature = ميزة / خاصية."
+            }
+          ]
+        },
+        {
+          "t": "The designer used a/an ............ idea to make the app more attractive. a. limited b. ignored c. average d. creative",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The designer used a/an ............ idea to make the app more attractive.",
+              "options": [
+                "limited",
+                "ignored",
+                "average",
+                "creative"
+              ],
+              "correctIndex": 3,
+              "answer": "d. creative",
+              "note": "creative = مبدع."
+            }
+          ]
+        },
+        {
+          "t": "The human ............ reacts quickly to bright colours and sounds. a. value b. interest c. brain d. feature",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The human ............ reacts quickly to bright colours and sounds.",
+              "options": [
+                "value",
+                "interest",
+                "brain",
+                "feature"
+              ],
+              "correctIndex": 2,
+              "answer": "c. brain",
+              "note": "brain = مخ."
+            }
+          ]
+        },
+        {
+          "t": "The presenter answered questions politely using slides, so he looked very ............ . a. professional b. connected c. creative d. average",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The presenter answered questions politely using slides, so he looked very ............ .",
+              "options": [
+                "professional",
+                "connected",
+                "creative",
+                "average"
+              ],
+              "correctIndex": 0,
+              "answer": "a. professional",
+              "note": "professional = محترف."
+            }
+          ]
+        },
+        {
+          "t": "The teacher asked for full ............ during the explanation. a. value b. attention c. reward d. average",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The teacher asked for full ............ during the explanation.",
+              "options": [
+                "value",
+                "attention",
+                "reward",
+                "average"
+              ],
+              "correctIndex": 1,
+              "answer": "b. attention",
+              "note": "attention = انتباه."
+            }
+          ]
+        },
+        {
+          "t": "The video started playing by itself because ............ was enabled. a. feature b. nearby c. autoplay d. interest",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The video started playing by itself because ............ was enabled.",
+              "options": [
+                "feature",
+                "nearby",
+                "autoplay",
+                "interest"
+              ],
+              "correctIndex": 2,
+              "answer": "c. autoplay",
+              "note": "autoplay = تشغيل تلقائي."
+            }
+          ]
+        },
+        {
+          "t": "My warning was ............, so the problem continued. a. connected b. creative c. professional d. ignored",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "My warning was ............, so the problem continued.",
+              "options": [
+                "connected",
+                "creative",
+                "professional",
+                "ignored"
+              ],
+              "correctIndex": 3,
+              "answer": "d. ignored",
+              "note": "ignore = يتجاهل."
+            }
+          ]
+        },
+        {
+          "t": "This app has real ............ because it helps students organize their work. a. behavior b. attention c. value d. autoplay",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "This app has real ............ because it helps students organize their work.",
+              "options": [
+                "behavior",
+                "attention",
+                "value",
+                "autoplay"
+              ],
+              "correctIndex": 2,
+              "answer": "c. value",
+              "note": "value = قيمة."
+            }
+          ]
+        },
+        {
+          "t": "Using the phone too much can take up your ............ before studying. a. mental energy b. social media c. feature d. advertisement",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Using the phone too much can take up your ............ before studying.",
+              "options": [
+                "mental energy",
+                "social media",
+                "feature",
+                "advertisement"
+              ],
+              "correctIndex": 0,
+              "answer": "a. mental energy",
+              "note": "take up mental energy = يستهلك طاقة ذهنية."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Definitions",
+      "titleAr": "التعريفات",
+      "units": [
+        {
+          "t": "Aya's phone displayed a notification reminding her that the electricity bill was due the next day. In the sentence above, notification most nearly means ............ . a. a program used to complete a task online b. a method of reading a long page on a screen c. a message or alert sent to inform someone of something d. an effort to give complete attention to an activity",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Aya's phone displayed a notification reminding her that the electricity bill was due the next day. In the sentence above, notification most nearly means ............ .",
+              "options": [
+                "a program used to complete a task online",
+                "a method of reading a long page on a screen",
+                "a message or alert sent to inform someone of something",
+                "an effort to give complete attention to an activity"
+              ],
+              "correctIndex": 2,
+              "answer": "c. a message or alert sent to inform someone of something",
+              "note": "التعريف: رسالة أو تنبيه يُرسل إلى جهازك لإخبارك بشيء."
+            }
+          ]
+        },
+        {
+          "t": "During the final minutes of a chess match, Moaz ignored the noise around him and gave the game his full concentration. Which definition describes the meaning of concentration? a. the ability to focus mentally on a particular task b. a program installed on a phone for a purpose c. a message that appears on a device screen d. the act of moving through online information",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "During the final minutes of a chess match, Moaz ignored the noise around him and gave the game his full concentration. Which definition describes the meaning of concentration?",
+              "options": [
+                "the ability to focus mentally on a particular task",
+                "a program installed on a phone for a purpose",
+                "a message that appears on a device screen",
+                "the act of moving through online information"
+              ],
+              "correctIndex": 0,
+              "answer": "a. the ability to focus mentally on a particular task",
+              "note": "التعريف: القدرة على التركيز الذهني في مهمة معينة."
+            }
+          ]
+        },
+        {
+          "t": "Rodayna used a weather app on her phone to check temperatures. What does app mean in this context? a. a message sent to a device to give information b. a software program designed to perform a particular function c. the ability to focus carefully on one activity d. a movement through information shown on a screen",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Rodayna used a weather app on her phone to check temperatures. What does app mean in this context?",
+              "options": [
+                "a message sent to a device to give information",
+                "a software program designed to perform a particular function",
+                "the ability to focus carefully on one activity",
+                "a movement through information shown on a screen"
+              ],
+              "correctIndex": 1,
+              "answer": "b. a software program designed to perform a particular function",
+              "note": "التعريف: برنامج مصمم لأداء وظيفة معينة على الهاتف أو الحاسوب."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Synonyms",
+      "titleAr": "المترادفات",
+      "units": [
+        {
+          "t": "The app sent a notification during the lesson. The underlined word notification here can be replaced by ............ . a. alert b. silence c. focus d. access",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The app sent a notification during the lesson. The underlined word notification here can be replaced by ............ .",
+              "options": [
+                "alert",
+                "silence",
+                "focus",
+                "access"
+              ],
+              "correctIndex": 0,
+              "answer": "a. alert",
+              "note": "مرادف notification هو alert أو message."
+            }
+          ]
+        },
+        {
+          "t": "Good concentration helps students finish tasks faster. The underlined noun concentration here has a similar meaning to ............ . a. message b. distraction c. application d. focus",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Good concentration helps students finish tasks faster. The underlined noun concentration here has a similar meaning to ............ .",
+              "options": [
+                "message",
+                "distraction",
+                "application",
+                "focus"
+              ],
+              "correctIndex": 3,
+              "answer": "d. focus",
+              "note": "مرادف concentration هو focus أو attention."
+            }
+          ]
+        },
+        {
+          "t": "'Scroll' is to 'browse' as 'app' is to ............ . a. notification b. application c. access d. distraction",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "'Scroll' is to 'browse' as 'app' is to ............ .",
+              "options": [
+                "notification",
+                "application",
+                "access",
+                "distraction"
+              ],
+              "correctIndex": 1,
+              "answer": "b. application",
+              "note": "مرادف app هو application."
+            }
+          ]
+        },
+        {
+          "t": "Find the word or phrase in the text that could meaningfully replace the words below. (Many teenagers use more than one application every day. These programs help them reach information, receive alerts, and stay in contact with friends. However, too many messages can reduce focus and take up mental energy. Some students also browse through videos for a long time without noticing. Good digital habits help learners use technology wisely without losing attention or wasting time.)",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "1. app",
+              "answer": "application"
+            },
+            {
+              "kind": "short-answer",
+              "question": "2. notification",
+              "answer": "alerts"
+            },
+            {
+              "kind": "short-answer",
+              "question": "3. concentration",
+              "answer": "focus"
+            },
+            {
+              "kind": "short-answer",
+              "question": "4. scroll",
+              "answer": "browse (through)"
+            },
+            {
+              "kind": "short-answer",
+              "question": "5. connected",
+              "answer": "in contact (with friends)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Antonyms",
+      "titleAr": "المتضادات",
+      "units": [
+        {
+          "t": "Good concentration is important during exams. The underlined word concentration here is an antonym of ............ . a. focus b. attention c. distraction d. effort",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Good concentration is important during exams. The underlined word concentration here is an antonym of ............ .",
+              "options": [
+                "focus",
+                "attention",
+                "distraction",
+                "effort"
+              ],
+              "correctIndex": 2,
+              "answer": "c. distraction",
+              "note": "عكس concentration هو distraction (تشتت)."
+            }
+          ]
+        },
+        {
+          "t": "The app sent a notification about the new update. The underlined noun notification here is antonymous with ............ . a. message b. alert c. reminder d. silence",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The app sent a notification about the new update. The underlined noun notification here is antonymous with ............ .",
+              "options": [
+                "message",
+                "alert",
+                "reminder",
+                "silence"
+              ],
+              "correctIndex": 3,
+              "answer": "d. silence",
+              "note": "عكس notification هو silence (صمت / غياب الإشعار)."
+            }
+          ]
+        },
+        {
+          "t": "'............' is to 'stop scrolling' as 'access information' is to lose access to information. a. Distract b. Concentrate c. Scroll d. Access",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "'............' is to 'stop scrolling' as 'access information' is to lose access to information.",
+              "options": [
+                "Distract",
+                "Concentrate",
+                "Scroll",
+                "Access"
+              ],
+              "correctIndex": 2,
+              "answer": "c. Scroll",
+              "note": "عكس stop scrolling هو scroll."
+            }
+          ]
+        },
+        {
+          "t": "Find the words or phrases in the text that are antonyms of the words below. (At first, students had permission to use the learning platform, but later some lost access because they forgot their passwords. During the lesson, silence helped them focus, but distraction returned when several phones rang. One student stopped scrolling and started taking notes. Without internet, others could not reach information for the project.)",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "1. concentration",
+              "answer": "distraction"
+            },
+            {
+              "kind": "short-answer",
+              "question": "2. notification",
+              "answer": "silence"
+            },
+            {
+              "kind": "short-answer",
+              "question": "3. scroll",
+              "answer": "stopped scrolling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Collocations, Expressions, Idioms & Prepositions",
+      "titleAr": "المتلازمات والتعبيرات وحروف الجر",
+      "units": [
+        {
+          "t": "At home, Zeinab chooses which apps can be downloaded onto the shared tablet and changes its settings when necessary. She is ............ the tablet. a. in search of b. in need of c. in control of d. in favour of",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "At home, Zeinab chooses which apps can be downloaded onto the shared tablet and changes its settings when necessary. She is ............ the tablet.",
+              "options": [
+                "in search of",
+                "in need of",
+                "in control of",
+                "in favour of"
+              ],
+              "correctIndex": 2,
+              "answer": "c. in control of",
+              "note": "in control of = مسيطر على."
+            }
+          ]
+        },
+        {
+          "t": "Because Wateen had no charger during the journey, she wanted her phone battery to last for ............ until she reached home. a. few minutes b. as long as possible c. the first time d. extra minute",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Because Wateen had no charger during the journey, she wanted her phone battery to last for ............ until she reached home.",
+              "options": [
+                "few minutes",
+                "as long as possible",
+                "the first time",
+                "extra minute"
+              ],
+              "correctIndex": 1,
+              "answer": "b. as long as possible",
+              "note": "for as long as possible = لأطول فترة ممكنة."
+            }
+          ]
+        },
+        {
+          "t": "The large sofa ............ too much room in the flat, so the family decided to replace it. a. takes up b. waits for c. reacts to d. focuses on",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The large sofa ............ too much room in the flat, so the family decided to replace it.",
+              "options": [
+                "takes up",
+                "waits for",
+                "reacts to",
+                "focuses on"
+              ],
+              "correctIndex": 0,
+              "answer": "a. takes up",
+              "note": "take up room = يشغل مساحة."
+            }
+          ]
+        },
+        {
+          "t": "The new bus service will help families in the village ............ cheaper trips to the town hospital. a. wait for b. react to c. focus on d. benefit from",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The new bus service will help families in the village ............ cheaper trips to the town hospital.",
+              "options": [
+                "wait for",
+                "react to",
+                "focus on",
+                "benefit from"
+              ],
+              "correctIndex": 3,
+              "answer": "d. benefit from",
+              "note": "benefit from = يستفيد من."
+            }
+          ]
+        },
+        {
+          "t": "To save money for a new bicycle, Hala decided not to ............ snacks on her way home. a. wait for b. spend money on c. benefit from d. focus on",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "To save money for a new bicycle, Hala decided not to ............ snacks on her way home.",
+              "options": [
+                "wait for",
+                "spend money on",
+                "benefit from",
+                "focus on"
+              ],
+              "correctIndex": 1,
+              "answer": "b. spend money on",
+              "note": "spend money on = ينفق مالاً على."
+            }
+          ]
+        },
+        {
+          "t": "While playing football in the street, Ahmed broke a neighbour's window ............ when the ball slipped from his foot. a. by accident b. on purpose c. in advance d. with care",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "While playing football in the street, Ahmed broke a neighbour's window ............ when the ball slipped from his foot.",
+              "options": [
+                "by accident",
+                "on purpose",
+                "in advance",
+                "with care"
+              ],
+              "correctIndex": 0,
+              "answer": "a. by accident",
+              "note": "by accident = عن غير قصد."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Word Family",
+      "titleAr": "أسرة الكلمة",
+      "units": [
+        {
+          "t": "1. This ............ (apply) helps me organize my study timetable.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "This ............ (apply) helps me organize my study timetable.",
+              "answer": "application"
+            }
+          ]
+        },
+        {
+          "t": "2. Good ............ (concentrate) is necessary when reading long texts online.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Good ............ (concentrate) is necessary when reading long texts online.",
+              "answer": "concentration"
+            }
+          ]
+        },
+        {
+          "t": "3. The app will ............ (notification) users when a new lesson is uploaded.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "The app will ............ (notification) users when a new lesson is uploaded.",
+              "answer": "notify"
+            }
+          ]
+        },
+        {
+          "t": "4. I received a clear ............ (notify) about the meeting time.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "I received a clear ............ (notify) about the meeting time.",
+              "answer": "notification"
+            }
+          ]
+        },
+        {
+          "t": "5. Stop ............ (scroll) and finish your homework first.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Stop ............ (scroll) and finish your homework first.",
+              "answer": "scrolling"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
