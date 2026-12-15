@@ -97,38 +97,6 @@
       ]
     },
     {
-      "id": "lesson-4-5-unit-3-تانية-بكالوريا-d895fac1",
-      "title": "lesson 4&5 |Unit 3|تانية بكالوريا",
-      "titleAr": "lesson 4&5 |Unit 3|تانية بكالوريا",
-      "description": "english",
-      "cover": "cover.jpg",
-      "coverType": "img",
-      "createdAt": "2026-12-14T07:44:37.079Z",
-      "parts": [
-        {
-          "id": "vocabulary-vocabulary-study-480648f9",
-          "storyId": "vocabulary-vocabulary-study-480648f9",
-          "title": "vocabulary  &vocabulary study",
-          "titleAr": "كتاب المفردات",
-          "author": "عبدالله قريطم"
-        },
-        {
-          "id": "listening-reading-51685ce5",
-          "storyId": "listening-reading-51685ce5",
-          "title": "listening & reading",
-          "titleAr": "كيف تنقل وسائل التواصل الاجتماعي الاكتشافات المصرية إلى العالم",
-          "author": "عبدالله قريطم"
-        },
-        {
-          "id": "تدريبات-على-المفردات-الوحدة-الثالثة-l4-5-5c9ece9b",
-          "storyId": "تدريبات-على-المفردات-الوحدة-الثالثة-l4-5-5c9ece9b",
-          "title": "تدريبات على المفردات - الوحدة الثالثة L4,5",
-          "titleAr": "تدريبات على المفردات - الوحدة الثالثة",
-          "author": "عبدالله قريطم"
-        }
-      ]
-    },
-    {
       "id": "المصحف-الكريم-d8be509a",
       "title": "المصحف الكريم",
       "titleAr": "المصحف الكريم",
