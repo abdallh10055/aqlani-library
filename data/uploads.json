@@ -895,6 +895,21 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-15T08:48:57.077Z",
       "cover": "cover.jpg"
+    },
+    {
+      "id": "دراسة-المفردات-الدرس-5-2-8bc14591",
+      "title": "دراسة المفردات - الدرس 5.2",
+      "titleAr": "دراسة المفردات - الدرس 5.2",
+      "author": "El-Moasser English - Egyptian Baccalaureate",
+      "lang": "en",
+      "type": "prose",
+      "kind": "story",
+      "color": "#237664",
+      "count": 11,
+      "collection": null,
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-15T08:49:20.668Z",
+      "cover": "cover.jpg"
     }
   ]
 }
