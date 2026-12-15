@@ -790,6 +790,21 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-15T08:23:22.636Z",
       "cover": "cover.jpg"
+    },
+    {
+      "id": "مفردات-الدرس-5-1-the-climate-crisis-4bb38bb2",
+      "title": "مفردات الدرس 5.1 - The Climate Crisis",
+      "titleAr": "مفردات الدرس 5.1 - The Climate Crisis",
+      "author": "El-Moasser English - Egyptian Baccalaureate",
+      "lang": "en",
+      "type": "poetry",
+      "kind": "story",
+      "color": "#237664",
+      "count": 5,
+      "collection": null,
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-15T08:35:11.044Z",
+      "cover": "cover.jpg"
     }
   ]
 }
