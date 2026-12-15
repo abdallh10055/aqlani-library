@@ -1,0 +1,1643 @@
+{
+  "title": "Grammar - Modal Verbs",
+  "titleAr": "القواعد - الأفعال الناقصة",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "الأفعال الناقصة: النصيحة والالتزام والمنع والاحتمال والقدرة وتدريباتها.",
+  "summary": "الأفعال الناقصة: النصيحة والالتزام والمنع والاحتمال والقدرة وتدريباتها.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Advice: should, ought to, had better",
+      "titleAr": "النصيحة",
+      "units": [
+        {
+          "t": "Should / shouldn’t + inf gives advice."
+        },
+        {
+          "t": "You should take a break between work hours. = I advise you to take a break between work hours. = It is advisable that you take a break between work hours."
+        },
+        {
+          "t": "You should not eat much rice. = I advise you not to eat much rice. = It is inadvisable that you eat much rice."
+        },
+        {
+          "t": "should / shouldn’t + inf: You should do a sport to keep fit. You shouldn’t eat junk food."
+        },
+        {
+          "t": "ought to / ought not to + inf: You ought to do a sport to keep fit. You ought not (oughtn’t) to eat junk food."
+        },
+        {
+          "t": "had better / had better not + inf: You’d better do a sport to keep fit. You’d better not eat junk food."
+        },
+        {
+          "t": "’d better = had better (NOT: would better)."
+        },
+        {
+          "t": "The negative is had better not (NOT: hadn’t better). You’d better not waste your time."
+        }
+      ]
+    },
+    {
+      "title": "Regret and blame: should + have + p.p.",
+      "titleAr": "الندم واللوم",
+      "units": [
+        {
+          "t": "Should / shouldn’t + have + p.p. expresses regret about the past or blames someone for not doing something."
+        },
+        {
+          "t": "should / ought to + have + p.p.: I should have saved my money. = I ought to have saved my money."
+        },
+        {
+          "t": "could have + p.p. can also express that something was possible but was not done: I could have saved my money."
+        }
+      ]
+    },
+    {
+      "title": "Possibility: may, might, could",
+      "titleAr": "الاحتمال",
+      "units": [
+        {
+          "t": "Possibility: present and future"
+        },
+        {
+          "t": "We will possibly meet at Omar’s wedding party. = It is possible that we will meet at Omar’s wedding party."
+        },
+        {
+          "t": "may / might / could + inf express possibility now or in the future."
+        },
+        {
+          "t": "Possibility: past"
+        },
+        {
+          "t": "[may / might / could] + have + p.p."
+        },
+        {
+          "t": "I don’t know where Leen was. She may / might / could have gone shopping."
+        },
+        {
+          "t": "mightn’t have + p.p. means it was possible that something did not happen: Hesham mightn’t have remembered the time of the meeting."
+        },
+        {
+          "t": "couldn’t have + p.p. means it was impossible: Hesham couldn’t have remembered the time of the meeting."
+        },
+        {
+          "t": "could have + p.p. can also mean something was possible but the person chose otherwise: Mr Hossam could have travelled by train, but he preferred to take the bus."
+        }
+      ]
+    },
+    {
+      "title": "Ability, permission, requests and suggestions: can, could, be able to",
+      "titleAr": "القدرة والإذن والطلبات والاقتراحات",
+      "units": [
+        {
+          "t": "Ability: present — can / could / be able to + inf."
+        },
+        {
+          "t": "Ability: past — could + inf: Amir could fix his bike."
+        },
+        {
+          "t": "Ability: future — will be able to + inf."
+        },
+        {
+          "t": "Giving permission: can / could / be able to."
+        },
+        {
+          "t": "Request: Can / Could you help me understand this lesson, mum?"
+        },
+        {
+          "t": "Making suggestions: You can / could ask your teacher for help."
+        }
+      ]
+    },
+    {
+      "title": "Obligation and prohibition: must, mustn’t",
+      "titleAr": "الإلزام والمنع",
+      "units": [
+        {
+          "t": "must + inf expresses obligation."
+        },
+        {
+          "t": "We must help our parents."
+        },
+        {
+          "t": "You mustn’t be late for work. (prohibition)"
+        },
+        {
+          "t": "Must you wear this red shirt? (question)"
+        },
+        {
+          "t": "When must I hand in the report? (question with a question word)"
+        },
+        {
+          "t": "must not (mustn’t) + inf expresses prohibition."
+        },
+        {
+          "t": "I mustn’t forget to post that letter."
+        },
+        {
+          "t": "You mustn’t park here. It is not allowed. = You aren’t allowed to park here."
+        },
+        {
+          "t": "You mustn’t touch the objects in the museum."
+        },
+        {
+          "t": "You mustn’t smoke!"
+        },
+        {
+          "t": "I mustn’t leave my keys inside the office again."
+        }
+      ]
+    },
+    {
+      "title": "have to, had to, have got to, need and needn’t",
+      "titleAr": "have to و need",
+      "units": [
+        {
+          "t": "have to / has to + inf expresses obligation, often from an outside rule."
+        },
+        {
+          "t": "Sama has to pay the bills on time."
+        },
+        {
+          "t": "Ahmed doesn’t have to get up early at weekends. (Not: hasn’t to)"
+        },
+        {
+          "t": "Does Rodayna have to study history at school? (Not: Has Rodayna ...)"
+        },
+        {
+          "t": "I have to pass the driving test to get a licence."
+        },
+        {
+          "t": "They don’t have to leave now."
+        },
+        {
+          "t": "had to + inf is the past of must / have to."
+        },
+        {
+          "t": "Rokaya had to return home early."
+        },
+        {
+          "t": "Ashraf didn’t have to attend yesterday’s meeting."
+        },
+        {
+          "t": "Did Reem have to do any more exercises? (Not: Had Reem ...)"
+        },
+        {
+          "t": "have / has + got to + inf"
+        },
+        {
+          "t": "He has got to attend today’s lecture."
+        },
+        {
+          "t": "We have got to water the trees soon."
+        },
+        {
+          "t": "You haven’t got to leave now. (Not: You don’t have got to leave now.)"
+        },
+        {
+          "t": "need / needs + to + inf"
+        },
+        {
+          "t": "Amr needs to work hard at school to pass the exams."
+        },
+        {
+          "t": "Nada doesn’t need to do the shopping. = Nada needn’t do the shopping."
+        },
+        {
+          "t": "Does Omar need to carry all these books to school?"
+        },
+        {
+          "t": "needn’t + inf means it is not necessary."
+        },
+        {
+          "t": "Nada needn’t do the shopping. Her mum will do it. = Nada doesn’t need to do the shopping. (Not: needn’t to ...)"
+        },
+        {
+          "t": "needn’t have + p.p. means something was done but it was not necessary."
+        },
+        {
+          "t": "I needn’t have bought a newspaper. My grandpa had already bought one."
+        },
+        {
+          "t": "didn’t need to / didn’t have to + inf means it was not necessary, so it was not done."
+        },
+        {
+          "t": "It was sunny and warm, so I didn’t need (have) to wear my jacket."
+        },
+        {
+          "t": "must / have to / has to / need to + inf, and will + have / need + (to + inf) for the future."
+        },
+        {
+          "t": "Aya has to do her best at tomorrow’s interview to get the job. = Aya will have to do her best at tomorrow’s interview."
+        },
+        {
+          "t": "mustn’t vs don’t have to"
+        },
+        {
+          "t": "You mustn’t park here. = You aren’t allowed to park here."
+        },
+        {
+          "t": "You don’t have (need) to park here. = You have the choice to park here or not."
+        }
+      ]
+    },
+    {
+      "title": "Exercise on Grammar: Choose the Correct Answer",
+      "titleAr": "تدريبات على القواعد - اختر الإجابة الصحيحة",
+      "units": [
+        {
+          "t": "I ............. back home because I’d forgotten my money.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "I ............. back home because I’d forgotten my money.",
+              "options": [
+                "had to go",
+                "must have gone",
+                "may have gone",
+                "shouldn’t have gone"
+              ],
+              "correctIndex": 0,
+              "answer": "had to go"
+            }
+          ]
+        },
+        {
+          "t": "She was angry with him. He ............. have talked to her that way.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "She was angry with him. He ............. have talked to her that way.",
+              "options": [
+                "could",
+                "mustn’t",
+                "can’t",
+                "shouldn’t"
+              ],
+              "correctIndex": 3,
+              "answer": "shouldn’t"
+            }
+          ]
+        },
+        {
+          "t": "You could ............. asked me for help if you were feeling so stressed!",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "You could ............. asked me for help if you were feeling so stressed!",
+              "options": [
+                "has",
+                "having",
+                "had",
+                "have"
+              ],
+              "correctIndex": 3,
+              "answer": "have"
+            }
+          ]
+        },
+        {
+          "t": "When you are worried about things, it is best to concentrate on the things you ............. control.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "When you are worried about things, it is best to concentrate on the things you ............. control.",
+              "options": [
+                "would",
+                "might",
+                "can",
+                "have"
+              ],
+              "correctIndex": 2,
+              "answer": "can"
+            }
+          ]
+        },
+        {
+          "t": "You ............. your father yesterday; the problem was too serious for you to solve alone.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "You ............. your father yesterday; the problem was too serious for you to solve alone.",
+              "options": [
+                "should consult",
+                "should have consulted",
+                "didn’t have to consult",
+                "shouldn’t have consulted"
+              ],
+              "correctIndex": 1,
+              "answer": "should have consulted"
+            }
+          ]
+        },
+        {
+          "t": "You ............. show your passport when you travel abroad.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "You ............. show your passport when you travel abroad.",
+              "options": [
+                "should",
+                "must have",
+                "have to",
+                "may"
+              ],
+              "correctIndex": 2,
+              "answer": "have to"
+            }
+          ]
+        },
+        {
+          "t": "It began to rain and there were no taxis. At last, I ............. arrive home.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "It began to rain and there were no taxis. At last, I ............. arrive home.",
+              "options": [
+                "was able to",
+                "couldn’t",
+                "wasn’t able to",
+                "managed"
+              ],
+              "correctIndex": 3,
+              "answer": "managed"
+            }
+          ]
+        },
+        {
+          "t": "I ............. walk home yesterday as I lost my money.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "I ............. walk home yesterday as I lost my money.",
+              "options": [
+                "must",
+                "needn’t have",
+                "had to",
+                "didn’t have to"
+              ],
+              "correctIndex": 2,
+              "answer": "had to"
+            }
+          ]
+        },
+        {
+          "t": "I’m bored at work. My dad’s advice is that I ............. try a different kind of job.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "I’m bored at work. My dad’s advice is that I ............. try a different kind of job.",
+              "options": [
+                "might",
+                "mustn’t",
+                "will",
+                "should"
+              ],
+              "correctIndex": 3,
+              "answer": "should"
+            }
+          ]
+        },
+        {
+          "t": "You ............. go to the bank. I can lend you some money.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "You ............. go to the bank. I can lend you some money.",
+              "options": [
+                "needn’t to",
+                "don’t have to",
+                "mustn’t",
+                "can’t"
+              ],
+              "correctIndex": 1,
+              "answer": "don’t have to"
+            }
+          ]
+        },
+        {
+          "t": "We ............. go to Al-Azhar Park tomorrow. We haven’t decided yet.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "We ............. go to Al-Azhar Park tomorrow. We haven’t decided yet.",
+              "options": [
+                "might",
+                "have to",
+                "should",
+                "must"
+              ],
+              "correctIndex": 0,
+              "answer": "might"
+            }
+          ]
+        },
+        {
+          "t": "At her first school, she ............. to wear a blue uniform.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "At her first school, she ............. to wear a blue uniform.",
+              "options": [
+                "had",
+                "must",
+                "could",
+                "has"
+              ],
+              "correctIndex": 0,
+              "answer": "had"
+            }
+          ]
+        },
+        {
+          "t": "Dad said we ............. go out for a walk after dinner.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Dad said we ............. go out for a walk after dinner.",
+              "options": [
+                "have to",
+                "need to",
+                "could",
+                "must"
+              ],
+              "correctIndex": 2,
+              "answer": "could"
+            }
+          ]
+        },
+        {
+          "t": "I really ............. phone my parents to tell them I’m going to be late home today.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "I really ............. phone my parents to tell them I’m going to be late home today.",
+              "options": [
+                "need",
+                "must",
+                "can",
+                "could"
+              ],
+              "correctIndex": 1,
+              "answer": "must"
+            }
+          ]
+        },
+        {
+          "t": "You ............. take that bus. There’s another one in ten minutes.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "You ............. take that bus. There’s another one in ten minutes.",
+              "options": [
+                "don’t have to",
+                "mustn’t",
+                "can’t",
+                "don’t need"
+              ],
+              "correctIndex": 0,
+              "answer": "don’t have to"
+            }
+          ]
+        },
+        {
+          "t": "Penguins are birds that ............. fly.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Penguins are birds that ............. fly.",
+              "options": [
+                "could not",
+                "cannot",
+                "may not",
+                "should not"
+              ],
+              "correctIndex": 1,
+              "answer": "cannot"
+            }
+          ]
+        },
+        {
+          "t": "I ............. take extra English lessons. I’m fluent in it.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "I ............. take extra English lessons. I’m fluent in it.",
+              "options": [
+                "have got to",
+                "haven’t to",
+                "needn’t",
+                "mustn’t"
+              ],
+              "correctIndex": 2,
+              "answer": "needn’t"
+            }
+          ]
+        },
+        {
+          "t": "They ............. go shopping yesterday because the shops were all closed.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "They ............. go shopping yesterday because the shops were all closed.",
+              "options": [
+                "shouldn’t",
+                "can’t",
+                "couldn’t",
+                "mightn’t"
+              ],
+              "correctIndex": 2,
+              "answer": "couldn’t"
+            }
+          ]
+        },
+        {
+          "t": "In a hospital, one ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "In a hospital, one ............. .",
+              "options": [
+                "mustn’t smoke",
+                "needn’t smoke",
+                "needn’t have smoked",
+                "doesn’t have to smoke"
+              ],
+              "correctIndex": 0,
+              "answer": "mustn’t smoke"
+            }
+          ]
+        },
+        {
+          "t": "Peter is a keen musician. He plays the flute and he ............. also play the piano.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Peter is a keen musician. He plays the flute and he ............. also play the piano.",
+              "options": [
+                "could",
+                "can",
+                "was able to",
+                "managed to"
+              ],
+              "correctIndex": 1,
+              "answer": "can"
+            }
+          ]
+        },
+        {
+          "t": "You ............. arrive at work an hour earlier tomorrow.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "You ............. arrive at work an hour earlier tomorrow.",
+              "options": [
+                "have got",
+                "will need",
+                "had to",
+                "have to"
+              ],
+              "correctIndex": 3,
+              "answer": "have to"
+            }
+          ]
+        },
+        {
+          "t": "Don’t forget that I’m your employer. You ............. obtain my permission before you leave work.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Don’t forget that I’m your employer. You ............. obtain my permission before you leave work.",
+              "options": [
+                "have got",
+                "must",
+                "needn’t",
+                "has to"
+              ],
+              "correctIndex": 1,
+              "answer": "must"
+            }
+          ]
+        },
+        {
+          "t": "She ............. arrive at the meeting on time even after missing the bus, so she was very happy.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "She ............. arrive at the meeting on time even after missing the bus, so she was very happy.",
+              "options": [
+                "wasn’t able to",
+                "couldn’t",
+                "can’t",
+                "was able to"
+              ],
+              "correctIndex": 3,
+              "answer": "was able to"
+            }
+          ]
+        },
+        {
+          "t": "You ............. come and visit us again soon. It’s ages since we saw you.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "You ............. come and visit us again soon. It’s ages since we saw you.",
+              "options": [
+                "needn’t",
+                "need",
+                "mustn’t",
+                "must"
+              ],
+              "correctIndex": 3,
+              "answer": "must"
+            }
+          ]
+        },
+        {
+          "t": "Employees ............. be late for work.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Employees ............. be late for work.",
+              "options": [
+                "must",
+                "mustn’t",
+                "needn’t",
+                "don’t have to"
+              ],
+              "correctIndex": 1,
+              "answer": "mustn’t"
+            }
+          ]
+        },
+        {
+          "t": "You ............. your membership card or you won’t be allowed in.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "You ............. your membership card or you won’t be allowed in.",
+              "options": [
+                "have to show",
+                "must show",
+                "need have shown",
+                "needn’t show"
+              ],
+              "correctIndex": 1,
+              "answer": "must show"
+            }
+          ]
+        },
+        {
+          "t": "............. you get me some sugar, please?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "............. you get me some sugar, please?",
+              "options": [
+                "Need",
+                "Have",
+                "Must",
+                "Could"
+              ],
+              "correctIndex": 3,
+              "answer": "Could"
+            }
+          ]
+        },
+        {
+          "t": "You ............. go with him. He knows the way. It is unnecessary.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "You ............. go with him. He knows the way. It is unnecessary.",
+              "options": [
+                "didn’t need",
+                "should",
+                "mustn’t",
+                "needn’t"
+              ],
+              "correctIndex": 3,
+              "answer": "needn’t"
+            }
+          ]
+        },
+        {
+          "t": "“I needn’t have bought bread.” This means that I ............. bread.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“I needn’t have bought bread.” This means that I ............. bread.",
+              "options": [
+                "didn’t buy",
+                "had to buy",
+                "mustn’t buy",
+                "regret buying"
+              ],
+              "correctIndex": 0,
+              "answer": "didn’t buy"
+            }
+          ]
+        },
+        {
+          "t": "I shouldn’t have annoyed my brother. This means that I ............. that.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "I shouldn’t have annoyed my brother. This means that I ............. that.",
+              "options": [
+                "hoped to do",
+                "regret doing",
+                "regret to do",
+                "was pleased to do"
+              ],
+              "correctIndex": 1,
+              "answer": "regret doing"
+            }
+          ]
+        },
+        {
+          "t": "I had a lot of money. I ............. that expensive T-shirt, but I don’t like baggy clothes.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "I had a lot of money. I ............. that expensive T-shirt, but I don’t like baggy clothes.",
+              "options": [
+                "must have bought",
+                "shouldn’t have bought",
+                "could have bought",
+                "had to buy"
+              ],
+              "correctIndex": 2,
+              "answer": "could have bought"
+            }
+          ]
+        },
+        {
+          "t": "I shouldn’t have repeated that mistake. This means that I ............. it.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "I shouldn’t have repeated that mistake. This means that I ............. it.",
+              "options": [
+                "didn’t commit",
+                "repeated",
+                "ought to have repeated",
+                "had to repeat"
+              ],
+              "correctIndex": 1,
+              "answer": "repeated"
+            }
+          ]
+        },
+        {
+          "t": "My flat is tidy. I ............. bother myself to get it cleaned today.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "My flat is tidy. I ............. bother myself to get it cleaned today.",
+              "options": [
+                "needn’t",
+                "mustn’t",
+                "don’t have",
+                "must"
+              ],
+              "correctIndex": 0,
+              "answer": "needn’t"
+            }
+          ]
+        },
+        {
+          "t": "The meal was for free today. You ............. for it. You should have saved your money.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The meal was for free today. You ............. for it. You should have saved your money.",
+              "options": [
+                "didn’t need to pay",
+                "didn’t have to pay",
+                "needn’t have paid",
+                "needn’t pay"
+              ],
+              "correctIndex": 2,
+              "answer": "needn’t have paid"
+            }
+          ]
+        },
+        {
+          "t": "Oh, no! You ............. all that meat. Now, how can I find a space for it in the freezer?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Oh, no! You ............. all that meat. Now, how can I find a space for it in the freezer?",
+              "options": [
+                "didn’t have to buy",
+                "needn’t have bought",
+                "didn’t need to buy",
+                "mustn’t buy"
+              ],
+              "correctIndex": 1,
+              "answer": "needn’t have bought"
+            }
+          ]
+        },
+        {
+          "t": "I always ............. take my father’s permission before I go out. That’s a family rule.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "I always ............. take my father’s permission before I go out. That’s a family rule.",
+              "options": [
+                "have to",
+                "should",
+                "need",
+                "mustn’t"
+              ],
+              "correctIndex": 0,
+              "answer": "have to"
+            }
+          ]
+        },
+        {
+          "t": "............. you make that noise? It really is annoying.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "............. you make that noise? It really is annoying.",
+              "options": [
+                "Can",
+                "Could",
+                "Must",
+                "Might"
+              ],
+              "correctIndex": 2,
+              "answer": "Must"
+            }
+          ]
+        },
+        {
+          "t": "At my sports club, everyone ............. wear flat shoes. It’s an important rule.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "At my sports club, everyone ............. wear flat shoes. It’s an important rule.",
+              "options": [
+                "has to",
+                "should",
+                "can",
+                "could"
+              ],
+              "correctIndex": 0,
+              "answer": "has to"
+            }
+          ]
+        },
+        {
+          "t": "A: I failed my math class. B: It was your fault. You ............. Ann to help you.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A: I failed my math class. B: It was your fault. You ............. Ann to help you.",
+              "options": [
+                "could ask",
+                "should ask",
+                "may ask",
+                "could have asked"
+              ],
+              "correctIndex": 3,
+              "answer": "could have asked"
+            }
+          ]
+        },
+        {
+          "t": "You can borrow my new jacket but you ............. get it dirty.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "You can borrow my new jacket but you ............. get it dirty.",
+              "options": [
+                "have to",
+                "mustn’t",
+                "don’t have to",
+                "haven’t to"
+              ],
+              "correctIndex": 1,
+              "answer": "mustn’t"
+            }
+          ]
+        },
+        {
+          "t": "Rody isn’t here right now, but she ............. home around eight or so.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Rody isn’t here right now, but she ............. home around eight or so.",
+              "options": [
+                "might be",
+                "can’t be",
+                "might have been",
+                "may have been"
+              ],
+              "correctIndex": 0,
+              "answer": "might be"
+            }
+          ]
+        },
+        {
+          "t": "A: Did you make your bed? B: No, I ............. . The housekeeper did that.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A: Did you make your bed? B: No, I ............. . The housekeeper did that.",
+              "options": [
+                "needn’t to",
+                "didn’t have to",
+                "shouldn’t have",
+                "won’t have"
+              ],
+              "correctIndex": 1,
+              "answer": "didn’t have to"
+            }
+          ]
+        },
+        {
+          "t": "You ............. do more exercises. It’s up to you.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "You ............. do more exercises. It’s up to you.",
+              "options": [
+                "have to",
+                "need to",
+                "mustn’t",
+                "don’t need to"
+              ],
+              "correctIndex": 3,
+              "answer": "don’t need to"
+            }
+          ]
+        },
+        {
+          "t": "He ............. the car with petrol before he set off.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "He ............. the car with petrol before he set off.",
+              "options": [
+                "must fill",
+                "shouldn’t have filled",
+                "ought to have filled",
+                "should fill"
+              ],
+              "correctIndex": 1,
+              "answer": "shouldn’t have filled"
+            }
+          ]
+        },
+        {
+          "t": "I ............. clean the kitchen before mum gets back. I want to surprise her.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "I ............. clean the kitchen before mum gets back. I want to surprise her.",
+              "options": [
+                "must",
+                "have to",
+                "need",
+                "have got to"
+              ],
+              "correctIndex": 0,
+              "answer": "must"
+            }
+          ]
+        },
+        {
+          "t": "Why did you stay at a hotel when you were in London? You ............. with your uncle.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Why did you stay at a hotel when you were in London? You ............. with your uncle.",
+              "options": [
+                "could stay",
+                "managed to stay",
+                "could have stayed",
+                "should stay"
+              ],
+              "correctIndex": 2,
+              "answer": "could have stayed"
+            }
+          ]
+        },
+        {
+          "t": "Sorry, I can’t go out now. I ............. tidy up my room before I’m allowed out.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Sorry, I can’t go out now. I ............. tidy up my room before I’m allowed out.",
+              "options": [
+                "must",
+                "have to",
+                "need have",
+                "had to"
+              ],
+              "correctIndex": 1,
+              "answer": "have to"
+            }
+          ]
+        },
+        {
+          "t": "Which of the following is correctly structured to show regret?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which of the following is correctly structured to show regret?",
+              "options": [
+                "I should revise well for the exam.",
+                "I should have revised well for the exam.",
+                "I needn’t revise well for the exam.",
+                "I oughtn’t to have revised well for the exam."
+              ],
+              "correctIndex": 1,
+              "answer": "I should have revised well for the exam."
+            }
+          ]
+        },
+        {
+          "t": "He oughtn’t to have sent the email without enclosing the attachment. This means that he ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "He oughtn’t to have sent the email without enclosing the attachment. This means that he ............. .",
+              "options": [
+                "sent the email and enclosed the attachment",
+                "had to enclose the attachment with the email",
+                "didn’t send the email or enclose the attachment",
+                "sent the email without enclosing the attachment"
+              ],
+              "correctIndex": 3,
+              "answer": "sent the email without enclosing the attachment"
+            }
+          ]
+        },
+        {
+          "t": "I might stop working for this company. This means ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "I might stop working for this company. This means ............. .",
+              "options": [
+                "I am completely sure that this will happen",
+                "there is a chance that this will happen",
+                "I have made up my mind to stop working for this company",
+                "I am completely sure that I will go on working for this company"
+              ],
+              "correctIndex": 1,
+              "answer": "there is a chance that this will happen"
+            }
+          ]
+        },
+        {
+          "t": "Which of the following doesn’t express regret?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which of the following doesn’t express regret?",
+              "options": [
+                "I should have revised well for the exam.",
+                "I’m sorry for not revising well for the exam.",
+                "I should revise for the next exam.",
+                "I regret not revising for the exam."
+              ],
+              "correctIndex": 2,
+              "answer": "I should revise for the next exam."
+            }
+          ]
+        },
+        {
+          "t": "Which of the following shows possibility?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which of the following shows possibility?",
+              "options": [
+                "I must have taken an earlier train.",
+                "I should have taken an earlier train.",
+                "I could have taken an earlier train.",
+                "I needn’t have taken an earlier train."
+              ],
+              "correctIndex": 2,
+              "answer": "I could have taken an earlier train."
+            }
+          ]
+        },
+        {
+          "t": "“It is not necessary for you to offer help.” This means ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“It is not necessary for you to offer help.” This means ............. .",
+              "options": [
+                "you mustn’t offer help",
+                "you must offer help",
+                "you should offer help",
+                "you needn’t offer help"
+              ],
+              "correctIndex": 3,
+              "answer": "you needn’t offer help"
+            }
+          ]
+        },
+        {
+          "t": "“You are not allowed to smoke here.” This means ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“You are not allowed to smoke here.” This means ............. .",
+              "options": [
+                "you mustn’t smoke here",
+                "you don’t have to smoke here",
+                "you are obliged to smoke here",
+                "a & c"
+              ],
+              "correctIndex": 0,
+              "answer": "you mustn’t smoke here"
+            }
+          ]
+        },
+        {
+          "t": "“He unnecessarily bought some fruit.” What does this mean?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“He unnecessarily bought some fruit.” What does this mean?",
+              "options": [
+                "He had to buy some fruit.",
+                "He needn’t have bought any fruit.",
+                "He needn’t buy more fruit.",
+                "b & c"
+              ],
+              "correctIndex": 1,
+              "answer": "He needn’t have bought any fruit."
+            }
+          ]
+        },
+        {
+          "t": "“I don’t have to answer this question.” This means ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“I don’t have to answer this question.” This means ............. .",
+              "options": [
+                "I haven’t to answer this question.",
+                "I needn’t answer this question.",
+                "I haven’t got to answer this question.",
+                "b & c"
+              ],
+              "correctIndex": 1,
+              "answer": "I needn’t answer this question."
+            }
+          ]
+        },
+        {
+          "t": "“You can’t break the law.” This means ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“You can’t break the law.” This means ............. .",
+              "options": [
+                "you have to break the law",
+                "you don’t have to follow the law",
+                "you have to follow the law",
+                "you don’t have to break the law"
+              ],
+              "correctIndex": 2,
+              "answer": "you have to follow the law"
+            }
+          ]
+        },
+        {
+          "t": "“It was necessary for me to leave.” I mean that I ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“It was necessary for me to leave.” I mean that I ............. .",
+              "options": [
+                "had to stay",
+                "had to leave",
+                "have to stay",
+                "have to leave"
+              ],
+              "correctIndex": 1,
+              "answer": "had to leave"
+            }
+          ]
+        },
+        {
+          "t": "“It is important that I call mom.” This means ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“It is important that I call mom.” This means ............. .",
+              "options": [
+                "I have to call mom.",
+                "I had to call mom.",
+                "I must call mom.",
+                "I can call mom."
+              ],
+              "correctIndex": 2,
+              "answer": "I must call mom."
+            }
+          ]
+        },
+        {
+          "t": "Which of the following is a strong invitation?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which of the following is a strong invitation?",
+              "options": [
+                "Would you attend my sister’s wedding?",
+                "Do you want my sister’s wedding?",
+                "Must you attend my sister’s wedding?",
+                "You must attend my sister’s wedding"
+              ],
+              "correctIndex": 0,
+              "answer": "Would you attend my sister’s wedding?"
+            }
+          ]
+        },
+        {
+          "t": "Which sentence uses should to give ordinary advice about healthy sleep?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence uses should to give ordinary advice about healthy sleep?",
+              "options": [
+                "Ahmed should have gone to bed earlier last night.",
+                "Ahmed should avoid using his phone just before bed.",
+                "Ahmed may avoid using his phone before bed tonight.",
+                "Ahmed must avoid using his phone because the rules require it."
+              ],
+              "correctIndex": 1,
+              "answer": "Ahmed should avoid using his phone just before bed."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence uses might to suggest an option politely?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence uses might to suggest an option politely?",
+              "options": [
+                "You might have taken a short walk before dinner.",
+                "You may be tired after such a long journey.",
+                "You might prefer to sit near the open window.",
+                "You might not attend the meeting tomorrow."
+              ],
+              "correctIndex": 2,
+              "answer": "You might prefer to sit near the open window."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence uses can to express present ability?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence uses can to express present ability?",
+              "options": [
+                "Lujain can speak confidently in front of a large audience.",
+                "Lujain can leave early because the organiser has permitted it.",
+                "Can Lujain help us arrange the chairs, please?",
+                "Lujain can ask the organiser for further information."
+              ],
+              "correctIndex": 0,
+              "answer": "Lujain can speak confidently in front of a large audience."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence uses mustn’t to express a clear prohibition?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence uses mustn’t to express a clear prohibition?",
+              "options": [
+                "You needn’t take photographs inside the museum.",
+                "You don’t have to take photographs inside the museum.",
+                "You shouldn’t take photographs inside the museum.",
+                "You mustn’t take photographs inside the museum."
+              ],
+              "correctIndex": 3,
+              "answer": "You mustn’t take photographs inside the museum."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence uses a modal structure to express regret about something that was not done?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence uses a modal structure to express regret about something that was not done?",
+              "options": [
+                "Fatma might have called her grandmother before traveling.",
+                "Fatma should have called her grandmother before traveling.",
+                "Fatma had to call her grandmother before traveling.",
+                "Fatma was able to call her grandmother before traveling."
+              ],
+              "correctIndex": 1,
+              "answer": "Fatma should have called her grandmother before traveling."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence uses have to show an obligation imposed by an external rule?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence uses have to show an obligation imposed by an external rule?",
+              "options": [
+                "I must phone my parents because I promised to do so.",
+                "You should carry your ticket throughout the journey.",
+                "We need to leave early to avoid the heavy traffic.",
+                "Passengers have to show identification before boarding."
+              ],
+              "correctIndex": 3,
+              "answer": "Passengers have to show identification before boarding."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence uses could to make a polite request rather than express ability?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence uses could to make a polite request rather than express ability?",
+              "options": [
+                "Could you help me carry these bags, please?",
+                "Aya could carry the bags when she was younger.",
+                "Aya could ask her brother to carry the bags.",
+                "Aya could have carried the bags, but she took a taxi."
+              ],
+              "correctIndex": 0,
+              "answer": "Could you help me carry these bags, please?"
+            }
+          ]
+        },
+        {
+          "t": "Which sentence correctly expresses absence of necessity in the present?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence correctly expresses absence of necessity in the present?",
+              "options": [
+                "You mustn’t bring any food because lunch is provided.",
+                "You shouldn’t bring any food because lunch is provided.",
+                "You needn’t bring any food because lunch is provided.",
+                "You couldn’t bring any food because lunch is provided."
+              ],
+              "correctIndex": 2,
+              "answer": "You needn’t bring any food because lunch is provided."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence shows that an action was unnecessary but was actually performed?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence shows that an action was unnecessary but was actually performed?",
+              "options": [
+                "Noha didn’t need to buy water, so she left the shop without any.",
+                "Noha needn’t have bought water because free bottles were provided.",
+                "Noha had to buy water because the journey lasted several hours.",
+                "Noha couldn’t have bought water because the shop was already closed."
+              ],
+              "correctIndex": 1,
+              "answer": "Noha needn’t have bought water because free bottles were provided."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence correctly shows that something in the past was impossible?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence correctly shows that something in the past was impossible?",
+              "options": [
+                "The door may not have been locked because people entered easily.",
+                "The door might not have been locked because people entered easily.",
+                "The door couldn’t have been locked because people entered without a key.",
+                "The door shouldn’t have been locked because visitors were expected."
+              ],
+              "correctIndex": 2,
+              "answer": "The door couldn’t have been locked because people entered without a key."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence uses could have to show that an available action was not performed?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence uses could have to show that an available action was not performed?",
+              "options": [
+                "Marwan could have missed the bus because he left home late.",
+                "Marwan couldn’t have taken the bus because the road was closed.",
+                "Marwan should have taken the bus because the taxi was expensive.",
+                "Marwan could have taken the bus, but he chose to walk instead."
+              ],
+              "correctIndex": 3,
+              "answer": "Marwan could have taken the bus, but he chose to walk instead."
+            }
+          ]
+        },
+        {
+          "t": "A museum forbids visitors from touching the objects, but joining the guided tour is optional. Which sentence expresses both rules correctly?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A museum forbids visitors from touching the objects, but joining the guided tour is optional. Which sentence expresses both rules correctly?",
+              "options": [
+                "Visitors mustn’t touch the objects, but they don’t have to join the guided tour.",
+                "Visitors don’t have to touch the objects, but they mustn’t join the guided tour.",
+                "Visitors shouldn’t touch the objects, but they can’t join the guided tour.",
+                "Visitors needn’t touch the objects, but they have to join the guided tour."
+              ],
+              "correctIndex": 0,
+              "answer": "Visitors mustn’t touch the objects, but they don’t have to join the guided tour."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence uses a modal structure to give strong advice about an immediate risk?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence uses a modal structure to give strong advice about an immediate risk?",
+              "options": [
+                "You should charge your phone before travelling tomorrow.",
+                "You might charge your phone if you expect to use it later.",
+                "You had better charge your phone before the battery runs out.",
+                "You have to charge your phone because the travel rules require it."
+              ],
+              "correctIndex": 2,
+              "answer": "You had better charge your phone before the battery runs out."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence uses could have to express an uncertain possibility about how someone travelled in the past?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence uses could have to express an uncertain possibility about how someone travelled in the past?",
+              "options": [
+                "Rodayna could have traveled by train; I am not sure how she arrived.",
+                "Rodayna could have traveled by train, but she chose to take the bus.",
+                "Rodayna should have traveled by train because the bus was uncomfortable.",
+                "Rodayna was able to travel by train after she bought her ticket."
+              ],
+              "correctIndex": 0,
+              "answer": "Rodayna could have traveled by train; I am not sure how she arrived."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Complete the Texts",
+      "titleAr": "أكمل النصوص بالتركيب المناسب",
+      "units": [
+        {
+          "t": "A. After several late nights, Ahmed felt exhausted and found it difficult to concentrate. His doctor said that he (1) ............. (should / rest) more between study periods. He also warned Ahmed that he (2) ............. (better / use) his phone in bed that night because another late night would worsen the problem. Ahmed regretted ignoring earlier advice; he knew he (3) ............. (should / go) to bed earlier the previous evening. He also realised that he (4) ............. (should / drink) so much coffee before sleeping. With better habits, he (5) ............. (may / feel) much better by the weekend."
+        },
+        {
+          "t": "B. A neighbourhood sports day was planned for Friday. The forecast said rain was unlikely, but it (1) ............. (might / rain) briefly in the afternoon. To avoid problems, Hala told the organisers, “You (2) ............. (might / move) the children’s activities into the hall.” Nobody knew how she had reached the center; she (3) ............. (could / come) by bus. A lift was available, so the volunteers (4) ............. (could / carry) the heavy boxes upstairs, but they chose the stairs instead. Despite the sudden change, they (5) ............. (able / move) all the equipment before the rain began."
+        },
+        {
+          "t": "Answers: A1 should rest, A2 had better not use, A3 should have gone, A4 shouldn’t have drunk, A5 may feel."
+        },
+        {
+          "t": "Answers: B1 might rain, B2 might move, B3 could have come, B4 could carry, B5 were able to move."
+        }
+      ]
+    },
+    {
+      "title": "Choose the Grammatically Correct Sentence",
+      "titleAr": "اختر الجملة الصحيحة",
+      "units": [
+        {
+          "t": "The assistant chef ............. the oven unattended.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The assistant chef ............. the oven unattended.",
+              "options": [
+                "would better not leave",
+                "had better not to leave",
+                "hadn’t better leave",
+                "had better not leave"
+              ],
+              "correctIndex": 3,
+              "answer": "had better not leave"
+            }
+          ]
+        },
+        {
+          "t": "............. her train ticket until the end of the journey.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "............. her train ticket until the end of the journey.",
+              "options": [
+                "Salma should have kept",
+                "Salma should has kept",
+                "Salma should have keep",
+                "Salma should had kept"
+              ],
+              "correctIndex": 0,
+              "answer": "Salma should have kept"
+            }
+          ]
+        },
+        {
+          "t": "Fadi ............. four seats because the hall was almost empty.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Fadi ............. four seats because the hall was almost empty.",
+              "options": [
+                "needn’t to have reserved",
+                "needn’t have reserved",
+                "didn’t need have reserved",
+                "needn’t have reserve"
+              ],
+              "correctIndex": 1,
+              "answer": "needn’t have reserved"
+            }
+          ]
+        },
+        {
+          "t": "............. before sunset?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "............. before sunset?",
+              "options": [
+                "Why did the shop owner had to close",
+                "Why was the shop owner have to close",
+                "Why did the shop owner have to close",
+                "Why did the shop owner has to close"
+              ],
+              "correctIndex": 2,
+              "answer": "Why did the shop owner have to close"
+            }
+          ]
+        },
+        {
+          "t": "After the bridge reopens, residents ............. the market directly.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "After the bridge reopens, residents ............. the market directly.",
+              "options": [
+                "will be able to reach",
+                "will can reach",
+                "will able to reach",
+                "will be able reaching"
+              ],
+              "correctIndex": 0,
+              "answer": "will be able to reach"
+            }
+          ]
+        },
+        {
+          "t": "The parcel ............. to the wrong flat.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The parcel ............. to the wrong flat.",
+              "options": [
+                "might has been delivered",
+                "might have be delivered",
+                "might had been delivered",
+                "might have been delivered"
+              ],
+              "correctIndex": 3,
+              "answer": "might have been delivered"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dictionary": {}
+}
