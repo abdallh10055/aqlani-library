@@ -1,0 +1,882 @@
+{
+  "title": "Vocabulary Exercises - Lesson 5.3",
+  "titleAr": "تدريبات المفردات - الدرس 5.3",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "تدريبات المفردات الأساسية والمهمة والتعريفات والمرادفات والأضداد.",
+  "summary": "تدريبات المفردات الأساسية والمهمة والتعريفات والمرادفات والأضداد.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Exercise on Vocabulary",
+      "titleAr": "تدريبات على المفردات",
+      "units": [
+        {
+          "t": "A youth-led ............. brought solar lamps to our remote village.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A youth-led ............. brought solar lamps to our remote village.",
+              "options": [
+                "initiative",
+                "sustainability",
+                "emission",
+                "recycling"
+              ],
+              "correctIndex": 0,
+              "answer": "initiative"
+            }
+          ]
+        },
+        {
+          "t": "The research team recorded all harmful ............. released from the factory’s chimneys.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The research team recorded all harmful ............. released from the factory’s chimneys.",
+              "options": [
+                "initiatives",
+                "pollution",
+                "emissions",
+                "solutions"
+              ],
+              "correctIndex": 2,
+              "answer": "emissions"
+            }
+          ]
+        },
+        {
+          "t": "We must use water carefully and protect the soil to ensure long-term ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "We must use water carefully and protect the soil to ensure long-term ............. .",
+              "options": [
+                "emission",
+                "initiative",
+                "recycling",
+                "sustainability"
+              ],
+              "correctIndex": 3,
+              "answer": "sustainability"
+            }
+          ]
+        },
+        {
+          "t": "This hotel sends used glass and paper for ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "This hotel sends used glass and paper for ............. .",
+              "options": [
+                "pollution",
+                "recycling",
+                "awareness",
+                "efficiency"
+              ],
+              "correctIndex": 1,
+              "answer": "recycling"
+            }
+          ]
+        },
+        {
+          "t": "The new ticket system improved the station’s ............. during rush hour.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The new ticket system improved the station’s ............. during rush hour.",
+              "options": [
+                "sustainability",
+                "efficiency",
+                "awareness",
+                "recycling"
+              ],
+              "correctIndex": 1,
+              "answer": "efficiency"
+            }
+          ]
+        },
+        {
+          "t": "The TV campaign raised public ............. of wasting water.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The TV campaign raised public ............. of wasting water.",
+              "options": [
+                "awareness",
+                "initiative",
+                "efficiency",
+                "pollution"
+              ],
+              "correctIndex": 0,
+              "answer": "awareness"
+            }
+          ]
+        },
+        {
+          "t": "“Rokaya learned that leaving taps leaking wastes a large amount of water. Her awareness of the problem led her to use water more carefully.” Which situation best reflects “awareness”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“Rokaya learned that leaving taps leaking wastes a large amount of water. Her awareness of the problem led her to use water more carefully.” Which situation best reflects “awareness”?",
+              "options": [
+                "Fady lowered the volume only when his mother remained in the room.",
+                "Fady learned that loud music could harm his hearing and began using a safer volume.",
+                "Fady replaced his headphones because a newer model had become popular among his friends.",
+                "Fady continued using maximum volume because he preferred a stronger sound during journeys."
+              ],
+              "correctIndex": 1,
+              "answer": "Fady learned that loud music could harm his hearing and began using a safer volume."
+            }
+          ]
+        },
+        {
+          "t": "“At the sports club, Ziad noticed that new members did not know where to leave their bags, so he made clear signs without being asked. His action showed initiative.” Which person’s behavior is the clearest example of “initiative”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“At the sports club, Ziad noticed that new members did not know where to leave their bags, so he made clear signs without being asked. His action showed initiative.” Which person’s behavior is the clearest example of “initiative”?",
+              "options": [
+                "Ahmed completed the job after his father gave him detailed instructions.",
+                "Hala discussed what needed doing but waited for someone else to begin.",
+                "Marwan copied another family’s arrangement after seeing that it worked well.",
+                "Nada noticed the empty food boxes and cleared them away before anyone asked."
+              ],
+              "correctIndex": 3,
+              "answer": "Nada noticed the empty food boxes and cleared them away before anyone asked."
+            }
+          ]
+        },
+        {
+          "t": "“At his small shop, Ayman grouped nearby deliveries and made one trip instead of four. This improved efficiency by saving time and fuel.” Which situation best illustrates “efficiency”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“At his small shop, Ayman grouped nearby deliveries and made one trip instead of four. This improved efficiency by saving time and fuel.” Which situation best illustrates “efficiency”?",
+              "options": [
+                "Amira prepares all the ingredients first and cooks several dishes in one session.",
+                "Amira cooks each dish separately, although several of them require the same ingredients.",
+                "Amira buys extra kitchen tools even though the ones she already owns work well.",
+                "Amira works very quickly but repeats several steps after making avoidable mistakes."
+              ],
+              "correctIndex": 0,
+              "answer": "Amira prepares all the ingredients first and cooks several dishes in one session."
+            }
+          ]
+        },
+        {
+          "t": "“A neighborhood café sends its used glass bottles to a center where they are melted and made into new jars. This is a clear example of recycling.” Which situation demonstrates the same idea?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“A neighborhood café sends its used glass bottles to a center where they are melted and made into new jars. This is a clear example of recycling.” Which situation demonstrates the same idea?",
+              "options": [
+                "A family keeps its empty bottles in a cupboard without using them again.",
+                "A shop places its damaged bottles in the general rubbish bin each evening.",
+                "A factory processes discarded tires to produce safe flooring for children’s playgrounds.",
+                "A restaurant washes its glass bottles and fills the same bottles again."
+              ],
+              "correctIndex": 2,
+              "answer": "A factory processes discarded tires to produce safe flooring for children’s playgrounds."
+            }
+          ]
+        },
+        {
+          "t": "“When the old minibus climbed the hill, black exhaust came from its engine. The mechanic said its emission level was far too high.” Which situation best reflects the meaning of “emission”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“When the old minibus climbed the hill, black exhaust came from its engine. The mechanic said its emission level was far too high.” Which situation best reflects the meaning of “emission”?",
+              "options": [
+                "A workshop stores its used oil in sealed containers for safe collection.",
+                "A brick factory releases thick smoke and gases throughout the day.",
+                "A busy market produces loud noise as sellers call to passing customers.",
+                "A restaurant sends dirty washing water through a drain behind the building."
+              ],
+              "correctIndex": 1,
+              "answer": "A brick factory releases thick smoke and gases throughout the day."
+            }
+          ]
+        },
+        {
+          "t": "By ............. , factories are banned from dumping waste into the river.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "By ............. , factories are banned from dumping waste into the river.",
+              "options": [
+                "initiative",
+                "action",
+                "solution",
+                "law"
+              ],
+              "correctIndex": 3,
+              "answer": "law"
+            }
+          ]
+        },
+        {
+          "t": "After the storm, residents took an immediate ............. to clear fallen branches.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "After the storm, residents took an immediate ............. to clear fallen branches.",
+              "options": [
+                "action",
+                "law",
+                "effort",
+                "reliance"
+              ],
+              "correctIndex": 0,
+              "answer": "action"
+            }
+          ]
+        },
+        {
+          "t": "After three hours, the volunteers ............. to remove all the rubbish.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "After three hours, the volunteers ............. to remove all the rubbish.",
+              "options": [
+                "aimed",
+                "managed",
+                "applied",
+                "relied"
+              ],
+              "correctIndex": 1,
+              "answer": "managed"
+            }
+          ]
+        },
+        {
+          "t": "Egypt uses sunlight and the wind as valuable ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Egypt uses sunlight and the wind as valuable ............. .",
+              "options": [
+                "green projects",
+                "natural resources",
+                "electronic waste",
+                "clean transportation"
+              ],
+              "correctIndex": 1,
+              "answer": "natural resources"
+            }
+          ]
+        },
+        {
+          "t": "Engineers tested several ............. for the problem before choosing the best one.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Engineers tested several ............. for the problem before choosing the best one.",
+              "options": [
+                "solutions",
+                "citizens",
+                "laws",
+                "efforts"
+              ],
+              "correctIndex": 0,
+              "answer": "solutions"
+            }
+          ]
+        },
+        {
+          "t": "Each ............. in the online course must complete the final quiz.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Each ............. in the online course must complete the final quiz.",
+              "options": [
+                "learner",
+                "citizen",
+                "tourist",
+                "visitor"
+              ],
+              "correctIndex": 0,
+              "answer": "learner"
+            }
+          ]
+        },
+        {
+          "t": "Heavy ............. on private cars worsens traffic in big cities.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Heavy ............. on private cars worsens traffic in big cities.",
+              "options": [
+                "reliance",
+                "action",
+                "effort",
+                "solution"
+              ],
+              "correctIndex": 0,
+              "answer": "reliance"
+            }
+          ]
+        },
+        {
+          "t": "Installing solar panels at the local council is a successful ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Installing solar panels at the local council is a successful ............. .",
+              "options": [
+                "green city",
+                "green project",
+                "natural resolve",
+                "clean transplantation"
+              ],
+              "correctIndex": 1,
+              "answer": "green project"
+            }
+          ]
+        },
+        {
+          "t": "More than 500 members ............. for the marathon.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "More than 500 members ............. for the marathon.",
+              "options": [
+                "aimed",
+                "applied",
+                "managed",
+                "relied"
+              ],
+              "correctIndex": 1,
+              "answer": "applied"
+            }
+          ]
+        },
+        {
+          "t": "Old phones should be collected as ............. rather than mixed with household rubbish.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Old phones should be collected as ............. rather than mixed with household rubbish.",
+              "options": [
+                "natural resources",
+                "electronic waste",
+                "clean transportation",
+                "green projects"
+              ],
+              "correctIndex": 1,
+              "answer": "electronic waste"
+            }
+          ]
+        },
+        {
+          "t": "Only a country’s ............. can vote in its national elections.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Only a country’s ............. can vote in its national elections.",
+              "options": [
+                "learner",
+                "tourist",
+                "individual",
+                "citizen"
+              ],
+              "correctIndex": 3,
+              "answer": "citizen"
+            }
+          ]
+        },
+        {
+          "t": "Restoring the old theatre required exerting great ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Restoring the old theatre required exerting great ............. .",
+              "options": [
+                "efforts",
+                "initiatives",
+                "actions",
+                "reliances"
+              ],
+              "correctIndex": 0,
+              "answer": "efforts"
+            }
+          ]
+        },
+        {
+          "t": "He has become ............. for designing low-energy buildings.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "He has become ............. for designing low-energy buildings.",
+              "options": [
+                "environmental",
+                "daily",
+                "considerable",
+                "well-known"
+              ],
+              "correctIndex": 3,
+              "answer": "well-known"
+            }
+          ]
+        },
+        {
+          "t": "The café replaced plastic cups with ............. packaging.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The café replaced plastic cups with ............. packaging.",
+              "options": [
+                "considerable",
+                "well-known",
+                "daily",
+                "environmentally friendly"
+              ],
+              "correctIndex": 3,
+              "answer": "environmentally friendly"
+            }
+          ]
+        },
+        {
+          "t": "The campaign ............. at reducing plastic use in coastal cafés.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The campaign ............. at reducing plastic use in coastal cafés.",
+              "options": [
+                "applied",
+                "aimed",
+                "managed",
+                "relied"
+              ],
+              "correctIndex": 1,
+              "answer": "aimed"
+            }
+          ]
+        },
+        {
+          "t": "The government introduced electric buses and cycle lanes to expand ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The government introduced electric buses and cycle lanes to expand ............. .",
+              "options": [
+                "clean transportation",
+                "electronic waste",
+                "natural resources",
+                "greenhouse gases"
+              ],
+              "correctIndex": 0,
+              "answer": "clean transportation"
+            }
+          ]
+        },
+        {
+          "t": "The government has built a complete ............. with solar-powered homes, parks and electric buses.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The government has built a complete ............. with solar-powered homes, parks and electric buses.",
+              "options": [
+                "green city",
+                "green project",
+                "natural resource",
+                "clean transportation"
+              ],
+              "correctIndex": 0,
+              "answer": "green city"
+            }
+          ]
+        },
+        {
+          "t": "My lawyer presented ............. that challenged the original claim.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "My lawyer presented ............. that challenged the original claim.",
+              "options": [
+                "action",
+                "law",
+                "counter-evidence",
+                "solution"
+              ],
+              "correctIndex": 2,
+              "answer": "counter-evidence"
+            }
+          ]
+        },
+        {
+          "t": "This leaflet lists simple ............. people can take at home.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "This leaflet lists simple ............. people can take at home.",
+              "options": [
+                "laws",
+                "learners",
+                "actions",
+                "citizens"
+              ],
+              "correctIndex": 2,
+              "answer": "actions"
+            }
+          ]
+        },
+        {
+          "t": "The repairs led to a ............. improvement in the building’s energy use.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The repairs led to a ............. improvement in the building’s energy use.",
+              "options": [
+                "dairy",
+                "considerable",
+                "clean",
+                "well-known"
+              ],
+              "correctIndex": 1,
+              "answer": "considerable"
+            }
+          ]
+        },
+        {
+          "t": "The newly-discovered historical district is expected to boost ............. in Upper Egypt.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The newly-discovered historical district is expected to boost ............. in Upper Egypt.",
+              "options": [
+                "recycling",
+                "pollution",
+                "tourism",
+                "reliance"
+              ],
+              "correctIndex": 2,
+              "answer": "tourism"
+            }
+          ]
+        },
+        {
+          "t": "A scholarship is awarded to one ............. , not to a team or an organization.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A scholarship is awarded to one ............. , not to a team or an organization.",
+              "options": [
+                "citizen",
+                "learner",
+                "individual",
+                "tourist"
+              ],
+              "correctIndex": 2,
+              "answer": "individual"
+            }
+          ]
+        },
+        {
+          "t": "Thick smoke from the brick kilns increased air ............. nearby.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Thick smoke from the brick kilns increased air ............. nearby.",
+              "options": [
+                "reliance",
+                "tourism",
+                "recycling",
+                "pollution"
+              ],
+              "correctIndex": 3,
+              "answer": "pollution"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exercise on Definitions, Synonyms and Antonyms",
+      "titleAr": "تدريبات على التعريفات والمرادفات والأضداد",
+      "units": [
+        {
+          "t": "“Harmful emissions from the nearby factory were polluting the air.” “Emissions” most nearly means ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“Harmful emissions from the nearby factory were polluting the air.” “Emissions” most nearly means ............. .",
+              "options": [
+                "gases released into the atmosphere by a source",
+                "liquids carried away through an underground pipe",
+                "sounds produced by machinery during its operation",
+                "heat collected inside buildings during warm weather"
+              ],
+              "correctIndex": 0,
+              "answer": "gases released into the atmosphere by a source"
+            }
+          ]
+        },
+        {
+          "t": "“A local supermarket introduced an initiative that rewards customers who bring reusable shopping bags.” What does “initiative” mean?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“A local supermarket introduced an initiative that rewards customers who bring reusable shopping bags.” What does “initiative” mean?",
+              "options": [
+                "a sudden decision made without proper preparation",
+                "a strict instruction used to control public behaviour",
+                "a plan introduced to achieve a particular goal",
+                "a personal opinion intended to influence others"
+              ],
+              "correctIndex": 2,
+              "answer": "a plan introduced to achieve a particular goal"
+            }
+          ]
+        },
+        {
+          "t": "“Through recycling, a factory turns discarded plastic bottles into strong outdoor furniture.” Which definition describes “recycling”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“Through recycling, a factory turns discarded plastic bottles into strong outdoor furniture.” Which definition describes “recycling”?",
+              "options": [
+                "keeping unwanted materials in a safe place",
+                "converting waste materials into new usable products",
+                "repairing damaged objects for their original owners",
+                "reducing the number of products people purchase"
+              ],
+              "correctIndex": 1,
+              "answer": "converting waste materials into new usable products"
+            }
+          ]
+        },
+        {
+          "t": "“The farm produces enough food for the family while protecting the soil and saving water for future seasons. This approach supports sustainability.” What does “sustainability” mean?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The farm produces enough food for the family while protecting the soil and saving water for future seasons. This approach supports sustainability.” What does “sustainability” mean?",
+              "options": [
+                "increasing present production despite future damage",
+                "leaving useful resources completely unused for years",
+                "protecting future resources while ignoring current needs",
+                "meeting present needs without harming future generations"
+              ],
+              "correctIndex": 3,
+              "answer": "meeting present needs without harming future generations"
+            }
+          ]
+        },
+        {
+          "t": "“After hearing about online scams, Nada became more careful about unfamiliar messages and links. Her awareness helped her avoid several fake offers.” What does “awareness” mean?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“After hearing about online scams, Nada became more careful about unfamiliar messages and links. Her awareness helped her avoid several fake offers.” What does “awareness” mean?",
+              "options": [
+                "the confidence to act without receiving advice",
+                "the state of knowing about and understanding an issue",
+                "the ability to solve a difficult practical problem",
+                "the responsibility for protecting other people"
+              ],
+              "correctIndex": 1,
+              "answer": "the state of knowing about and understanding an issue"
+            }
+          ]
+        },
+        {
+          "t": "“The delivery driver planned one route for all the nearby addresses, saving both time and fuel. This greatly showed his efficiency.” Which meaning best matches “efficiency”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The delivery driver planned one route for all the nearby addresses, saving both time and fuel. This greatly showed his efficiency.” Which meaning best matches “efficiency”?",
+              "options": [
+                "the willingness to work for several hours",
+                "the habit of completing tasks without assistance",
+                "the skill of performing several jobs simultaneously",
+                "the ability to work with minimum wasted resources"
+              ],
+              "correctIndex": 3,
+              "answer": "the ability to work with minimum wasted resources"
+            }
+          ]
+        },
+        {
+          "t": "‘Initiative’ is to ‘program’ as ‘recycling’ is to ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "‘Initiative’ is to ‘program’ as ‘recycling’ is to ............. .",
+              "options": [
+                "disposal",
+                "waste processing",
+                "inaction",
+                "throwing away"
+              ],
+              "correctIndex": 1,
+              "answer": "waste processing"
+            }
+          ]
+        },
+        {
+          "t": "“The campaign raised public awareness of water waste.” “Awareness” is closest in meaning to ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The campaign raised public awareness of water waste.” “Awareness” is closest in meaning to ............. .",
+              "options": [
+                "ignorance",
+                "inaction",
+                "understanding",
+                "unawareness"
+              ],
+              "correctIndex": 2,
+              "answer": "understanding"
+            }
+          ]
+        },
+        {
+          "t": "“The factory reported a sudden emission of gas.” “Emission” has a similar meaning to ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The factory reported a sudden emission of gas.” “Emission” has a similar meaning to ............. .",
+              "options": [
+                "absorption",
+                "reduction",
+                "disposal",
+                "discharge"
+              ],
+              "correctIndex": 3,
+              "answer": "discharge"
+            }
+          ]
+        },
+        {
+          "t": "“The new machine improved the factory’s efficiency.” “Efficiency” can be replaced by ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The new machine improved the factory’s efficiency.” “Efficiency” can be replaced by ............. .",
+              "options": [
+                "proficiency",
+                "inefficiency",
+                "waste",
+                "reduction"
+              ],
+              "correctIndex": 0,
+              "answer": "proficiency"
+            }
+          ]
+        },
+        {
+          "t": "“The project supports long-term sustainability.” “Sustainability” is near in meaning to ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The project supports long-term sustainability.” “Sustainability” is near in meaning to ............. .",
+              "options": [
+                "short-term damage",
+                "unsustainability",
+                "long-term protection",
+                "wastes"
+              ],
+              "correctIndex": 2,
+              "answer": "long-term protection"
+            }
+          ]
+        },
+        {
+          "t": "‘Recycling’ is to ‘disposal’ as ‘awareness’ is to ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "‘Recycling’ is to ‘disposal’ as ‘awareness’ is to ............. .",
+              "options": [
+                "unawareness",
+                "understanding",
+                "knowledge",
+                "information"
+              ],
+              "correctIndex": 0,
+              "answer": "unawareness"
+            }
+          ]
+        },
+        {
+          "t": "“The campaign increased public awareness of water waste.” “Awareness” is opposite in meaning to ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The campaign increased public awareness of water waste.” “Awareness” is opposite in meaning to ............. .",
+              "options": [
+                "understanding",
+                "knowledge",
+                "ignorance",
+                "information"
+              ],
+              "correctIndex": 2,
+              "answer": "ignorance"
+            }
+          ]
+        },
+        {
+          "t": "“The machine operates with high efficiency.” “Efficiency” here is an antonym of ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The machine operates with high efficiency.” “Efficiency” here is an antonym of ............. .",
+              "options": [
+                "effectiveness",
+                "inefficiency",
+                "good performance",
+                "understanding"
+              ],
+              "correctIndex": 1,
+              "answer": "inefficiency"
+            }
+          ]
+        },
+        {
+          "t": "“The government launched an environmental initiative.” “Initiative” is antonymous with ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The government launched an environmental initiative.” “Initiative” is antonymous with ............. .",
+              "options": [
+                "program",
+                "plan",
+                "action",
+                "inaction"
+              ],
+              "correctIndex": 3,
+              "answer": "inaction"
+            }
+          ]
+        },
+        {
+          "t": "Find the word or phrase in the text that could meaningfully replace the words below."
+        },
+        {
+          "t": "During a school environmental program, students developed a stronger understanding of local waste problems. The program improved the effectiveness of the environmental team, which monitored the gas discharge from a nearby workshop. It also introduced a new waste-processing system and encouraged families to sort rubbish at home. Teachers explained that the long-term protection of natural resources depends on daily choices. By the end of the month, the program had reduced litter and inspired several neighborhood groups to start similar activities across the town."
+        },
+        {
+          "t": "1. awareness 2. efficiency 3. emission 4. initiative 5. recycling 6. sustainability"
+        },
+        {
+          "t": "Find the words or phrases in the text that are antonyms of the words below."
+        },
+        {
+          "t": "At first, public ignorance of the waste problem led to poor decisions. The collection system suffered from serious inefficiency, and rubbish disposal increased across the town. Trees provided some carbon absorption, but this alone could not solve the problem. Unfortunately, official inaction allowed litter to spread near the canal. Later, local citizens organized a clean-up campaign and asked small businesses to manage waste safely. Their work showed that knowledge, effective planning and community action could improve the local environment."
+        },
+        {
+          "t": "1. awareness 2. efficiency 3. emission 4. initiative 5. recycling"
+        }
+      ]
+    }
+  ],
+  "dictionary": {}
+}
