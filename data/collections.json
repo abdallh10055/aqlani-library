@@ -274,7 +274,15 @@
       "cover": "cover.jpg",
       "coverType": "img",
       "createdAt": "2026-12-15T08:14:55.533Z",
-      "parts": []
+      "parts": [
+        {
+          "id": "مفردات-الدرس-4-4-black-friday-and-sales-culture-e723b066",
+          "storyId": "مفردات-الدرس-4-4-black-friday-and-sales-culture-e723b066",
+          "title": "مفردات الدرس 4.4 - Black Friday and Sales Culture",
+          "titleAr": "مفردات الدرس 4.4 - Black Friday and Sales Culture",
+          "author": "El-Moasser English - Egyptian Baccalaureate"
+        }
+      ]
     }
   ]
 }
