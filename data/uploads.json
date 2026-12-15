@@ -700,6 +700,21 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-15T08:07:53.165Z",
       "cover": "cover.jpg"
+    },
+    {
+      "id": "مهارات-الكتابة-الدرس-4-3-716280ee",
+      "title": "مهارات الكتابة - الدرس 4.3",
+      "titleAr": "مهارات الكتابة - الدرس 4.3",
+      "author": "El-Moasser English - Egyptian Baccalaureate",
+      "lang": "en",
+      "type": "prose",
+      "kind": "story",
+      "color": "#c0245f",
+      "count": 4,
+      "collection": null,
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-15T08:08:13.408Z",
+      "cover": "cover.jpg"
     }
   ]
 }
