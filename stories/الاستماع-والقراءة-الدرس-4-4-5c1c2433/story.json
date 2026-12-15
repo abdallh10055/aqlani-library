@@ -1,0 +1,335 @@
+{
+  "title": "Listening & Reading Lesson 4.4",
+  "titleAr": "الاستماع والقراءة - الدرس 4.4",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "نص الدرس الرابع من الوحدة الرابعة (The Psychology of the Sale) جملة بجملة مع الترجمة العربية، ثم تدريبات الكتاب العامة على الاستماع والقراءة.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#8a2f2f",
+  "summary": "علم نفس التخفيضات: كيف تُستخدم الحيل وتجنّب الخسارة والإلحاح والعدّ التنازلي لدفع المشترين إلى الشراء، وكيف ينفق المتسوقون أكثر مما خططوا.",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "The Psychology of the Sale",
+      "titleAr": "علم نفس التخفيضات",
+      "units": [
+        {
+          "t": "Sale events make people feel excited and believe they are saving money!",
+          "ar": "أحداث التخفيضات تجعل الناس يشعرون بالحماس ويعتقدون أنهم يوفّرون المال!"
+        },
+        {
+          "t": "However, companies use clever tricks to influence our decisions and push us to buy more.",
+          "ar": "لكن الشركات تستخدم حيلًا ذكية لتؤثر في قراراتنا وتدفعنا إلى شراء المزيد."
+        },
+        {
+          "t": "These tricks create urgency and make products seem more valuable than they really are.",
+          "ar": "هذه الحيل تخلق شعورًا بالإلحاح وتجعل المنتجات تبدو أكثر قيمة مما هي عليه في الحقيقة."
+        },
+        {
+          "t": "In the end, many people spend more than they planned, even when they think they are saving.",
+          "ar": "في النهاية ينفق كثير من الناس أكثر مما خططوا، حتى وهم يعتقدون أنهم يوفّرون."
+        }
+      ]
+    },
+    {
+      "title": "The Tricks Behind Sale Events (1)",
+      "titleAr": "الحيل وراء التخفيضات (1)",
+      "units": [
+        {
+          "t": "Every year, millions of people around the world wait for events like Black Friday to go shopping.",
+          "ar": "كل عام ينتظر ملايين الناس حول العالم أحداثًا مثل الجمعة السوداء للذهاب للتسوق."
+        },
+        {
+          "t": "They feel excited as they plan their purchases in advance and they believe they are making smart choices.",
+          "ar": "يشعرون بالحماس وهم يخططون لمشترياتهم مسبقًا، ويعتقدون أنهم يتخذون خيارات ذكية."
+        },
+        {
+          "t": "But are they really saving money, or are they falling for a set of very clever tricks?",
+          "ar": "لكن هل يوفّرون المال فعلًا، أم يقعون في مجموعة من الحيل الذكية جدًا؟"
+        }
+      ]
+    },
+    {
+      "title": "Loss aversion",
+      "titleAr": "تجنّب الخسارة",
+      "units": [
+        {
+          "t": "One of the most common tricks is called loss aversion.",
+          "ar": "إحدى أكثر الحيل شيوعًا تُسمى تجنّب الخسارة."
+        },
+        {
+          "t": "Imagine a jacket that costs 400 Egyptian pounds. You do not really need it.",
+          "ar": "تخيّل جاكيت ثمنه 400 جنيه مصري. أنت لا تحتاجه فعلًا."
+        },
+        {
+          "t": "Then a sign appears: “Was 800 LE, Now 400 LE, Save 50%!” Suddenly, the jacket feels much more attractive.",
+          "ar": "ثم تظهر لافتة: \"كان 800 جنيه، والآن 400 جنيه، وفّر 50%!\" فجأة يصبح الجاكيت أكثر جذبًا."
+        },
+        {
+          "t": "Your brain tells you, ‘If I don’t buy it, I will lose the chance to save 400 pounds.’",
+          "ar": "يخبرك عقلك: \"إذا لم أشتره سأخسر فرصة توفير 400 جنيه.\""
+        },
+        {
+          "t": "Of course, you have not lost anything, but that is how our brains work. Not buying something feels like a loss.",
+          "ar": "بالطبع لم تخسر شيئًا، لكن هكذا تعمل عقولنا: عدم شراء شيء يبدو كأنه خسارة."
+        }
+      ]
+    },
+    {
+      "title": "Urgency and stock",
+      "titleAr": "الإلحاح والمخزون",
+      "units": [
+        {
+          "t": "Sale events also use other tricks. Phrases like ‘Only 3 left in stock!’ create a feeling of urgency.",
+          "ar": "تستخدم أحداث التخفيضات حيلًا أخرى أيضًا. عبارات مثل \"لم يتبقَّ سوى 3 قطع!\" تخلق شعورًا بالإلحاح."
+        },
+        {
+          "t": "You feel that you must decide immediately or you will miss the chance.",
+          "ar": "تشعر أن عليك أن تقرر فورًا وإلا ستفوّت الفرصة."
+        },
+        {
+          "t": "When you see many other people buying something, you think it must be a good idea.",
+          "ar": "عندما ترى كثيرًا من الناس يشترون شيئًا، تظن أنه لا بد أن يكون فكرة جيدة."
+        },
+        {
+          "t": "And countdown clocks on websites force you to decide quickly, before you have time to think carefully.",
+          "ar": "والساعات العدّ التنازلي على المواقع تجبرك على أن تقرر بسرعة، قبل أن تجد وقتًا للتفكير بعناية."
+        },
+        {
+          "t": "All three tricks work together to push you towards buying.",
+          "ar": "الحيل الثلاث كلها تعمل معًا لتدفعك نحو الشراء."
+        }
+      ]
+    },
+    {
+      "title": "Spending more overall",
+      "titleAr": "الإنفاق الأكثر إجمالًا",
+      "units": [
+        {
+          "t": "Research has found something surprising: people who shop during sales actually spend more money overall than people who do not.",
+          "ar": "وجدت الأبحاث شيئًا مفاجئًا: من يتسوقون في التخفيضات ينفقون في الحقيقة مالًا أكثر إجمالًا ممن لا يفعلون."
+        },
+        {
+          "t": "They feel they have saved money, but in fact they have spent more.",
+          "ar": "يشعرون بأنهم وفّروا المال، لكنهم في الواقع أنفقوا أكثر."
+        },
+        {
+          "t": "The sale is not designed to save you money. It is designed to make you spend more and feel happy about it.",
+          "ar": "التخفيض ليس مصمّمًا ليوفر لك المال، بل ليجعلك تنفق أكثر وتشعر بالسعادة حيال ذلك."
+        }
+      ]
+    },
+    {
+      "title": "General Exercises on Listening & Reading",
+      "titleAr": "تدريبات عامة على الاستماع والقراءة",
+      "units": [
+        {
+          "t": "Which behavior is linked to spending more money overall? a. comparing prices before entering a shop b. planning purchases several weeks in advance c. shopping during heavily advertised sale events d. choosing only products that are genuinely needed",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which behavior is linked to spending more money overall?",
+              "options": [
+                "comparing prices before entering a shop",
+                "planning purchases several weeks in advance",
+                "shopping during heavily advertised sale events",
+                "choosing only products that are genuinely needed"
+              ],
+              "correctIndex": 2,
+              "answer": "c. shopping during heavily advertised sale events",
+              "note": "النص: من يتسوقون في التخفيضات ينفقون أكثر إجمالًا."
+            }
+          ]
+        },
+        {
+          "t": "What does “falling for a set of very clever tricks” mean in context? a. discovering how sales offers are prepared b. being deceived by methods that influence buying c. refusing offers that appear unusually attractive d. studying advertisements before making a purchase",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "What does “falling for a set of very clever tricks” mean in context?",
+              "options": [
+                "discovering how sales offers are prepared",
+                "being deceived by methods that influence buying",
+                "refusing offers that appear unusually attractive",
+                "studying advertisements before making a purchase"
+              ],
+              "correctIndex": 1,
+              "answer": "b. being deceived by methods that influence buying",
+              "note": "fall for = يُخدع بـ."
+            }
+          ]
+        },
+        {
+          "t": "What can be inferred about the writer’s attitude towards sale events? a. They always provide shoppers with excellent value. b. They benefit only people who plan purchases early. c. They should be completely banned from all shops. d. They often influence shoppers more than they realise.",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "What can be inferred about the writer’s attitude towards sale events?",
+              "options": [
+                "They always provide shoppers with excellent value.",
+                "They benefit only people who plan purchases early.",
+                "They should be completely banned from all shops.",
+                "They often influence shoppers more than they realise."
+              ],
+              "correctIndex": 3,
+              "answer": "d. They often influence shoppers more than they realise.",
+              "note": "النبرة تحذيرية: الحيل تؤثر في المتسوقين أكثر مما يدركون."
+            }
+          ]
+        },
+        {
+          "t": "Which title best captures the debate presented in the passage? a. How Shoppers Can Find the Cheapest Products b. Why Popular Products Often Cost Much More c. Sale Events: Saving Money or Encouraging Spending? d. The Best Time of Year to Go Shopping",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which title best captures the debate presented in the passage?",
+              "options": [
+                "How Shoppers Can Find the Cheapest Products",
+                "Why Popular Products Often Cost Much More",
+                "Sale Events: Saving Money or Encouraging Spending?",
+                "The Best Time of Year to Go Shopping"
+              ],
+              "correctIndex": 2,
+              "answer": "c. Sale Events: Saving Money or Encouraging Spending?",
+              "note": "العنوان يعبّر عن السؤال المحوري في النص."
+            }
+          ]
+        },
+        {
+          "t": "Find evidence from the text: Find evidence that the writer avoids claiming that every shopper behaves in exactly the same way.",
+          "ar": "استخرج دليلًا على أن الكاتب لا يزعم أن كل المتسوقين يتصرفون بالطريقة نفسها.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Find evidence from the text.",
+              "answer": "Many people spend more than they planned / people who shop during sales actually spend more money overall than people who do not. (the writer says ‘many people’ and compares groups, not ‘all people’)"
+            }
+          ]
+        },
+        {
+          "t": "How does the final paragraph challenge shoppers’ belief that sales save them money?",
+          "ar": "كيف يتحدى الفصل الأخير اعتقاد المتسوقين بأن التخفيضات توفّر لهم المال؟",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Answer the question.",
+              "answer": "It reports research showing that people who shop during sales spend more money overall; they only feel they have saved money, because the sale is designed to make them spend more."
+            }
+          ]
+        },
+        {
+          "t": "To what extent do you agree that shoppers should think carefully before responding to sale offers? Give a reason.",
+          "ar": "إلى أي مدى توافق على أن المتسوقين يجب أن يفكروا بعناية قبل الاستجابة لعروض التخفيضات؟ اذكر سببًا.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Give your opinion with a reason.",
+              "answer": "I strongly agree, because countdown clocks and ‘only 3 left’ messages create urgency that pushes people to buy things they do not need."
+            }
+          ]
+        },
+        {
+          "t": "Suggest one practical action teenagers can take to avoid buying unnecessary products during sales.",
+          "ar": "اقترح إجراءً عمليًا يمكن للمراهقين اتخاذه لتجنب شراء منتجات غير ضرورية في التخفيضات.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Suggest one action.",
+              "answer": "Write a shopping list before the sale and buy only what is on it, or wait 24 hours before paying for anything not on the list."
+            }
+          ]
+        },
+        {
+          "t": "Read the information, then decide whether the statement is True (T) or False (F). Justify your answer. 1. The writer recommends completely avoiding all sale events.",
+          "ar": "اقرأ وحدد: هل التوصية بتجنب التخفيضات تمامًا صحيحة أم خاطئة؟ مع التعليل.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "True or False? Justify.",
+              "answer": "False. The writer never recommends avoiding sale events; he explains how their tricks work and how shoppers are influenced."
+            }
+          ]
+        },
+        {
+          "t": "2. Countdown clocks may cause shoppers to make decisions without careful thought.",
+          "ar": "2. الساعات العدّ التنازلي قد تجعل المتسوقين يتخذون قرارات دون تفكير دقيق.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "True or False? Justify.",
+              "answer": "True. The text says countdown clocks force you to decide quickly, before you have time to think carefully."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dictionary": {
+    "sale events": {
+      "m": "أحداث التخفيضات"
+    },
+    "saving": {
+      "m": "توفير"
+    },
+    "tricks": {
+      "m": "حيل"
+    },
+    "influence": {
+      "m": "يؤثر في"
+    },
+    "urgency": {
+      "m": "إلحاح"
+    },
+    "valuable": {
+      "m": "قيم - ثمين"
+    },
+    "spend": {
+      "m": "ينفق"
+    },
+    "purchases": {
+      "m": "مشتريات"
+    },
+    "in advance": {
+      "m": "مسبقًا"
+    },
+    "smart choices": {
+      "m": "خيارات ذكية"
+    },
+    "falling for": {
+      "m": "الوقوع في خدعة"
+    },
+    "loss aversion": {
+      "m": "تجنّب الخسارة"
+    },
+    "attractive": {
+      "m": "جذّاب"
+    },
+    "brain": {
+      "m": "المخ - العقل"
+    },
+    "chance": {
+      "m": "فرصة"
+    },
+    "in stock": {
+      "m": "متوفر في المخزون"
+    },
+    "countdown": {
+      "m": "عدّ تنازلي"
+    },
+    "overall": {
+      "m": "إجمالًا"
+    },
+    "designed": {
+      "m": "مصمّم"
+    }
+  }
+}
