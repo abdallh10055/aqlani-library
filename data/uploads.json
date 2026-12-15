@@ -625,6 +625,21 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-15T08:06:02.623Z",
       "cover": "cover.jpg"
+    },
+    {
+      "id": "مهارات-الكتابة-مقال-الرأي-2c5fff74",
+      "title": "مهارات الكتابة: مقال الرأي",
+      "titleAr": "مهارات الكتابة: مقال الرأي",
+      "author": "El-Moasser English - Egyptian Baccalaureate",
+      "lang": "en",
+      "type": "prose",
+      "kind": "story",
+      "color": "#2b50e0",
+      "count": 4,
+      "collection": null,
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-15T08:06:23.042Z",
+      "cover": "cover.jpg"
     }
   ]
 }
