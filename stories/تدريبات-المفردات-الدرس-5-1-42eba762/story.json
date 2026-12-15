@@ -1,0 +1,1065 @@
+{
+  "title": "Exercises Lesson 5.1",
+  "titleAr": "تدريبات المفردات - الدرس 5.1",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "تدريبات المفردات والتعريفات والمترادفات والمتضادات وعائلة الكلمة، من الصفحات 395–406.",
+  "summary": "تدريبات المفردات والتعريفات والمترادفات والمتضادات وعائلة الكلمة، من الصفحات 395–406.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Key Vocabulary",
+      "titleAr": "المفردات الرئيسية",
+      "units": [
+        {
+          "t": "Even a tiny ............ of a degree can matter in climate reports.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Even a tiny ............ of a degree can matter in climate reports.",
+              "options": [
+                "hurricane",
+                "rate",
+                "consensus",
+                "fraction"
+              ],
+              "correctIndex": 3,
+              "answer": "fraction"
+            }
+          ]
+        },
+        {
+          "t": "Experts reported ............ when the coral turned white after the heatwave.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Experts reported ............ when the coral turned white after the heatwave.",
+              "options": [
+                "bleaching",
+                "consensus",
+                "fraction",
+                "rate"
+              ],
+              "correctIndex": 0,
+              "answer": "bleaching"
+            }
+          ]
+        },
+        {
+          "t": "In the Red Sea, extra carbon dioxide can increase water ............, which harms coral reefs.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "In the Red Sea, extra carbon dioxide can increase water ............, which harms coral reefs.",
+              "options": [
+                "acidification",
+                "bleaching",
+                "biodiversity",
+                "intensity"
+              ],
+              "correctIndex": 0,
+              "answer": "acidification"
+            }
+          ]
+        },
+        {
+          "t": "People in coastal towns followed warnings before the ............ arrived.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "People in coastal towns followed warnings before the ............ arrived.",
+              "options": [
+                "hurricane",
+                "fraction",
+                "consensus",
+                "acidification"
+              ],
+              "correctIndex": 0,
+              "answer": "hurricane"
+            }
+          ]
+        },
+        {
+          "t": "Planting more trees can increase ............ in the international garden.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Planting more trees can increase ............ in the international garden.",
+              "options": [
+                "habitat",
+                "harvest",
+                "ecosystem",
+                "biodiversity"
+              ],
+              "correctIndex": 3,
+              "answer": "biodiversity"
+            }
+          ]
+        },
+        {
+          "t": "Mahmoud has chosen this field because the soil is ............ .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Mahmoud has chosen this field because the soil is ............ .",
+              "options": [
+                "severe",
+                "global",
+                "fertile",
+                "urgent"
+              ],
+              "correctIndex": 2,
+              "answer": "fertile"
+            }
+          ]
+        },
+        {
+          "t": "The lake is shrinking at a/an ............; villagers are worried.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The lake is shrinking at a/an ............; villagers are worried.",
+              "options": [
+                "consensus",
+                "hurricane",
+                "alarming rate",
+                "fraction"
+              ],
+              "correctIndex": 2,
+              "answer": "alarming rate"
+            }
+          ]
+        },
+        {
+          "t": "My medical team could not begin the operation until there was a clear ............ on the safest plan.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "My medical team could not begin the operation until there was a clear ............ on the safest plan.",
+              "options": [
+                "intensity",
+                "consensus",
+                "hurricane",
+                "acidification"
+              ],
+              "correctIndex": 1,
+              "answer": "consensus"
+            }
+          ]
+        },
+        {
+          "t": "A research team compared the ............ of warming in two different cities.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A research team compared the ............ of warming in two different cities.",
+              "options": [
+                "fraction",
+                "hurricane",
+                "rate",
+                "bleaching"
+              ],
+              "correctIndex": 2,
+              "answer": "rate"
+            }
+          ]
+        },
+        {
+          "t": "The wind did not last long, but its ............ broke several windows.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The wind did not last long, but its ............ broke several windows.",
+              "options": [
+                "bleaching",
+                "intensity",
+                "biodiversity",
+                "consensus"
+              ],
+              "correctIndex": 1,
+              "answer": "intensity"
+            }
+          ]
+        },
+        {
+          "t": "When the river level passed the safe mark, the situation became ............ .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "When the river level passed the safe mark, the situation became ............ .",
+              "options": [
+                "fertile",
+                "alarming",
+                "global",
+                "coastal"
+              ],
+              "correctIndex": 1,
+              "answer": "alarming"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulary in Context",
+      "titleAr": "المفردات في سياقها",
+      "units": [
+        {
+          "t": "The protected wetland supports fish, birds, insects, and many kinds of plants. This rich biodiversity makes the area environmentally valuable. Which situation best demonstrates \"biodiversity\"?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The protected wetland supports fish, birds, insects, and many kinds of plants. This rich biodiversity makes the area environmentally valuable. Which situation best demonstrates \"biodiversity\"?",
+              "options": [
+                "One type of tree covered nearly the whole side of the mountain.",
+                "Several farm fields produced the same crop during every growing season.",
+                "A forest contained many different animals, plants, and living organisms.",
+                "A public garden used identical flowers along every walking path."
+              ],
+              "correctIndex": 2,
+              "answer": "A forest contained many different animals, plants, and living organisms."
+            }
+          ]
+        },
+        {
+          "t": "Rising sea temperatures caused coral bleaching, leaving colorful reefs pale and putting marine life at risk. Which situation best illustrates \"bleaching\"?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Rising sea temperatures caused coral bleaching, leaving colorful reefs pale and putting marine life at risk. Which situation best illustrates \"bleaching\"?",
+              "options": [
+                "Strong heat caused colorful coral to lose its natural color and turn pale.",
+                "Large waves broke several pieces of coral away from the main reef.",
+                "Plastic waste became trapped between the rocks near the sea shore.",
+                "Fishing boats frightened many small fish away from the shallow water."
+              ],
+              "correctIndex": 0,
+              "answer": "Strong heat caused colorful coral to lose its natural color and turn pale."
+            }
+          ]
+        },
+        {
+          "t": "After discussing several solutions, all the neighborhood representatives reached a consensus and supported the same plan. Which situation best demonstrates \"consensus\"?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "After discussing several solutions, all the neighborhood representatives reached a consensus and supported the same plan. Which situation best demonstrates \"consensus\"?",
+              "options": [
+                "Four friends suggested different restaurants and refused to change their choices.",
+                "The family discussed several options until everyone accepted one final decision.",
+                "Two players followed the coach's order without discussing it with anyone.",
+                "The neighbors voted, but the result divided them into equal groups."
+              ],
+              "correctIndex": 1,
+              "answer": "The family discussed several options until everyone accepted one final decision."
+            }
+          ]
+        },
+        {
+          "t": "The farmers chose the eastern field because its fertile soil produced healthy vegetables without needing much extra treatment. Which situation best illustrates \"fertile\"?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The farmers chose the eastern field because its fertile soil produced healthy vegetables without needing much extra treatment. Which situation best illustrates \"fertile\"?",
+              "options": [
+                "A sandy garden lost water quickly and supported very few plants.",
+                "A rocky hillside remained bare throughout the wet winter months.",
+                "A river valley produced rich crops because its soil supported growth well.",
+                "A shaded balcony received little sunlight during most of the day."
+              ],
+              "correctIndex": 2,
+              "answer": "A river valley produced rich crops because its soil supported growth well."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Important Vocabulary",
+      "titleAr": "مفردات مهمة",
+      "units": [
+        {
+          "t": "A large river of ice moved slowly down the mountain; it was a/an ............ .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A large river of ice moved slowly down the mountain; it was a/an ............ .",
+              "options": [
+                "hurricane",
+                "drought",
+                "emission",
+                "glacier"
+              ],
+              "correctIndex": 3,
+              "answer": "glacier"
+            }
+          ]
+        },
+        {
+          "t": "A small lake like this cannot ............ millions of fish without clean running water.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A small lake like this cannot ............ millions of fish without clean running water.",
+              "options": [
+                "sustain",
+                "release",
+                "contribute",
+                "determine"
+              ],
+              "correctIndex": 0,
+              "answer": "sustain"
+            }
+          ]
+        },
+        {
+          "t": "It has been months without rain; we are facing a serious ............ .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "It has been months without rain; we are facing a serious ............ .",
+              "options": [
+                "hurricane",
+                "flood",
+                "drought",
+                "wildfire"
+              ],
+              "correctIndex": 2,
+              "answer": "drought"
+            }
+          ]
+        },
+        {
+          "t": "There's an oil leak in the river; we need ............ action.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "There's an oil leak in the river; we need ............ action.",
+              "options": [
+                "global",
+                "severe",
+                "immediate",
+                "coastal"
+              ],
+              "correctIndex": 2,
+              "answer": "immediate"
+            }
+          ]
+        },
+        {
+          "t": "Alexandria is a/an ............ city, so sea-level rise matters there.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Alexandria is a/an ............ city, so sea-level rise matters there.",
+              "options": [
+                "urgent",
+                "global",
+                "coastal",
+                "rapid"
+              ],
+              "correctIndex": 2,
+              "answer": "coastal"
+            }
+          ]
+        },
+        {
+          "t": "Climate change is a ............ issue, not a problem for a certain place.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Climate change is a ............ issue, not a problem for a certain place.",
+              "options": [
+                "coastal",
+                "rapid",
+                "global",
+                "fertile"
+              ],
+              "correctIndex": 2,
+              "answer": "global"
+            }
+          ]
+        },
+        {
+          "t": "Diesel is a ............ used by many vehicles.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Diesel is a ............ used by many vehicles.",
+              "options": [
+                "greenhouse effect",
+                "sea level",
+                "fossil fuel",
+                "rainfall pattern"
+              ],
+              "correctIndex": 2,
+              "answer": "fossil fuel"
+            }
+          ]
+        },
+        {
+          "t": "Dry trees and strong winds helped the ............ spread through the forest.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Dry trees and strong winds helped the ............ spread through the forest.",
+              "options": [
+                "drought",
+                "flood",
+                "wildfire",
+                "hurricane"
+              ],
+              "correctIndex": 2,
+              "answer": "wildfire"
+            }
+          ]
+        },
+        {
+          "t": "Factory smoke is one kind of harmful ............ .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Factory smoke is one kind of harmful ............ .",
+              "options": [
+                "hurricanes",
+                "emissions",
+                "harvests",
+                "sea levels"
+              ],
+              "correctIndex": 1,
+              "answer": "emissions"
+            }
+          ]
+        },
+        {
+          "t": "Many farmers delayed planting when the usual winter rain arrived weeks late; the local ............ had changed.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Many farmers delayed planting when the usual winter rain arrived weeks late; the local ............ had changed.",
+              "options": [
+                "rainfall pattern",
+                "sea level",
+                "fossil fuel",
+                "ice sheet"
+              ],
+              "correctIndex": 0,
+              "answer": "rainfall pattern"
+            }
+          ]
+        },
+        {
+          "t": "Polar bears live in the ............, where sea ice is shrinking.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Polar bears live in the ............, where sea ice is shrinking.",
+              "options": [
+                "atmosphere",
+                "Arctic",
+                "habitat",
+                "Nile Delta"
+              ],
+              "correctIndex": 1,
+              "answer": "Arctic"
+            }
+          ]
+        },
+        {
+          "t": "Scientists studied the Antarctic ............ after cracks appeared.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Scientists studied the Antarctic ............ after cracks appeared.",
+              "options": [
+                "hurricane",
+                "ice sheet",
+                "island nation",
+                "drought"
+              ],
+              "correctIndex": 1,
+              "answer": "ice sheet"
+            }
+          ]
+        },
+        {
+          "t": "Smoke from the factory rose high into the ............ .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Smoke from the factory rose high into the ............ .",
+              "options": [
+                "ecosystem",
+                "atmosphere",
+                "habitat",
+                "generation"
+              ],
+              "correctIndex": 1,
+              "answer": "atmosphere"
+            }
+          ]
+        },
+        {
+          "t": "Students can ............ to the campaign by collecting old paper.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Students can ............ to the campaign by collecting old paper.",
+              "options": [
+                "contribute",
+                "determine",
+                "release",
+                "sustain"
+              ],
+              "correctIndex": 0,
+              "answer": "contribute"
+            }
+          ]
+        },
+        {
+          "t": "The data will ............ whether the area is safe for building or not.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The data will ............ whether the area is safe for building or not.",
+              "options": [
+                "sustain",
+                "determine",
+                "adapt",
+                "release"
+              ],
+              "correctIndex": 1,
+              "answer": "determine"
+            }
+          ]
+        },
+        {
+          "t": "The storm was so ............ that shops, schools and parks closed early.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The storm was so ............ that shops, schools and parks closed early.",
+              "options": [
+                "severe",
+                "fertile",
+                "global",
+                "coastal"
+              ],
+              "correctIndex": 0,
+              "answer": "severe"
+            }
+          ]
+        },
+        {
+          "t": "The sudden flood was a/an ............ for the farming villages.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The sudden flood was a/an ............ for the farming villages.",
+              "options": [
+                "harvest",
+                "habitat",
+                "emission",
+                "disaster"
+              ],
+              "correctIndex": 3,
+              "answer": "disaster"
+            }
+          ]
+        },
+        {
+          "t": "The trapped heat around Earth is part of the ............ .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The trapped heat around Earth is part of the ............ .",
+              "options": [
+                "greenhouse effect",
+                "fossil fuel",
+                "rainfall pattern",
+                "island nation"
+              ],
+              "correctIndex": 0,
+              "answer": "greenhouse effect"
+            }
+          ]
+        },
+        {
+          "t": "Today's choices will affect the next ............ of Egyptians.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Today's choices will affect the next ............ of Egyptians.",
+              "options": [
+                "atmospheres",
+                "habitats",
+                "disasters",
+                "generations"
+              ],
+              "correctIndex": 3,
+              "answer": "generations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Definitions",
+      "titleAr": "تدريبات التعريفات",
+      "units": [
+        {
+          "t": "Smoke from nearby factories has caused acidification in the lake, and several fish species can no longer survive there. Based on the sentence above, what does \"acidification\" mean?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Smoke from nearby factories has caused acidification in the lake, and several fish species can no longer survive there. Based on the sentence above, what does \"acidification\" mean?",
+              "options": [
+                "the process of becoming warmer over time",
+                "the process of becoming more acidic",
+                "the process of becoming cleaner naturally",
+                "the process of becoming deeper gradually"
+              ],
+              "correctIndex": 1,
+              "answer": "the process of becoming more acidic"
+            }
+          ]
+        },
+        {
+          "t": "After discussing several travel dates, every family member chose Friday and nobody objected. They had reached a consensus. Which definition describes the meaning of \"consensus\"?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "After discussing several travel dates, every family member chose Friday and nobody objected. They had reached a consensus. Which definition describes the meaning of \"consensus\"?",
+              "options": [
+                "a decision made by one person alone",
+                "general agreement reached by all members of a group",
+                "a disagreement dividing people into equal sides",
+                "advice offered by several people without a decision"
+              ],
+              "correctIndex": 1,
+              "answer": "general agreement reached by all members of a group"
+            }
+          ]
+        },
+        {
+          "t": "Tomatoes, beans, and herbs grew well throughout the season because the garden had fertile soil. What does \"fertile\" mean in this context?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Tomatoes, beans, and herbs grew well throughout the season because the garden had fertile soil. What does \"fertile\" mean in this context?",
+              "options": [
+                "able to remain dry during long hot weather",
+                "able to prevent insects from reaching nearby plants",
+                "able to keep its shape after heavy rain",
+                "able to produce healthy crops in large amounts"
+              ],
+              "correctIndex": 3,
+              "answer": "able to produce healthy crops in large amounts"
+            }
+          ]
+        },
+        {
+          "t": "A fraction of the concert tickets remained after the first hour, while nearly all the others had been sold. Based on the sentence above, what does \"fraction\" mean?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A fraction of the concert tickets remained after the first hour, while nearly all the others had been sold. Based on the sentence above, what does \"fraction\" mean?",
+              "options": [
+                "a small part of a larger whole",
+                "a full amount kept for later use",
+                "an equal share given to every person",
+                "a mixed collection of unrelated objects"
+              ],
+              "correctIndex": 0,
+              "answer": "a small part of a larger whole"
+            }
+          ]
+        },
+        {
+          "t": "The hurricane forced families to leave their coastal homes as roofs lifted and trees fell during the night. Which meaning best matches \"hurricane\" as used here?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The hurricane forced families to leave their coastal homes as roofs lifted and trees fell during the night. Which meaning best matches \"hurricane\" as used here?",
+              "options": [
+                "a long period with almost no rainfall",
+                "a sudden movement beneath the earth's surface",
+                "a violent tropical storm with powerful winds",
+                "a thick cloud of sand crossing dry land"
+              ],
+              "correctIndex": 2,
+              "answer": "a violent tropical storm with powerful winds"
+            }
+          ]
+        },
+        {
+          "t": "The intensity of the heat made it difficult for people to remain outdoors during the afternoon. In this sentence, \"intensity\" most nearly means ............ .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The intensity of the heat made it difficult for people to remain outdoors during the afternoon. In this sentence, \"intensity\" most nearly means ............ .",
+              "options": [
+                "the duration or length of something",
+                "the direction or movement of something",
+                "the strength or degree of something",
+                "the cause or origin of something"
+              ],
+              "correctIndex": 2,
+              "answer": "the strength or degree of something"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Synonyms",
+      "titleAr": "تدريبات المترادفات",
+      "units": [
+        {
+          "t": "\"............\" is to \"portion\" as \"hurricane\" is to \"violent storm\".",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "\"............\" is to \"portion\" as \"hurricane\" is to \"violent storm\".",
+              "options": [
+                "Drought",
+                "Fraction",
+                "Calm weather",
+                "Whole"
+              ],
+              "correctIndex": 1,
+              "answer": "Fraction"
+            }
+          ]
+        },
+        {
+          "t": "\"Fertile land is important for food security.\" In this utterance, the underlined word \"fertile\" is near in meaning to ............ .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "\"Fertile land is important for food security.\" In this utterance, the underlined word \"fertile\" is near in meaning to ............ .",
+              "options": [
+                "barren",
+                "poor",
+                "rich",
+                "infertile"
+              ],
+              "correctIndex": 2,
+              "answer": "rich"
+            }
+          ]
+        },
+        {
+          "t": "\"The research team reached a consensus after studying the evidence.\" The underlined word \"consensus\" here can be replaced by ............ .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "\"The research team reached a consensus after studying the evidence.\" The underlined word \"consensus\" here can be replaced by ............ .",
+              "options": [
+                "dispute",
+                "disagreement",
+                "agreement",
+                "conflict"
+              ],
+              "correctIndex": 2,
+              "answer": "agreement"
+            }
+          ]
+        },
+        {
+          "t": "\"The storm increased in intensity during the night.\" The underlined word \"intensity\" here has a similar meaning to ............ .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "\"The storm increased in intensity during the night.\" The underlined word \"intensity\" here has a similar meaning to ............ .",
+              "options": [
+                "mildness",
+                "weakness",
+                "calmness",
+                "strength"
+              ],
+              "correctIndex": 3,
+              "answer": "strength"
+            }
+          ]
+        },
+        {
+          "t": "\"The world is losing farmland at an alarming rate.\" The underlined phrase \"alarming rate\" in this context is closest in meaning to ............ .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "\"The world is losing farmland at an alarming rate.\" The underlined phrase \"alarming rate\" in this context is closest in meaning to ............ .",
+              "options": [
+                "safe rate",
+                "worrying speed",
+                "stable rate",
+                "slow pace"
+              ],
+              "correctIndex": 1,
+              "answer": "worrying speed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Antonyms",
+      "titleAr": "تدريبات المتضادات",
+      "units": [
+        {
+          "t": "'Fraction' is to 'whole' as 'fertile' is to '............'.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "'Fraction' is to 'whole' as 'fertile' is to '............'.",
+              "options": [
+                "barren",
+                "productive",
+                "rich",
+                "useful"
+              ],
+              "correctIndex": 0,
+              "answer": "barren"
+            }
+          ]
+        },
+        {
+          "t": "\"Scientists reached a consensus on the main cause of the problem.\" The underlined word \"consensus\" here is antonymous with ............ .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "\"Scientists reached a consensus on the main cause of the problem.\" The underlined word \"consensus\" here is antonymous with ............ .",
+              "options": [
+                "agreement",
+                "disagreement",
+                "shared view",
+                "unity"
+              ],
+              "correctIndex": 1,
+              "answer": "disagreement"
+            }
+          ]
+        },
+        {
+          "t": "\"The soil in this part of the Delta is fertile.\" The underlined word \"fertile\" is opposite in meaning to ............ .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "\"The soil in this part of the Delta is fertile.\" The underlined word \"fertile\" is opposite in meaning to ............ .",
+              "options": [
+                "productive",
+                "rich",
+                "poor",
+                "useful"
+              ],
+              "correctIndex": 2,
+              "answer": "poor"
+            }
+          ]
+        },
+        {
+          "t": "\"The storm increased in intensity.\" The underlined word \"intensity\" here has an antonymous meaning to ............ .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "\"The storm increased in intensity.\" The underlined word \"intensity\" here has an antonymous meaning to ............ .",
+              "options": [
+                "strength",
+                "force",
+                "power",
+                "weakness"
+              ],
+              "correctIndex": 3,
+              "answer": "weakness"
+            }
+          ]
+        },
+        {
+          "t": "Find the words or phrases in the text that are antonyms of the words below. After the new environmental plan, the village noticed a stable rate of change in water use. The land that had once become barren was slowly improving. At the meeting, there was some disagreement about the best solution, but everyone wanted progress. Scientists also noticed signs of coral pigmentation returning in one small area. The storm showed signs of weakness only after it left the coast, so the town remained careful. These changes showed that recovery can happen when people act early and responsibly.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "alarming rate",
+              "answer": "stable rate"
+            },
+            {
+              "kind": "short-answer",
+              "question": "fertile",
+              "answer": "barren"
+            },
+            {
+              "kind": "short-answer",
+              "question": "consensus",
+              "answer": "disagreement"
+            },
+            {
+              "kind": "short-answer",
+              "question": "bleaching",
+              "answer": "pigmentation"
+            },
+            {
+              "kind": "short-answer",
+              "question": "intensity",
+              "answer": "weakness"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Collocations, Expressions, Idioms & Prepositions",
+      "titleAr": "المتلازمات والتعبيرات وحروف الجر",
+      "units": [
+        {
+          "t": "Without enough rain, thousands of young trees may be ............ during the long summer.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Without enough rain, thousands of young trees may be ............ during the long summer.",
+              "options": [
+                "at any point",
+                "at an alarming rate",
+                "under serious threat",
+                "as a consequence"
+              ],
+              "correctIndex": 2,
+              "answer": "under serious threat"
+            }
+          ]
+        },
+        {
+          "t": "Keep your ticket with you because an inspector may ask to see it ............ during the journey.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Keep your ticket with you because an inspector may ask to see it ............ during the journey.",
+              "options": [
+                "at any point",
+                "at an alarming rate",
+                "under serious threat",
+                "as a consequence"
+              ],
+              "correctIndex": 0,
+              "answer": "at any point"
+            }
+          ]
+        },
+        {
+          "t": "Farmers must adapt ............ weather conditions to protect their crops.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Farmers must adapt ............ weather conditions to protect their crops.",
+              "options": [
+                "change",
+                "changing",
+                "to change",
+                "to changing"
+              ],
+              "correctIndex": 3,
+              "answer": "to changing"
+            }
+          ]
+        },
+        {
+          "t": "Most scientists agree ............ the idea of immediate action on climate change.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Most scientists agree ............ the idea of immediate action on climate change.",
+              "options": [
+                "to",
+                "with",
+                "on",
+                "for"
+              ],
+              "correctIndex": 2,
+              "answer": "on"
+            }
+          ]
+        },
+        {
+          "t": "Many serious reasons have ............ global temperatures recently.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Many serious reasons have ............ global temperatures recently.",
+              "options": [
+                "delayed",
+                "spoke",
+                "raised",
+                "dug"
+              ],
+              "correctIndex": 2,
+              "answer": "raised"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Word Family",
+      "titleAr": "عائلة الكلمة",
+      "units": [
+        {
+          "t": "Ocean ............ (acid) can harm many coral reefs.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Ocean ............ (acid) can harm many coral reefs.",
+              "answer": "acidification"
+            }
+          ]
+        },
+        {
+          "t": "The report was ............ (alarm) because it showed a sharp rise in temperatures.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "The report was ............ (alarm) because it showed a sharp rise in temperatures.",
+              "answer": "alarming"
+            }
+          ]
+        },
+        {
+          "t": "Forests with many kinds of life are highly ............ (biodiversity).",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Forests with many kinds of life are highly ............ (biodiversity).",
+              "answer": "biodiverse"
+            }
+          ]
+        },
+        {
+          "t": "Warm water can ............ (bleaching) coral and turn it white.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Warm water can ............ (bleaching) coral and turn it white.",
+              "answer": "bleach"
+            }
+          ]
+        },
+        {
+          "t": "Soil ............ (fertile) is important for growing enough food.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Soil ............ (fertile) is important for growing enough food.",
+              "answer": "fertility"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dictionary": {}
+}
