@@ -1,0 +1,486 @@
+{
+  "title": "Vocabulary - Greening Projects",
+  "titleAr": "مفردات الدرس 5.3 - Greening Projects in Egypt",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "مفردات مشروعات التشجير والتعريفات والمرادفات والأضداد.",
+  "summary": "مفردات مشروعات التشجير والتعريفات والمرادفات والأضداد.",
+  "lang": "en",
+  "type": "poetry",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "meaning"
+  ],
+  "chapters": [
+    {
+      "title": "Key Vocabulary",
+      "titleAr": "المفردات الأساسية",
+      "units": [
+        {
+          "v": [
+            "awareness (n)",
+            "وعي"
+          ],
+          "m": "وعي"
+        },
+        {
+          "v": [
+            "efficiency (n)",
+            "كفاءة"
+          ],
+          "m": "كفاءة"
+        },
+        {
+          "v": [
+            "emission (n)",
+            "انبعاث"
+          ],
+          "m": "انبعاث"
+        },
+        {
+          "v": [
+            "initiative (n)",
+            "مبادرة"
+          ],
+          "m": "مبادرة"
+        },
+        {
+          "v": [
+            "recycling (n)",
+            "إعادة تدوير"
+          ],
+          "m": "إعادة تدوير"
+        },
+        {
+          "v": [
+            "sustainability (n)",
+            "استدامة"
+          ],
+          "m": "استدامة"
+        }
+      ]
+    },
+    {
+      "title": "Important Vocabulary",
+      "titleAr": "المفردات المهمة",
+      "units": [
+        {
+          "v": [
+            "action (n)",
+            "إجراء - عمل"
+          ],
+          "m": "إجراء - عمل"
+        },
+        {
+          "v": [
+            "aim(ed) (v-n)",
+            "يهدف - هدف"
+          ],
+          "m": "يهدف - هدف"
+        },
+        {
+          "v": [
+            "apply (ied) (v)",
+            "يطبق"
+          ],
+          "m": "يطبق"
+        },
+        {
+          "v": [
+            "citizen (n)",
+            "مواطن"
+          ],
+          "m": "مواطن"
+        },
+        {
+          "v": [
+            "clean transportation (n)",
+            "نقل نظيف"
+          ],
+          "m": "نقل نظيف"
+        },
+        {
+          "v": [
+            "considerable (adj)",
+            "بدرجة كبيرة"
+          ],
+          "m": "بدرجة كبيرة"
+        },
+        {
+          "v": [
+            "counter-evidence (n)",
+            "دليل مضاد"
+          ],
+          "m": "دليل مضاد"
+        },
+        {
+          "v": [
+            "effectiveness (n)",
+            "فاعلية"
+          ],
+          "m": "فاعلية"
+        },
+        {
+          "v": [
+            "effort (n)",
+            "جهد"
+          ],
+          "m": "جهد"
+        },
+        {
+          "v": [
+            "electronic waste / e-waste (n)",
+            "نفايات إلكترونية"
+          ],
+          "m": "نفايات إلكترونية"
+        },
+        {
+          "v": [
+            "environmental (adj)",
+            "بيئي"
+          ],
+          "m": "بيئي"
+        },
+        {
+          "v": [
+            "environmentally friendly (adj)",
+            "صديق للبيئة"
+          ],
+          "m": "صديق للبيئة"
+        },
+        {
+          "v": [
+            "green city (n)",
+            "مدينة صديقة للبيئة"
+          ],
+          "m": "مدينة صديقة للبيئة"
+        },
+        {
+          "v": [
+            "green project (n)",
+            "مشروع صديق للبيئة"
+          ],
+          "m": "مشروع صديق للبيئة"
+        },
+        {
+          "v": [
+            "law (n)",
+            "قانون"
+          ],
+          "m": "قانون"
+        },
+        {
+          "v": [
+            "learner (n)",
+            "متعلّم"
+          ],
+          "m": "متعلّم"
+        },
+        {
+          "v": [
+            "manage(d) (v)",
+            "يدير"
+          ],
+          "m": "يدير"
+        },
+        {
+          "v": [
+            "natural resource (n)",
+            "مورد طبيعي"
+          ],
+          "m": "مورد طبيعي"
+        },
+        {
+          "v": [
+            "pollution (n)",
+            "تلوث"
+          ],
+          "m": "تلوث"
+        },
+        {
+          "v": [
+            "reliance (n)",
+            "اعتماد"
+          ],
+          "m": "اعتماد"
+        },
+        {
+          "v": [
+            "solution (n)",
+            "حل"
+          ],
+          "m": "حل"
+        },
+        {
+          "v": [
+            "tourism (n)",
+            "سياحة"
+          ],
+          "m": "سياحة"
+        },
+        {
+          "v": [
+            "well-known (adj)",
+            "معروف"
+          ],
+          "m": "معروف"
+        }
+      ]
+    },
+    {
+      "title": "Definitions",
+      "titleAr": "التعريفات",
+      "units": [
+        {
+          "v": [
+            "awareness",
+            "the state of knowing about and understanding a particular issue"
+          ],
+          "m": "the state of knowing about and understanding a particular issue"
+        },
+        {
+          "v": [
+            "efficiency",
+            "the ability to perform a task with minimum waste of time and resources"
+          ],
+          "m": "the ability to perform a task with minimum waste of time and resources"
+        },
+        {
+          "v": [
+            "emissions",
+            "gases released into the atmosphere, especially those causing pollution"
+          ],
+          "m": "gases released into the atmosphere, especially those causing pollution"
+        },
+        {
+          "v": [
+            "initiative",
+            "a plan or program introduced to achieve a specific goal"
+          ],
+          "m": "a plan or program introduced to achieve a specific goal"
+        },
+        {
+          "v": [
+            "recycling",
+            "the process of converting waste materials into new, reusable products"
+          ],
+          "m": "the process of converting waste materials into new, reusable products"
+        },
+        {
+          "v": [
+            "sustainability",
+            "the ability to meet present needs without harming future generations"
+          ],
+          "m": "the ability to meet present needs without harming future generations"
+        }
+      ]
+    },
+    {
+      "title": "Synonyms",
+      "titleAr": "المرادفات",
+      "units": [
+        {
+          "v": [
+            "awareness",
+            "knowledge, understanding"
+          ],
+          "m": "knowledge, understanding"
+        },
+        {
+          "v": [
+            "efficiency",
+            "competence, proficiency, capability"
+          ],
+          "m": "competence, proficiency, capability"
+        },
+        {
+          "v": [
+            "emission",
+            "release, discharge"
+          ],
+          "m": "release, discharge"
+        },
+        {
+          "v": [
+            "initiative",
+            "plan, program"
+          ],
+          "m": "plan, program"
+        },
+        {
+          "v": [
+            "recycling",
+            "reusing waste, waste processing"
+          ],
+          "m": "reusing waste, waste processing"
+        },
+        {
+          "v": [
+            "sustainability",
+            "long-term protection, sustainable use"
+          ],
+          "m": "long-term protection, sustainable use"
+        }
+      ]
+    },
+    {
+      "title": "Antonyms",
+      "titleAr": "الأضداد",
+      "units": [
+        {
+          "v": [
+            "awareness",
+            "ignorance, unawareness"
+          ],
+          "m": "ignorance, unawareness"
+        },
+        {
+          "v": [
+            "efficiency",
+            "inefficiency, waste"
+          ],
+          "m": "inefficiency, waste"
+        },
+        {
+          "v": [
+            "emission",
+            "absorption, reduction"
+          ],
+          "m": "absorption, reduction"
+        },
+        {
+          "v": [
+            "initiative",
+            "inaction"
+          ],
+          "m": "inaction"
+        },
+        {
+          "v": [
+            "recycling",
+            "disposal, throwing away"
+          ],
+          "m": "disposal, throwing away"
+        },
+        {
+          "v": [
+            "sustainability",
+            "unsustainability, short-term damage"
+          ],
+          "m": "unsustainability, short-term damage"
+        }
+      ]
+    }
+  ],
+  "dictionary": {
+    "awareness (n)": {
+      "m": "وعي"
+    },
+    "efficiency (n)": {
+      "m": "كفاءة"
+    },
+    "emission (n)": {
+      "m": "انبعاث"
+    },
+    "initiative (n)": {
+      "m": "مبادرة"
+    },
+    "recycling (n)": {
+      "m": "إعادة تدوير"
+    },
+    "sustainability (n)": {
+      "m": "استدامة"
+    },
+    "action (n)": {
+      "m": "إجراء - عمل"
+    },
+    "aim(ed) (v-n)": {
+      "m": "يهدف - هدف"
+    },
+    "apply (ied) (v)": {
+      "m": "يطبق"
+    },
+    "citizen (n)": {
+      "m": "مواطن"
+    },
+    "clean transportation (n)": {
+      "m": "نقل نظيف"
+    },
+    "considerable (adj)": {
+      "m": "بدرجة كبيرة"
+    },
+    "counter-evidence (n)": {
+      "m": "دليل مضاد"
+    },
+    "effectiveness (n)": {
+      "m": "فاعلية"
+    },
+    "effort (n)": {
+      "m": "جهد"
+    },
+    "electronic waste / e-waste (n)": {
+      "m": "نفايات إلكترونية"
+    },
+    "environmental (adj)": {
+      "m": "بيئي"
+    },
+    "environmentally friendly (adj)": {
+      "m": "صديق للبيئة"
+    },
+    "green city (n)": {
+      "m": "مدينة صديقة للبيئة"
+    },
+    "green project (n)": {
+      "m": "مشروع صديق للبيئة"
+    },
+    "law (n)": {
+      "m": "قانون"
+    },
+    "learner (n)": {
+      "m": "متعلّم"
+    },
+    "manage(d) (v)": {
+      "m": "يدير"
+    },
+    "natural resource (n)": {
+      "m": "مورد طبيعي"
+    },
+    "pollution (n)": {
+      "m": "تلوث"
+    },
+    "reliance (n)": {
+      "m": "اعتماد"
+    },
+    "solution (n)": {
+      "m": "حل"
+    },
+    "tourism (n)": {
+      "m": "سياحة"
+    },
+    "well-known (adj)": {
+      "m": "معروف"
+    },
+    "awareness": {
+      "m": "ignorance, unawareness"
+    },
+    "efficiency": {
+      "m": "inefficiency, waste"
+    },
+    "emissions": {
+      "m": "gases released into the atmosphere, especially those causing pollution"
+    },
+    "initiative": {
+      "m": "inaction"
+    },
+    "recycling": {
+      "m": "disposal, throwing away"
+    },
+    "sustainability": {
+      "m": "unsustainability, short-term damage"
+    },
+    "emission": {
+      "m": "absorption, reduction"
+    }
+  }
+}
