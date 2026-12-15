@@ -38,6 +38,18 @@ test('Mushaf API rejects requests until server-side Quran Foundation credentials
   assert.match(response.data.error, /QF_CLIENT_ID/);
 });
 
+test('Mushaf API rejects unknown Quran Foundation environments', async () => {
+  process.env.QF_CLIENT_ID = 'client-id';
+  process.env.QF_CLIENT_SECRET = 'client-secret';
+  process.env.QF_ENV = 'invalid';
+  const before = calls.length;
+  const response = await request({ action: 'chapters' });
+  assert.equal(response.status, 503);
+  assert.match(response.data.error, /QF_ENV/);
+  assert.equal(calls.length, before);
+  process.env.QF_ENV = 'production';
+});
+
 test('Mushaf API proxies chapter and verse data with OAuth credentials kept server-side', async () => {
   process.env.QF_CLIENT_ID = 'client-id';
   process.env.QF_CLIENT_SECRET = 'client-secret';
