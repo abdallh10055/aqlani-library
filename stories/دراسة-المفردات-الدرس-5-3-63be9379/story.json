@@ -1,0 +1,910 @@
+{
+  "title": "Vocabulary Study - Lesson 5.3",
+  "titleAr": "دراسة المفردات - الدرس 5.3",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "المتلازمات والتعابير وعائلات الكلمات وتدريباتها.",
+  "summary": "المتلازمات والتعابير وعائلات الكلمات وتدريباتها.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Verbal Collocations",
+      "titleAr": "المتلازمات اللفظية",
+      "units": [
+        {
+          "v": [
+            "encourage small businesses",
+            "يشجع الأعمال الصغيرة"
+          ],
+          "m": "يشجع الأعمال الصغيرة"
+        },
+        {
+          "v": [
+            "manage e-waste safely",
+            "يدير النفايات الإلكترونية بأمان"
+          ],
+          "m": "يدير النفايات الإلكترونية بأمان"
+        },
+        {
+          "v": [
+            "reduce carbon emissions",
+            "يقلل انبعاثات الكربون"
+          ],
+          "m": "يقلل انبعاثات الكربون"
+        },
+        {
+          "v": [
+            "take significant steps",
+            "يتخذ خطوات هامة"
+          ],
+          "m": "يتخذ خطوات هامة"
+        },
+        {
+          "v": [
+            "take responsibility for",
+            "يتحمل المسؤولية عن"
+          ],
+          "m": "يتحمل المسؤولية عن"
+        },
+        {
+          "v": [
+            "support green solutions",
+            "يدعم الحلول الخضراء"
+          ],
+          "m": "يدعم الحلول الخضراء"
+        },
+        {
+          "v": [
+            "raise awareness",
+            "يزيد الوعي"
+          ],
+          "m": "يزيد الوعي"
+        }
+      ]
+    },
+    {
+      "title": "Expressions & Idioms",
+      "titleAr": "التعابير والمصطلحات",
+      "units": [
+        {
+          "v": [
+            "fossil fuel plants",
+            "محطات تعمل بالوقود الحفري"
+          ],
+          "m": "محطات تعمل بالوقود الحفري"
+        },
+        {
+          "v": [
+            "a greener future",
+            "مستقبل أكثر صداقة للبيئة"
+          ],
+          "m": "مستقبل أكثر صداقة للبيئة"
+        },
+        {
+          "v": [
+            "in real life",
+            "في الحياة الواقعية"
+          ],
+          "m": "في الحياة الواقعية"
+        },
+        {
+          "v": [
+            "large-scale projects",
+            "مشروعات واسعة النطاق"
+          ],
+          "m": "مشروعات واسعة النطاق"
+        },
+        {
+          "v": [
+            "natural resources",
+            "موارد طبيعية"
+          ],
+          "m": "موارد طبيعية"
+        },
+        {
+          "v": [
+            "environmental initiatives",
+            "مبادرات بيئية"
+          ],
+          "m": "مبادرات بيئية"
+        }
+      ]
+    },
+    {
+      "title": "Verb + Preposition",
+      "titleAr": "الفعل + حرف الجر",
+      "units": [
+        {
+          "v": [
+            "aim to",
+            "يهدف إلى"
+          ],
+          "m": "يهدف إلى"
+        },
+        {
+          "v": [
+            "help with",
+            "يساعد في"
+          ],
+          "m": "يساعد في"
+        },
+        {
+          "v": [
+            "protect ... from",
+            "يحمي ... من"
+          ],
+          "m": "يحمي ... من"
+        },
+        {
+          "v": [
+            "rely on",
+            "يعتمد على"
+          ],
+          "m": "يعتمد على"
+        },
+        {
+          "v": [
+            "support ... with",
+            "يدعم ... بـ"
+          ],
+          "m": "يدعم ... بـ"
+        }
+      ]
+    },
+    {
+      "title": "Word Family: awareness",
+      "titleAr": "عائلة كلمة awareness",
+      "units": [
+        {
+          "v": [
+            "aware (adj)",
+            "واعٍ / يقطن"
+          ],
+          "m": "واعٍ / يقطن"
+        },
+        {
+          "v": [
+            "awareness (n)",
+            "وعي"
+          ],
+          "m": "وعي"
+        },
+        {
+          "v": [
+            "unaware (adj)",
+            "غير مدرك / غافل"
+          ],
+          "m": "غير مدرك / غافل"
+        },
+        {
+          "v": [
+            "raise awareness",
+            "يرفع الوعي"
+          ],
+          "m": "يرفع الوعي"
+        },
+        {
+          "v": [
+            "environmental awareness",
+            "الوعي البيئي"
+          ],
+          "m": "الوعي البيئي"
+        },
+        {
+          "v": [
+            "awareness among citizens",
+            "وعي المواطنين"
+          ],
+          "m": "وعي المواطنين"
+        },
+        {
+          "v": [
+            "People are becoming more aware of plastic pollution.",
+            "الناس أصبحوا أكثر وعيًا بتلوث البلاستيك."
+          ],
+          "m": "الناس أصبحوا أكثر وعيًا بتلوث البلاستيك."
+        },
+        {
+          "v": [
+            "The initiative aims to raise awareness among citizens.",
+            "المبادرة تهدف إلى رفع الوعي بين المواطنين."
+          ],
+          "m": "المبادرة تهدف إلى رفع الوعي بين المواطنين."
+        },
+        {
+          "v": [
+            "Some people are unaware of the damage caused by waste.",
+            "بعض الناس غافلون عن الضرر الذي يسببه الهدر."
+          ],
+          "m": "بعض الناس غافلون عن الضرر الذي يسببه الهدر."
+        },
+        {
+          "v": [
+            "knowledge",
+            "معرفة"
+          ],
+          "m": "معرفة"
+        }
+      ]
+    },
+    {
+      "title": "Word Family: efficiency",
+      "titleAr": "عائلة كلمة efficiency",
+      "units": [
+        {
+          "v": [
+            "efficient (adj)",
+            "كفء / فعّال"
+          ],
+          "m": "كفء / فعّال"
+        },
+        {
+          "v": [
+            "efficiency (n)",
+            "كفاءة"
+          ],
+          "m": "كفاءة"
+        },
+        {
+          "v": [
+            "efficiently (adv)",
+            "بكفاءة"
+          ],
+          "m": "بكفاءة"
+        },
+        {
+          "v": [
+            "energy efficiency",
+            "كفاءة الطاقة"
+          ],
+          "m": "كفاءة الطاقة"
+        },
+        {
+          "v": [
+            "improve efficiency",
+            "يحسّن الكفاءة"
+          ],
+          "m": "يحسّن الكفاءة"
+        },
+        {
+          "v": [
+            "effectiveness",
+            "فاعلية"
+          ],
+          "m": "فاعلية"
+        },
+        {
+          "v": [
+            "Green buildings use energy in an efficient way.",
+            "المباني الخضراء تستخدم الطاقة بطريقة كفء."
+          ],
+          "m": "المباني الخضراء تستخدم الطاقة بطريقة كفء."
+        },
+        {
+          "v": [
+            "The program supports energy efficiency in buildings.",
+            "البرنامج يدعم كفاءة الطاقة في المباني."
+          ],
+          "m": "البرنامج يدعم كفاءة الطاقة في المباني."
+        },
+        {
+          "v": [
+            "The system uses electricity efficiently.",
+            "النظام يستخدم الكهرباء بكفاءة."
+          ],
+          "m": "النظام يستخدم الكهرباء بكفاءة."
+        }
+      ]
+    },
+    {
+      "title": "Word Family: emission",
+      "titleAr": "عائلة كلمة emission",
+      "units": [
+        {
+          "v": [
+            "emit (v)",
+            "يبعث / يطلق"
+          ],
+          "m": "يبعث / يطلق"
+        },
+        {
+          "v": [
+            "emission (n)",
+            "انبعاث"
+          ],
+          "m": "انبعاث"
+        },
+        {
+          "v": [
+            "emitted (adj)",
+            "مبعوث / مطلق"
+          ],
+          "m": "مبعوث / مطلق"
+        },
+        {
+          "v": [
+            "carbon emissions",
+            "انبعاثات الكربون"
+          ],
+          "m": "انبعاثات الكربون"
+        },
+        {
+          "v": [
+            "reduce emissions",
+            "يقلل الانبعاثات"
+          ],
+          "m": "يقلل الانبعاثات"
+        },
+        {
+          "v": [
+            "pollution",
+            "تلوث"
+          ],
+          "m": "تلوث"
+        },
+        {
+          "v": [
+            "Factories emit gases into the air.",
+            "المصانع تبعث غازات في الهواء."
+          ],
+          "m": "المصانع تبعث غازات في الهواء."
+        },
+        {
+          "v": [
+            "Green projects aim to reduce carbon emissions.",
+            "المشروعات الخضراء تهدف إلى تقليل انبعاثات الكربون."
+          ],
+          "m": "المشروعات الخضراء تهدف إلى تقليل انبعاثات الكربون."
+        },
+        {
+          "v": [
+            "The emitted gases can harm the environment.",
+            "الغازات المبعوثة قد تضر بالبيئة."
+          ],
+          "m": "الغازات المبعوثة قد تضر بالبيئة."
+        }
+      ]
+    },
+    {
+      "title": "Word Family: initiative",
+      "titleAr": "عائلة كلمة initiative",
+      "units": [
+        {
+          "v": [
+            "initiate (v)",
+            "يبدأ / يبادر"
+          ],
+          "m": "يبدأ / يبادر"
+        },
+        {
+          "v": [
+            "initiative (n)",
+            "مبادرة"
+          ],
+          "m": "مبادرة"
+        },
+        {
+          "v": [
+            "initial (adj)",
+            "أولي / مبدئي"
+          ],
+          "m": "أولي / مبدئي"
+        },
+        {
+          "v": [
+            "Go Green Initiative",
+            "مبادرة التحول للطاقة صديقة البيئة"
+          ],
+          "m": "مبادرة التحول للطاقة صديقة البيئة"
+        },
+        {
+          "v": [
+            "launch an initiative",
+            "يُطلق مبادرة"
+          ],
+          "m": "يُطلق مبادرة"
+        },
+        {
+          "v": [
+            "project",
+            "مشروع"
+          ],
+          "m": "مشروع"
+        },
+        {
+          "v": [
+            "The ministry initiated a new environmental project.",
+            "الوزارة بدأت مشروعًا بيئيًا جديدًا."
+          ],
+          "m": "الوزارة بدأت مشروعًا بيئيًا جديدًا."
+        },
+        {
+          "v": [
+            "The Go Green initiative encourages people to protect resources.",
+            "مبادرة Go Green تشجع الناس على حماية الموارد."
+          ],
+          "m": "مبادرة Go Green تشجع الناس على حماية الموارد."
+        },
+        {
+          "v": [
+            "The initial results were positive.",
+            "النتائج الأولية كانت إيجابية."
+          ],
+          "m": "النتائج الأولية كانت إيجابية."
+        }
+      ]
+    },
+    {
+      "title": "Word Family: recycling",
+      "titleAr": "عائلة كلمة recycling",
+      "units": [
+        {
+          "v": [
+            "recycle (v)",
+            "يعيد تدوير"
+          ],
+          "m": "يعيد تدوير"
+        },
+        {
+          "v": [
+            "recycling (n)",
+            "إعادة تدوير"
+          ],
+          "m": "إعادة تدوير"
+        },
+        {
+          "v": [
+            "recyclable (adj)",
+            "قابل لإعادة التدوير"
+          ],
+          "m": "قابل لإعادة التدوير"
+        },
+        {
+          "v": [
+            "recycling projects",
+            "مشروعات إعادة التدوير"
+          ],
+          "m": "مشروعات إعادة التدوير"
+        },
+        {
+          "v": [
+            "electronic waste recycling",
+            "تدوير النفايات الإلكترونية"
+          ],
+          "m": "تدوير النفايات الإلكترونية"
+        },
+        {
+          "v": [
+            "reducing",
+            "تقليل"
+          ],
+          "m": "تقليل"
+        },
+        {
+          "v": [
+            "Small businesses recycle useful materials.",
+            "الأعمال الصغيرة تعيد تدوير مواد مفيدة."
+          ],
+          "m": "الأعمال الصغيرة تعيد تدوير مواد مفيدة."
+        },
+        {
+          "v": [
+            "Recycling helps reduce waste.",
+            "إعادة التدوير تساعد في تقليل الهدر."
+          ],
+          "m": "إعادة التدوير تساعد في تقليل الهدر."
+        },
+        {
+          "v": [
+            "Plastic bottles can be recyclable.",
+            "زجاجات البلاستيك يمكن أن تكون قابلة لإعادة التدوير."
+          ],
+          "m": "زجاجات البلاستيك يمكن أن تكون قابلة لإعادة التدوير."
+        }
+      ]
+    },
+    {
+      "title": "Word Family: sustainability",
+      "titleAr": "عائلة كلمة sustainability",
+      "units": [
+        {
+          "v": [
+            "sustain (v)",
+            "يحافظ على / يدعم"
+          ],
+          "m": "يحافظ على / يدعم"
+        },
+        {
+          "v": [
+            "sustainable (adj)",
+            "مستدام"
+          ],
+          "m": "مستدام"
+        },
+        {
+          "v": [
+            "sustainability (n)",
+            "استدامة"
+          ],
+          "m": "استدامة"
+        },
+        {
+          "v": [
+            "applied sustainability",
+            "الاستدامة التطبيقية"
+          ],
+          "m": "الاستدامة التطبيقية"
+        },
+        {
+          "v": [
+            "environmental sustainability",
+            "الاستدامة البيئية"
+          ],
+          "m": "الاستدامة البيئية"
+        },
+        {
+          "v": [
+            "stability",
+            "استقرار"
+          ],
+          "m": "استقرار"
+        },
+        {
+          "v": [
+            "Green projects sustain natural resources.",
+            "المشروعات الخضراء تحافظ على الموارد الطبيعية."
+          ],
+          "m": "المشروعات الخضراء تحافظ على الموارد الطبيعية."
+        },
+        {
+          "v": [
+            "Egypt is moving towards a sustainable future.",
+            "مصر تتحرك نحو مستقبل مستدام."
+          ],
+          "m": "مصر تتحرك نحو مستقبل مستدام."
+        },
+        {
+          "v": [
+            "These projects show applied sustainability in real life.",
+            "هذه المشروعات تُظهر الاستدامة التطبيقية في الحياة الواقعية."
+          ],
+          "m": "هذه المشروعات تُظهر الاستدامة التطبيقية في الحياة الواقعية."
+        }
+      ]
+    },
+    {
+      "title": "General Exercises on Vocabulary Study",
+      "titleAr": "تدريبات عامة على دراسة المفردات",
+      "units": [
+        {
+          "t": "The virtual tour of the museum is useful, but visiting it is different ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The virtual tour of the museum is useful, but visiting it is different ............. .",
+              "options": [
+                "in the long run",
+                "at first sight",
+                "on the whole",
+                "in real life"
+              ],
+              "correctIndex": 3,
+              "answer": "in real life"
+            }
+          ]
+        },
+        {
+          "t": "This app can help older people ............. paying their electricity bills online.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "This app can help older people ............. paying their electricity bills online.",
+              "options": [
+                "to",
+                "on",
+                "with",
+                "from"
+              ],
+              "correctIndex": 2,
+              "answer": "with"
+            }
+          ]
+        },
+        {
+          "t": "The neighbors supported the injured family ............. food and warm clothes.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The neighbors supported the injured family ............. food and warm clothes.",
+              "options": [
+                "from",
+                "on",
+                "to",
+                "with"
+              ],
+              "correctIndex": 3,
+              "answer": "with"
+            }
+          ]
+        },
+        {
+          "t": "Many young people aim ............. a healthier lifestyle by walking every day.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Many young people aim ............. a healthier lifestyle by walking every day.",
+              "options": [
+                "to",
+                "on",
+                "with",
+                "from"
+              ],
+              "correctIndex": 0,
+              "answer": "to"
+            }
+          ]
+        },
+        {
+          "t": "We should ............. our children’s awareness of the importance of time management.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "We should ............. our children’s awareness of the importance of time management.",
+              "options": [
+                "rise",
+                "raise",
+                "reduce",
+                "discourage"
+              ],
+              "correctIndex": 1,
+              "answer": "raise"
+            }
+          ]
+        },
+        {
+          "t": "Complete the sentences using the correct form of the word in brackets."
+        },
+        {
+          "t": "1. The campaign increased public ............. (aware) of water waste."
+        },
+        {
+          "t": "2. The new machine sorts plastic bottles ............. (efficient)."
+        },
+        {
+          "t": "3. Factories must reduce harmful gas ............. (emit)."
+        },
+        {
+          "t": "4. The council will ............. (initiative) a neighborhood clean-up next month."
+        },
+        {
+          "t": "5. These plastic containers are fully ............. (recycle)."
+        }
+      ]
+    }
+  ],
+  "dictionary": {
+    "encourage small businesses": {
+      "m": "يشجع الأعمال الصغيرة"
+    },
+    "manage e-waste safely": {
+      "m": "يدير النفايات الإلكترونية بأمان"
+    },
+    "reduce carbon emissions": {
+      "m": "يقلل انبعاثات الكربون"
+    },
+    "take significant steps": {
+      "m": "يتخذ خطوات هامة"
+    },
+    "take responsibility for": {
+      "m": "يتحمل المسؤولية عن"
+    },
+    "support green solutions": {
+      "m": "يدعم الحلول الخضراء"
+    },
+    "raise awareness": {
+      "m": "يرفع الوعي"
+    },
+    "fossil fuel plants": {
+      "m": "محطات تعمل بالوقود الحفري"
+    },
+    "a greener future": {
+      "m": "مستقبل أكثر صداقة للبيئة"
+    },
+    "in real life": {
+      "m": "في الحياة الواقعية"
+    },
+    "large-scale projects": {
+      "m": "مشروعات واسعة النطاق"
+    },
+    "natural resources": {
+      "m": "موارد طبيعية"
+    },
+    "environmental initiatives": {
+      "m": "مبادرات بيئية"
+    },
+    "aim to": {
+      "m": "يهدف إلى"
+    },
+    "help with": {
+      "m": "يساعد في"
+    },
+    "protect ... from": {
+      "m": "يحمي ... من"
+    },
+    "rely on": {
+      "m": "يعتمد على"
+    },
+    "support ... with": {
+      "m": "يدعم ... بـ"
+    },
+    "aware (adj)": {
+      "m": "واعٍ / يقطن"
+    },
+    "awareness (n)": {
+      "m": "وعي"
+    },
+    "unaware (adj)": {
+      "m": "غير مدرك / غافل"
+    },
+    "environmental awareness": {
+      "m": "الوعي البيئي"
+    },
+    "awareness among citizens": {
+      "m": "وعي المواطنين"
+    },
+    "People are becoming more aware of plastic pollution.": {
+      "m": "الناس أصبحوا أكثر وعيًا بتلوث البلاستيك."
+    },
+    "The initiative aims to raise awareness among citizens.": {
+      "m": "المبادرة تهدف إلى رفع الوعي بين المواطنين."
+    },
+    "Some people are unaware of the damage caused by waste.": {
+      "m": "بعض الناس غافلون عن الضرر الذي يسببه الهدر."
+    },
+    "knowledge": {
+      "m": "معرفة"
+    },
+    "efficient (adj)": {
+      "m": "كفء / فعّال"
+    },
+    "efficiency (n)": {
+      "m": "كفاءة"
+    },
+    "efficiently (adv)": {
+      "m": "بكفاءة"
+    },
+    "energy efficiency": {
+      "m": "كفاءة الطاقة"
+    },
+    "improve efficiency": {
+      "m": "يحسّن الكفاءة"
+    },
+    "effectiveness": {
+      "m": "فاعلية"
+    },
+    "Green buildings use energy in an efficient way.": {
+      "m": "المباني الخضراء تستخدم الطاقة بطريقة كفء."
+    },
+    "The program supports energy efficiency in buildings.": {
+      "m": "البرنامج يدعم كفاءة الطاقة في المباني."
+    },
+    "The system uses electricity efficiently.": {
+      "m": "النظام يستخدم الكهرباء بكفاءة."
+    },
+    "emit (v)": {
+      "m": "يبعث / يطلق"
+    },
+    "emission (n)": {
+      "m": "انبعاث"
+    },
+    "emitted (adj)": {
+      "m": "مبعوث / مطلق"
+    },
+    "carbon emissions": {
+      "m": "انبعاثات الكربون"
+    },
+    "reduce emissions": {
+      "m": "يقلل الانبعاثات"
+    },
+    "pollution": {
+      "m": "تلوث"
+    },
+    "Factories emit gases into the air.": {
+      "m": "المصانع تبعث غازات في الهواء."
+    },
+    "Green projects aim to reduce carbon emissions.": {
+      "m": "المشروعات الخضراء تهدف إلى تقليل انبعاثات الكربون."
+    },
+    "The emitted gases can harm the environment.": {
+      "m": "الغازات المبعوثة قد تضر بالبيئة."
+    },
+    "initiate (v)": {
+      "m": "يبدأ / يبادر"
+    },
+    "initiative (n)": {
+      "m": "مبادرة"
+    },
+    "initial (adj)": {
+      "m": "أولي / مبدئي"
+    },
+    "Go Green Initiative": {
+      "m": "مبادرة التحول للطاقة صديقة البيئة"
+    },
+    "launch an initiative": {
+      "m": "يُطلق مبادرة"
+    },
+    "project": {
+      "m": "مشروع"
+    },
+    "The ministry initiated a new environmental project.": {
+      "m": "الوزارة بدأت مشروعًا بيئيًا جديدًا."
+    },
+    "The Go Green initiative encourages people to protect resources.": {
+      "m": "مبادرة Go Green تشجع الناس على حماية الموارد."
+    },
+    "The initial results were positive.": {
+      "m": "النتائج الأولية كانت إيجابية."
+    },
+    "recycle (v)": {
+      "m": "يعيد تدوير"
+    },
+    "recycling (n)": {
+      "m": "إعادة تدوير"
+    },
+    "recyclable (adj)": {
+      "m": "قابل لإعادة التدوير"
+    },
+    "recycling projects": {
+      "m": "مشروعات إعادة التدوير"
+    },
+    "electronic waste recycling": {
+      "m": "تدوير النفايات الإلكترونية"
+    },
+    "reducing": {
+      "m": "تقليل"
+    },
+    "Small businesses recycle useful materials.": {
+      "m": "الأعمال الصغيرة تعيد تدوير مواد مفيدة."
+    },
+    "Recycling helps reduce waste.": {
+      "m": "إعادة التدوير تساعد في تقليل الهدر."
+    },
+    "Plastic bottles can be recyclable.": {
+      "m": "زجاجات البلاستيك يمكن أن تكون قابلة لإعادة التدوير."
+    },
+    "sustain (v)": {
+      "m": "يحافظ على / يدعم"
+    },
+    "sustainable (adj)": {
+      "m": "مستدام"
+    },
+    "sustainability (n)": {
+      "m": "استدامة"
+    },
+    "applied sustainability": {
+      "m": "الاستدامة التطبيقية"
+    },
+    "environmental sustainability": {
+      "m": "الاستدامة البيئية"
+    },
+    "stability": {
+      "m": "استقرار"
+    },
+    "Green projects sustain natural resources.": {
+      "m": "المشروعات الخضراء تحافظ على الموارد الطبيعية."
+    },
+    "Egypt is moving towards a sustainable future.": {
+      "m": "مصر تتحرك نحو مستقبل مستدام."
+    },
+    "These projects show applied sustainability in real life.": {
+      "m": "هذه المشروعات تُظهر الاستدامة التطبيقية في الحياة الواقعية."
+    }
+  }
+}
