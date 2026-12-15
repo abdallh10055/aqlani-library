@@ -1,0 +1,94 @@
+{
+  "title": "Writing Skill - Argumentative Paragraph with Adverbials",
+  "titleAr": "مهارات الكتابة - الفقرة الجدلية بالظروف",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "الظروف في الكتابة الجدلية ومهمة كتابية وقائمة مراجعة.",
+  "summary": "الظروف في الكتابة الجدلية ومهمة كتابية وقائمة مراجعة.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Adverbials in Argumentative Writing",
+      "titleAr": "الظروف في الكتابة الجدلية",
+      "units": [
+        {
+          "t": "Use adverbials of degree and frequency to make your ideas about Egypt’s environmental progress more precise and persuasive."
+        },
+        {
+          "t": "Degree adverbials: significantly, greatly, largely, considerably, slightly. They show how much or to what extent."
+        },
+        {
+          "t": "Example: Egypt has significantly reduced its reliance on fossil fuels."
+        },
+        {
+          "t": "Frequency adverbials: consistently, regularly, frequently, rarely. They show how often something happens."
+        },
+        {
+          "t": "Example: Egypt is increasingly investing in clean energy solutions."
+        },
+        {
+          "t": "Certainty / stance adverbials: clearly, undoubtedly, arguably, currently, generally. They express the writer’s viewpoint or attitude."
+        },
+        {
+          "t": "Example: Clearly, individual action alone is not enough to solve the crisis."
+        }
+      ]
+    },
+    {
+      "title": "Quick Writing Tips",
+      "titleAr": "نصائح سريعة للكتابة",
+      "units": [
+        {
+          "t": "Degree adverbials strengthen claims."
+        },
+        {
+          "t": "Frequency adverbials describe regular progress or repeated action."
+        },
+        {
+          "t": "Stance adverbials show the writer’s opinion."
+        }
+      ]
+    },
+    {
+      "title": "Writing Task",
+      "titleAr": "مهمة كتابية",
+      "units": [
+        {
+          "t": "Write an argumentative paragraph (150-180 words) about Egypt’s green future. Use adverbials of degree to strengthen your ideas and adverbials of frequency to show how environmental efforts are developing."
+        }
+      ]
+    },
+    {
+      "title": "Checklist",
+      "titleAr": "قائمة المراجعة",
+      "units": [
+        {
+          "t": "At least two real examples of green projects in Egypt."
+        },
+        {
+          "t": "Your own suggestions for improvement."
+        },
+        {
+          "t": "At least one cause-and-effect structure."
+        },
+        {
+          "t": "A clear concluding sentence."
+        },
+        {
+          "t": "At least two adverbials of degree."
+        },
+        {
+          "t": "At least two adverbials of frequency."
+        }
+      ]
+    }
+  ],
+  "dictionary": {}
+}
