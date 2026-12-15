@@ -1,0 +1,380 @@
+{
+  "title": "The Climate Crisis",
+  "titleAr": "الاستماع والقراءة - أزمة المناخ",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "نص أزمة المناخ وأسئلة الفهم ونص المذكرات من الصفحات 415–417.",
+  "summary": "نص أزمة المناخ وأسئلة الفهم ونص المذكرات من الصفحات 415–417.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Introduction",
+      "titleAr": "مقدمة",
+      "units": [
+        {
+          "t": "Our planet’s climate is changing faster than at any point in recorded history."
+        },
+        {
+          "t": "In this lesson, you will explore the science behind the climate crisis, examine its wide-ranging effects on people and ecosystems, and consider what urgent action looks like."
+        }
+      ]
+    },
+    {
+      "title": "The Climate Crisis",
+      "titleAr": "أزمة المناخ",
+      "units": [
+        {
+          "t": "The Earth’s climate is changing at a never-before-seen rate."
+        },
+        {
+          "t": "Scientists around the world agree that human activity is the primary driver of what we now call the climate crisis."
+        },
+        {
+          "t": "Since the Industrial Revolution, the burning of fossil fuels (coal, oil, and natural gas) has released billions of tons of carbon dioxide (CO₂) into the atmosphere."
+        },
+        {
+          "t": "As a consequence, these emissions create what is known as the Greenhouse Effect, which traps heat and raises global temperatures."
+        }
+      ]
+    },
+    {
+      "title": "Melting ice & rising seas",
+      "titleAr": "ذوبان الجليد وارتفاع مستوى البحار",
+      "units": [
+        {
+          "t": "The effects are already being felt across the planet."
+        },
+        {
+          "t": "In the Arctic, ice sheets are melting at an alarming rate."
+        },
+        {
+          "t": "Glaciers that have existed for thousands of years are getting smaller."
+        },
+        {
+          "t": "As a result of this rapid melting, sea levels are rising, threatening coastal communities and low-lying island nations."
+        },
+        {
+          "t": "Scientists predict that without immediate action, sea levels could rise by up to one meter by 2100, making hundreds of millions of people homeless."
+        }
+      ]
+    },
+    {
+      "title": "Extreme weather events",
+      "titleAr": "ظواهر الطقس المتطرفة",
+      "units": [
+        {
+          "t": "Extreme weather events are becoming more frequent and more severe."
+        },
+        {
+          "t": "Because of rising global temperatures, hurricanes, wildfires, droughts, and floods are occurring with greater intensity."
+        },
+        {
+          "t": "In 2023 alone, wildfires damaged parts of Canada, Greece, and Australia."
+        },
+        {
+          "t": "Record-breaking temperatures were recorded on every continent."
+        },
+        {
+          "t": "Consequently, the human and economic cost of these disasters is shocking and continues to grow each year."
+        }
+      ]
+    },
+    {
+      "title": "Biodiversity loss",
+      "titleAr": "فقدان التنوع الحيوي",
+      "units": [
+        {
+          "t": "Biodiversity is also under serious threat."
+        },
+        {
+          "t": "Since habitats shift and temperatures change, countless species struggle to adapt."
+        },
+        {
+          "t": "Coral reefs, often called the rainforests of the sea, are dying due to ocean warming and acidification."
+        },
+        {
+          "t": "As a result, the Great Barrier Reef has experienced mass bleaching events repeatedly in recent years."
+        },
+        {
+          "t": "Experts warn that human activity has led to the sixth mass extinction event in Earth’s history."
+        }
+      ]
+    },
+    {
+      "title": "Food security threats",
+      "titleAr": "تهديدات الأمن الغذائي",
+      "units": [
+        {
+          "t": "Agriculture and food security are at risk too."
+        },
+        {
+          "t": "Due to changing rainfall patterns and extreme heat, crop production is being reduced in many parts of the world."
+        },
+        {
+          "t": "As a result, regions that were once fertile are becoming increasingly dry."
+        },
+        {
+          "t": "Meanwhile, other areas face disastrous floods that destroy harvests."
+        },
+        {
+          "t": "Sadly, the poorest communities, who contribute the least to climate change, are often the hardest hit."
+        }
+      ]
+    },
+    {
+      "title": "The urgency of action",
+      "titleAr": "الحاجة العاجلة للتحرك",
+      "units": [
+        {
+          "t": "The scientific consensus is clear."
+        },
+        {
+          "t": "If global temperatures rise by more than 1.5°C above pre-industrial levels, the results could be disastrous and irreversible."
+        },
+        {
+          "t": "The window for action is narrowing."
+        },
+        {
+          "t": "Every fraction of a degree matters."
+        },
+        {
+          "t": "The decisions we make today, individually and collectively, will determine the kind of planet we leave for future generations."
+        }
+      ]
+    },
+    {
+      "title": "General Exercises",
+      "titleAr": "التدريبات العامة",
+      "units": [
+        {
+          "t": "According to the passage, what is the primary cause of the current climate crisis?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "According to the passage, what is the primary cause of the current climate crisis?",
+              "options": [
+                "the natural movement of glaciers",
+                "the growth of coastal communities",
+                "the changing position of the Earth",
+                "the burning of fossil fuels by humans"
+              ],
+              "correctIndex": 3,
+              "answer": "the burning of fossil fuels by humans"
+            }
+          ]
+        },
+        {
+          "t": "What does the word “fertile” mean in paragraph 5?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "What does the word “fertile” mean in paragraph 5?",
+              "options": [
+                "able to produce healthy crops",
+                "likely to suffer severe floods",
+                "covered by natural forest",
+                "protected from extreme heat"
+              ],
+              "correctIndex": 0,
+              "answer": "able to produce healthy crops"
+            }
+          ]
+        },
+        {
+          "t": "Which situation shows a similar cause-and-effect relationship to the one described in paragraph 3?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which situation shows a similar cause-and-effect relationship to the one described in paragraph 3?",
+              "options": [
+                "A family moves house because a larger home becomes available.",
+                "A farmer stores seeds carefully before the planting season begins.",
+                "Higher sea temperatures strengthen a storm, causing greater coastal damage.",
+                "A village plants more trees, so residents have an attractive place to visit."
+              ],
+              "correctIndex": 2,
+              "answer": "Higher sea temperatures strengthen a storm, causing greater coastal damage."
+            }
+          ]
+        },
+        {
+          "t": "Which title best expresses the main idea of the passage?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which title best expresses the main idea of the passage?",
+              "options": [
+                "How Climate Change Is Affecting Life on Earth",
+                "Why Fossil Fuels Remain Necessary for Development",
+                "How Scientists Measure Temperatures Around the World",
+                "Why Coastal Communities Prefer Living Near the Sea"
+              ],
+              "correctIndex": 0,
+              "answer": "How Climate Change Is Affecting Life on Earth"
+            }
+          ]
+        },
+        {
+          "t": "Find evidence that communities which contribute least to climate change may suffer severely from its effects.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Find evidence that communities which contribute least to climate change may suffer severely from its effects.",
+              "answer": "Sadly, the poorest communities, who contribute the least to climate change, are often the hardest hit."
+            }
+          ]
+        },
+        {
+          "t": "Explain the chain of events linking fossil-fuel use to rising sea levels.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Explain the chain of events linking fossil-fuel use to rising sea levels.",
+              "answer": "Burning fossil fuels releases carbon dioxide. The resulting greenhouse effect traps heat and raises temperatures, melting ice and raising sea levels."
+            }
+          ]
+        },
+        {
+          "t": "Why does the writer say that every fraction of a degree matters?",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Why does the writer say that every fraction of a degree matters?",
+              "answer": "Warming above 1.5°C relative to pre-industrial levels could have disastrous and irreversible effects."
+            }
+          ]
+        },
+        {
+          "t": "Suggest one practical action people or communities can take to help reduce the causes of climate change.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Suggest one practical action people or communities can take to help reduce the causes of climate change."
+            }
+          ]
+        },
+        {
+          "t": "The passage states that extreme weather events are becoming less common but more powerful. True or false? Justify your answer.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "The passage states that extreme weather events are becoming less common but more powerful. True or false? Justify your answer.",
+              "answer": "False. They are becoming more frequent and more severe."
+            }
+          ]
+        },
+        {
+          "t": "Rising temperatures and changing habitats make survival more difficult for many species. True or false? Justify your answer.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Rising temperatures and changing habitats make survival more difficult for many species. True or false? Justify your answer.",
+              "answer": "True. As habitats shift and temperatures change, countless species struggle to adapt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Diary Entry",
+      "titleAr": "مذكرات يومية",
+      "units": [
+        {
+          "t": "At a community clean-up beside the Nile in Giza, volunteers sorted bottles, paper, and metal carefully. A local engineer explained the recycling process clearly and answered questions patiently. “We worked hard in the morning, then recorded the amount of waste accurately” he explained. The activity showed me that environmental projects succeed when people communicate well and follow instructions responsibly."
+        },
+        {
+          "t": "Identify two ways the volunteers worked during the clean-up. Explain why one of them was important.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Identify two ways the volunteers worked during the clean-up. Explain why one of them was important.",
+              "answer": "They sorted materials carefully and recorded the amount of waste accurately."
+            }
+          ]
+        },
+        {
+          "t": "Why might clear communication help an environmental project succeed? Use evidence from the diary entry.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Why might clear communication help an environmental project succeed? Use evidence from the diary entry.",
+              "answer": "The engineer explained recycling clearly and answered questions patiently, helping volunteers follow instructions responsibly."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dictionary": {
+    "climate": {
+      "m": "مناخ"
+    },
+    "rate": {
+      "m": "معدل / نسبة"
+    },
+    "driver": {
+      "m": "المحرك الأساسي"
+    },
+    "climate crisis": {
+      "m": "أزمة المناخ"
+    },
+    "fossil fuels": {
+      "m": "الوقود الأحفوري"
+    },
+    "carbon dioxide": {
+      "m": "ثاني أكسيد الكربون"
+    },
+    "atmosphere": {
+      "m": "الغلاف الجوي"
+    },
+    "greenhouse effect": {
+      "m": "تأثير الاحتباس الحراري"
+    },
+    "alarming rate": {
+      "m": "معدل مقلق"
+    },
+    "glaciers": {
+      "m": "أنهار جليدية"
+    },
+    "sea levels": {
+      "m": "مستويات البحر"
+    },
+    "hurricanes": {
+      "m": "أعاصير"
+    },
+    "intensity": {
+      "m": "شدة"
+    },
+    "biodiversity": {
+      "m": "التنوع الحيوي"
+    },
+    "species": {
+      "m": "أنواع / فصائل"
+    },
+    "acidification": {
+      "m": "تحمض"
+    },
+    "bleaching": {
+      "m": "فقدان اللون (تحول اللون إلى الأبيض)"
+    },
+    "crop": {
+      "m": "محصول"
+    },
+    "fertile": {
+      "m": "خصب"
+    },
+    "consensus": {
+      "m": "إجماع"
+    },
+    "fraction": {
+      "m": "جزء صغير / كسر"
+    }
+  }
+}
