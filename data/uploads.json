@@ -1045,6 +1045,21 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-15T09:30:52.080Z",
       "cover": "cover.jpg"
+    },
+    {
+      "id": "القواعد-ظروف-الدرجة-والتكرار-29e53e1c",
+      "title": "القواعد - ظروف الدرجة والتكرار",
+      "titleAr": "القواعد - ظروف الدرجة والتكرار",
+      "author": "El-Moasser English - Egyptian Baccalaureate",
+      "lang": "en",
+      "type": "prose",
+      "kind": "story",
+      "color": "#237664",
+      "count": 20,
+      "collection": null,
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-15T09:31:09.861Z",
+      "cover": "cover.jpg"
     }
   ]
 }
