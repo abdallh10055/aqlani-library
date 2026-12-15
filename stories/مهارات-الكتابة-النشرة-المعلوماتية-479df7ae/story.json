@@ -1,0 +1,276 @@
+{
+  "title": "Writing Skill - Informational Leaflet",
+  "titleAr": "مهارات الكتابة - النشرة المعلوماتية",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "النشرة المعلوماتية وأجزاؤها وتدريباتها.",
+  "summary": "النشرة المعلوماتية وأجزاؤها وتدريباتها.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Informational Leaflet",
+      "titleAr": "النشرة المعلوماتية",
+      "units": [
+        {
+          "t": "What is an informational leaflet?"
+        },
+        {
+          "t": "An informational leaflet is a printed or digital document designed to provide concise, factual, and easy-to-read information about a specific topic, product, service, or organization."
+        },
+        {
+          "t": "What is an informational leaflet used for?"
+        },
+        {
+          "t": "Its primary purpose is to educate the reader, raise awareness, or explain a process in a way that is accessible and quick to digest."
+        }
+      ]
+    },
+    {
+      "title": "Main Parts of an Informational Leaflet",
+      "titleAr": "الأجزاء الرئيسية للنشرة المعلوماتية",
+      "units": [
+        {
+          "t": "1. Eye-catching headline. Grabs the reader’s attention immediately. Use a question or bold statement."
+        },
+        {
+          "t": "Useful Expressions: Why are you still...? Discover how... Ready to...?"
+        },
+        {
+          "t": "Why are you still paying for energy the sun gives for free?"
+        },
+        {
+          "t": "2. Subheadings. Organize the content into clear, easy-to-navigate sections."
+        },
+        {
+          "t": "Useful Expressions: What is...? Why should...? How do you...?"
+        },
+        {
+          "t": "What is Solar Energy?"
+        },
+        {
+          "t": "3. Bullet points. Present key information concisely and accessibly."
+        },
+        {
+          "t": "Solar panels capture sunlight and convert it into electricity."
+        },
+        {
+          "t": "Excess energy is stored in batteries."
+        },
+        {
+          "t": "Young people find employment opportunities."
+        },
+        {
+          "t": "4. Call to action. Encourages the reader to do something specific."
+        },
+        {
+          "t": "Useful Expressions: Switch to solar today. Talk to your school about ... Visit ... to learn more. Ready to make a difference?"
+        },
+        {
+          "t": "Switch to Solar Today."
+        },
+        {
+          "t": "5. Tone and register (friendly language). Matches the intended audience: friendly yet informative for young people."
+        },
+        {
+          "t": "Useful Expressions: Start small... You can... Talk to..."
+        },
+        {
+          "t": "Start small: solar-powered chargers are a great first step."
+        },
+        {
+          "t": "6. Visuals. Images or diagrams support and enhance the written text."
+        },
+        {
+          "t": "Useful Expressions: pictures, icons, diagrams, charts."
+        },
+        {
+          "t": "Example: solar panel icon / clean energy symbol."
+        }
+      ]
+    },
+    {
+      "title": "Writing Skill Exercises",
+      "titleAr": "تدريبات مهارة الكتابة",
+      "units": [
+        {
+          "t": "Which sentence is most suitable for the short introduction of a leaflet about solar energy?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence is most suitable for the short introduction of a leaflet about solar energy?",
+              "options": [
+                "For example, solar panels can reduce electricity bills.",
+                "Talk to your family about installing solar panels today.",
+                "This guide explains how solar energy works and why it matters.",
+                "Solar panels capture sunlight and convert it into electricity."
+              ],
+              "correctIndex": 2,
+              "answer": "This guide explains how solar energy works and why it matters."
+            }
+          ]
+        },
+        {
+          "t": "Which subheading would best organize a section explaining the advantages of solar power?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which subheading would best organize a section explaining the advantages of solar power?",
+              "options": [
+                "Why Should You Choose Solar Power?",
+                "How Do Solar Panels Work?",
+                "What Is Solar Energy?",
+                "Where Can You Get More Information?"
+              ],
+              "correctIndex": 0,
+              "answer": "Why Should You Choose Solar Power?"
+            }
+          ]
+        },
+        {
+          "t": "Which sentence uses a friendly but informative tone suitable for young readers?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence uses a friendly but informative tone suitable for young readers?",
+              "options": [
+                "Individuals are advised to initiate their engagement with limited solar-powered devices.",
+                "Start small: using a solar-powered charger is a great first step.",
+                "Solar-powered devices constitute a technically appropriate starting mechanism.",
+                "It is compulsory for all young people to purchase a solar-powered charger immediately."
+              ],
+              "correctIndex": 1,
+              "answer": "Start small: using a solar-powered charger is a great first step."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence is the clearest call to action at the end of a leaflet about clean transport?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence is the clearest call to action at the end of a leaflet about clean transport?",
+              "options": [
+                "Public transport can reduce the number of cars on busy roads.",
+                "Many cities now provide buses and trains for daily travel.",
+                "Try public transport this week and help reduce local pollution.",
+                "For example, one full bus can replace several private cars."
+              ],
+              "correctIndex": 2,
+              "answer": "Try public transport this week and help reduce local pollution."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence uses a modal verb carefully to present a possible benefit rather than a certain result?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence uses a modal verb carefully to present a possible benefit rather than a certain result?",
+              "options": [
+                "Battery storage always solves every problem caused by solar power.",
+                "Battery storage will completely remove all interruptions in electricity supply.",
+                "Battery storage must solve the problem of changing energy production.",
+                "Battery storage may help provide electricity when sunlight is unavailable."
+              ],
+              "correctIndex": 3,
+              "answer": "Battery storage may help provide electricity when sunlight is unavailable."
+            }
+          ]
+        },
+        {
+          "t": "Which version uses the clearest language for an informational leaflet?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which version uses the clearest language for an informational leaflet?",
+              "options": [
+                "Solar panels transform solar radiation into usable electrical energy.",
+                "Solar panels convert incoming sunlight into domestic electrical power.",
+                "Solar panels turn sunlight into electricity for family homes.",
+                "Solar panels utilize sunlight to generate household electrical energy."
+              ],
+              "correctIndex": 2,
+              "answer": "Solar panels turn sunlight into electricity for family homes."
+            }
+          ]
+        },
+        {
+          "t": "Which set uses brief action points to give practical advice about reducing food waste?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which set uses brief action points to give practical advice about reducing food waste?",
+              "options": [
+                "Food waste costs money. It wastes resources. It harms family budgets.",
+                "Why is food wasted? Who wastes it? What can families change?",
+                "Plan meals carefully. Buy only what you need. Store food safely.",
+                "Food is often wasted. Shops discard it. Families discard it too."
+              ],
+              "correctIndex": 2,
+              "answer": "Plan meals carefully. Buy only what you need. Store food safely."
+            }
+          ]
+        },
+        {
+          "t": "A leaflet has already explained how solar panels work. Which sentence logically begins the next section on benefits?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A leaflet has already explained how solar panels work. Which sentence logically begins the next section on benefits?",
+              "options": [
+                "Solar panels collect sunlight and convert it into electricity.",
+                "One key benefit is that solar power can lower bills.",
+                "For example, many homes receive strong sunlight throughout the year.",
+                "You can ask a trusted expert about suitable solar systems."
+              ],
+              "correctIndex": 1,
+              "answer": "One key benefit is that solar power can lower bills."
+            }
+          ]
+        },
+        {
+          "t": "Which ending combines a balanced recommendation with a specific call to action?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which ending combines a balanced recommendation with a specific call to action?",
+              "options": [
+                "Solar energy can reduce household bills in many suitable homes.",
+                "You can learn more about solar systems from this guide.",
+                "Families must install solar panels to solve every energy problem.",
+                "Consider your needs, then ask an expert about suitable options."
+              ],
+              "correctIndex": 3,
+              "answer": "Consider your needs, then ask an expert about suitable options."
+            }
+          ]
+        },
+        {
+          "t": "A leaflet contains accurate facts but is difficult to scan. Which revision improves organization while using a visual to support the written text?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A leaflet contains accurate facts but is difficult to scan. Which revision improves organization while using a visual to support the written text?",
+              "options": [
+                "Add longer paragraphs and explain every point in greater detail.",
+                "Remove section headings and present all information as one block.",
+                "Use clear subheadings, bullet points, and one simple supporting diagram.",
+                "Replace most facts with colourful photographs and several short slogans."
+              ],
+              "correctIndex": 2,
+              "answer": "Use clear subheadings, bullet points, and one simple supporting diagram."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dictionary": {}
+}
