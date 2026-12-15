@@ -228,7 +228,15 @@
       "cover": "cover.jpg",
       "coverType": "img",
       "createdAt": "2026-12-15T08:03:04.884Z",
-      "parts": []
+      "parts": [
+        {
+          "id": "مفردات-الدرس-4-3-digital-consumption-7ba7189e",
+          "storyId": "مفردات-الدرس-4-3-digital-consumption-7ba7189e",
+          "title": "مفردات الدرس 4.3 - Digital Consumption",
+          "titleAr": "مفردات الدرس 4.3 - Digital Consumption",
+          "author": "El-Moasser English - Egyptian Baccalaureate"
+        }
+      ]
     }
   ]
 }
