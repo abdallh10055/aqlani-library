@@ -136,7 +136,15 @@
       "cover": "cover.jpg",
       "coverType": "img",
       "createdAt": "2026-12-15T07:12:53.390Z",
-      "parts": []
+      "parts": [
+        {
+          "id": "مفردات-الدرس-4-1-food-waste-1e3f6d26",
+          "storyId": "مفردات-الدرس-4-1-food-waste-1e3f6d26",
+          "title": "مفردات الدرس 4.1 - Food Waste",
+          "titleAr": "مفردات الدرس 4.1 - Food Waste",
+          "author": "عبدالله قريطم"
+        }
+      ]
     }
   ]
 }
