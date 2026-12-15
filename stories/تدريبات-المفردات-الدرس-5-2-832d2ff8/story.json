@@ -1,0 +1,983 @@
+{
+  "title": "Vocabulary Exercises - Lesson 5.2",
+  "titleAr": "تدريبات المفردات - الدرس 5.2",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "تدريبات المفردات الأساسية والمهمة والتعريفات والمرادفات والأضداد.",
+  "summary": "تدريبات المفردات الأساسية والمهمة والتعريفات والمرادفات والأضداد.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Exercise on Vocabulary (Key and Important Vocabulary)",
+      "titleAr": "تدريبات على المفردات",
+      "units": [
+        {
+          "t": "At night, solar-powered buildings use ............. to keep the lights on.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "At night, solar-powered buildings use ............. to keep the lights on.",
+              "options": [
+                "investment",
+                "battery storage",
+                "intermittency",
+                "fossil fuel"
+              ],
+              "correctIndex": 1,
+              "answer": "battery storage"
+            }
+          ]
+        },
+        {
+          "t": "Building the new panel factory is a/an ............. decision. It has created jobs and lowered electricity costs.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Building the new panel factory is a/an ............. decision. It has created jobs and lowered electricity costs.",
+              "options": [
+                "fossil",
+                "renewable",
+                "economic",
+                "achievable"
+              ],
+              "correctIndex": 2,
+              "answer": "economic"
+            }
+          ]
+        },
+        {
+          "t": "Finishing the rooftop solar project before summer is ............. if the funding arrives this month.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Finishing the rooftop solar project before summer is ............. if the funding arrives this month.",
+              "options": [
+                "achievable",
+                "fossil",
+                "economic",
+                "renewable"
+              ],
+              "correctIndex": 0,
+              "answer": "achievable"
+            }
+          ]
+        },
+        {
+          "t": "The company replaced diesel generators with ............. sources such as the wind and solar power.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The company replaced diesel generators with ............. sources such as the wind and solar power.",
+              "options": [
+                "fossil",
+                "renewable",
+                "economic",
+                "achievable"
+              ],
+              "correctIndex": 1,
+              "answer": "renewable"
+            }
+          ]
+        },
+        {
+          "t": "The museum displayed ancient bones preserved in rock as ............. remains.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The museum displayed ancient bones preserved in rock as ............. remains.",
+              "options": [
+                "renewable",
+                "economic",
+                "achievable",
+                "fossil"
+              ],
+              "correctIndex": 3,
+              "answer": "fossil"
+            }
+          ]
+        },
+        {
+          "t": "The bus company is replacing diesel with solar power, so it will stop depending on ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The bus company is replacing diesel with solar power, so it will stop depending on ............. .",
+              "options": [
+                "fossil fuel",
+                "battery storage",
+                "investment",
+                "intermittency"
+              ],
+              "correctIndex": 0,
+              "answer": "fossil fuel"
+            }
+          ]
+        },
+        {
+          "t": "............. is one of the problems of solar panels. They produce less power at night.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "............. is one of the problems of solar panels. They produce less power at night.",
+              "options": [
+                "Investment",
+                "Fossil fuel",
+                "Intermittency",
+                "Battery storage"
+              ],
+              "correctIndex": 2,
+              "answer": "Intermittency"
+            }
+          ]
+        },
+        {
+          "t": "............. in clean energy is promising. It is expanding rapidly.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "............. in clean energy is promising. It is expanding rapidly.",
+              "options": [
+                "Intermittency",
+                "Fossil fuel",
+                "Battery storage",
+                "Investment"
+              ],
+              "correctIndex": 3,
+              "answer": "Investment"
+            }
+          ]
+        },
+        {
+          "t": "“During the video call, intermittency made the sound disappear every few seconds and then return.” Which situation best reflects “intermittency”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“During the video call, intermittency made the sound disappear every few seconds and then return.” Which situation best reflects “intermittency”?",
+              "options": [
+                "A radio signal becomes weaker each day until it finally disappears.",
+                "A street light repeatedly turns off and comes back on.",
+                "A television stops working permanently after its screen is damaged.",
+                "A phone remains connected throughout the entire online meeting."
+              ],
+              "correctIndex": 1,
+              "answer": "A street light repeatedly turns off and comes back on."
+            }
+          ]
+        },
+        {
+          "t": "“The family made an investment in a larger oven for their small bakery.” Which situation best illustrates “investment”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The family made an investment in a larger oven for their small bakery.” Which situation best illustrates “investment”?",
+              "options": [
+                "Radwa buys decorations for a celebration taking place that evening.",
+                "Ahmed replaces a broken plate needed for the family’s lunch.",
+                "Hala lends her neighbor a fan and receives it next morning.",
+                "Ibrahim pays for training that may improve his future employment."
+              ],
+              "correctIndex": 3,
+              "answer": "Ibrahim pays for training that may improve his future employment."
+            }
+          ]
+        },
+        {
+          "t": "“The village installed renewable energy systems that use sunlight instead of diesel.” Which situation best reflects “renewable”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The village installed renewable energy systems that use sunlight instead of diesel.” Which situation best reflects “renewable”?",
+              "options": [
+                "A coastal town generates electricity from the wind.",
+                "A factory burns coal brought from a limited underground supply.",
+                "A lorry uses diesel produced from crude oil extracted overseas.",
+                "A station depends on natural gas taken from finite reserves."
+              ],
+              "correctIndex": 0,
+              "answer": "A coastal town generates electricity from the wind."
+            }
+          ]
+        },
+        {
+          "t": "“Walking for twenty minutes four times a week seemed an achievable goal.” Which situation best illustrates “achievable”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“Walking for twenty minutes four times a week seemed an achievable goal.” Which situation best illustrates “achievable”?",
+              "options": [
+                "Joury plans to read six long novels before tomorrow morning.",
+                "Hazem plans to save a fixed amount over three months.",
+                "Hala expects to master a new language in one weekend.",
+                "Nasser intends to cross the country tomorrow without any preparation."
+              ],
+              "correctIndex": 1,
+              "answer": "Hazem plans to save a fixed amount over three months."
+            }
+          ]
+        },
+        {
+          "t": "“When the new market opened, it created jobs and increased trade in the town.” Which situation best illustrates “economic”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“When the new market opened, it created jobs and increased trade in the town.” Which situation best illustrates “economic”?",
+              "options": [
+                "A new park gives families a pleasant place to relax together.",
+                "A music festival introduces visitors to traditional village songs.",
+                "A cleaner bus reduces smoke along the town’s busiest road.",
+                "A new factory increases local jobs, incomes, and business activity."
+              ],
+              "correctIndex": 3,
+              "answer": "A new factory increases local jobs, incomes, and business activity."
+            }
+          ]
+        },
+        {
+          "t": "No city can be called ............. if it wastes water and depends only on fossil fuel.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "No city can be called ............. if it wastes water and depends only on fossil fuel.",
+              "options": [
+                "sustainable",
+                "significant",
+                "consistent",
+                "global"
+              ],
+              "correctIndex": 0,
+              "answer": "sustainable"
+            }
+          ]
+        },
+        {
+          "t": "A factory cannot depend only on solar energy; it needs a stable ............. throughout the day.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A factory cannot depend only on solar energy; it needs a stable ............. throughout the day.",
+              "options": [
+                "adoption",
+                "store",
+                "grid",
+                "baseload"
+              ],
+              "correctIndex": 3,
+              "answer": "baseload"
+            }
+          ]
+        },
+        {
+          "t": "One of the moving blades has ............. energy that can turn a generator.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "One of the moving blades has ............. energy that can turn a generator.",
+              "options": [
+                "kinetic",
+                "global",
+                "sustainable",
+                "significant"
+              ],
+              "correctIndex": 0,
+              "answer": "kinetic"
+            }
+          ]
+        },
+        {
+          "t": "Replacing diesel heaters with solar water heaters, the hotel left a smaller ............. on the environment.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Replacing diesel heaters with solar water heaters, the hotel left a smaller ............. on the environment.",
+              "options": [
+                "footprint",
+                "storage",
+                "baseload",
+                "turbine"
+              ],
+              "correctIndex": 0,
+              "answer": "footprint"
+            }
+          ]
+        },
+        {
+          "t": "After the large ............. in panel prices, more families asked about rooftop solar.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "After the large ............. in panel prices, more families asked about rooftop solar.",
+              "options": [
+                "cost drop",
+                "solar farm",
+                "storage",
+                "emission"
+              ],
+              "correctIndex": 0,
+              "answer": "cost drop"
+            }
+          ]
+        },
+        {
+          "t": "Before buying the system, the family ............. the price, warranty and roof space.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Before buying the system, the family ............. the price, warranty and roof space.",
+              "options": [
+                "generated",
+                "switched",
+                "evaluated",
+                "committed"
+              ],
+              "correctIndex": 2,
+              "answer": "evaluated"
+            }
+          ]
+        },
+        {
+          "t": "Charging electric buses needs strong ............. such as stations and cables.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Charging electric buses needs strong ............. such as stations and cables.",
+              "options": [
+                "investment",
+                "grid",
+                "storage",
+                "infrastructure"
+              ],
+              "correctIndex": 3,
+              "answer": "infrastructure"
+            }
+          ]
+        },
+        {
+          "t": "Clean fuel is important for ............. because factories need very high heat.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Clean fuel is important for ............. because factories need very high heat.",
+              "options": [
+                "employment opportunity",
+                "energy transition",
+                "solar light",
+                "steel production"
+              ],
+              "correctIndex": 3,
+              "answer": "steel production"
+            }
+          ]
+        },
+        {
+          "t": "High cost is a serious ............. to installing solar panels at homes.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "High cost is a serious ............. to installing solar panels at homes.",
+              "options": [
+                "footprint",
+                "investment",
+                "barrier",
+                "baseload"
+              ],
+              "correctIndex": 2,
+              "answer": "barrier"
+            }
+          ]
+        },
+        {
+          "t": "Keeping electricity available after sunset remains a major ............. for solar projects.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Keeping electricity available after sunset remains a major ............. for solar projects.",
+              "options": [
+                "challenge",
+                "emission",
+                "share",
+                "turbine"
+              ],
+              "correctIndex": 0,
+              "answer": "challenge"
+            }
+          ]
+        },
+        {
+          "t": "Moving from diesel plants to solar and wind is part of the country’s ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Moving from diesel plants to solar and wind is part of the country’s ............. .",
+              "options": [
+                "clean energy",
+                "energy transition",
+                "steel production",
+                "solar panel"
+              ],
+              "correctIndex": 1,
+              "answer": "energy transition"
+            }
+          ]
+        },
+        {
+          "t": "A damaged ............. stopped the wind farm for two hours.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A damaged ............. stopped the wind farm for two hours.",
+              "options": [
+                "grid",
+                "turbine",
+                "storage",
+                "footprint"
+              ],
+              "correctIndex": 1,
+              "answer": "turbine"
+            }
+          ]
+        },
+        {
+          "t": "A strong wind ............. turbines on the Red Sea coast.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A strong wind ............. turbines on the Red Sea coast.",
+              "options": [
+                "switches",
+                "invests",
+                "drives",
+                "evaluates"
+              ],
+              "correctIndex": 2,
+              "answer": "drives"
+            }
+          ]
+        },
+        {
+          "t": "The ............. of this plan will solve a lot of problems.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The ............. of this plan will solve a lot of problems.",
+              "options": [
+                "adoption",
+                "barrier",
+                "turbine",
+                "grid"
+              ],
+              "correctIndex": 0,
+              "answer": "adoption"
+            }
+          ]
+        },
+        {
+          "t": "Our bus stopped at a special station to fill its tank with ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Our bus stopped at a special station to fill its tank with ............. .",
+              "options": [
+                "green hydrogen",
+                "solar farm",
+                "fossil fuel",
+                "coal"
+              ],
+              "correctIndex": 0,
+              "answer": "green hydrogen"
+            }
+          ]
+        },
+        {
+          "t": "Their company has ............. to powering its new branch with renewables by 2030.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Their company has ............. to powering its new branch with renewables by 2030.",
+              "options": [
+                "switched",
+                "generated",
+                "committed",
+                "evaluated"
+              ],
+              "correctIndex": 2,
+              "answer": "committed"
+            }
+          ]
+        },
+        {
+          "t": "This factory puts its best camera, fastest chip, and highest price in its ............. phone.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "This factory puts its best camera, fastest chip, and highest price in its ............. phone.",
+              "options": [
+                "sustainable",
+                "significant",
+                "technological",
+                "flagship"
+              ],
+              "correctIndex": 3,
+              "answer": "flagship"
+            }
+          ]
+        },
+        {
+          "t": "They reduced harmful ............. after replacing diesel boilers.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "They reduced harmful ............. after replacing diesel boilers.",
+              "options": [
+                "turbines",
+                "grids",
+                "footprints",
+                "emissions"
+              ],
+              "correctIndex": 3,
+              "answer": "emissions"
+            }
+          ]
+        },
+        {
+          "t": "A greenhouse stays warm in winter by using pipes that carry heat from deep underground; it relies on ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A greenhouse stays warm in winter by using pipes that carry heat from deep underground; it relies on ............. .",
+              "options": [
+                "hydroelectric power",
+                "wind energy",
+                "geothermal energy",
+                "solar energy"
+              ],
+              "correctIndex": 2,
+              "answer": "geothermal energy"
+            }
+          ]
+        },
+        {
+          "t": "The High Dam produces ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The High Dam produces ............. .",
+              "options": [
+                "solar energy",
+                "wind energy",
+                "hydroelectric power",
+                "geothermal energy"
+              ],
+              "correctIndex": 2,
+              "answer": "hydroelectric power"
+            }
+          ]
+        },
+        {
+          "t": "This hotel ............. uses a diesel generator, but it plans to replace it next year.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "This hotel ............. uses a diesel generator, but it plans to replace it next year.",
+              "options": [
+                "worldwide",
+                "currently",
+                "approximately",
+                "significantly"
+              ],
+              "correctIndex": 1,
+              "answer": "currently"
+            }
+          ]
+        },
+        {
+          "t": "We need a ............. power supply to save our planet from pollution.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "We need a ............. power supply to save our planet from pollution.",
+              "options": [
+                "global",
+                "significant",
+                "sustainable",
+                "consistent"
+              ],
+              "correctIndex": 2,
+              "answer": "sustainable"
+            }
+          ]
+        },
+        {
+          "t": "The new panel factory created a/an ............. for many technicians.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The new panel factory created a/an ............. for many technicians.",
+              "options": [
+                "employment opportunity",
+                "energy transition",
+                "carbon footprint",
+                "renewable source"
+              ],
+              "correctIndex": 0,
+              "answer": "employment opportunity"
+            }
+          ]
+        },
+        {
+          "t": "The rooftop panels ............. enough power to run the shop lights.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The rooftop panels ............. enough power to run the shop lights.",
+              "options": [
+                "evaluate",
+                "generate",
+                "commit",
+                "transition"
+              ],
+              "correctIndex": 1,
+              "answer": "generate"
+            }
+          ]
+        },
+        {
+          "t": "A technician cleaned the ............. on the roof before testing the system.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A technician cleaned the ............. on the roof before testing the system.",
+              "options": [
+                "opportunity",
+                "hydrogen",
+                "solar panels",
+                "storage"
+              ],
+              "correctIndex": 2,
+              "answer": "solar panels"
+            }
+          ]
+        },
+        {
+          "t": "The project is expected to cost ............. 200 million pounds.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The project is expected to cost ............. 200 million pounds.",
+              "options": [
+                "worldwide",
+                "approximately",
+                "currently",
+                "significantly"
+              ],
+              "correctIndex": 1,
+              "answer": "approximately"
+            }
+          ]
+        },
+        {
+          "t": "When the storm damaged the national ............. , several areas suffered from outages.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "When the storm damaged the national ............. , several areas suffered from outages.",
+              "options": [
+                "turbine",
+                "grid",
+                "infrastructure",
+                "storage"
+              ],
+              "correctIndex": 1,
+              "answer": "grid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exercise on Definitions, Synonyms and Antonyms",
+      "titleAr": "تدريبات على التعريفات والمرادفات والأضداد",
+      "units": [
+        {
+          "t": "“The museum displayed a piece of coal formed underground millions of years ago. The guide explained that it was a fossil fuel.” Which meaning best matches “fossil fuel”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The museum displayed a piece of coal formed underground millions of years ago. The guide explained that it was a fossil fuel.” Which meaning best matches “fossil fuel”?",
+              "options": [
+                "fuel made from recently collected plant and food waste",
+                "fuel formed from ancient living matter over millions of years",
+                "energy produced directly by sunlight or moving water",
+                "electricity kept in batteries until people need it"
+              ],
+              "correctIndex": 1,
+              "answer": "fuel formed from ancient living matter over millions of years"
+            }
+          ]
+        },
+        {
+          "t": "“Wind power can suffer from intermittency because turbines produce less electricity when the air becomes calm.” “Intermittency” most nearly MEANS ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“Wind power can suffer from intermittency because turbines produce less electricity when the air becomes calm.” “Intermittency” most nearly MEANS ............. .",
+              "options": [
+                "the problem of energy becoming increasingly expensive",
+                "the problem of energy not being produced continuously",
+                "the problem of machines requiring regular repair work",
+                "the problem of electricity travelling over long distances"
+              ],
+              "correctIndex": 1,
+              "answer": "the problem of energy not being produced continuously"
+            }
+          ]
+        },
+        {
+          "t": "“The family regarded the new machines as an investment because they would help their factory produce and sell more goods.” What does “investment” mean?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The family regarded the new machines as an investment because they would help their factory produce and sell more goods.” What does “investment” mean?",
+              "options": [
+                "money saved for an unexpected personal emergency",
+                "money borrowed to pay for immediate household needs",
+                "money used to support or develop something",
+                "money returned after an unwanted product is exchanged"
+              ],
+              "correctIndex": 2,
+              "answer": "money used to support or develop something"
+            }
+          ]
+        },
+        {
+          "t": "“The plant can continue producing power whenever the sun shines or the wind blows.” Which definition describes “renewable energy”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The plant can continue producing power whenever the sun shines or the wind blows.” Which definition describes “renewable energy”?",
+              "options": [
+                "energy from sources that nature can replace continually",
+                "energy saved in batteries until demand becomes higher",
+                "energy produced by burning fuels taken from underground",
+                "energy supplied temporarily by another town during shortages"
+              ],
+              "correctIndex": 0,
+              "answer": "energy from sources that nature can replace continually"
+            }
+          ]
+        },
+        {
+          "t": "“The family chose a small achievable goal: saving enough money for a new washing machine within six months.” What does “achievable” mean?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The family chose a small achievable goal: saving enough money for a new washing machine within six months.” What does “achievable” mean?",
+              "options": [
+                "difficult to explain or understand",
+                "possible to do or reach",
+                "likely to fail without warning",
+                "expensive to continue for years"
+              ],
+              "correctIndex": 1,
+              "answer": "possible to do or reach"
+            }
+          ]
+        },
+        {
+          "t": "“Battery storage kept the extra power available after sunset.” Which definition describes “battery storage”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“Battery storage kept the extra power available after sunset.” Which definition describes “battery storage”?",
+              "options": [
+                "technology that moves electricity between buildings for shared use",
+                "technology that stores electricity in batteries until it is needed",
+                "technology that reduces electricity use during periods of high demand",
+                "technology that produces electricity directly from wind and sunlight"
+              ],
+              "correctIndex": 1,
+              "answer": "technology that stores electricity in batteries until it is needed"
+            }
+          ]
+        },
+        {
+          "t": "“The new factory created jobs, increased local trade, and brought clear economic benefits.” What does “economic” mean?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The new factory created jobs, increased local trade, and brought clear economic benefits.” What does “economic” mean?",
+              "options": [
+                "connected with money, business, or the economy",
+                "connected with protecting wildlife and natural habitats",
+                "connected with traditions, art, and local history",
+                "connected with physical health and daily exercise"
+              ],
+              "correctIndex": 0,
+              "answer": "connected with money, business, or the economy"
+            }
+          ]
+        },
+        {
+          "t": "‘Investment’ is to ‘funding’ as ‘intermittency’ is to ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "‘Investment’ is to ‘funding’ as ‘intermittency’ is to ............. .",
+              "options": [
+                "irregularity",
+                "stability",
+                "continuity",
+                "reliability"
+              ],
+              "correctIndex": 0,
+              "answer": "irregularity"
+            }
+          ]
+        },
+        {
+          "t": "“The report says the energy transition is also an economic choice.” The adjective “economic” can be replaced by ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The report says the energy transition is also an economic choice.” The adjective “economic” can be replaced by ............. .",
+              "options": [
+                "environmental",
+                "social",
+                "financial",
+                "natural"
+              ],
+              "correctIndex": 2,
+              "answer": "financial"
+            }
+          ]
+        },
+        {
+          "t": "“The village still depends on fossil fuel for most of its electricity.” “Fossil fuel” has a similar meaning to ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The village still depends on fossil fuel for most of its electricity.” “Fossil fuel” has a similar meaning to ............. .",
+              "options": [
+                "solar energy",
+                "wind power",
+                "green energy",
+                "carbon-based fuel"
+              ],
+              "correctIndex": 3,
+              "answer": "carbon-based fuel"
+            }
+          ]
+        },
+        {
+          "t": "“Wind and solar power are renewable sources of energy.” “Renewable” is near in meaning to ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“Wind and solar power are renewable sources of energy.” “Renewable” is near in meaning to ............. .",
+              "options": [
+                "sustainable",
+                "temporary",
+                "limited",
+                "fossil"
+              ],
+              "correctIndex": 0,
+              "answer": "sustainable"
+            }
+          ]
+        },
+        {
+          "t": "“With enough funding, the solar project is achievable this year.” “Achievable” is closest in meaning to ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“With enough funding, the solar project is achievable this year.” “Achievable” is closest in meaning to ............. .",
+              "options": [
+                "impossible",
+                "attainable",
+                "unlikely",
+                "unrealistic"
+              ],
+              "correctIndex": 1,
+              "answer": "attainable"
+            }
+          ]
+        },
+        {
+          "t": "“The plan is achievable if investors support it.” “Achievable” is opposite in meaning to ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The plan is achievable if investors support it.” “Achievable” is opposite in meaning to ............. .",
+              "options": [
+                "realistic",
+                "possible",
+                "unattainable",
+                "practical"
+              ],
+              "correctIndex": 2,
+              "answer": "unattainable"
+            }
+          ]
+        },
+        {
+          "t": "“Solar power sometimes suffers from intermittency.” “Intermittency” has an antonymous meaning to ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“Solar power sometimes suffers from intermittency.” “Intermittency” has an antonymous meaning to ............. .",
+              "options": [
+                "irregularity",
+                "interruption",
+                "variability",
+                "continuity"
+              ],
+              "correctIndex": 3,
+              "answer": "continuity"
+            }
+          ]
+        },
+        {
+          "t": "‘Renewable’ is to ‘non-renewable’ as ‘investment’ is to ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "‘Renewable’ is to ‘non-renewable’ as ‘investment’ is to ............. .",
+              "options": [
+                "divestment",
+                "financing",
+                "funding",
+                "support"
+              ],
+              "correctIndex": 0,
+              "answer": "divestment"
+            }
+          ]
+        },
+        {
+          "t": "“The village moved away from fossil fuel.” “Fossil fuel” is the opposite of ............. in this context.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The village moved away from fossil fuel.” “Fossil fuel” is the opposite of ............. in this context.",
+              "options": [
+                "coal",
+                "diesel",
+                "natural gas",
+                "renewable energy"
+              ],
+              "correctIndex": 3,
+              "answer": "renewable energy"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dictionary": {}
+}
