@@ -1,22 +1,3 @@
 {
-  "submissions": [
-    {
-      "id": "سورة-الفاتحة-fa4954ed",
-      "title": "سورة الفاتحة",
-      "titleAr": "سورة الفاتحة",
-      "author": "النص: مشروع تنزيل tanzil.net (CC BY 3.0) · الصرف: المدونة القرآنية corpus.quran.com (GPL) · الإعراب والتفسير وأسباب النزول: الموسوعة القرآنية quranpedia.net",
-      "lang": "ar",
-      "type": "prose",
-      "kind": "story",
-      "color": "#0f5132",
-      "count": 1,
-      "collection": {
-        "mode": "existing",
-        "id": "المصحف-الكريم-d8be509a"
-      },
-      "uploadedBy": "عبدالله قريطم",
-      "createdAt": "2026-12-15T05:09:18.067Z",
-      "cover": null
-    }
-  ]
+  "submissions": []
 }
