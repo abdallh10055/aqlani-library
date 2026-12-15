@@ -1,0 +1,1083 @@
+{
+  "title": "Exercises Lesson 4.4",
+  "titleAr": "تدريبات الدرس 4.4 - Black Friday and Sales Culture",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "تدريبات الدرس الرابع من الوحدة الرابعة كما وردت في الكتاب: 39 سؤالًا على المفردات، ثم تدريبات التعريفات والمرادفات والمتضادات مع جداول الاستخراج من النص.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#8a2f2f",
+  "summary": "39 سؤال مفردات، ثم التعريفات والمرادفات والمتضادات وتدريبات استخراج الكلمات من النص.",
+  "panels": [
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Key Vocabulary",
+      "titleAr": "المفردات الرئيسية",
+      "units": [
+        {
+          "t": "After being cheated by fake online offers, I feel a strong ............ towards them. a. aversion b. loss c. urgency d. countdown",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "After being cheated by fake online offers, I feel a strong ............ towards them.",
+              "options": [
+                "aversion",
+                "loss",
+                "urgency",
+                "countdown"
+              ],
+              "correctIndex": 0,
+              "answer": "a. aversion",
+              "note": "aversion = تجنّب / نفور."
+            }
+          ]
+        },
+        {
+          "t": "Laila checked the old price first, so she did not ............ the fake discount. a. save b. miss c. fall for d. purchase",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Laila checked the old price first, so she did not ............ the fake discount.",
+              "options": [
+                "save",
+                "miss",
+                "fall for",
+                "purchase"
+              ],
+              "correctIndex": 2,
+              "answer": "c. fall for",
+              "note": "fall for = يُخدع بـ."
+            }
+          ]
+        },
+        {
+          "t": "Mariam decided to ............ the jacket after comparing prices. a. miss b. purchase c. harm d. fall for",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Mariam decided to ............ the jacket after comparing prices.",
+              "options": [
+                "miss",
+                "purchase",
+                "harm",
+                "fall for"
+              ],
+              "correctIndex": 1,
+              "answer": "b. purchase",
+              "note": "purchase = يشتري."
+            }
+          ]
+        },
+        {
+          "t": "Omar felt that missing the deal was a serious ............ . a. trick b. countdown c. purchase d. loss",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Omar felt that missing the deal was a serious ............ .",
+              "options": [
+                "trick",
+                "countdown",
+                "purchase",
+                "loss"
+              ],
+              "correctIndex": 3,
+              "answer": "d. loss",
+              "note": "loss = خسارة."
+            }
+          ]
+        },
+        {
+          "t": "The 'old price' was not real; it was just a clever ............ . a. chance b. loss c. trick d. urgency",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The 'old price' was not real; it was just a clever ............ .",
+              "options": [
+                "chance",
+                "loss",
+                "trick",
+                "urgency"
+              ],
+              "correctIndex": 2,
+              "answer": "c. trick",
+              "note": "trick = خدعة."
+            }
+          ]
+        },
+        {
+          "t": "Omar did not need new shoes, but the 'Save 300 LE today' message made ignoring the offer feel like wasting money; the shop was using ............ . a. loss aversion b. purchase c. countdown d. stock",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Omar did not need new shoes, but the 'Save 300 LE today' message made ignoring the offer feel like wasting money; the shop was using ............ .",
+              "options": [
+                "loss aversion",
+                "purchase",
+                "countdown",
+                "stock"
+              ],
+              "correctIndex": 0,
+              "answer": "a. loss aversion",
+              "note": "loss aversion = تجنّب الخسارة."
+            }
+          ]
+        },
+        {
+          "t": "The phrase 'Only 3 left!' created a feeling of ............ . a. aversion b. loss c. trick d. urgency",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The phrase 'Only 3 left!' created a feeling of ............ .",
+              "options": [
+                "aversion",
+                "loss",
+                "trick",
+                "urgency"
+              ],
+              "correctIndex": 3,
+              "answer": "d. urgency",
+              "note": "urgency = إلحاح / استعجال."
+            }
+          ]
+        },
+        {
+          "t": "This website displays a ............ to show when offers end. a. trick b. countdown c. loss d. purchase",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "This website displays a ............ to show when offers end.",
+              "options": [
+                "trick",
+                "countdown",
+                "loss",
+                "purchase"
+              ],
+              "correctIndex": 1,
+              "answer": "b. countdown",
+              "note": "countdown = عدّ تنازلي."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Important Vocabulary",
+      "titleAr": "مفردات مهمة",
+      "units": [
+        {
+          "t": "After a rough boat journey made her very ill, Amira developed an aversion to sea travel. She now avoids ferries whenever possible. Which situation best illustrates the meaning of 'aversion'? a. Rokaya avoids spicy meals because her doctor advised her to eat mild food. b. Marwan refuses to ride horses after one frightening fall at a farm. c. Hala chooses fruit because she wants a lighter and healthier snack after lunch. d. Adam leaves home early because the crowded bus usually takes too long.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "After a rough boat journey made her very ill, Amira developed an aversion to sea travel. She now avoids ferries whenever possible. Which situation best illustrates the meaning of 'aversion'?",
+              "options": [
+                "Rokaya avoids spicy meals because her doctor advised her to eat mild food.",
+                "Marwan refuses to ride horses after one frightening fall at a farm.",
+                "Hala chooses fruit because she wants a lighter and healthier snack after lunch.",
+                "Adam leaves home early because the crowded bus usually takes too long."
+              ],
+              "correctIndex": 1,
+              "answer": "b. Marwan refuses to ride horses after one frightening fall at a farm.",
+              "note": "التجنّب الناتج عن تجربة سيئة هو معنى aversion."
+            }
+          ]
+        },
+        {
+          "t": "A large countdown appeared on the stadium screen before the fireworks began. The numbers moved backwards until they reached zero. Which situation best reflects the meaning of 'countdown'? a. The presenter announced each singer's name before the evening concert began. b. The referee checked both teams before the football match finally started. c. The passengers watched the clock while waiting for their delayed train. d. The screen displayed ten, nine, eight before the rocket left the ground.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A large countdown appeared on the stadium screen before the fireworks began. The numbers moved backwards until they reached zero. Which situation best reflects the meaning of 'countdown'?",
+              "options": [
+                "The presenter announced each singer's name before the evening concert began.",
+                "The referee checked both teams before the football match finally started.",
+                "The passengers watched the clock while waiting for their delayed train.",
+                "The screen displayed ten, nine, eight before the rocket left the ground."
+              ],
+              "correctIndex": 3,
+              "answer": "d. The screen displayed ten, nine, eight before the rocket left the ground.",
+              "note": "العدّ التنازلي يتحرك إلى الصفر."
+            }
+          ]
+        },
+        {
+          "t": "A seller told Mostafa that an ordinary ring was made of gold. Mostafa fell for the story and paid far too much for it. Which situation demonstrates the meaning of 'fell for'? a. Noha believed a false prize message and sent money to its sender. b. Walid checked an unusual offer carefully before deciding whether to accept it. c. Saja recognised her cousin's joke and laughed before answering his question. d. Ashraf asked for proof before believing the stranger's surprising story.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A seller told Mostafa that an ordinary ring was made of gold. Mostafa fell for the story and paid far too much for it. Which situation demonstrates the meaning of 'fell for'?",
+              "options": [
+                "Noha believed a false prize message and sent money to its sender.",
+                "Walid checked an unusual offer carefully before deciding whether to accept it.",
+                "Saja recognised her cousin's joke and laughed before answering his question.",
+                "Ashraf asked for proof before believing the stranger's surprising story."
+              ],
+              "correctIndex": 0,
+              "answer": "a. Noha believed a false prize message and sent money to its sender.",
+              "note": "الإيمان برسالة كاذبة وإرسال المال = وقع في الخدعة."
+            }
+          ]
+        },
+        {
+          "t": "Heavy rain damaged part of Nasser's crop before harvest. Having less produce to sell caused him a serious loss that year. Which situation best reflects the meaning of 'loss'? a. A café owner served more customers and earned extra money that evening. b. A driver arrived late but completed every delivery before the shops closed. c. A fruit seller paid for oranges that spoiled before reaching the market. d. A tailor repaired his machine and finished all the waiting orders.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Heavy rain damaged part of Nasser's crop before harvest. Having less produce to sell caused him a serious loss that year. Which situation best reflects the meaning of 'loss'?",
+              "options": [
+                "A café owner served more customers and earned extra money that evening.",
+                "A driver arrived late but completed every delivery before the shops closed.",
+                "A fruit seller paid for oranges that spoiled before reaching the market.",
+                "A tailor repaired his machine and finished all the waiting orders."
+              ],
+              "correctIndex": 2,
+              "answer": "c. A fruit seller paid for oranges that spoiled before reaching the market.",
+              "note": "الخسارة المالية بسبب تلف البضاعة."
+            }
+          ]
+        },
+        {
+          "t": "At the book fair, Jory purchased a novel and placed the receipt inside it. She then carried her new book home. Which situation best reflects the meaning of 'purchased'? a. Adam borrowed a camera from his cousin and returned it the following day. b. Yasmeen received a warm scarf as a birthday gift from her aunt. c. Eman examined a watch in the shop but decided to return later. d. Malak paid the cashier for some headphones and took them home.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "At the book fair, Jory purchased a novel and placed the receipt inside it. She then carried her new book home. Which situation best reflects the meaning of 'purchased'?",
+              "options": [
+                "Adam borrowed a camera from his cousin and returned it the following day.",
+                "Yasmeen received a warm scarf as a birthday gift from her aunt.",
+                "Eman examined a watch in the shop but decided to return later.",
+                "Malak paid the cashier for some headphones and took them home."
+              ],
+              "correctIndex": 3,
+              "answer": "d. Malak paid the cashier for some headphones and took them home.",
+              "note": "الشراء = الدفع مقابل الشيء."
+            }
+          ]
+        },
+        {
+          "t": "............ seeing the same jacket at half price tomorrow. a. Imagine b. Force c. Miss d. Save",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "............ seeing the same jacket at half price tomorrow.",
+              "options": [
+                "Imagine",
+                "Force",
+                "Miss",
+                "Save"
+              ],
+              "correctIndex": 0,
+              "answer": "a. Imagine",
+              "note": "Imagine = تخيّل."
+            }
+          ]
+        },
+        {
+          "t": "Black Friday is a famous ............ that attracts many shoppers. a. sale event b. decision c. stock d. impulse",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Black Friday is a famous ............ that attracts many shoppers.",
+              "options": [
+                "sale event",
+                "decision",
+                "stock",
+                "impulse"
+              ],
+              "correctIndex": 0,
+              "answer": "a. sale event",
+              "note": "sale event = حدث تخفيضات."
+            }
+          ]
+        },
+        {
+          "t": "Buying too much always ............ to a family's budget. a. saves money b. misses the chance c. makes smart choices d. does harm",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Buying too much always ............ to a family's budget.",
+              "options": [
+                "saves money",
+                "misses the chance",
+                "makes smart choices",
+                "does harm"
+              ],
+              "correctIndex": 3,
+              "answer": "d. does harm",
+              "note": "do harm = يضر."
+            }
+          ]
+        },
+        {
+          "t": "Careful buyers ............ before Black Friday. a. miss the chance b. plan purchases in advance c. do harm d. create urgency",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Careful buyers ............ before Black Friday.",
+              "options": [
+                "miss the chance",
+                "plan purchases in advance",
+                "do harm",
+                "create urgency"
+              ],
+              "correctIndex": 1,
+              "answer": "b. plan purchases in advance",
+              "note": "plan purchases in advance = يخطط مشترياته مسبقًا."
+            }
+          ]
+        },
+        {
+          "t": "Checking reviews before paying is a/an ............ way to avoid fake offers. a. common b. misleading c. smart d. attractive",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Checking reviews before paying is a/an ............ way to avoid fake offers.",
+              "options": [
+                "common",
+                "misleading",
+                "smart",
+                "attractive"
+              ],
+              "correctIndex": 2,
+              "answer": "c. smart",
+              "note": "smart = ذكي."
+            }
+          ]
+        },
+        {
+          "t": "Countdown clocks can ............ people to choose too fast. a. save b. harm c. force d. miss",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Countdown clocks can ............ people to choose too fast.",
+              "options": [
+                "save",
+                "harm",
+                "force",
+                "miss"
+              ],
+              "correctIndex": 2,
+              "answer": "c. force",
+              "note": "force = يجبر."
+            }
+          ]
+        },
+        {
+          "t": "Ahmed checked the price because he did not want to miss the ............ . a. decision b. stock c. impulse d. chance",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Ahmed checked the price because he did not want to miss the ............ .",
+              "options": [
+                "decision",
+                "stock",
+                "impulse",
+                "chance"
+              ],
+              "correctIndex": 3,
+              "answer": "d. chance",
+              "note": "miss the chance = يفوّت الفرصة."
+            }
+          ]
+        },
+        {
+          "t": "I want to ............ money, so I compare prices first. a. spend b. save c. miss d. force",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "I want to ............ money, so I compare prices first.",
+              "options": [
+                "spend",
+                "save",
+                "miss",
+                "force"
+              ],
+              "correctIndex": 1,
+              "answer": "b. save",
+              "note": "save money = يوفّر المال."
+            }
+          ]
+        },
+        {
+          "t": "A small discount suddenly pushed him to add three extra items to the cart; it was a/an ............ buy. a. chance b. decision c. impulse d. sale",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A small discount suddenly pushed him to add three extra items to the cart; it was a/an ............ buy.",
+              "options": [
+                "chance",
+                "decision",
+                "impulse",
+                "sale"
+              ],
+              "correctIndex": 2,
+              "answer": "c. impulse",
+              "note": "impulse buy = شراء اندفاعي."
+            }
+          ]
+        },
+        {
+          "t": "In the debate, Sama ............ that this shop had one real advantage. a. acknowledged b. missed c. forced d. saved",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "In the debate, Sama ............ that this shop had one real advantage.",
+              "options": [
+                "acknowledged",
+                "missed",
+                "forced",
+                "saved"
+              ],
+              "correctIndex": 0,
+              "answer": "a. acknowledged",
+              "note": "acknowledge = يعترف بـ."
+            }
+          ]
+        },
+        {
+          "t": "Online flash offers now appear on most shopping websites, so they have become ............ . a. common b. misleading c. attractive d. smart",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Online flash offers now appear on most shopping websites, so they have become ............ .",
+              "options": [
+                "common",
+                "misleading",
+                "attractive",
+                "smart"
+              ],
+              "correctIndex": 0,
+              "answer": "a. common",
+              "note": "common = شائع."
+            }
+          ]
+        },
+        {
+          "t": "Ordering shoes just because a timer is ticking is often ............ . a. sale event b. stock c. loss aversion d. impulse buying",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Ordering shoes just because a timer is ticking is often ............ .",
+              "options": [
+                "sale event",
+                "stock",
+                "loss aversion",
+                "impulse buying"
+              ],
+              "correctIndex": 3,
+              "answer": "d. impulse buying",
+              "note": "impulse buying = شراء اندفاعي."
+            }
+          ]
+        },
+        {
+          "t": "Pollution ............ our health. a. saves b. misses c. acknowledges d. harms",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Pollution ............ our health.",
+              "options": [
+                "saves",
+                "misses",
+                "acknowledges",
+                "harms"
+              ],
+              "correctIndex": 3,
+              "answer": "d. harms",
+              "note": "harm = يضر."
+            }
+          ]
+        },
+        {
+          "t": "People need time to ............ before buying expensive items. a. create urgency b. make smart choices c. do harm d. spend more money",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "People need time to ............ before buying expensive items.",
+              "options": [
+                "create urgency",
+                "make smart choices",
+                "do harm",
+                "spend more money"
+              ],
+              "correctIndex": 1,
+              "answer": "b. make smart choices",
+              "note": "make smart choices = يتخذ خيارات ذكية."
+            }
+          ]
+        },
+        {
+          "t": "Phrases like 'Only 2 left!' can ............ . a. spend more money b. make smart choices c. create urgency d. plan purchases in advance",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Phrases like 'Only 2 left!' can ............ .",
+              "options": [
+                "spend more money",
+                "make smart choices",
+                "create urgency",
+                "plan purchases in advance"
+              ],
+              "correctIndex": 2,
+              "answer": "c. create urgency",
+              "note": "create urgency = يخلق شعورًا بالإلحاح."
+            }
+          ]
+        },
+        {
+          "t": "Sale shoppers often ............ than they planned. a. spend more money b. create urgency c. acknowledge the other side d. plan purchases in advance",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Sale shoppers often ............ than they planned.",
+              "options": [
+                "spend more money",
+                "create urgency",
+                "acknowledge the other side",
+                "plan purchases in advance"
+              ],
+              "correctIndex": 0,
+              "answer": "a. spend more money",
+              "note": "spend more money = ينفق مالًا أكثر."
+            }
+          ]
+        },
+        {
+          "t": "I ............ the train because of heavy traffic. a. missed b. saved c. forced d. harmed",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "I ............ the train because of heavy traffic.",
+              "options": [
+                "missed",
+                "saved",
+                "forced",
+                "harmed"
+              ],
+              "correctIndex": 0,
+              "answer": "a. missed",
+              "note": "miss the train = يفوّت القطار."
+            }
+          ]
+        },
+        {
+          "t": "The advert was ............; the real price had not changed. a. common b. smart c. attractive d. misleading",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The advert was ............; the real price had not changed.",
+              "options": [
+                "common",
+                "smart",
+                "attractive",
+                "misleading"
+              ],
+              "correctIndex": 3,
+              "answer": "d. misleading",
+              "note": "misleading = مضلّل."
+            }
+          ]
+        },
+        {
+          "t": "He made a quick ............ without thinking carefully. a. sale b. decision c. chance d. impulse",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "He made a quick ............ without thinking carefully.",
+              "options": [
+                "sale",
+                "decision",
+                "chance",
+                "impulse"
+              ],
+              "correctIndex": 1,
+              "answer": "b. decision",
+              "note": "make a decision = يتخذ قرارًا."
+            }
+          ]
+        },
+        {
+          "t": "In sales, a customer spends less on one item but more ............ . a. actually b. overall c. immediately d. in advance",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "In sales, a customer spends less on one item but more ............ .",
+              "options": [
+                "actually",
+                "overall",
+                "immediately",
+                "in advance"
+              ],
+              "correctIndex": 1,
+              "answer": "b. overall",
+              "note": "overall = إجمالًا."
+            }
+          ]
+        },
+        {
+          "t": "The message said only two jackets were still ............ . a. in advance b. in fact c. in stock d. overall",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The message said only two jackets were still ............ .",
+              "options": [
+                "in advance",
+                "in fact",
+                "in stock",
+                "overall"
+              ],
+              "correctIndex": 2,
+              "answer": "c. in stock",
+              "note": "in stock = متوفر في المخزون."
+            }
+          ]
+        },
+        {
+          "t": "The price looked lower, but it was ............ the same as last week. a. attractively b. actually c. immediately d. in advance",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The price looked lower, but it was ............ the same as last week.",
+              "options": [
+                "attractively",
+                "actually",
+                "immediately",
+                "in advance"
+              ],
+              "correctIndex": 1,
+              "answer": "b. actually",
+              "note": "actually = في الحقيقة."
+            }
+          ]
+        },
+        {
+          "t": "The shop announced a big ............ on jackets. a. decision b. impulse c. stock d. sale",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The shop announced a big ............ on jackets.",
+              "options": [
+                "decision",
+                "impulse",
+                "stock",
+                "sale"
+              ],
+              "correctIndex": 3,
+              "answer": "d. sale",
+              "note": "sale = تخفيضات."
+            }
+          ]
+        },
+        {
+          "t": "They say they sell according to the old price; ............, the old price was false. a. overall b. in fact c. in stock d. towards",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "They say they sell according to the old price; ............, the old price was false.",
+              "options": [
+                "overall",
+                "in fact",
+                "in stock",
+                "towards"
+              ],
+              "correctIndex": 1,
+              "answer": "b. in fact",
+              "note": "in fact = في الواقع."
+            }
+          ]
+        },
+        {
+          "t": "They compared prices ............ before the sale day. a. in advance b. in stock c. in fact d. overall",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "They compared prices ............ before the sale day.",
+              "options": [
+                "in advance",
+                "in stock",
+                "in fact",
+                "overall"
+              ],
+              "correctIndex": 0,
+              "answer": "a. in advance",
+              "note": "in advance = مسبقًا."
+            }
+          ]
+        },
+        {
+          "t": "Using a credit card without a plan can lead to ............ . a. stock b. chance c. overspending d. sale",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Using a credit card without a plan can lead to ............ .",
+              "options": [
+                "stock",
+                "chance",
+                "overspending",
+                "sale"
+              ],
+              "correctIndex": 2,
+              "answer": "c. overspending",
+              "note": "overspending = إسراف في الإنفاق."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Definitions",
+      "titleAr": "التعريفات",
+      "units": [
+        {
+          "t": "Hossam has decided not to buy any items of unknown origin. He is always worried about wasting his hard-earned money showed loss aversion. Which meaning best matches 'loss aversion' in this context? a. preferring a certain gain to an uncertain reward b. caring more about avoiding loss than gaining c. comparing two rewards before making a choice d. accepting a risk to seek a larger reward",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Hossam has decided not to buy any items of unknown origin. He is always worried about wasting his hard-earned money showed loss aversion. Which meaning best matches 'loss aversion' in this context?",
+              "options": [
+                "preferring a certain gain to an uncertain reward",
+                "caring more about avoiding loss than gaining",
+                "comparing two rewards before making a choice",
+                "accepting a risk to seek a larger reward"
+              ],
+              "correctIndex": 1,
+              "answer": "b. caring more about avoiding loss than gaining",
+              "note": "loss aversion = تفضيل تجنّب الخسارة على الكسب."
+            }
+          ]
+        },
+        {
+          "t": "Fouad fell for a false message claiming that he had won a new phone, so he sent money to receive it. What does 'fell for' mean in this context? a. to examine something before trusting its details b. to refuse something after noticing a problem c. to laugh at something meant as a joke d. to be tricked into believing something",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Fouad fell for a false message claiming that he had won a new phone, so he sent money to receive it. What does 'fell for' mean in this context?",
+              "options": [
+                "to examine something before trusting its details",
+                "to refuse something after noticing a problem",
+                "to laugh at something meant as a joke",
+                "to be tricked into believing something"
+              ],
+              "correctIndex": 3,
+              "answer": "d. to be tricked into believing something",
+              "note": "fall for = أن تُخدع لتصدّق شيئًا."
+            }
+          ]
+        },
+        {
+          "t": "Marwan purchased a new backpack at the market and kept the receipt in case he needed to return it. In this sentence, 'purchased' most nearly means ............ . a. borrowed something for a limited period b. received something without paying any money c. bought something by paying for it d. examined something without deciding to take it",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Marwan purchased a new backpack at the market and kept the receipt in case he needed to return it. In this sentence, 'purchased' most nearly means ............ .",
+              "options": [
+                "borrowed something for a limited period",
+                "received something without paying any money",
+                "bought something by paying for it",
+                "examined something without deciding to take it"
+              ],
+              "correctIndex": 2,
+              "answer": "c. bought something by paying for it",
+              "note": "purchase = يشتري بالدفع."
+            }
+          ]
+        },
+        {
+          "t": "The advertisement used a trick: it hid the delivery charge until the final step, making the product seem cheaper. Which definition describes the meaning of 'trick'? a. something done deliberately to deceive other people b. something offered freely to reward loyal customers c. something explained clearly to prevent later confusion d. something changed regularly to improve a service",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The advertisement used a trick: it hid the delivery charge until the final step, making the product seem cheaper. Which definition describes the meaning of 'trick'?",
+              "options": [
+                "something done deliberately to deceive other people",
+                "something offered freely to reward loyal customers",
+                "something explained clearly to prevent later confusion",
+                "something changed regularly to improve a service"
+              ],
+              "correctIndex": 0,
+              "answer": "a. something done deliberately to deceive other people",
+              "note": "trick = شيء يُفعل للخداع."
+            }
+          ]
+        },
+        {
+          "t": "The airport screen showed a countdown before boarding closed, and the numbers reached zero just as the gate shut. Based on the sentence above, what does 'countdown' mean? a. a timetable listing several planned departure times b. a timer showing how much time remains c. a notice explaining why a journey was delayed d. a clock recording how long a journey takes",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The airport screen showed a countdown before boarding closed, and the numbers reached zero just as the gate shut. Based on the sentence above, what does 'countdown' mean?",
+              "options": [
+                "a timetable listing several planned departure times",
+                "a timer showing how much time remains",
+                "a notice explaining why a journey was delayed",
+                "a clock recording how long a journey takes"
+              ],
+              "correctIndex": 1,
+              "answer": "b. a timer showing how much time remains",
+              "note": "countdown = مؤقّت يبيّن الوقت المتبقي."
+            }
+          ]
+        },
+        {
+          "t": "When smoke began filling the kitchen, the family acted with urgency and left the building at once. Based on the sentence above, what does 'urgency' mean? a. a feeling that something may happen eventually b. a belief that something should be planned carefully c. a feeling that something must be done quickly d. a hope that something will improve without action",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "When smoke began filling the kitchen, the family acted with urgency and left the building at once. Based on the sentence above, what does 'urgency' mean?",
+              "options": [
+                "a feeling that something may happen eventually",
+                "a belief that something should be planned carefully",
+                "a feeling that something must be done quickly",
+                "a hope that something will improve without action"
+              ],
+              "correctIndex": 2,
+              "answer": "c. a feeling that something must be done quickly",
+              "note": "urgency = شعور بضرورة الإنجاز السريع."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Synonyms",
+      "titleAr": "المترادفات",
+      "units": [
+        {
+          "t": "Many shoppers purchase items they do not really need. The underlined verb 'purchase' in this context is closest in meaning to ............ . a. sell b. miss c. buy d. lose",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Many shoppers purchase items they do not really need. The underlined verb 'purchase' in this context is closest in meaning to ............ .",
+              "options": [
+                "sell",
+                "miss",
+                "buy",
+                "lose"
+              ],
+              "correctIndex": 2,
+              "answer": "c. buy",
+              "note": "مرادف purchase هو buy."
+            }
+          ]
+        },
+        {
+          "t": "The website created urgency by showing only five minutes left. The underlined word 'urgency' here can be replaced by ............ . a. pressure b. calmness c. patience d. profit",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The website created urgency by showing only five minutes left. The underlined word 'urgency' here can be replaced by ............ .",
+              "options": [
+                "pressure",
+                "calmness",
+                "patience",
+                "profit"
+              ],
+              "correctIndex": 0,
+              "answer": "a. pressure",
+              "note": "مرادف urgency هو pressure."
+            }
+          ]
+        },
+        {
+          "t": "Some buyers fall for fake discounts during big sales. The underlined phrasal verb 'fall for' is near in meaning to ............ . a. see through b. resist c. avoid d. be tricked by",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Some buyers fall for fake discounts during big sales. The underlined phrasal verb 'fall for' is near in meaning to ............ .",
+              "options": [
+                "see through",
+                "resist",
+                "avoid",
+                "be tricked by"
+              ],
+              "correctIndex": 3,
+              "answer": "d. be tricked by",
+              "note": "مرادف fall for هو be tricked by."
+            }
+          ]
+        },
+        {
+          "t": "'Trick' is to 'deception' as 'purchase' is to '............'. a. loss b. buy c. sell d. miss",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "'Trick' is to 'deception' as 'purchase' is to '............'.",
+              "options": [
+                "loss",
+                "buy",
+                "sell",
+                "miss"
+              ],
+              "correctIndex": 1,
+              "answer": "b. buy",
+              "note": "العلاقة: purchase = buy."
+            }
+          ]
+        },
+        {
+          "t": "He has an aversion to risky online offers. In this utterance, the underlined word 'aversion' has a similar meaning to ............ . a. attraction b. liking c. avoidance d. profit",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "He has an aversion to risky online offers. In this utterance, the underlined word 'aversion' has a similar meaning to ............ .",
+              "options": [
+                "attraction",
+                "liking",
+                "avoidance",
+                "profit"
+              ],
+              "correctIndex": 2,
+              "answer": "c. avoidance",
+              "note": "مرادف aversion هو avoidance."
+            }
+          ]
+        },
+        {
+          "t": "Find the words or phrases in the text that could meaningfully replace the words below. (Before Black Friday, Zamzam saw a jacket with a huge red sign. A timer on the website showed only ten minutes left. She wanted to buy it quickly because the offer created pressure. Her sister warned her not to be tricked by the message. She said the old price might be a form of deception. Zamzam paused and thought about losing money on something she did not need. In the end, she closed the page and checked other shops. This saved her from an unnecessary purchase.)",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "1. countdown",
+              "answer": "timer"
+            },
+            {
+              "kind": "short-answer",
+              "question": "2. fall for",
+              "answer": "be tricked by"
+            },
+            {
+              "kind": "short-answer",
+              "question": "3. loss",
+              "answer": "losing money"
+            },
+            {
+              "kind": "short-answer",
+              "question": "4. purchase",
+              "answer": "buy"
+            },
+            {
+              "kind": "short-answer",
+              "question": "5. trick",
+              "answer": "deception"
+            },
+            {
+              "kind": "short-answer",
+              "question": "6. urgency",
+              "answer": "pressure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Antonyms",
+      "titleAr": "المتضادات",
+      "units": [
+        {
+          "t": "He has an aversion to risky offers. The underlined word 'aversion' is opposite in meaning to ............ . a. pressure b. loss c. attraction d. trickery",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "He has an aversion to risky offers. The underlined word 'aversion' is opposite in meaning to ............ .",
+              "options": [
+                "pressure",
+                "loss",
+                "attraction",
+                "trickery"
+              ],
+              "correctIndex": 2,
+              "answer": "c. attraction",
+              "note": "عكس aversion هو attraction."
+            }
+          ]
+        },
+        {
+          "t": "The family suffered a loss after buying many useless products. The underlined word 'loss' here is an antonym of ............ . a. urgency b. gain c. countdown d. purchase",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The family suffered a loss after buying many useless products. The underlined word 'loss' here is an antonym of ............ .",
+              "options": [
+                "urgency",
+                "gain",
+                "countdown",
+                "purchase"
+              ],
+              "correctIndex": 1,
+              "answer": "b. gain",
+              "note": "عكس loss هو gain."
+            }
+          ]
+        },
+        {
+          "t": "The offer created urgency among shoppers. The underlined word 'urgency' here is antonymous with ............ . a. purchase b. trick c. aversion d. calmness",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The offer created urgency among shoppers. The underlined word 'urgency' here is antonymous with ............ .",
+              "options": [
+                "purchase",
+                "trick",
+                "aversion",
+                "calmness"
+              ],
+              "correctIndex": 3,
+              "answer": "d. calmness",
+              "note": "عكس urgency هو calmness."
+            }
+          ]
+        },
+        {
+          "t": "'Fall for' is to 'see through' as 'loss' is to '............'. a. profit b. trick c. pressure d. timer",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "'Fall for' is to 'see through' as 'loss' is to '............'.",
+              "options": [
+                "profit",
+                "trick",
+                "pressure",
+                "timer"
+              ],
+              "correctIndex": 0,
+              "answer": "a. profit",
+              "note": "عكس loss هو profit."
+            }
+          ]
+        },
+        {
+          "t": "Find the words or phrases in the text that are antonyms of the words below. (On sale day, Nour felt a strong attraction to a clear discount, but she stayed careful. She could see through the fake old price, so she did not rush. Her father reminded her that a real gain is keeping money for useful things. Some shops sell products with honesty, but others use pressure. Nour chose calmness instead of panic and compared prices slowly. Because of this, she bought only what she needed and avoided regret. The family praised her sensible decision later.)",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "1. aversion",
+              "answer": "strong attraction"
+            },
+            {
+              "kind": "short-answer",
+              "question": "2. fall for",
+              "answer": "see through"
+            },
+            {
+              "kind": "short-answer",
+              "question": "3. loss",
+              "answer": "gain"
+            },
+            {
+              "kind": "short-answer",
+              "question": "4. purchase",
+              "answer": "sell"
+            },
+            {
+              "kind": "short-answer",
+              "question": "5. urgency",
+              "answer": "calmness"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
