@@ -1,3 +1,22 @@
 {
-  "submissions": []
+  "submissions": [
+    {
+      "id": "تدريبات-على-المفردات-الدرس-4-1-هدر-الطعام-09b5ddee",
+      "title": "تدريبات على المفردات - الدرس 4.1 هدر الطعام",
+      "titleAr": "تدريبات على المفردات - الدرس 4.1 هدر الطعام",
+      "author": "El-Moasser English - Egyptian Baccalaureate",
+      "lang": "en",
+      "type": "prose",
+      "kind": "story",
+      "color": "#2b50e0",
+      "count": 7,
+      "collection": {
+        "mode": "existing",
+        "id": "lesson-4-1-unit-4-تانية-بكالوريا-901e19a6"
+      },
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-15T07:21:27.379Z",
+      "cover": null
+    }
+  ]
 }
