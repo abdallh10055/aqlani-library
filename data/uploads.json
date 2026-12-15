@@ -511,6 +511,24 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-15T07:19:48.517Z",
       "cover": null
+    },
+    {
+      "id": "أسباب-هدر-الطعام-في-المنازل-المصرية-c468dcf2",
+      "title": "أسباب هدر الطعام في المنازل المصرية",
+      "titleAr": "أسباب هدر الطعام في المنازل المصرية",
+      "author": "El-Moasser English - Egyptian Baccalaureate",
+      "lang": "en",
+      "type": "prose",
+      "kind": "story",
+      "color": "#2b50e0",
+      "count": 4,
+      "collection": {
+        "mode": "existing",
+        "id": "lesson-4-1-unit-4-تانية-بكالوريا-901e19a6"
+      },
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-15T07:20:34.076Z",
+      "cover": null
     }
   ]
 }
