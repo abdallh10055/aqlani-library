@@ -730,6 +730,21 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-15T08:15:30.977Z",
       "cover": "cover.jpg"
+    },
+    {
+      "id": "دراسة-المفردات-الدرس-4-4-ae04427e",
+      "title": "دراسة المفردات - الدرس 4.4",
+      "titleAr": "دراسة المفردات - الدرس 4.4",
+      "author": "El-Moasser English - Egyptian Baccalaureate",
+      "lang": "en",
+      "type": "poetry",
+      "kind": "story",
+      "color": "#8a2f2f",
+      "count": 6,
+      "collection": null,
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-15T08:22:14.561Z",
+      "cover": "cover.jpg"
     }
   ]
 }
