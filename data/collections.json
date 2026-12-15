@@ -486,7 +486,15 @@
       "cover": "cover.jpg",
       "coverType": "img",
       "createdAt": "2026-12-15T09:34:29.737Z",
-      "parts": []
+      "parts": [
+        {
+          "id": "مفردات-الدرس-5-4-و5-5-38d35113",
+          "storyId": "مفردات-الدرس-5-4-و5-5-38d35113",
+          "title": "مفردات الدرس 5.4 و5.5",
+          "titleAr": "مفردات الدرس 5.4 و5.5",
+          "author": "El-Moasser English - Egyptian Baccalaureate"
+        }
+      ]
     }
   ]
 }
