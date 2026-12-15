@@ -18,7 +18,11 @@ const files = new Map([
   }] })],
   ['stories/manual-story/story.json', JSON.stringify({ chapters: [{ units: [{ t: 'نص منشور' }] }] })]
 ]);
+const redisViews = new Map();
+let mushafCommitCount = 0;
+let mushafTreeEntryCount = 0;
 let nextSha = 1;
+let upstashUnavailable = false;
 
 function githubResponse(status, body) {
   return new Response(JSON.stringify(body), {
@@ -29,7 +33,37 @@ function githubResponse(status, body) {
 
 global.fetch = async (input, options = {}) => {
   const url = new URL(input);
+  if (url.hostname === 'upstash.test') {
+    if (upstashUnavailable) throw new Error('Upstash unavailable');
+    const [command, key, amount, member] = JSON.parse(options.body);
+    if (command === 'ZINCRBY') {
+      const next = (redisViews.get(member) || 0) + Number(amount);
+      redisViews.set(member, next);
+      return new Response(JSON.stringify({ result: String(next) }), { status: 200 });
+    }
+    if (command === 'ZREVRANGE') {
+      const values = [...redisViews.entries()].sort((a, b) => b[1] - a[1]).flatMap(([id, count]) => [id, String(count)]);
+      return new Response(JSON.stringify({ result: values }), { status: 200 });
+    }
+    throw new Error(`Unexpected Redis command: ${command} ${key}`);
+  }
   if (url.hostname !== 'api.github.com') throw new Error(`Unexpected request: ${url}`);
+  if (url.pathname.endsWith('/git/ref/heads/master')) {
+    return githubResponse(200, { object: { sha: 'parent-sha' } });
+  }
+  if (url.pathname.endsWith('/git/refs/heads/master') && options.method === 'PATCH') return githubResponse(200, { object: { sha: 'new-parent' } });
+  if (url.pathname.endsWith('/git/commits/parent-sha')) return githubResponse(200, { tree: { sha: 'tree-sha' } });
+  if (url.pathname.endsWith('/git/trees/tree-sha')) return githubResponse(200, { tree: [] });
+  if (url.pathname.endsWith('/git/blobs') && options.method === 'POST') return githubResponse(201, { sha: 'font-blob' });
+  if (url.pathname.endsWith('/git/trees') && options.method === 'POST') {
+    const body = JSON.parse(options.body);
+    mushafTreeEntryCount = body.tree.length;
+    return githubResponse(201, { sha: 'new-tree' });
+  }
+  if (url.pathname.endsWith('/git/commits') && options.method === 'POST') {
+    mushafCommitCount++;
+    return githubResponse(201, { sha: 'new-commit' });
+  }
   const path = decodeURIComponent(url.pathname.split('/contents/')[1] || '');
   if (options.method === 'PUT') {
     const body = JSON.parse(options.body);
@@ -271,6 +305,20 @@ test('developer can publish directly and edit or remove published content', asyn
   assert.equal(files.has(`stories/${storyId}/story.json`), true);
 
   response = await request('POST', {
+    action: 'submitStory',
+    password: 'test-password',
+    name: 'المطور',
+    title: 'مساهمة المطور',
+    story: { chapters: [{ units: [{ t: 'تُنشر فوراً' }] }] },
+    collection: { id: collectionId }
+  });
+  assert.equal(response.status, 201);
+  assert.equal(response.data.publishedImmediately, true);
+  assert.ok(files.has(`stories/${response.data.record.id}/story.json`));
+  const updatedCollections = JSON.parse(files.get('data/collections.json')).collections;
+  assert.equal(updatedCollections.find(collection => collection.id === collectionId).parts[0].storyId, response.data.record.id);
+
+  response = await request('POST', {
     action: 'updateStory',
     password: 'test-password',
     id: storyId,
@@ -365,6 +413,78 @@ test('public library metadata does not include story content and story data is f
   assert.equal(invalidResponse.status, 400);
 });
 
+test('story view counts are optional without Upstash and global when configured', async () => {
+  delete process.env.UPSTASH_REDIS_REST_URL;
+  delete process.env.UPSTASH_REDIS_REST_TOKEN;
+  let response = await request('POST', { action: 'viewStory', id: 'manual-story' });
+  assert.equal(response.status, 503);
+
+  process.env.UPSTASH_REDIS_REST_URL = 'https://upstash.test';
+  process.env.UPSTASH_REDIS_REST_TOKEN = 'test-token';
+  response = await request('POST', { action: 'viewStory', id: 'manual-story' });
+  assert.equal(response.status, 200);
+  assert.equal(response.data.views, 1);
+  response = await request('GET');
+  assert.equal(response.data.viewsAvailable, true);
+  assert.equal(response.data.storyViews['manual-story'], 1);
+  upstashUnavailable = true;
+  response = await request('GET');
+  assert.equal(response.status, 200);
+  assert.equal(response.data.viewsAvailable, false);
+  assert.equal(response.data.stories.length, 1);
+  upstashUnavailable = false;
+  delete process.env.UPSTASH_REDIS_REST_URL;
+  delete process.env.UPSTASH_REDIS_REST_TOKEN;
+});
+
+test('Mushaf bulk publishing requires developer authentication and a complete data package', async () => {
+  let response = await request('POST', { action: 'publishMushaf', files: {} });
+  assert.equal(response.status, 401);
+  response = await request('POST', { action: 'publishMushaf', password: 'test-password', files: {} });
+  assert.equal(response.status, 400);
+});
+
+test('Mushaf package is validated and published in one GitHub commit', async () => {
+  const surahs = Array.from({ length: 114 }, (_, index) => ({
+    number: index + 1,
+    name: `سورة ${index + 1}`,
+    verses: 1,
+    startPage: 1,
+    endPage: 604
+  }));
+  const files = {
+    'index.json': JSON.stringify({ pageCount: 604, surahs }),
+    'credits.json': JSON.stringify({
+      text: { source: 'Tanzil', license: 'CC BY 3.0', url: 'https://tanzil.net' },
+      layout: {
+        source: 'QUL',
+        license: 'documented',
+        licenseUrl: 'https://qul.tarteel.ai/license',
+        url: 'https://qul.tarteel.ai'
+      },
+      font: { source: 'Amiri Quran', license: 'SIL OFL 1.1', url: 'https://github.com/alif-type/amiri' },
+      audio: { source: 'EveryAyah.com', license: 'CC BY-NC 2.5 Canada', url: 'https://everyayah.com' }
+    }),
+    'fonts/AmiriQuran.woff2': { base64: 'AA==' }
+  };
+  for (let page = 1; page <= 604; page++) {
+    files[`pages/${String(page).padStart(3, '0')}.json`] = JSON.stringify({
+      pageNumber: page,
+      fontSize: 24,
+      lines: Array.from({ length: 15 }, (_, index) => ({
+        lineNumber: index + 1,
+        words: [{ text: 'كلمة', surah: 1, ayah: 1, word: 1 }]
+      }))
+    });
+  }
+  const previousCommitCount = mushafCommitCount;
+  const response = await request('POST', { action: 'publishMushaf', password: 'test-password', files });
+  assert.equal(response.status, 200);
+  assert.equal(response.data.files, 607);
+  assert.equal(mushafCommitCount, previousCommitCount + 1);
+  assert.equal(mushafTreeEntryCount, 607);
+});
+
 test('developer studio exposes tabs and operation progress feedback', () => {
   const html = fs.readFileSync(`${__dirname}/../index.html`, 'utf8');
   assert.match(html, /استوديو المطورين/);
@@ -374,4 +494,8 @@ test('developer studio exposes tabs and operation progress feedback', () => {
   assert.match(html, /data-studio-tab="publish"/);
   assert.match(html, /id="studioOperation"/);
   assert.match(html, /function studioMutation/);
+  assert.match(html, /data-question-flip/);
+  assert.match(html, /questionLayout/);
+  assert.match(html, /id="mushaf"/);
+  assert.match(html, /id="mushafBulkInput"/);
 });
