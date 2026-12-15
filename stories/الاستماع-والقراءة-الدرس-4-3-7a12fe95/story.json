@@ -1,0 +1,343 @@
+{
+  "title": "Listening & Reading Lesson 4.3",
+  "titleAr": "الاستماع والقراءة - الدرس 4.3",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "نص الدرس الثالث من الوحدة الرابعة (Digital Consumption) جملة بجملة مع الترجمة العربية، ثم تدريبات الكتاب على الاستماع والقراءة.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#b3541e",
+  "summary": "نص الاستهلاك الرقمي: كيف تجمع التطبيقات بياناتك، وكيف تُصمم لتبقيك متصلاً، وأثر ذلك على التركيز، وكيف تتحكم في عاداتك الرقمية.",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Digital Consumption",
+      "titleAr": "الاستهلاك الرقمي",
+      "units": [
+        {
+          "t": "Many teenagers use social media every day without thinking about how these apps really work.",
+          "ar": "يستخدم كثير من المراهقين وسائل التواصل الاجتماعي كل يوم دون أن يفكروا في كيفية عمل هذه التطبيقات فعلاً."
+        },
+        {
+          "t": "Although these platforms seem free, they actually collect information about users' behavior and interests.",
+          "ar": "وعلى الرغم من أن هذه المنصات تبدو مجانية، فإنها في الحقيقة تجمع معلومات عن سلوك المستخدمين واهتماماتهم."
+        },
+        {
+          "t": "Apps are carefully designed to keep people online longer through features that make it hard to stop scrolling.",
+          "ar": "التطبيقات مصممة بعناية لإبقاء الناس متصلين وقتًا أطول من خلال ميزات تجعل التوقف عن التمرير أمرًا صعبًا."
+        },
+        {
+          "t": "While social media has benefits, it is important for users to understand how their time and attention are being used.",
+          "ar": "ومع أن لوسائل التواصل فوائد، فمن المهم أن يفهم المستخدمون كيف يُستغل وقتهم وانتباههم."
+        }
+      ]
+    },
+    {
+      "title": "You have probably heard this phrase before",
+      "titleAr": "لعلك سمعت هذه العبارة من قبل",
+      "units": [
+        {
+          "t": "'If you are not paying for the product, you are the product.'",
+          "ar": "\"إذا لم تكن تدفع مقابل المنتج، فأنت المنتج.\""
+        },
+        {
+          "t": "Most people use social media apps for free. But nothing is ever truly free.",
+          "ar": "يستخدم معظم الناس تطبيقات التواصل الاجتماعي مجانًا، لكن لا شيء مجاني حقًا."
+        },
+        {
+          "t": "Every minute you spend scrolling, the app is collecting data about you: what you like, what you ignore, how long you stop on each image, and what makes you react.",
+          "ar": "في كل دقيقة تقضيها في التمرير، يجمع التطبيق بيانات عنك: ما تحبه، وما تتجاهله، وكم من الوقت تتوقف عند كل صورة، وما الذي يجعلك تتفاعل."
+        },
+        {
+          "t": "This data is then sold to companies who want to show you advertisements.",
+          "ar": "ثم تُباع هذه البيانات لشركات تريد أن تعرض عليك إعلانات."
+        },
+        {
+          "t": "Your time and attention are not free; they are being bought and sold.",
+          "ar": "وقتك وانتباهك ليسا مجانيين؛ بل يُشترى ويُباع."
+        }
+      ]
+    },
+    {
+      "title": "Apps are designed to keep you online as long as possible",
+      "titleAr": "التطبيقات مصممة لتبقيك متصلاً أطول فترة ممكنة",
+      "units": [
+        {
+          "t": "Features like infinite scroll, where the feed never ends, and autoplay, where the next video starts automatically, were not created by accident.",
+          "ar": "ميزات مثل التمرير اللانهائي، حيث لا ينتهي المحتوى المتجدد، والتشغيل التلقائي، حيث يبدأ الفيديو التالي من تلقاء نفسه، لم تُصنع بالمصادفة."
+        },
+        {
+          "t": "They were built by teams of designers and professionals whose job was to make you stay on the app.",
+          "ar": "بل بُنيت على أيدي فرق من المصممين والمحترفين الذين كانت مهمتهم أن يبقوك داخل التطبيق."
+        },
+        {
+          "t": "By the age of 17, the average teenager has already spent more time on social media than in all their years of school.",
+          "ar": "بحلول سن السابعة عشرة، يكون المراهق المتوسط قد أمضى على وسائل التواصل وقتًا أطول من كل سنوات دراسته."
+        }
+      ]
+    },
+    {
+      "title": "The effects on concentration are also serious",
+      "titleAr": "الآثار على التركيز خطيرة أيضًا",
+      "units": [
+        {
+          "t": "Research has found that simply receiving a notification, even if you do not open it, can make it harder to focus on a task.",
+          "ar": "وجدت الأبحاث أن مجرد تلقي إشعار، حتى لو لم تفتحه، يمكن أن يجعل التركيز في مهمة أصعب."
+        },
+        {
+          "t": "Your brain is waiting for the reward of checking the message, and this waiting takes up mental energy.",
+          "ar": "مخك في انتظار مكافأة التحقق من الرسالة، وهذا الانتظار يستهلك طاقة ذهنية."
+        },
+        {
+          "t": "Students who keep their phones nearby while studying perform less well than those who put their phones in another room.",
+          "ar": "الطلاب الذين يبقون هواتفهم بالقرب منهم أثناء الدراسة يكون أداؤهم أقل من الذين يضعون هواتفهم في غرفة أخرى."
+        }
+      ]
+    },
+    {
+      "title": "How such platforms work",
+      "titleAr": "كيف تعمل هذه المنصات",
+      "units": [
+        {
+          "t": "None of this means that apps and social media are completely bad.",
+          "ar": "لا يعني أي من ذلك أن التطبيقات ووسائل التواصل سيئة تمامًا."
+        },
+        {
+          "t": "They help people stay connected, access information, and be creative.",
+          "ar": "فهي تساعد الناس على البقاء متصلين، والوصول إلى المعلومات، وأن يكونوا مبدعين."
+        },
+        {
+          "t": "However, it is important to understand how these platforms work, and who benefits from your time online.",
+          "ar": "لكن من المهم أن تفهم كيف تعمل هذه المنصات، ومن يستفيد من وقتك على الإنترنت."
+        },
+        {
+          "t": "The first step to being in control of your digital habits is simply knowing that your attention has a value.",
+          "ar": "الخطوة الأولى للسيطرة على عاداتك الرقمية هي ببساطة أن تعرف أن انتباهك له قيمة."
+        },
+        {
+          "t": "Companies have always known this. Now it is time for users to know it too.",
+          "ar": "لقد عرفت الشركات ذلك دائمًا، والآن حان الوقت ليعرفه المستخدمون أيضًا."
+        }
+      ]
+    },
+    {
+      "title": "General Exercises on Listening & Reading",
+      "titleAr": "تدريبات عامة على الاستماع والقراءة",
+      "units": [
+        {
+          "t": "Which digital habit can make it harder for students to concentrate while studying?",
+          "ar": "النص: الطلاب الذين يبقون هواتفهم بالقرب منهم أثناء الدراسة أداؤهم أقل.",
+          "m": "تدريب من الكتاب.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which digital habit can make it harder for students to concentrate while studying?",
+              "options": [
+                "Keeping the phone in another room",
+                "Reading information from useful websites",
+                "Leaving the phone nearby during study time",
+                "Turning off autoplay before watching videos"
+              ],
+              "correctIndex": 2,
+              "answer": "c. Leaving the phone nearby during study time",
+              "note": "النص: الطلاب الذين يبقون هواتفهم بالقرب منهم أثناء الدراسة أداؤهم أقل."
+            }
+          ]
+        },
+        {
+          "t": "What does the phrase 'takes up mental energy' mean in the sentence, 'This waiting takes up mental energy'?",
+          "ar": "take up = يستهلك، أي uses.",
+          "m": "تدريب من الكتاب.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "What does the phrase 'takes up mental energy' mean in the sentence, 'This waiting takes up mental energy'?",
+              "options": [
+                "produces",
+                "uses",
+                "protects",
+                "increases"
+              ],
+              "correctIndex": 1,
+              "answer": "b. uses",
+              "note": "take up = يستهلك، أي uses."
+            }
+          ]
+        },
+        {
+          "t": "Which behavior best applies the advice given in the text?",
+          "ar": "النص ينصح بإبعاد الهاتف عن مكان الدراسة.",
+          "m": "تدريب من الكتاب.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which behavior best applies the advice given in the text?",
+              "options": [
+                "Noha keeps every notification active while doing homework.",
+                "Walid watches videos until autoplay finally stops.",
+                "Aya checks every message as soon as it appears.",
+                "Hady puts his phone away before starting an important task."
+              ],
+              "correctIndex": 3,
+              "answer": "d. Hady puts his phone away before starting an important task.",
+              "note": "النص ينصح بإبعاد الهاتف عن مكان الدراسة."
+            }
+          ]
+        },
+        {
+          "t": "Which title best expresses the main idea of the text?",
+          "ar": "الفكرة الأساسية: كيف تتنافس التطبيقات على وقتك وانتباهك.",
+          "m": "تدريب من الكتاب.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which title best expresses the main idea of the text?",
+              "options": [
+                "Why Teenagers Should Stop Using All Social Media",
+                "How Companies Create Better Mobile Phones",
+                "How Apps Compete for Your Time and Attention",
+                "Why Online Advertisements Are Always Useful"
+              ],
+              "correctIndex": 2,
+              "answer": "c. How Apps Compete for Your Time and Attention",
+              "note": "الفكرة الأساسية: كيف تتنافس التطبيقات على وقتك وانتباهك."
+            }
+          ]
+        },
+        {
+          "t": "Find evidence that the writer supports informed and controlled use of apps rather than avoiding them completely.",
+          "ar": "None of this means that apps and social media are completely bad. They help people stay connected, access information, and be creative.",
+          "m": "سؤال استدلال بالدليل من النص.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Find evidence that the writer supports informed and controlled use of apps rather than avoiding them completely.",
+              "answer": "None of this means that apps and social media are completely bad. They help people stay connected, access information, and be creative."
+            }
+          ]
+        },
+        {
+          "t": "What might happen if a teenager ignores the advice in the text and keeps checking notifications while studying?",
+          "ar": "It can make it harder to focus, take up mental energy, and lower performance, because the brain keeps waiting for the reward of checking the message.",
+          "m": "سؤال مقالي من الكتاب.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "What might happen if a teenager ignores the advice in the text and keeps checking notifications while studying?",
+              "answer": "It can make it harder to focus, take up mental energy, and lower performance, because the brain keeps waiting for the reward of checking the message."
+            }
+          ]
+        },
+        {
+          "t": "Do you agree that understanding how apps work can help users control their digital habits? Give a reason.",
+          "ar": "Yes, because the first step to being in control of your digital habits is knowing that your attention has a value and who benefits from your time online.",
+          "m": "سؤال مقالي من الكتاب.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Do you agree that understanding how apps work can help users control their digital habits? Give a reason.",
+              "answer": "Yes, because the first step to being in control of your digital habits is knowing that your attention has a value and who benefits from your time online."
+            }
+          ]
+        },
+        {
+          "t": "Write one sentence giving advice for healthier and more responsible use of social media.",
+          "ar": "Keep your phone in another room while studying, and turn off notifications so that apps do not take up your mental energy.",
+          "m": "سؤال مقالي من الكتاب.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Write one sentence giving advice for healthier and more responsible use of social media.",
+              "answer": "Keep your phone in another room while studying, and turn off notifications so that apps do not take up your mental energy."
+            }
+          ]
+        },
+        {
+          "t": "Read the information, then decide whether the statement is True (T) or False (F). Justify your answer. 1. The writer advises users to avoid social media completely.",
+          "ar": "False. The writer says none of this means apps and social media are completely bad; they help people stay connected, access information, and be creative.",
+          "m": "سؤال صح/خطأ مع التبرير.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "The writer advises users to avoid social media completely. (True/False + justification)",
+              "answer": "False - the writer supports informed, controlled use, not avoiding apps completely."
+            }
+          ]
+        },
+        {
+          "t": "2. Receiving a notification can affect concentration even when the message is not opened.",
+          "ar": "True. Research has found that simply receiving a notification, even if you do not open it, can make it harder to focus on a task.",
+          "m": "سؤال صح/خطأ مع التبرير.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Receiving a notification can affect concentration even when the message is not opened. (True/False + justification)",
+              "answer": "True - simply receiving a notification can make it harder to focus."
+            }
+          ]
+        },
+        {
+          "t": "Read the personal profile, then answer the questions. (At our home in Ismailia, my family has started planning meals before the weekly market trip. We have already frozen extra vegetables and shared unopened food with neighbors. My father has just repaired the fridge door, so food stays fresh for longer. We have not thrown away bread this week, although we still need to buy only what we can use.) 1. Identify two actions the family has taken to reduce food waste. Explain how one action helps.",
+          "ar": "إجراءان: التخطيط للوجبات قبل الذهاب للسوق، وتجميد الخضروات الزائدة، ومشاركة الطعام غير المفتوح مع الجيران، وإصلاح باب الثلاجة. إصلاح باب الثلاجة يحفظ الطعام طازجًا مدة أطول فلا يفسد ويُرمى.",
+          "m": "مهمة قراءة نص شخصي.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Identify two actions the family has taken to reduce food waste. Explain how one action helps.",
+              "answer": "Planning meals before the market trip and repairing the fridge door; the repair keeps food fresh for longer so it is not thrown away."
+            }
+          ]
+        },
+        {
+          "t": "2. What does the profile suggest about the connection between planning and food waste? Use evidence from the text.",
+          "ar": "التخطيط يقلل الهدر: الأسرة تخطط للوجبات قبل السوق، ولذلك لم ترمِ خبزًا هذا الأسبوع، وتشتري فقط ما تحتاجه.",
+          "m": "مهمة قراءة نص شخصي.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "What does the profile suggest about the connection between planning and food waste? Use evidence from the text.",
+              "answer": "Planning reduces waste: they plan meals before the market trip and buy only what they can use, and they have not thrown away bread this week."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dictionary": {
+    "social media": {},
+    "apps": {},
+    "platforms": {},
+    "collect information": {},
+    "behavior": {},
+    "interests": {},
+    "designed": {},
+    "features": {},
+    "scrolling": {},
+    "benefits": {},
+    "attention": {},
+    "product": {},
+    "data": {},
+    "ignore": {},
+    "react": {},
+    "advertisements": {},
+    "infinite scroll": {},
+    "feed": {},
+    "autoplay": {},
+    "designers": {},
+    "professionals": {},
+    "average": {},
+    "notification": {},
+    "reward": {},
+    "mental energy": {},
+    "nearby": {},
+    "connected": {},
+    "access information": {},
+    "creative": {},
+    "digital habits": {},
+    "value": {}
+  }
+}
