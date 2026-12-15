@@ -493,6 +493,24 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-15T07:17:01.147Z",
       "cover": null
+    },
+    {
+      "id": "دراسة-المفردات-الدرس-4-1-80809b32",
+      "title": "دراسة المفردات - الدرس 4.1",
+      "titleAr": "دراسة المفردات - الدرس 4.1",
+      "author": "El-Moasser English - Egyptian Baccalaureate",
+      "lang": "en",
+      "type": "poetry",
+      "kind": "story",
+      "color": "#168c72",
+      "count": 4,
+      "collection": {
+        "mode": "existing",
+        "id": "lesson-4-1-unit-4-تانية-بكالوريا-901e19a6"
+      },
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-15T07:19:48.517Z",
+      "cover": null
     }
   ]
 }
