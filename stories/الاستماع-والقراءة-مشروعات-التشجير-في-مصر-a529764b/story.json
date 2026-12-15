@@ -1,0 +1,138 @@
+{
+  "title": "Listening & Reading - Greening Projects",
+  "titleAr": "الاستماع والقراءة - مشروعات التشجير في مصر",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "رحلة مصر نحو مستقبل أخضر وتدريبات الاستماع والقراءة.",
+  "summary": "رحلة مصر نحو مستقبل أخضر وتدريبات الاستماع والقراءة.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Listening Text: Egypt’s Journey Towards a Greener Future",
+      "titleAr": "نص الاستماع",
+      "units": [
+        {
+          "t": "In recent years, Egypt has taken important steps to protect the environment and move towards a greener future. One of the most well-known projects is the Benban Solar Park, which is one of the largest solar energy projects in the world. It produces clean electricity using sunlight and helps reduce pollution caused by fossil fuels."
+        },
+        {
+          "t": "Another major initiative is the “Go Green Initiative”, launched by the Ministry of Environment. This project aims to raise awareness among citizens about protecting natural resources, reducing plastic use, and recycling waste. It encourages people, especially young learners, to take responsibility for their environment."
+        },
+        {
+          "t": "Egypt is also working on improving cities through the Green Cities Program, which includes projects in Cairo such as waste recycling, clean transportation, and energy efficiency in buildings. These projects aim to make cities healthier and more sustainable places to live."
+        },
+        {
+          "t": "In addition, the government and international organizations are supporting recycling projects, especially in electronic waste. New laws and programs help manage e-waste safely and encourage small businesses to recycle materials instead of throwing them away."
+        },
+        {
+          "t": "Another example is the development of Sharm El-Sheikh as a “green city”, where hotels use solar energy, and public transport is becoming more environmentally friendly. These efforts aim to reduce carbon emissions and protect natural resources."
+        },
+        {
+          "t": "These projects show that Egypt is moving towards sustainability. However, success depends not only on governments but also on individuals who must change their daily habits and support green solutions."
+        }
+      ]
+    },
+    {
+      "title": "General Exercises on Listening & Reading",
+      "titleAr": "تدريبات على الاستماع والقراءة",
+      "units": [
+        {
+          "t": "Which action in the passage is mainly the responsibility of the government?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which action in the passage is mainly the responsibility of the government?",
+              "options": [
+                "changing daily habits to reduce personal waste",
+                "choosing reusable products during everyday shopping",
+                "introducing laws and programs to manage e-waste safely",
+                "encouraging family members to protect natural resources"
+              ],
+              "correctIndex": 2,
+              "answer": "introducing laws and programs to manage e-waste safely"
+            }
+          ]
+        },
+        {
+          "t": "Which sentence best paraphrases the idea that environmental protection is a shared responsibility?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence best paraphrases the idea that environmental protection is a shared responsibility?",
+              "options": [
+                "Governments can achieve sustainability without changing public behavior.",
+                "Governments should provide support, while individuals adopt greener habits.",
+                "Individuals should manage national environmental programs themselves.",
+                "International organisations are solely responsible for reducing pollution."
+              ],
+              "correctIndex": 1,
+              "answer": "Governments should provide support, while individuals adopt greener habits."
+            }
+          ]
+        },
+        {
+          "t": "Which detail best shows cooperation between different groups?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which detail best shows cooperation between different groups?",
+              "options": [
+                "Benban Solar Park produces electricity using sunlight.",
+                "Hotels in Sharm El-Sheikh are using solar energy.",
+                "Young learners are encouraged to reduce plastic use.",
+                "The government and international organisations support recycling projects."
+              ],
+              "correctIndex": 3,
+              "answer": "The government and international organisations support recycling projects."
+            }
+          ]
+        },
+        {
+          "t": "Which title best fits the whole passage?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which title best fits the whole passage?",
+              "options": [
+                "Solar Energy as Egypt’s Only Green Solution",
+                "The Growing Problem of Electronic Waste",
+                "Egypt’s Green Progress and Shared Responsibility",
+                "Environmental Projects in Sharm El-Sheikh"
+              ],
+              "correctIndex": 2,
+              "answer": "Egypt’s Green Progress and Shared Responsibility"
+            }
+          ]
+        },
+        {
+          "t": "Find one sentence showing that neither governments nor individuals can achieve sustainability alone."
+        },
+        {
+          "t": "Why does the writer discuss the roles of both organizations and ordinary people?"
+        },
+        {
+          "t": "In your opinion, is the passage fair in the way it divides environmental responsibility between governments and individuals? Explain."
+        },
+        {
+          "t": "Suggest one action that the government and citizens could take together to reduce waste."
+        },
+        {
+          "t": "Read the information, then decide whether the statement is True (T) or False (F). Justify your answer."
+        },
+        {
+          "t": "A. Benban Solar Park is described as the single largest solar energy project in the world."
+        },
+        {
+          "t": "B. The Green Cities Program includes clean transport and more efficient energy use in buildings."
+        }
+      ]
+    }
+  ],
+  "dictionary": {}
+}
