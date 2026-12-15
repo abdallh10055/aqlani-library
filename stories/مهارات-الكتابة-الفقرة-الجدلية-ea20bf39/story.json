@@ -1,0 +1,288 @@
+{
+  "title": "Argumentative Paragraph",
+  "titleAr": "مهارات الكتابة - الفقرة الجدلية",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "أجزاء الفقرة الجدلية وأمثلتها وتدريباتها من الصفحات 418–420.",
+  "summary": "أجزاء الفقرة الجدلية وأمثلتها وتدريباتها من الصفحات 418–420.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Argumentative Paragraph",
+      "titleAr": "الفقرة الجدلية",
+      "units": [
+        {
+          "t": "An argumentative paragraph is a structured unit of writing that focuses on a single, debatable claim supported by evidence, reasoning, and analysis. Its primary purpose is to persuade the reader to accept a specific viewpoint or take a particular action."
+        }
+      ]
+    },
+    {
+      "title": "Topic Sentence",
+      "titleAr": "جملة الفكرة الرئيسية",
+      "units": [
+        {
+          "t": "State your opinion clearly. This is the main idea of the paragraph."
+        },
+        {
+          "t": "To state your opinion clearly; show the reader the main idea of the paragraph from the start."
+        },
+        {
+          "t": "Useful Expressions: It is clear that ...; I strongly believe ...; There is no doubt that ..."
+        },
+        {
+          "t": "I strongly believe that human activity is the main cause of climate change."
+        }
+      ]
+    },
+    {
+      "title": "Supporting Sentences",
+      "titleAr": "الجمل الداعمة",
+      "units": [
+        {
+          "t": "Give 2–3 reasons or pieces of evidence to support your opinion."
+        },
+        {
+          "t": "To support your opinion with reasons and evidence, and to show the result each reason produces."
+        },
+        {
+          "t": "Useful Expressions: First, ...; Furthermore, ...; In addition, ...; As a result, ...; Because of this, ...; Therefore, ..."
+        },
+        {
+          "t": "This is because burning fossil fuels releases carbon dioxide into the atmosphere. As a result, more heat is trapped and global temperatures rise."
+        }
+      ]
+    },
+    {
+      "title": "Concession",
+      "titleAr": "ذكر الرأي المخالف",
+      "units": [
+        {
+          "t": "Mention the opposite view, then refute it. This makes your argument stronger."
+        },
+        {
+          "t": "To show balance by acknowledging the opposite view fairly before responding to it."
+        },
+        {
+          "t": "Useful Expressions: Although some people believe ...; While it is true that ...; However, ..."
+        },
+        {
+          "t": "Some people argue that climate change is natural. However, the current speed of change is strongly linked to human activity."
+        }
+      ]
+    },
+    {
+      "title": "Concluding Sentence",
+      "titleAr": "الجملة الختامية",
+      "units": [
+        {
+          "t": "Restate your opinion in different words. Do not introduce a new idea."
+        },
+        {
+          "t": "To restate your opinion strongly and end the paragraph without adding a new idea."
+        },
+        {
+          "t": "Useful Expressions: In conclusion, ...; To sum up, ...; Therefore, it is evident that ..."
+        },
+        {
+          "t": "Therefore, reducing human emissions is essential for protecting the planet."
+        }
+      ]
+    },
+    {
+      "title": "Exercise on Writing",
+      "titleAr": "تدريبات الكتابة",
+      "units": [
+        {
+          "t": "Which sentence is most suitable as the topic sentence of an argumentative paragraph about climate change?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence is most suitable as the topic sentence of an argumentative paragraph about climate change?",
+              "options": [
+                "Scientists measured temperatures in several countries last year.",
+                "I strongly believe that human activity is driving climate change.",
+                "For example, factories release carbon dioxide into the atmosphere.",
+                "In conclusion, reducing emissions is essential for the planet."
+              ],
+              "correctIndex": 1,
+              "answer": "I strongly believe that human activity is driving climate change."
+            }
+          ]
+        },
+        {
+          "t": "Which expression is most suitable for introducing the first supporting reason?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which expression is most suitable for introducing the first supporting reason?",
+              "options": [
+                "In conclusion,",
+                "While it is true that,",
+                "First,",
+                "However,"
+              ],
+              "correctIndex": 2,
+              "answer": "First,"
+            }
+          ]
+        },
+        {
+          "t": "A writer’s opinion is: “Communities should plant more trees.” Which sentence best supports this opinion with a reason?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A writer’s opinion is: “Communities should plant more trees.” Which sentence best supports this opinion with a reason?",
+              "options": [
+                "Some communities planted trees beside roads many years ago.",
+                "Although young trees need regular care, many residents support them.",
+                "Trees absorb carbon dioxide and provide shade during hot weather.",
+                "In conclusion, communities should remember the value of trees."
+              ],
+              "correctIndex": 2,
+              "answer": "Trees absorb carbon dioxide and provide shade during hot weather."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence best combines a reason with its result?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence best combines a reason with its result?",
+              "options": [
+                "Factories release harmful gases; as a result, air quality becomes poorer.",
+                "Factories release harmful gases; however, some people work in them.",
+                "Factories release harmful gases; for example, many cities have factories.",
+                "Factories release harmful gases; in conclusion, pollution is a problem."
+              ],
+              "correctIndex": 0,
+              "answer": "Factories release harmful gases; as a result, air quality becomes poorer."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence would best begin the concession section of a paragraph supporting renewable energy?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence would best begin the concession section of a paragraph supporting renewable energy?",
+              "options": [
+                "Furthermore, renewable energy can reduce harmful carbon emissions.",
+                "Therefore, governments should invest more in cleaner energy sources.",
+                "For example, solar panels can provide electricity in sunny areas.",
+                "While it is true that renewable systems are costly, their benefits are lasting."
+              ],
+              "correctIndex": 3,
+              "answer": "While it is true that renewable systems are costly, their benefits are lasting."
+            }
+          ]
+        },
+        {
+          "t": "The writer mentions that public transport may sometimes be crowded. Which response best refutes this opposing point?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The writer mentions that public transport may sometimes be crowded. Which response best refutes this opposing point?",
+              "options": [
+                "Furthermore, many buses travel through crowded city streets each day.",
+                "However, better services can reduce crowding and attract passengers.",
+                "For example, some passengers prefer travelling early in the morning.",
+                "In conclusion, transport affects people living in many different places."
+              ],
+              "correctIndex": 1,
+              "answer": "However, better services can reduce crowding and attract passengers."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence adds a second supporting reason without repeating the first one? First reason: Renewable energy reduces air pollution.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence adds a second supporting reason without repeating the first one? First reason: Renewable energy reduces air pollution.",
+              "options": [
+                "First, renewable energy reduces the amount of pollution in cities.",
+                "For example, clean power produces less smoke than fossil fuels.",
+                "In addition, renewable sources can reduce dependence on limited fuels.",
+                "Therefore, renewable energy is clearly better for air quality."
+              ],
+              "correctIndex": 2,
+              "answer": "In addition, renewable sources can reduce dependence on limited fuels."
+            }
+          ]
+        },
+        {
+          "t": "A paragraph begins: “Climate change is a serious problem.” Which revision states a clearer argumentative opinion?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A paragraph begins: “Climate change is a serious problem.” Which revision states a clearer argumentative opinion?",
+              "options": [
+                "Climate change is a topic discussed by many people worldwide.",
+                "I strongly believe that immediate action on climate change is necessary.",
+                "Climate change has several causes and effects around the world.",
+                "Many people have recently become interested in climate change."
+              ],
+              "correctIndex": 1,
+              "answer": "I strongly believe that immediate action on climate change is necessary."
+            }
+          ]
+        },
+        {
+          "t": "Which supporting section gives clear reasons and shows the result they produce?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which supporting section gives clear reasons and shows the result they produce?",
+              "options": [
+                "Public transport exists in many cities. For example, people use buses and trains.",
+                "Some people dislike buses. However, transport remains a common public service.",
+                "Public transport is important. Therefore, cities should improve it very soon.",
+                "Better transport reduces traffic and pollution. As a result, city life becomes healthier."
+              ],
+              "correctIndex": 3,
+              "answer": "Better transport reduces traffic and pollution. As a result, city life becomes healthier."
+            }
+          ]
+        },
+        {
+          "t": "Which version presents an opposing view fairly and then refutes it?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which version presents an opposing view fairly and then refutes it?",
+              "options": [
+                "Some people oppose solar power because they clearly do not understand its value.",
+                "Solar power is useful because it produces enough electricity without burning fossil fuels.",
+                "Some people argue that solar panels are costly; however, they save money over time.",
+                "Although solar panels are costly, this proves they are unsuitable for most homes."
+              ],
+              "correctIndex": 2,
+              "answer": "Some people argue that solar panels are costly; however, they save money over time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Writing Task",
+      "titleAr": "مهمة الكتابة",
+      "units": [
+        {
+          "t": "Write an argumentative paragraph of about 150–180 words on: “Climate change is mainly caused by human activity.”"
+        },
+        {
+          "t": "Include a clear topic sentence; show a clear cause-and-effect relationship; use at least two cause-and-effect structures; mention the opposite view and refute it; end with a concluding sentence that reinforces your argument."
+        }
+      ]
+    }
+  ],
+  "dictionary": {}
+}
