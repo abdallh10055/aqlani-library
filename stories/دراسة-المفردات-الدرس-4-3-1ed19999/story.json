@@ -1,0 +1,247 @@
+{
+  "title": "Vocabulary Study Lesson 4.3",
+  "titleAr": "دراسة المفردات - الدرس 4.3",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "دراسة المفردات للدرس الثالث من الوحدة الرابعة: المتلازمات اللفظية، التعبيرات والاصطلاحات، الفعل مع حرف الجر، وأسرة كل كلمة مع الفروق التي يحذر منها الكتاب.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#1f7a5c",
+  "summary": "المتلازمات والتعبيرات وحروف الجر وأسرة الكلمات الأربع (app، concentration، notification، scroll) مع الأخطاء الشائعة.",
+  "panels": [
+    "translation",
+    "meaning"
+  ],
+  "chapters": [
+    {
+      "title": "Verbal Collocations",
+      "titleAr": "المتلازمات اللفظية",
+      "units": [
+        {
+          "t": "access information — يصل إلى المعلومات",
+          "m": "من المتلازمات اللفظية في الدرس."
+        },
+        {
+          "t": "collect data — يجمع البيانات",
+          "m": "من المتلازمات اللفظية في الدرس."
+        },
+        {
+          "t": "keep people online — يبقي الناس متصلين بالإنترنت",
+          "m": "من المتلازمات اللفظية في الدرس."
+        },
+        {
+          "t": "keep users engaged — يجذب انتباه المستخدمين",
+          "m": "من المتلازمات اللفظية في الدرس."
+        },
+        {
+          "t": "make it harder to focus — يجعل التركيز أصعب",
+          "m": "من المتلازمات اللفظية في الدرس."
+        },
+        {
+          "t": "stay connected — يبقى متصلاً",
+          "m": "من المتلازمات اللفظية في الدرس."
+        },
+        {
+          "t": "take up mental energy — يستهلك طاقة ذهنية",
+          "m": "من المتلازمات اللفظية في الدرس."
+        },
+        {
+          "t": "take more responsibility — يتحمل مسؤولية أكبر",
+          "m": "من المتلازمات اللفظية في الدرس."
+        }
+      ]
+    },
+    {
+      "title": "Expressions & Idioms",
+      "titleAr": "التعبيرات والاصطلاحات",
+      "units": [
+        {
+          "t": "be bought and sold — يُشترى ويُباع",
+          "m": "من التعبيرات والاصطلاحات في الدرس."
+        },
+        {
+          "t": "in control of — يكون مسيطرًا على",
+          "m": "من التعبيرات والاصطلاحات في الدرس."
+        },
+        {
+          "t": "for as long as possible — لأطول فترة ممكنة",
+          "m": "من التعبيرات والاصطلاحات في الدرس."
+        },
+        {
+          "t": "at first glance — للوهلة الأولى",
+          "m": "من التعبيرات والاصطلاحات في الدرس."
+        },
+        {
+          "t": "A significant drawback is that ... — من السلبيات البارزة أن ...",
+          "m": "من التعبيرات والاصطلاحات في الدرس."
+        },
+        {
+          "t": "have a value — له قيمة",
+          "m": "من التعبيرات والاصطلاحات في الدرس."
+        },
+        {
+          "t": "not truly free — ليس مجانيًا حقًا",
+          "m": "من التعبيرات والاصطلاحات في الدرس."
+        },
+        {
+          "t": "the first step to — الخطوة الأولى إلى",
+          "m": "من التعبيرات والاصطلاحات في الدرس."
+        },
+        {
+          "t": "you are the product — أنت المنتج",
+          "m": "من التعبيرات والاصطلاحات في الدرس."
+        },
+        {
+          "t": "It is worth noting that ... — من الجدير بالذكر أن ...",
+          "m": "من التعبيرات والاصطلاحات في الدرس."
+        }
+      ]
+    },
+    {
+      "title": "Verb + Preposition",
+      "titleAr": "فعل + حرف جر",
+      "units": [
+        {
+          "t": "benefit from — يستفيد من",
+          "m": "من تراكيب الفعل مع حرف الجر في الدرس."
+        },
+        {
+          "t": "focus on — يركز على",
+          "m": "من تراكيب الفعل مع حرف الجر في الدرس."
+        },
+        {
+          "t": "put ... in — يضع ... في",
+          "m": "من تراكيب الفعل مع حرف الجر في الدرس."
+        },
+        {
+          "t": "react to — يتفاعل مع",
+          "m": "من تراكيب الفعل مع حرف الجر في الدرس."
+        },
+        {
+          "t": "spend ... on — يقضي (وقتًا) في",
+          "m": "من تراكيب الفعل مع حرف الجر في الدرس."
+        },
+        {
+          "t": "take up — يستهلك - يستغرق",
+          "m": "من تراكيب الفعل مع حرف الجر في الدرس."
+        },
+        {
+          "t": "wait for — ينتظر",
+          "m": "من تراكيب الفعل مع حرف الجر في الدرس."
+        }
+      ]
+    },
+    {
+      "title": "Word Family & Language Notes",
+      "titleAr": "أسرة الكلمة وملاحظات لغوية",
+      "units": [
+        {
+          "t": "apply (v) — يتقدم بطلب - يطبق",
+          "m": "مثال: I applied for membership of the club."
+        },
+        {
+          "t": "application (n) — تطبيق",
+          "m": "مثال: The application runs on both phones and computers."
+        },
+        {
+          "t": "app-based (adj) — قائم على التطبيق",
+          "m": "مثال: The course uses an app-based learning system."
+        },
+        {
+          "t": "app = program on a device — تطبيق (حاسوبي/رقمي)",
+          "m": "لا تخلط: application = طلب انضمام أيضًا، و website = موقع يُفتح في المتصفح."
+        },
+        {
+          "t": "concentrate (v) — يركز",
+          "m": "مثال: Try to concentrate on one task at a time."
+        },
+        {
+          "t": "concentration (n) — تركيز",
+          "m": "مثال: Notifications can damage students' concentration."
+        },
+        {
+          "t": "concentrated (adj) — مركز",
+          "m": "مثال: The student made a concentrated effort."
+        },
+        {
+          "t": "concentration ≠ conservation — تركيز ≠ حفظ (صيانة)",
+          "m": "concentration = تركيز ذهني، أما conservation = حماية الطبيعة أو الموارد."
+        },
+        {
+          "t": "notify (v) — يُخطر",
+          "m": "مثال: The app will notify you when a message arrives."
+        },
+        {
+          "t": "notification (n) — إشعار",
+          "m": "مثال: A simple notification can break your focus."
+        },
+        {
+          "t": "notified (adj) — على علم",
+          "m": "مثال: She was notified about the change."
+        },
+        {
+          "t": "notification ≠ notice — إشعار ≠ ملاحظة/إعلان",
+          "m": "notification = تنبيه يصل إليك، أما notice = ملاحظة مكتوبة أو إعلان."
+        },
+        {
+          "t": "scroll (v-n) — يمرر / تمرير",
+          "m": "مثال: Many teenagers spend too much time scrolling."
+        },
+        {
+          "t": "scrolling (n) — التمرير",
+          "m": "مثال: Scrolling for hours can affect sleep."
+        },
+        {
+          "t": "scrollable (adj) — قابل للتمرير",
+          "m": "مثال: The feed is scrollable and never ends."
+        },
+        {
+          "t": "scroll ≠ stroll — يمرر ≠ يتجول",
+          "m": "scroll = يتحرك عبر محتوى الشاشة، أما stroll = يتجول أو يتمشى."
+        }
+      ]
+    },
+    {
+      "title": "Goes with",
+      "titleAr": "تراكيب تصاحب الكلمات",
+      "units": [
+        {
+          "t": "social media app / learning app / phone app — تطبيق تواصل اجتماعي / تطبيق تعليمي / تطبيق على الهاتف",
+          "m": "من ملاحظات الكتاب على استخدام الكلمة."
+        },
+        {
+          "t": "lose concentration — يفقد التركيز",
+          "m": "من ملاحظات الكتاب على استخدام الكلمة."
+        },
+        {
+          "t": "improve concentration — يحسن التركيز",
+          "m": "من ملاحظات الكتاب على استخدام الكلمة."
+        },
+        {
+          "t": "affect concentration — يؤثر في التركيز",
+          "m": "من ملاحظات الكتاب على استخدام الكلمة."
+        },
+        {
+          "t": "receive a notification — يتلقى إشعارًا",
+          "m": "من ملاحظات الكتاب على استخدام الكلمة."
+        },
+        {
+          "t": "open a notification — يفتح إشعارًا",
+          "m": "من ملاحظات الكتاب على استخدام الكلمة."
+        },
+        {
+          "t": "turn off notifications — يوقف الإشعارات",
+          "m": "من ملاحظات الكتاب على استخدام الكلمة."
+        },
+        {
+          "t": "scroll online — يمرر المحتوى على الإنترنت",
+          "m": "من ملاحظات الكتاب على استخدام الكلمة."
+        },
+        {
+          "t": "stop scrolling — يتوقف عن تصفح المحتوى بالتمرير",
+          "m": "من ملاحظات الكتاب على استخدام الكلمة."
+        }
+      ]
+    }
+  ]
+}
