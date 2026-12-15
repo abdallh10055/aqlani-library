@@ -1,0 +1,147 @@
+{
+  "title": "Listening & Reading - Renewable Energy",
+  "titleAr": "الاستماع والقراءة - الطاقة المتجددة",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "مقابلة الطاقة المتجددة وتدريبات الاستماع والقراءة.",
+  "summary": "مقابلة الطاقة المتجددة وتدريبات الاستماع والقراءة.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Renewable Energy-Powering a Sustainable Future",
+      "titleAr": "الطاقة المتجددة",
+      "units": [
+        {
+          "t": "Marcus: Welcome back to Green Futures. I'm joined today by Dr. Layla Hussain, energy economist and clean energy supporter. Today, we're focusing mainly on the success stories and the potential of the energy transition really celebrating what's working. Dr. Hussain, let's start with the basics. Which renewable energy source is leading the charge right now?"
+        },
+        {
+          "t": "Dr. Hussain: Solar, without question. Solar energy is currently the fastest growing renewable source worldwide. And the cost of solar panels has fallen by nearly ninety percent in the last decade. That means that in many countries, renewable energy is now actually cheaper than fossil fuels. Wind and solar together now provide a significant share of global electricity, and that share is growing every year."
+        },
+        {
+          "t": "Marcus: So, what are the real-world success stories you find most encouraging?"
+        },
+        {
+          "t": "Dr. Hussain: There are many. Take Denmark, a country that has successfully transitioned to generating over sixty percent of its electricity from wind! And importantly, this transition has created thousands of new jobs in engineering, manufacturing and maintenance. The idea that moving to renewables means losing employment is simply not true. In fact, the opposite is happening. Developing nations are also increasingly leapfrogging fossil fuels entirely and moving straight to renewables, which is extraordinary. Green hydrogen is also emerging as a promising solution for heavy industry, where direct electrification is difficult."
+        },
+        {
+          "t": "Marcus: What about the challenges? Is battery technology still holding things back?"
+        },
+        {
+          "t": "Dr. Hussain: Battery technology was a major obstacle, but not anymore. Advances in battery storage are rapidly solving the problem of intermittency, the fact that the sun and wind are not constant. Storage is the real game-changer here. I should also add that this transition requires both public and private investment working together; public investment alone is simply not enough. We need businesses, governments, and international institutions all committed. And on that note, I must be honest: not all governments have committed to a fully renewable future yet. That remains one of our biggest political challenges."
+        },
+        {
+          "t": "Marcus: So, where does that leave us overall?"
+        },
+        {
+          "t": "Dr. Hussain: I am genuinely optimistic. The move away from fossil fuels is no longer just an environmental choice; it is an economic one. With the right investment and support from governments and businesses, a fully renewable energy grid is absolutely achievable within our lifetime. In our next segment, we will explore the policy frameworks that are making this possible."
+        }
+      ]
+    },
+    {
+      "title": "General Exercises on Listening & Reading",
+      "titleAr": "تدريبات على الاستماع والقراءة",
+      "units": [
+        {
+          "t": "Which policy-related action is explicitly mentioned in the interview?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which policy-related action is explicitly mentioned in the interview?",
+              "options": [
+                "ending all fossil-fuel imports within one year",
+                "combining public and private investment in the transition",
+                "closing factories that cannot use renewable electricity",
+                "replacing all power stations with battery systems"
+              ],
+              "correctIndex": 1,
+              "answer": "combining public and private investment in the transition"
+            }
+          ]
+        },
+        {
+          "t": "Which sentence best paraphrases “Developing nations are also increasingly leapfrogging fossil fuels entirely and moving straight to renewables”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence best paraphrases “Developing nations are also increasingly leapfrogging fossil fuels entirely and moving straight to renewables”?",
+              "options": [
+                "Some developing nations are adopting renewable energy without expanding fossil-fuel use first",
+                "Many developing nations are increasing fossil-fuel use before considering renewable energy",
+                "Developing nations are replacing renewable projects with traditional fossil-fuel systems",
+                "Most developing nations have already completed their transition to renewable energy"
+              ],
+              "correctIndex": 0,
+              "answer": "Some developing nations are adopting renewable energy without expanding fossil-fuel use first"
+            }
+          ]
+        },
+        {
+          "t": "What would probably happen if another country followed Denmark’s approach?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "What would probably happen if another country followed Denmark’s approach?",
+              "options": [
+                "It would depend more heavily on imported fossil fuels",
+                "It could create jobs in several energy-related industries",
+                "It would no longer require engineers or maintenance workers",
+                "It could avoid every political and financial challenge"
+              ],
+              "correctIndex": 1,
+              "answer": "It could create jobs in several energy-related industries"
+            }
+          ]
+        },
+        {
+          "t": "What is the best title for paragraphs 4-6?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "What is the best title for paragraphs 4-6?",
+              "options": [
+                "Renewable Progress and Remaining Challenges",
+                "Denmark’s Rejection of Wind Energy",
+                "The Worldwide Failure of Battery Storage",
+                "The End of International Energy Investment"
+              ],
+              "correctIndex": 0,
+              "answer": "Renewable Progress and Remaining Challenges"
+            }
+          ]
+        },
+        {
+          "t": "Find one detail showing a benefit of the renewable-energy transition and one detail showing a limitation."
+        },
+        {
+          "t": "Why does the interview present both the progress made in renewable energy and the challenges that remain?"
+        },
+        {
+          "t": "Is the evidence presented sufficient to support the transition to renewable energy? Explain your answer."
+        },
+        {
+          "t": "Read the information, then decide whether the statement is True (T) or False (F). Justify your answer."
+        },
+        {
+          "t": "Advances in battery storage have completely removed every challenge facing renewable energy."
+        },
+        {
+          "t": "Denmark has transitioned to generating over sixty percent of its electricity from wind."
+        },
+        {
+          "t": "In Aswan, a class learned about solar panels that change sunlight into electricity. Students understood that solar power is especially useful during sunny hours, although electricity systems need planning for other times."
+        },
+        {
+          "t": "Statement: The class learned that solar power can provide electricity at every time without any planning."
+        }
+      ]
+    }
+  ],
+  "dictionary": {}
+}
