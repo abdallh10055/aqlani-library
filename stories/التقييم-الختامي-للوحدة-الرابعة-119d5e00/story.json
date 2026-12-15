@@ -1,0 +1,745 @@
+{
+  "title": "اختبار الوحدة الرابعة - Summative Assessment",
+  "titleAr": "التقييم الختامي للوحدة الرابعة",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "اختبار الوحدة الرابعة كاملاً من كتاب المعاصر: مفردات وتحليل وقواعد وقراءة وكتابة (ص 386-390).",
+  "summary": "اختبار الوحدة الرابعة كاملاً من كتاب المعاصر: مفردات وتحليل وقواعد وقراءة وكتابة (ص 386-390).",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "الجزء 1: اختر الإجابة الصحيحة",
+      "titleAr": "الجزء الأول: اختيار الإجابة الصحيحة",
+      "units": [
+        {
+          "t": "“After trying several ways to reduce traffic near the market, the local council made a recommendation to move the market outside the city.” Which situation best reflects “recommendation”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“After trying several ways to reduce traffic near the market, the local council made a recommendation to move the market outside the city.” Which situation best reflects “recommendation”?",
+              "options": [
+                "A family discusses several vacation ideas but makes no final suggestion.",
+                "A doctor advises a patient to walk regularly after considering his daily routine.",
+                "A traveller complains that the bus arrived late.",
+                "A shopkeeper explains why prices have increased this month."
+              ],
+              "correctIndex": 1,
+              "answer": "A doctor advises a patient to walk regularly after considering his daily routine."
+            }
+          ]
+        },
+        {
+          "t": "“To reduce noise at home in the evening, Hala began using headphones when she watched videos while the rest of the family were sleeping.” Which situation best demonstrates “reduce”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“To reduce noise at home in the evening, Hala began using headphones when she watched videos while the rest of the family were sleeping.” Which situation best demonstrates “reduce”?",
+              "options": [
+                "A café adds outdoor speakers so music can be heard farther away.",
+                "A family leaves every light on throughout the evening as usual.",
+                "A driver begins combining several weekly trips into one journey instead of making separate trips.",
+                "A store replaces its small sign with a much larger one."
+              ],
+              "correctIndex": 2,
+              "answer": "A driver begins combining several weekly trips into one journey instead of making separate trips."
+            }
+          ]
+        },
+        {
+          "t": "“After the new water system was installed, the village’s daily water supply improved significantly, and families no longer had to wait for long periods to fill their containers.” Which situation best illustrates “significantly”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“After the new water system was installed, the village’s daily water supply improved significantly, and families no longer had to wait for long periods to fill their containers.” Which situation best illustrates “significantly”?",
+              "options": [
+                "A store changes its opening time from 8:00 to 8:05 for one morning.",
+                "A family moves a chair a short distance to make space for a guest.",
+                "A phone battery lasts a few extra minutes after one setting is changed.",
+                "A new road opens; the number of buses reaching a remote village each day rises from two to twelve."
+              ],
+              "correctIndex": 3,
+              "answer": "A new road opens; the number of buses reaching a remote village each day rises from two to twelve."
+            }
+          ]
+        },
+        {
+          "t": "“The sudden change in the bus route caused confusion because some passengers went to the old stop while others waited at the new one.” Based on the sentence above, what does “confusion” mean?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The sudden change in the bus route caused confusion because some passengers went to the old stop while others waited at the new one.” Based on the sentence above, what does “confusion” mean?",
+              "options": [
+                "A state in which people strongly disagree",
+                "A state in which people do not understand something clearly",
+                "A state in which people feel disappointed by someone or something",
+                "A state in which people refuse to cooperate"
+              ],
+              "correctIndex": 1,
+              "answer": "A state in which people do not understand something clearly"
+            }
+          ]
+        },
+        {
+          "t": "“To reduce the noise from the street, the family closed the windows and used thicker curtains.” In the sentence above, “reduce” most nearly means ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“To reduce the noise from the street, the family closed the windows and used thicker curtains.” In the sentence above, “reduce” most nearly means ............. .",
+              "options": [
+                "To make something smaller or less",
+                "To keep something at the same level",
+                "To replace something with another thing",
+                "To measure something more carefully"
+              ],
+              "correctIndex": 0,
+              "answer": "To make something smaller or less"
+            }
+          ]
+        },
+        {
+          "t": "............. several food packages.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "............. several food packages.",
+              "options": [
+                "On the table they lay",
+                "Only on the table lay",
+                "On the table lay",
+                "On the table do lay"
+              ],
+              "correctIndex": 2,
+              "answer": "On the table lay"
+            }
+          ]
+        },
+        {
+          "t": "............. the delivery truck.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "............. the delivery truck.",
+              "options": [
+                "Here comes",
+                "There comes it",
+                "Here it comes",
+                "Only here comes"
+              ],
+              "correctIndex": 0,
+              "answer": "Here comes"
+            }
+          ]
+        },
+        {
+          "t": "The jacket looked simple, but the small details made it feel ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The jacket looked simple, but the small details made it feel ............. .",
+              "options": [
+                "aware",
+                "similar",
+                "elegant",
+                "active"
+              ],
+              "correctIndex": 2,
+              "answer": "elegant"
+            }
+          ]
+        },
+        {
+          "t": "This drink has one unusual ............. : its bottle changes color when it is cold.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "This drink has one unusual ............. : its bottle changes color when it is cold.",
+              "options": [
+                "choice",
+                "product",
+                "consumer",
+                "feature"
+              ],
+              "correctIndex": 3,
+              "answer": "feature"
+            }
+          ]
+        },
+        {
+          "t": "The old company managed to ............. because people still trusted its products.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The old company managed to ............. because people still trusted its products.",
+              "options": [
+                "recognize",
+                "desire",
+                "raise",
+                "survive"
+              ],
+              "correctIndex": 3,
+              "answer": "survive"
+            }
+          ]
+        },
+        {
+          "t": "The newspaper used a funny ............. to criticize people’s obsession with famous brands.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The newspaper used a funny ............. to criticize people’s obsession with famous brands.",
+              "options": [
+                "device",
+                "cartoon",
+                "product",
+                "challenge"
+              ],
+              "correctIndex": 1,
+              "answer": "cartoon"
+            }
+          ]
+        },
+        {
+          "t": "The red sign on the bottle helped customers ............. it quickly on the shelf.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The red sign on the bottle helped customers ............. it quickly on the shelf.",
+              "options": [
+                "influence",
+                "raise",
+                "recognize",
+                "benefit"
+              ],
+              "correctIndex": 2,
+              "answer": "recognize"
+            }
+          ]
+        },
+        {
+          "t": "A report finds that many people misunderstand “best before” dates. Which recommendation responds most directly to that finding?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A report finds that many people misunderstand “best before” dates. Which recommendation responds most directly to that finding?",
+              "options": [
+                "Families should buy larger refrigerators.",
+                "Stores should sell more fresh vegetables.",
+                "Schools should reduce the number of food lessons and increase time for subjects like physics.",
+                "Food labels should be made clearer so people can understand the dates correctly."
+              ],
+              "correctIndex": 3,
+              "answer": "Food labels should be made clearer so people can understand the dates correctly."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence best links the conclusion to the recommendations already given?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence best links the conclusion to the recommendations already given?",
+              "options": [
+                "The report has three sections about food waste.",
+                "A third important cause is confusion about food labels resulting from two different dates being printed side by side.",
+                "If these recommendations are followed, the amount of food waste could decrease significantly.",
+                "Shops throw away some food at the end of the day."
+              ],
+              "correctIndex": 2,
+              "answer": "If these recommendations are followed, the amount of food waste could decrease significantly."
+            }
+          ]
+        },
+        {
+          "t": "What should the introduction of an opinion article do?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "What should the introduction of an opinion article do?",
+              "options": [
+                "It develops another reason with several supporting details and examples.",
+                "It presents an opposing opinion before carefully answering that opinion.",
+                "It states the topic and clearly gives the writer’s main opinion.",
+                "It repeats the writer’s view and closes the article effectively."
+              ],
+              "correctIndex": 2,
+              "answer": "It states the topic and clearly gives the writer’s main opinion."
+            }
+          ]
+        },
+        {
+          "t": "Which expression is most suitable for beginning Body Paragraph 1?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which expression is most suitable for beginning Body Paragraph 1?",
+              "options": [
+                "In conclusion, healthy habits can improve everyday life greatly.",
+                "Nowadays, many people discuss the value of healthy habits.",
+                "However, some people think healthy routines are rather inconvenient.",
+                "First of all, regular exercise can improve physical energy."
+              ],
+              "correctIndex": 3,
+              "answer": "First of all, regular exercise can improve physical energy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجزء 2: الجملة الصحيحة نحوياً",
+      "titleAr": "الجزء الثاني: الجملة الصحيحة نحوياً",
+      "units": [
+        {
+          "t": "Which sentence is grammatically correct? (1)",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence is grammatically correct? (1)",
+              "options": [
+                "No sooner he opened the package than he noticed the smell.",
+                "No sooner had he open the package than he noticed the smell.",
+                "No sooner did he opened the package than he noticed the smell.",
+                "No sooner had he opened the package than he noticed the smell."
+              ],
+              "correctIndex": 3,
+              "answer": "No sooner had he opened the package than he noticed the smell."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence is grammatically correct? (2)",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence is grammatically correct? (2)",
+              "options": [
+                "On the table they lay several food packages.",
+                "On the table did lay several food packages.",
+                "On the table lay they several food packages.",
+                "On the table lay several food packages."
+              ],
+              "correctIndex": 3,
+              "answer": "On the table lay several food packages."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence is grammatically correct? (3)",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence is grammatically correct? (3)",
+              "options": [
+                "The last time Rana interviewed the manager was on Thursday.",
+                "The last time Rana has interviewed the manager was on Thursday.",
+                "The last time Rana interviewed the manager since Thursday.",
+                "The last time Rana interviewed the manager was in Thursday."
+              ],
+              "correctIndex": 0,
+              "answer": "The last time Rana interviewed the manager was on Thursday."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence is grammatically correct? (4)",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence is grammatically correct? (4)",
+              "options": [
+                "Since when has the channel posted daily updates?",
+                "Since when did the channel posted daily updates?",
+                "For when has the channel posted daily updates?",
+                "How long ago has the channel post daily updates?"
+              ],
+              "correctIndex": 0,
+              "answer": "Since when has the channel posted daily updates?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجزء 3: نص القراءة - الشخصية",
+      "titleAr": "الجزء الثالث: نص القراءة - الشخصية",
+      "units": [
+        {
+          "t": "Everyone’s personality is as different and unique as everyone’s fingerprints. We can usually see people’s personalities in the clothes they wear, or how they look after their things, or how they behave with other people. When we say that we know someone well, what we really mean is that we can make accurate guesses about what that person will do or think. We know the different features of their personality. These features are called “personality traits”. Psychologists think that we have “central personality traits”. These affect how we behave, and how we react to people and situations. Examples of central personality traits are friendliness, neatness, competitiveness, shyness and optimism. Some psychologists think that we inherit these central traits from our family and that they usually stay with us all our lives. Psychologists say that we also have “secondary traits”, connected with the things we prefer, such as our favorite food, music, film or colors. These can change as we get older, but very often many of them stay the same all our lives. There are a lot of factors affecting personality such as parental care, education and the provision of healthy food."
+        },
+        {
+          "t": "Which traits are linked to the way people behave and react to others?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which traits are linked to the way people behave and react to others?",
+              "options": [
+                "Secondary traits",
+                "Food preferences",
+                "Central traits",
+                "Family history"
+              ],
+              "correctIndex": 2,
+              "answer": "Central traits"
+            }
+          ]
+        },
+        {
+          "t": "What does “central personality traits” most nearly mean in the passage?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "What does “central personality traits” most nearly mean in the passage?",
+              "options": [
+                "Short-lived personal habits",
+                "Personal food choices",
+                "Inherited physical features",
+                "Main personality features"
+              ],
+              "correctIndex": 3,
+              "answer": "Main personality features"
+            }
+          ]
+        },
+        {
+          "t": "What can be inferred about the writer’s attitude to personality?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "What can be inferred about the writer’s attitude to personality?",
+              "options": [
+                "All traits stay fixed.",
+                "Personality has several influences.",
+                "One trait rules behaviour.",
+                "Preferences never change."
+              ],
+              "correctIndex": 1,
+              "answer": "Personality has several influences."
+            }
+          ]
+        },
+        {
+          "t": "Which title best captures the main idea of the passage?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which title best captures the main idea of the passage?",
+              "options": [
+                "How Personality Develops",
+                "How Food Changes",
+                "Why People Compete",
+                "Why Children Differ"
+              ],
+              "correctIndex": 0,
+              "answer": "How Personality Develops"
+            }
+          ]
+        },
+        {
+          "t": "Find one detail showing that personality includes both stable and changeable features.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Find one detail showing that personality includes both stable and changeable features.",
+              "answer": "Secondary traits “can change as we get older, but very often many of them stay the same all our lives.”"
+            }
+          ]
+        },
+        {
+          "t": "How does the final sentence develop the explanation of personality given earlier in the passage?",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "How does the final sentence develop the explanation of personality given earlier in the passage?",
+              "answer": "It adds the outside factors that shape personality - parental care, education and healthy food - after the passage has explained inherited central traits and changeable secondary traits."
+            }
+          ]
+        },
+        {
+          "t": "To what extent do you agree that both inherited traits and life experiences shape personality? Give reasons.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "To what extent do you agree that both inherited traits and life experiences shape personality? Give reasons.",
+              "answer": "Model answer: I agree to a large extent. The passage says central traits are often inherited and usually stay for life, while secondary traits can change with age and experience, so both clearly play a part."
+            }
+          ]
+        },
+        {
+          "t": "Suggest one practical class activity that could help students understand and respect different personalities.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Suggest one practical class activity that could help students understand and respect different personalities.",
+              "answer": "Model answer: a “personality museum” where each student presents one trait they value in themselves and one they admire in a classmate, then the class discusses how the traits work together."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجزء 4: مقال قصير - البلاك فرايداي",
+      "titleAr": "الجزء الرابع: مقال قصير",
+      "units": [
+        {
+          "t": "During this Black Friday week, many Egyptian shoppers have compared prices on several apps before ordering. Some have bought phone accessories they needed, while others have added items because a countdown appeared on screen. Consumer pages have published advice about checking delivery costs and return policies. The week has shown how quickly digital offers can influence a decision."
+        },
+        {
+          "t": "Identify two shopping behaviours mentioned in the article. Explain why one may lead to an unnecessary purchase.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Identify two shopping behaviours mentioned in the article. Explain why one may lead to an unnecessary purchase.",
+              "answer": "Behaviours: comparing prices on several apps before ordering, and adding items because a countdown appeared on screen. The countdown can push shoppers to add things they did not plan to buy."
+            }
+          ]
+        },
+        {
+          "t": "Which advice from consumer pages is most useful before ordering online? Give reasons from the article.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Which advice from consumer pages is most useful before ordering online? Give reasons from the article.",
+              "answer": "Checking delivery costs and return policies, because the article says consumer pages published this advice and these costs affect the real price of an offer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجزء 5: صح أم خطأ",
+      "titleAr": "الجزء الخامس: صح أم خطأ",
+      "units": [
+        {
+          "t": "A youth group in Aswan shared practical ideas for storing bread, vegetables, and cooked meals. Keeping food correctly can make it last longer and help households use what they buy."
+        },
+        {
+          "t": "Statement: Proper food storage can support households in using more of the food they purchase. True or False? Justify your answer.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Statement: Proper food storage can support households in using more of the food they purchase. True or False? Justify your answer.",
+              "answer": "True. The text says that keeping food correctly makes it last longer and helps households use what they buy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجزء 6: اشتقاق الكلمات",
+      "titleAr": "الجزء السادس: اشتقاق الكلمات",
+      "units": [
+        {
+          "t": "1. My brother ............. (preference) simple designs to clothes with large brand names on them.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "1. My brother ............. (preference) simple designs to clothes with large brand names on them.",
+              "answer": "prefers"
+            }
+          ]
+        },
+        {
+          "t": "2. It was difficult to ............. (resistance) the offer because the price was very low.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "2. It was difficult to ............. (resistance) the offer because the price was very low.",
+              "answer": "resist"
+            }
+          ]
+        },
+        {
+          "t": "3. The advert was designed to make the product look more ............. (desire).",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "3. The advert was designed to make the product look more ............. (desire).",
+              "answer": "desirable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجزء 7: أكمل النص بالتركيب الصحيح",
+      "titleAr": "الجزء السابع: أكمل النص",
+      "units": [
+        {
+          "t": "Last Friday, we travelled by train to visit relatives in Alexandria. I had used the station many times before. Never before (1) ............. (see) such a long queue at the ticket office. Only after the main doors opened (2) ............. (move) towards the platform. No sooner (3) ............. (reach) the platform than an announcement warned us of a short delay. So (4) ............. (crowd) was the train that several passengers decided to wait for the next one. The staff remained calm throughout the delay. Most impressive of all (5) ............. (be) the patience they showed towards elderly passengers."
+        },
+        {
+          "t": "(1) see",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "(1) see",
+              "answer": "had I seen"
+            }
+          ]
+        },
+        {
+          "t": "(2) move",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "(2) move",
+              "answer": "did we move"
+            }
+          ]
+        },
+        {
+          "t": "(3) reach",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "(3) reach",
+              "answer": "had we reached"
+            }
+          ]
+        },
+        {
+          "t": "(4) crowd",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "(4) crowd",
+              "answer": "crowded"
+            }
+          ]
+        },
+        {
+          "t": "(5) be",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "(5) be",
+              "answer": "was"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجزء 8: ابحث عن الكلمة أو العبارة",
+      "titleAr": "الجزء الثامن: ابحث عن الكلمة",
+      "units": [
+        {
+          "t": "A successful company does not only sell a product. It builds a strong trademark that people remember. A clear symbol on the package helps customers recognize it quickly. Over time, good quality can create customer faithfulness. Some people also feel a sense of connection when they use the same products as their friends. Others show a personal liking for simple designs and try to oppose the pressure of famous names."
+        },
+        {
+          "t": "1. belonging",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "1. belonging",
+              "answer": "connection"
+            }
+          ]
+        },
+        {
+          "t": "2. brand",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "2. brand",
+              "answer": "trademark"
+            }
+          ]
+        },
+        {
+          "t": "3. logo",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "3. logo",
+              "answer": "symbol"
+            }
+          ]
+        },
+        {
+          "t": "4. loyalty",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "4. loyalty",
+              "answer": "faithfulness"
+            }
+          ]
+        },
+        {
+          "t": "5. preference",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "5. preference",
+              "answer": "liking"
+            }
+          ]
+        },
+        {
+          "t": "6. resist",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "6. resist",
+              "answer": "oppose"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجزء 9: أسئلة على رواية The Lost World",
+      "titleAr": "الجزء التاسع: أسئلة الرواية",
+      "units": [
+        {
+          "t": "1. Why does Gomez destroy the tree bridge after the explorers cross it?",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "1. Why does Gomez destroy the tree bridge after the explorers cross it?",
+              "answer": "Model answer: to cut off their way back and trap them on the other side, because he wants revenge on Lord John’s expedition."
+            }
+          ]
+        },
+        {
+          "t": "2. Evaluate the explorers’ decision to cross the tree bridge. Was the scientific goal worth the physical risk? Give reasons.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "2. Evaluate the explorers’ decision to cross the tree bridge. Was the scientific goal worth the physical risk? Give reasons.",
+              "answer": "Model answer: the crossing gave them access to the plateau and its unknown life, but it left them with no safe route back, so the risk was very high and the decision can be judged reckless rather than wise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجزء 10: الكتابة",
+      "titleAr": "الجزء العاشر: الكتابة",
+      "units": [
+        {
+          "t": "You strongly believe that brand culture has more harmful than beneficial effects on young people today. Write a text in which you state your opinion clearly, support it with reasons and examples, consider one reasonable opposing view, respond to it, and end with a strong final message."
+        },
+        {
+          "t": "Choose the text type (diary entry, formal report, opinion article) and write 150-180 words.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Choose the text type (diary entry, formal report, opinion article) and write 150-180 words.",
+              "answer": "Best choice: an opinion article, because it states a clear opinion, answers an opposing view and ends with a strong final message."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dictionary": {}
+}
