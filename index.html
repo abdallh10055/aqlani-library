@@ -106,6 +106,8 @@ body.so .page{padding-bottom:48vh}
 .summary-toggle{display:block;margin:10px auto 0}.story-summary{margin:12px auto;padding:12px 14px;max-width:680px;border-inline-start:4px solid var(--brand);border-radius:12px;background:var(--card);line-height:1.9;white-space:pre-wrap}
 .unit-insights{display:inline-flex;align-items:center;gap:4px;margin:0 3px;padding:2px 8px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--brand);font:inherit;font-size:12px;font-weight:600;line-height:1.6;vertical-align:middle}.u.unit-mark-active,.w.color-match{background:color-mix(in srgb,var(--active-mark,#7357d5) 32%,transparent);box-shadow:0 0 0 2px color-mix(in srgb,var(--active-mark,#7357d5) 30%,transparent);border-radius:5px}
 .question-trigger{width:100%;padding:0;text-align:start;color:inherit;font:inherit}.question-card .question-options{display:grid;gap:7px;margin-top:10px}.question-option{padding:9px 11px;text-align:start;border:1px solid var(--line);border-radius:10px;background:var(--bg)}.question-option.selected{border-color:var(--brand);background:color-mix(in srgb,var(--brand) 12%,var(--bg))}.question-answer-toggle{margin-top:9px;color:var(--brand);font-weight:700}.question-answer{padding:9px;margin-top:8px;border-radius:10px;background:var(--bg)}.essay-blank{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}.essay-dots{letter-spacing:2px;color:var(--soft)}
+.question-flip{padding:0;border:0;background:transparent;perspective:1000px;cursor:pointer}.question-flip-inner{display:grid;min-height:180px;position:relative;transform-style:preserve-3d;transition:transform .55s}.question-flip.flipped .question-flip-inner{transform:rotateY(180deg)}.question-face{grid-area:1/1;display:flex;flex-direction:column;justify-content:center;gap:10px;min-height:180px;padding:18px;border:1px solid color-mix(in srgb,#d14d65 35%,var(--line));border-radius:18px;background:var(--card);backface-visibility:hidden;-webkit-backface-visibility:hidden}.question-face-back{transform:rotateY(180deg);background:color-mix(in srgb,#d14d65 9%,var(--card));text-align:center}.question-face-back strong{color:#b43b55;font-size:19px}.question-flip-options{display:flex;gap:7px;flex-wrap:wrap}.question-flip-option{padding:5px 10px;border:1px solid var(--line);border-radius:99px;background:var(--bg);font-size:14px}.question-word{display:inline;cursor:pointer;text-decoration:underline;text-decoration-color:color-mix(in srgb,#d14d65 45%,transparent);text-underline-offset:3px}
+.q-home{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}.q-index{display:flex;align-items:center;gap:10px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--card);text-align:start}.q-index b{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:50%;background:#a67c2e;color:#fff}.q-reader{--q-paper:#fbf4df;--q-ink:#302719;--q-gold:#9a762f;max-width:780px;margin:0 auto;padding:10px 12px 50px;color:var(--q-ink)}body.dark .q-reader{--q-paper:#201e19;--q-ink:#eee4ca;--q-gold:#d0ad63}.q-toolbar{display:flex;align-items:center;gap:8px;justify-content:space-between;margin-bottom:12px}.q-toolbar select,.q-toolbar input{min-width:0;padding:7px 9px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit}.q-paper{position:relative;min-height:65vh;padding:clamp(24px,6vw,48px) clamp(18px,5vw,36px);border:double 5px var(--q-gold);outline:1px solid var(--q-gold);outline-offset:-11px;background:var(--q-paper);font-family:"Amiri Quran","Amiri",serif}.q-paper:before,.q-paper:after{content:"۞";position:absolute;color:var(--q-gold);font-size:21px}.q-paper:before{top:8px;inset-inline-start:13px}.q-paper:after{bottom:8px;inset-inline-end:13px}.q-page-head{display:flex;justify-content:space-between;margin:0 6px 12px;color:var(--q-gold);font:12px "Noto Sans Arabic",sans-serif}.q-surah-title{margin:0 auto 20px;padding:9px 14px;border:3px double var(--q-gold);text-align:center;font-size:clamp(22px,6vw,32px)}.q-surah-title small{display:block;font:12px/1.7 "Noto Sans Arabic",sans-serif}.q-lines{display:flex;flex-direction:column;justify-content:center;min-height:45vh;gap:8px}.q-line{display:flex;align-items:baseline;justify-content:center;flex-wrap:nowrap;white-space:nowrap;direction:rtl;text-align:center;line-height:2.05;overflow:visible}.q-word{font:inherit;color:var(--q-ink);cursor:pointer}.q-word:active{background:#ead9a6}.q-rose{display:inline-grid;place-items:center;position:relative;width:1.55em;height:1.55em;vertical-align:middle;margin-inline:2px;color:var(--q-gold);font-family:"Noto Sans Arabic",sans-serif;font-size:.57em;cursor:pointer}.q-rose svg{position:absolute;inset:0;width:100%;height:100%}.q-rose span{z-index:1}.q-page-footer{display:flex;justify-content:space-between;align-items:center;margin-top:20px;padding-top:10px;border-top:1px solid color-mix(in srgb,var(--q-gold) 55%,transparent);font:11px/1.6 "Noto Sans Arabic",sans-serif}.q-page-num{display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--q-gold);border-radius:50%;color:var(--q-gold)}.q-credits{padding:12px 3px;color:var(--soft);font-size:12px}.q-credits a{color:var(--q-gold);text-decoration:underline}.q-word-sheet{position:fixed;inset-inline:0;bottom:0;z-index:65;max-width:780px;max-height:70dvh;overflow:auto;margin:auto;padding:20px;border:1px solid var(--line);border-radius:22px 22px 0 0;background:var(--card);box-shadow:0 -16px 40px #0003;transform:translateY(110%);transition:transform .25s}.q-word-sheet.open{transform:none}.q-word-sheet h2{font:700 28px Amiri,serif}.q-source{margin:10px 0;padding:12px;border-inline-start:3px solid var(--gold);background:var(--bg);border-radius:8px}.q-source small{display:block;color:var(--soft);margin-top:5px}
 .vocab-main{display:flex;align-items:center;gap:10px;margin:4px 0 12px;padding:12px 14px;border-radius:12px;background:#7d1d35;color:#fff;font-size:17px;font-weight:800;letter-spacing:.06em}.vocab-main i{display:grid;place-items:center;min-width:30px;height:30px;border-radius:7px;background:rgba(255,255,255,.2);font-style:normal}.vocab-sub{display:flex;align-items:center;gap:9px;margin:12px 0 6px;padding:9px;border-radius:10px;background:#43358e;color:#fff;font-size:13px;font-weight:700;letter-spacing:.025em}.vocab-sub i{display:grid;place-items:center;min-width:24px;height:24px;border-radius:6px;background:rgba(255,255,255,.2);font-style:normal}.vocab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;overflow:hidden}.vocab-word{padding:10px;text-align:start;border-bottom:1px solid var(--line);background:var(--card);font:600 15px/1.45 system-ui,sans-serif;direction:ltr}.vocab-word:nth-child(odd){border-inline-end:1px solid var(--line)}.vocab-word:hover{background:color-mix(in srgb,var(--brand) 8%,var(--card))}.vocab-word small{color:var(--soft);margin-inline-start:5px}.vocab-table{width:100%;border-collapse:collapse;direction:ltr;font:14px/1.6 system-ui,sans-serif}.vocab-table th,.vocab-table td{padding:9px;border:1px solid var(--line);text-align:start}.vocab-table th{background:var(--bg);font-weight:700}.vocab-table td:first-child{font-weight:700}.vocab-detail{position:absolute;inset:50px 10px 10px;z-index:3;overflow:auto;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--card);box-shadow:var(--sh)}.vocab-detail h3{direction:ltr;font:700 20px system-ui,sans-serif}.vocab-detail dl{display:grid;grid-template-columns:105px 1fr;gap:7px;margin-top:10px}.vocab-detail dt{color:var(--soft);font-weight:700}.vocab-detail dd{margin:0;direction:auto}.vocab-detail-related{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .collection-head{display:grid;grid-template-columns:minmax(220px,320px) 1fr;gap:18px;align-items:center;margin:8px 0 22px}
 .collection-cover{aspect-ratio:16/9;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh);background:var(--card)}
@@ -154,6 +156,7 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
   <span class="eyebrow">📚 مكتبة عقلاني</span>
   <h1>اقرأ، افهم، واكتشف <em>كل كلمة</em></h1>
   <p>قصص وروايات وشعر مع معاني الكلمات والإعراب والبلاغة، في تجربة قراءة تفاعلية بسيطة.</p>
+  <a class="btn p" href="#/mushaf">📖 افتح المصحف</a>
  </section>
  <div id="cont"></div>
  <section id="library">
@@ -193,8 +196,18 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
  <nav class="strip" id="strip"></nav>
  <article class="page"><header class="ch" id="chh"></header><div class="mark-legend" id="markLegend" hidden></div><div id="text"></div><div class="nav"><button class="btn" id="bPrev">➡ السابق</button><button class="btn p" id="bNext">التالي ⬅</button></div></article>
 </main>
+<main id="mushaf" class="wrap" hidden>
+ <section id="mushafIndex" class="q-reader"><header class="hero"><h1>المصحف</h1><p>قراءة هادئة من مصحف مستقل عن المكتبة.</p></header><div id="mushafIndexContent"><p class="note">جارٍ تحميل فهرس المصحف…</p></div></section>
+ <section id="mushafPageView" class="q-reader" hidden>
+  <div class="q-toolbar"><button class="btn" id="mushafBack">☰ السور</button><button class="btn" id="mushafPrev" aria-label="الصفحة السابقة">السابق</button><label>صفحة <input id="mushafPageNumber" type="number" min="1" max="604" value="1" aria-label="رقم الصفحة" style="width:68px"></label><button class="btn" id="mushafNext" aria-label="الصفحة التالية">التالي</button><select id="mushafReciter" aria-label="القارئ"><option value="Alafasy_128kbps">مشاري العفاسي</option><option value="Husary_128kbps">محمود خليل الحصري</option><option value="Abdul_Basit_Murattal_64kbps">عبدالباسط عبدالصمد</option></select></div>
+  <article class="q-paper" id="mushafPaper"><header class="q-page-head" id="mushafPageHeader"></header><header class="q-surah-title" id="mushafSurahTitle" hidden></header><div class="q-lines" id="mushafLines"></div><footer class="q-page-footer"><a href="#mushafCredits">المصادر والتراخيص</a><span id="mushafPageBadge" class="q-page-num">١</span><span>Ayah audio: EveryAyah.com</span></footer></article>
+  <div class="q-credits" id="mushafCredits">نص الآيات وتخطيط الصفحات يُحمّلان من حزمة موثقة يرفعها المطور. التلاوة الصوتية من <a href="https://everyayah.com" target="_blank" rel="noopener">EveryAyah.com</a>، مرخصة CC BY-NC 2.5 Canada للاستخدام غير التجاري.</div>
+ </section>
+ <div class="q-word-sheet" id="mushafWordSheet" role="dialog" aria-modal="true" aria-label="تفاصيل كلمة قرآنية"><button class="btn" id="mushafWordClose">إغلاق</button><h2 id="mushafWord"></h2><div id="mushafWordDetails"><p class="note">جارٍ تحميل البيانات الموثقة…</p></div></div>
+ <audio id="mushafAudio" preload="none"></audio>
+</main>
 <main id="upload" class="wrap" hidden style="max-width:820px">
- <section class="hero"><h1>📤 أرسل رواية للمراجعة</h1><p>أرسل قصة أو رواية مع اسمك وغلاف اختياري. ستظهر في المكتبة بعد مراجعة المطور والموافقة عليها.</p></section>
+ <section class="hero"><h1>📤 مشاركة رواية</h1><p id="uploadAudience">أرسل قصة أو رواية مع اسمك وغلاف اختياري. ستظهر في المكتبة بعد مراجعة المطور والموافقة عليها.</p></section>
  <div class="box">
   <h3>اختيار الملف</h3>
   <div class="upload-drop" id="uploadDrop">
@@ -294,6 +307,7 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
     </section>
     <section class="studio-panel" data-studio-panel="publish">
      <div class="box"><h3>نشر مباشر كمطور</h3><p>ينشر هذا النوع فوراً ولا يحتاج موافقة أخرى.</p><div class="seg"><button class="btn p" id="directPublishStory">📚 نشر رواية مباشرة</button><button class="btn p" id="directPublishCollection">🎬 نشر قائمة مباشرة</button></div></div>
+     <div class="box"><h3>رفع المصحف دفعة واحدة</h3><p>اختر مجلداً يحتوي على index.json والسور الـ114 وملفات الصفحات 001–604 داخل pages/. تُحفظ الملفات في commit واحد لتجنب عمليات نشر منفصلة. الحزمة 3.5 ميجابايت كحد أقصى؛ لا ترفع إلا بيانات مرخّصة موثقة.</p><input type="file" id="mushafBulkInput" webkitdirectory multiple accept=".json,.woff2" hidden><div class="seg"><button class="btn" id="mushafChooseFiles">📁 اختيار مجلد الحزمة</button><button class="btn p" id="mushafPublish" disabled>رفع ونشر المصحف</button></div><small id="mushafBulkStatus" class="note">لم يتم اختيار حزمة.</small></div>
     </section>
     <section class="studio-panel" data-studio-panel="wishes">
      <div class="box"><h3>إدارة الرغبات</h3><div class="admin-list" id="adminWishes"><p class="note">جاري التحميل…</p></div></div>
@@ -334,7 +348,7 @@ input[type=range]{width:100%;accent-color:var(--brand)}.sw{display:flex;justify-
 <div class="scrim" id="scrim"></div>
 <aside class="drawer" id="drawer"><div class="sw"><b style="font-size:18px">☰ القائمة</b><button class="sm" id="dX">✕</button></div>
  <div class="drawer-search"><input id="dSearch" type="search" placeholder="ابحث في المكتبة…" aria-label="ابحث في المكتبة"><button class="ib" id="dSearchGo" aria-label="تنفيذ البحث">⌕</button></div>
- <a class="btn" href="#/">🏠 الرئيسية</a><a class="btn p" href="#/create-collection">🎬 إنشاء قائمة تشغيل</a><a class="btn" href="#/developer">🎛️ استوديو المطورين</a><a class="btn" href="#/settings">⚙️ الإعدادات</a><b>📚 الروايات والقوائم</b><div id="dList"></div>
+ <a class="btn" href="#/">🏠 الرئيسية</a><a class="btn p" href="#/mushaf">📖 المصحف</a><a class="btn" href="#/create-collection">🎬 إنشاء قائمة تشغيل</a><a class="btn" href="#/developer">🎛️ استوديو المطورين</a><a class="btn" href="#/settings">⚙️ الإعدادات</a><b>📚 أشهر الكتب والروايات</b><div id="dList"></div><small id="viewsSetupNote" class="note" hidden>لترتيب المشاهدات عالمياً، أضف متغيري Upstash في Vercel؛ تعطل العداد لا يؤثر في القراءة.</small>
  <a class="btn" href="#/upload" style="margin-top:auto">📤 إرسال مساهمة للمراجعة</a></aside>
 <div class="modal" id="dlg" hidden><div class="mbox" id="mbox"></div></div>
 <script>
@@ -351,9 +365,11 @@ const show=w=>S.tash?w:w.replace(TASH,'');
 const idb=()=>new Promise((ok,no)=>{const r=indexedDB.open('aqlani2',1);r.onupgradeneeded=()=>r.result.createObjectStore('s',{keyPath:'id'});r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const db=async(m,f)=>{const d=await idb();return new Promise((ok,no)=>{const q=f(d.transaction('s',m).objectStore('s'));q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)})};
 /* ===== الحالة ===== */
-let LIB=[],COLLECTIONS=[],ST=null,ci=0,sh={ui:null,wi:null,tab:null,hl:null,open:false},filt='all',D={},ADMIN=null,activeMarkColor=null,vocabStack=[];
+let LIB=[],COLLECTIONS=[],ST=null,ci=0,sh={ui:null,wi:null,tab:null,hl:null,open:false},filt='all',D={},ADMIN=null,activeMarkColor=null,vocabStack=[],VIEW_TRACKING_AVAILABLE=false,MUSHAF_INDEX=null,MUSHAF_CREDITS=null,MUSHAF_PAGE_NUMBER=1;
 const STORY_CACHE=new Map();
 const MARK_CACHE=new WeakMap();
+const VIEWED_THIS_SESSION=new Set();
+const MUSHAF_WORD_CACHE=new Map();
 let selectedUploadStory=null,selectedUploadCovers=[];
 let speechPreference=jg('aq:speak-pref',null);
 const PRE={word:{label:'الكلمة',kind:'word'},translation:{label:'الترجمة',kind:'text',field:'ar'},meaning:{label:'المعنى',kind:'text',field:'m'},irab:{label:'الإعراب',kind:'tokens',field:'irab'},balagha:{label:'البلاغة',kind:'tags',field:'balagha'},questions:{label:'الأسئلة',icon:'❓',kind:'questions',field:'questions'},vocabulary:{label:'Vocabulary',icon:'📚',kind:'vocabulary'},vocabularyStudy:{label:'Vocabulary Study',icon:'🧠',kind:'vocabularyStudy'}};
@@ -496,14 +512,27 @@ function requiresSentenceContext(u,wi){
 function body(p,u){
   const T=toks(u),wi=sh.wi,hl=r=>esc(JSON.stringify(rngs(r??[0,Math.max(0,T.length-1)])));
   if(p.kind==='text')return `<div class="ptxt" dir="auto">${esc(u[p.field])}</div>`;
+  const questionTextHTML=text=>String(text||'').split(/([\p{L}\p{M}\p{N}]+)/gu).map(part=>/^[\p{L}\p{M}\p{N}]+$/u.test(part)?`<span class="question-word" role="button" tabindex="0" data-question-word="${esc(part)}">${esc(part)}</span>`:esc(part)).join('');
   if(p.kind==='questions')return (u[p.field||'questions']||[]).map((item,i)=>{
     const options=Array.isArray(item.options)?item.options:[];
     const essay=/essay|مقالي/i.test(item.kind||item.type||'')||!options.length;
     const hasAnswer=item.answer!=null||item.correctIndex!=null||item.correct!=null;
-    const answer=item.answer??(item.correctIndex!=null?options[item.correctIndex]:item.correct);
+    const correct=item.correctIndex!=null?options[item.correctIndex]:typeof item.correct==='number'?options[item.correct]:item.correct;
+    const answer=item.answer??correct;
     const answerText=answer==null?'':typeof answer==='string'?answer:answer.text||answer.label||JSON.stringify(answer);
+    const cardLayout=item.layout==='cards'||(item.layout!=='standard'&&ST.questionLayout==='cards');
+    if(cardLayout)return `<article class="question-card question-flip" data-question-card data-question-flip role="button" tabindex="0" aria-label="اضغط لقلب بطاقة السؤال" aria-pressed="false" data-hl="${hl(item.r??item.i)}">
+      <div class="question-flip-inner">
+       <div class="question-face question-face-front"><b>❓ ${esc(item.type||`سؤال ${i+1}`)}</b><div>${questionTextHTML(item.question||item.text)}</div>
+        ${options.length?`<div class="question-flip-options">${options.map(option=>`<span class="question-flip-option">${esc(typeof option==='string'?option:option&&typeof option==='object'?option.text||option.label||'':String(option??''))}</span>`).join('')}</div>`:''}
+        ${essay?'<div class="essay-blank"><span class="essay-dots">........................................................</span></div>':''}
+        <small>اضغط البطاقة لعرض الإجابة</small>
+       </div>
+       <div class="question-face question-face-back"><strong>${hasAnswer?esc(answerText):'لا توجد إجابة موثقة'}</strong>${item.note||item.explanation?`<p>${esc(item.note||item.explanation)}</p>`:''}<small>اضغط للعودة للسؤال</small></div>
+      </div>
+     </article>`;
     return `<article class="question-card" data-question-card data-hl="${hl(item.r??item.i)}">
-      <button class="question-trigger" type="button" data-question-open="${i}"><b>❓ ${esc(item.type||`سؤال ${i+1}`)}</b><span>${esc(item.question||item.text||'')}</span></button>
+      <button class="question-trigger" type="button" data-question-open="${i}"><b>❓ ${esc(item.type||`سؤال ${i+1}`)}</b><span>${questionTextHTML(item.question||item.text)}</span></button>
       <div class="question-content" hidden>
        ${options.length?`<div class="question-options">${options.map((option,index)=>`<button class="question-option" type="button" data-question-choice="${index}">${esc(typeof option==='string'?option:option&&typeof option==='object'?option.text||option.label||'':String(option??''))}</button>`).join('')}</div><p data-question-feedback role="status"></p>`:''}
        ${essay&&hasAnswer?`<div class="essay-blank"><span class="essay-dots">........................................................</span><button class="question-answer-toggle" type="button" data-question-answer data-essay-answer="${esc(answerText)}">إظهار الإجابة</button></div>`:''}
@@ -592,7 +621,7 @@ function applyHL(){
 function speak(t){if(!('speechSynthesis' in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=LANG[ST.lang]||ST.lang;u.rate=S.rate;speechSynthesis.speak(u)}
 /* ===== المكتبة والرئيسية ===== */
 async function loadLib(fresh=false){
-  let r=[],shared=[],collections=[],wishes=[],wishesUnavailable=false;
+  let r=[],shared=[],collections=[],wishes=[],wishesUnavailable=false;VIEW_TRACKING_AVAILABLE=false;
   const cache=fresh?'no-store':'default';
   const [repoResult,libraryResult]=await Promise.all([
     fetch('stories/index.json',{cache}).then(response=>{if(!response.ok)throw new Error(`HTTP ${response.status}`);return response.json()}).catch(error=>({loadError:error})),
@@ -600,10 +629,10 @@ async function loadLib(fresh=false){
   ]);
   if(repoResult.loadError)console.error('Could not load repository stories:',repoResult.loadError);else r=repoResult.stories||[];
   if(libraryResult.loadError){console.error('Could not load shared library data:',libraryResult.loadError);wishesUnavailable=true}
-  else{shared=libraryResult.stories||[];collections=libraryResult.collections||[];wishes=libraryResult.wishes||[]}
+  else{shared=libraryResult.stories||[];collections=libraryResult.collections||[];wishes=libraryResult.wishes||[];VIEW_TRACKING_AVAILABLE=libraryResult.viewsAvailable===true}
   const l=await db('readonly',s=>s.getAll()).catch(()=>[]);
   const uploadedIds=new Set(shared.map(x=>x.id));
-  LIB=[...r.filter(x=>!uploadedIds.has(x.id)&&x.kind!=='collection').map(x=>({...x,src:'repo'})),
+  LIB=[...r.filter(x=>!uploadedIds.has(x.id)&&x.kind!=='collection').map(x=>({...x,src:'repo',views:libraryResult.storyViews?.[x.id]||0})),
     ...shared.map(x=>({...x,src:'cloud',count:x.count||1})),
     ...l.map(s=>({id:s.id,title:s.title,titleAr:s.titleAr,author:s.author,lang:s.lang,type:s.type,kind:s.kind,color:s.color,cover:s.cover,coverType:s.coverType,count:s.chapters.length,src:'local',data:s}))];
   COLLECTIONS=[
@@ -611,7 +640,7 @@ async function loadLib(fresh=false){
     ...collections.map(x=>({...x,src:'cloud'}))
   ];
   drawCollectionOptions();
-  drawHome();drawDrawer();drawLoc();drawWishes(wishes,wishesUnavailable)}
+  drawHome();drawDrawer();drawLoc();drawWishes(wishes,wishesUnavailable);$('#viewsSetupNote').hidden=VIEW_TRACKING_AVAILABLE}
 const cover=m=>{const u=m.src==='cloud'?m.coverUrl:m.src==='repo'?`stories/${encodeURI(m.id)}/${encodeURI(m.cover||'')}`:m.cover;
   if(m.cover&&m.coverType==='html')return m.src==='repo'?`<iframe src="${u}" sandbox="allow-scripts" loading="lazy" tabindex="-1"></iframe>`:`<iframe sandbox srcdoc="${esc(m.cover)}" tabindex="-1"></iframe>`;
   if(m.cover)return `<img loading="lazy" decoding="async" alt="" src="${u}">`;
@@ -632,15 +661,131 @@ function drawHome(){
   $('#chips').innerHTML=F.map(([k,v])=>`<button class="chip${filt===k?' on':''}" data-f="${k}">${v}</button>`).join('');
   const q=$('#q').value.trim().toLowerCase();
   const C=COLLECTIONS.filter(m=>(filt==='all'||m.lang===filt||m.type===filt)&&(!q||[m.title,m.titleAr,m.author].join(' ').toLowerCase().includes(q)));
-  const A=LIB.filter(m=>(filt==='all'||m.lang===filt||m.type===filt)&&(!q||[m.title,m.titleAr,m.author].join(' ').toLowerCase().includes(q)));
+  const A=LIB.filter(m=>(filt==='all'||m.lang===filt||m.type===filt)&&(!q||[m.title,m.titleAr,m.author].join(' ').toLowerCase().includes(q))).sort((a,b)=>(b.views||0)-(a.views||0));
   const collectionCards=C.map((m,i)=>`<a class="card" style="animation-delay:${i*40}ms" href="#/collection/${encodeURIComponent(m.id)}"><div class="th">${cover(m)}<span class="badge">قائمة تشغيل • ${(m.parts||m.chapters||[]).length} فصل</span></div><div class="cinfo"><b>${esc(m.titleAr||m.title)}</b><small>${esc(m.author||'مكتبة عقلاني')} • رواية كبيرة</small></div></a>`).join('');
-  const storyCards=A.map((m,i)=>`<a class="card" style="animation-delay:${(C.length+i)*40}ms" href="#/s/${encodeURIComponent(m.id)}"><div class="th">${cover(m)}<span class="badge">${label(m)}</span><div class="pbar"><i style="width:${prog(m.id).pct||0}%"></i></div></div><div class="cinfo"><b>${esc(m.titleAr||m.title)}</b><small>${esc(m.author||m.title)} • ${m.count} ${m.kind==='story'?'قسم':'فصل'}${prog(m.id).pct?' • '+prog(m.id).pct+'%':''}</small></div></a>`).join('');
+  const storyCards=A.map((m,i)=>`<a class="card" style="animation-delay:${(C.length+i)*40}ms" href="#/s/${encodeURIComponent(m.id)}"><div class="th">${cover(m)}<span class="badge">${label(m)}</span><div class="pbar"><i style="width:${prog(m.id).pct||0}%"></i></div></div><div class="cinfo"><b>${esc(m.titleAr||m.title)}</b><small>${esc(m.author||m.title)} • ${m.count} ${m.kind==='story'?'قسم':'فصل'}${VIEW_TRACKING_AVAILABLE?` • 👁 ${m.views||0}`:''}${prog(m.id).pct?' • '+prog(m.id).pct+'%':''}</small></div></a>`).join('');
   $('#grid').innerHTML=collectionCards+storyCards
    ||`   <div class="empty">📚 ${LIB.length?'لا توجد نتائج لهذا البحث':'المكتبة فارغة حالياً'}<br>${q?`<button class="btn p" data-wish-search="${esc(q)}">💭 أضف البحث إلى الرغبات</button>`:''}${LIB.length?'':'<br><button class="btn p" data-demo>✨ استكشف أمثلة تجريبية</button>'}</div>`}
 function drawWishes(wishes,unavailable=false){
   if(unavailable){$('#wishList').innerHTML='<p class="note">تعذر تحميل الرغبات الآن.</p>';return}
   $('#wishList').innerHTML=wishes.length?wishes.map(w=>`<div class="wish-item"><b>${esc(w.title)}<span class="tag">${w.status==='implemented'?'✅ تم التنفيذ':'⏳ لم يتم التنفيذ'}</span></b><small>بواسطة ${esc(w.name)}</small></div>`).join(''):'<p class="note">لا توجد رغبات بعد.</p>'}
-function drawDrawer(){$('#dList').innerHTML=LIB.map(m=>`<a class="dl${ST&&ST.id===m.id?' on':''}" href="#/s/${encodeURIComponent(m.id)}"><div class="th">${cover(m)}</div><div><b>${esc(m.titleAr||m.title)}</b><small>${esc(m.author||'')}</small></div></a>`).join('')||'<small>لا توجد روايات بعد</small>'}
+function drawDrawer(){
+  const ranked=[...LIB].sort((a,b)=>(b.views||0)-(a.views||0));
+  const lastId=jg('aq:last',null),last=ranked.find(item=>item.id===lastId);
+  const popular=ranked.slice(0,7);
+  if(last){const existing=popular.findIndex(item=>item.id===last.id);if(existing>=0)popular.splice(existing,1);popular.unshift(last);popular.length=7}
+  $('#dList').innerHTML=popular.map(m=>`<a class="dl${ST&&ST.id===m.id?' on':''}" href="#/s/${encodeURIComponent(m.id)}"><div class="th">${cover(m)}</div><div><b>${esc(m.titleAr||m.title)}</b><small>${esc(m.author||'')}${VIEW_TRACKING_AVAILABLE?` • 👁 ${m.views||0}`:''}</small></div></a>`).join('')||'<small>لا توجد روايات بعد</small>'
+}
+async function loadMushafIndex(){
+  if(MUSHAF_INDEX)return MUSHAF_INDEX;
+  const response=await fetch('mushaf/index.json',{cache:'no-cache'});
+  if(!response.ok)throw new Error(response.status===404?'لم تُرفع حزمة المصحف بعد. يلزم فهرس مرخّص وصفحات المصحف الـ604.':`تعذر تحميل فهرس المصحف (HTTP ${response.status})`);
+  const index=await response.json();
+  if(index.pageCount!==604||!Array.isArray(index.surahs)||index.surahs.length!==114)throw new Error('حزمة المصحف غير مكتملة: يجب أن تحتوي على 114 سورة و604 صفحة.');
+  const creditResponse=await fetch(`mushaf/credits.json?v=${encodeURIComponent(index.version||'1')}`);
+  if(!creditResponse.ok)throw new Error('ملف مصادر وتراخيص المصحف غير موجود.');
+  MUSHAF_CREDITS=await creditResponse.json();
+  let fontStyle=$('#mushafFontStyle');
+  if(!fontStyle){fontStyle=document.createElement('style');fontStyle.id='mushafFontStyle';document.head.append(fontStyle)}
+  fontStyle.textContent=`@font-face{font-family:"Amiri Quran";src:url("mushaf/fonts/AmiriQuran.woff2?v=${encodeURIComponent(index.version||'1')}") format("woff2");font-style:normal;font-weight:400;font-display:swap}`;
+  let fontPreload=$('#mushafFontPreload');
+  if(!fontPreload){fontPreload=document.createElement('link');fontPreload.id='mushafFontPreload';fontPreload.rel='preload';fontPreload.as='font';fontPreload.type='font/woff2';fontPreload.crossOrigin='anonymous';document.head.append(fontPreload)}
+  fontPreload.href=`mushaf/fonts/AmiriQuran.woff2?v=${encodeURIComponent(index.version||'1')}`;
+  MUSHAF_INDEX=index;
+  return index
+}
+async function openMushaf(pageNumber){
+  view('mushaf');
+  $('#mushafPageView').hidden=pageNumber==null;
+  $('#mushafIndex').hidden=pageNumber!=null;
+  try{
+    const index=await loadMushafIndex();
+    if(pageNumber!=null)return renderMushafPage(pageNumber);
+    $('#mushafIndexContent').innerHTML=`<div class="q-home">${index.surahs.map(surah=>`<button class="q-index" type="button" data-mushaf-surah="${surah.number}"><b>${surah.number}</b><span><strong>${esc(surah.name)}</strong><small style="display:block;color:var(--soft)">${esc(surah.revelation||'')} · ${surah.verses} آية · صفحة ${surah.startPage}</small></span></button>`).join('')}</div>`;
+  }catch(error){
+    console.error('Could not load Mushaf index:',error);
+    $('#mushafPageView').hidden=true;$('#mushafIndex').hidden=false;
+    $('#mushafIndexContent').innerHTML=`<div class="box"><h2>المصحف جاهز لاستقبال حزمة موثقة</h2><p>${esc(error.message)}</p><p class="note">ارفع حزمة كاملة من استوديو المطورين: index.json، وملفات الصفحات 001–604، وcredits.json. لا يُولّد الموقع نص القرآن أو تخطيط الصفحات من تلقاء نفسه.</p><a class="btn p" href="#/developer">فتح استوديو المطورين</a></div>`;
+  }
+}
+const arabicNumber=value=>String(value).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[+d]);
+function verseRose(surah,ayah){
+  return `<button class="q-rose" type="button" data-qayah="${surah}:${ayah}" aria-label="تشغيل تلاوة الآية ${ayah} من سورة ${surah}"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 24 11 33 7 29 16 38 20 29 24 33 33 24 29 20 38 16 29 7 33 11 24 2 20 11 16 7 7 16 11Z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>${arabicNumber(ayah)}</span></button>`
+}
+async function renderMushafPage(pageNumber){
+  const page=Math.max(1,Math.min(604,Math.floor(+pageNumber||1)));
+  $('#mushafPageNumber').value=page;
+  MUSHAF_PAGE_NUMBER=page;
+  $('#mushafPageBadge').textContent=arabicNumber(page);
+  $('#mushafLines').innerHTML='<p class="note" style="text-align:center">جارٍ تحميل الصفحة…</p>';
+  try{
+    const response=await fetch(`mushaf/pages/${String(page).padStart(3,'0')}.json?v=${encodeURIComponent(MUSHAF_INDEX.version||'1')}`);
+    if(!response.ok)throw new Error(`تعذر تحميل صفحة المصحف ${page} (HTTP ${response.status})`);
+    const data=await response.json();
+    if(data.pageNumber!==page||!Array.isArray(data.lines))throw new Error('ملف صفحة المصحف غير صالح');
+    const pageFontSize=Math.round(Number(data.fontSize)||22);
+    $('#mushafPageHeader').innerHTML=`<span>${data.juzNumber?`الجزء ${arabicNumber(data.juzNumber)}`:''}</span><span>${esc(data.surahName||data.surahHeader?.name||'')}</span>`;
+    const header=data.surahHeader;
+    $('#mushafSurahTitle').hidden=!header;
+    if(header)$('#mushafSurahTitle').innerHTML=`${esc(header.name)}<small>${esc(header.revelation||'')} · ${header.verses} آية · ترتيبها ${header.order}</small>`;
+    $('#mushafLines').innerHTML=data.lines.map(line=>{
+      if(line.type==='surah-title')return `<div class="q-surah-title">${esc(line.text)}</div>`;
+      if(line.type==='basmala')return `<div class="q-line" style="font-size:${pageFontSize}px">${esc(line.text)}</div>`;
+      const words=(line.words||[]).map(word=>{
+        const key=`${word.surah}:${word.ayah}:${word.word}`;
+        return `<span class="q-word" data-qword="${esc(key)}" data-qtext="${esc(word.text)}">${esc(word.text)}</span>${word.verseEnd?verseRose(word.surah,word.ayah):''}`;
+      }).join(' ');
+      return `<div class="q-line" data-qline="${line.lineNumber}" style="font-size:${pageFontSize}px">${words}</div>`;
+    }).join('');
+    $('#mushafPrev').disabled=page===1;$('#mushafNext').disabled=page===604;
+    history.replaceState(null,'',`#/mushaf/page/${page}`);
+    const credits=data.credits||MUSHAF_CREDITS||{};
+    const creditLine=(label,item)=>{if(!item)return '';const source=typeof item==='string'?item:item.source||'';const url=typeof item==='object'&&/^https:\/\//i.test(item.url||'')?`<a href="${esc(item.url)}" target="_blank" rel="noopener">${esc(source)}</a>`:esc(source);const license=typeof item==='object'?item.license||'':'';return `${esc(label)}: ${url}${license?` (${esc(license)})`:''}`};
+    $('#mushafCredits').innerHTML=`${creditLine('النص',credits.text)} · ${creditLine('التخطيط',credits.layout)} · ${creditLine('الخط',credits.font)} · <a href="mushaf/credits.json" target="_blank" rel="noopener">تفاصيل التراخيص والمراجع</a> · التلاوة الصوتية: <a href="https://everyayah.com" target="_blank" rel="noopener">EveryAyah.com</a> (CC BY-NC 2.5 Canada؛ للاستخدام غير التجاري).`;
+  }catch(error){
+    console.error('Could not load Mushaf page:',error);
+    $('#mushafLines').innerHTML=`<p class="note" role="alert">${esc(error.message)}</p>`;
+  }
+}
+function openMushafSurah(number){
+  const surah=MUSHAF_INDEX?.surahs.find(item=>item.number===+number);
+  if(surah)location.hash=`#/mushaf/page/${surah.startPage}`;
+}
+function playMushafAyah(value){
+  const [surah,ayah]=value.split(':').map(Number),audio=$('#mushafAudio'),reciter=$('#mushafReciter').value;
+  audio.pause();
+  audio.src=`https://everyayah.com/data/${encodeURIComponent(reciter)}/${String(surah).padStart(3,'0')}${String(ayah).padStart(3,'0')}.mp3`;
+  audio.load();
+  audio.play().catch(error=>{console.error('Could not play Quran recitation:',error);toast('تعذر تشغيل التلاوة؛ تحقق من اتصال الإنترنت')});
+}
+async function openMushafWord(key,text){
+  $('#mushafWord').textContent=text;
+  $('#mushafWordDetails').innerHTML='<p class="note">جارٍ تحميل البيانات الموثقة…</p>';
+  $('#mushafWordSheet').classList.add('open');
+  try{
+    let data=MUSHAF_WORD_CACHE.get(key);
+    if(!data){
+      const response=await fetch(`mushaf/words/${encodeURIComponent(key)}.json?v=${encodeURIComponent(MUSHAF_INDEX.version||'1')}`);
+      if(response.status===404){$('#mushafWordDetails').innerHTML='<p class="note">لا تتوفر بيانات موثقة لهذه الكلمة بعد.</p>';return}
+      if(!response.ok)throw new Error(`تعذر تحميل شرح الكلمة (HTTP ${response.status})`);
+      data=await response.json();MUSHAF_WORD_CACHE.set(key,data);
+    }
+    const sections=Array.isArray(data.sections)?data.sections:[];
+    $('#mushafWordDetails').innerHTML=sections.length?sections.map(section=>`<article class="q-source"><b>${esc(section.title)}</b><p>${esc(section.text)}</p><small>المصدر: ${esc(section.source)}${section.reference?` · ${esc(section.reference)}`:''}</small></article>`).join(''):'<p class="note">لا توجد بيانات موثقة متاحة لهذه الكلمة.</p>';
+  }catch(error){console.error('Could not load Quran word data:',error);$('#mushafWordDetails').innerHTML=`<p class="note" role="alert">${esc(error.message)}</p>`}
+}
+async function recordStoryView(id){
+  const sessionKey=`aq:viewed:${id}`;
+  let alreadyViewed=false;try{alreadyViewed=sessionStorage.getItem(sessionKey)==='1'}catch{}
+  if(!VIEW_TRACKING_AVAILABLE||VIEWED_THIS_SESSION.has(id)||alreadyViewed)return;
+  VIEWED_THIS_SESSION.add(id);
+  try{
+    const result=await postLibrary({action:'viewStory',id});
+    try{sessionStorage.setItem(sessionKey,'1')}catch{}
+    const item=LIB.find(story=>story.id===id);if(item)item.views=result.views;
+    drawHome();drawDrawer();
+  }catch(error){VIEWED_THIS_SESSION.delete(id);console.warn('Story view could not be recorded:',error)}
+}
 async function openStory(id,c){
   const m=LIB.find(x=>x.id===id);if(!m){if(!LIB.length)return;return nav('/')}
   view('reader');$('#text').innerHTML='<p class="note" style="text-align:center">جاري التحميل…</p>';
@@ -663,7 +808,7 @@ async function openStory(id,c){
   ST.id=id;buildDict(ST);
   S.speak=speechPreference===null?ST.lang==='en':speechPreference;applyS();
   const p=prog(id);ci=Math.min(c??p.ch??0,ST.chapters.length-1);
-  renderReader(c==null?p.y:0);js('aq:last',id);drawDrawer()}
+  renderReader(c==null?p.y:0);js('aq:last',id);drawDrawer();recordStoryView(id)}
 async function openCollection(id){
   const m=COLLECTIONS.find(x=>x.id===id);
   if(!m)return nav('/');
@@ -690,15 +835,19 @@ async function openCollection(id){
 function saveProg(){if(!ST||$('#reader').hidden)return;const h=document.documentElement.scrollHeight-innerHeight,f=h>0?Math.min(1,scrollY/h):0;
   js('aq:p:'+ST.id,{ch:ci,y:Math.round(scrollY),pct:Math.min(100,Math.round((ci+f)/ST.chapters.length*100))});$('#pbar').style.width=f*100+'%'}
 /* ===== التوجيه والواجهة ===== */
-function view(v){['home','reader','settings','upload','createCollection','developer','collection'].forEach(x=>$('#'+x).hidden=x!==v);$('#bHome').hidden=v==='home';$('#logo').hidden=v!=='home';$('#bTune').hidden=v!=='reader';$('#tune').hidden=true;closeSheet();closeDrawer();
-  if(v!=='reader'){const titles={home:['مكتبة عقلاني','Aqlani Library'],settings:['الإعدادات','Aqlani Library'],upload:['إرسال رواية للمراجعة','مشاركة المحتوى'],createCollection:['إنشاء قائمة تشغيل','عنوان ووصف وغلاف فقط'],developer:['استوديو المطورين','إدارة المكتبة والنشر']};const t=titles[v]||titles.home;$('#tt').textContent=t[0];$('#ts').textContent=t[1];$('#pbar').style.width=0;document.title=(v==='upload'?'إرسال رواية • ':v==='createCollection'?'إنشاء قائمة • ':v==='developer'?'استوديو المطورين • ':v==='settings'?'الإعدادات • ':'')+'مكتبة عقلاني'}}
+function view(v){['home','reader','mushaf','settings','upload','createCollection','developer','collection'].forEach(x=>$('#'+x).hidden=x!==v);$('#bHome').hidden=v==='home';$('#logo').hidden=v!=='home';$('#bTune').hidden=v!=='reader';$('#tune').hidden=true;closeSheet();closeDrawer();
+  $('#mushafWordSheet').classList.remove('open');
+  if(v!=='reader'){const titles={home:['مكتبة عقلاني','Aqlani Library'],mushaf:['المصحف','قراءة من مصحف موثّق'],settings:['الإعدادات','Aqlani Library'],upload:['مشاركة رواية','مشاركة المحتوى'],createCollection:['إنشاء قائمة تشغيل','عنوان ووصف وغلاف فقط'],developer:['استوديو المطورين','إدارة المكتبة والنشر']};const t=titles[v]||titles.home;$('#tt').textContent=t[0];$('#ts').textContent=t[1];$('#pbar').style.width=0;document.title=(v==='mushaf'?'المصحف • ':v==='upload'?'مشاركة رواية • ':v==='createCollection'?'إنشاء قائمة • ':v==='developer'?'استوديو المطورين • ':v==='settings'?'الإعدادات • ':'')+'مكتبة عقلاني'}}
 const nav=h=>location.hash='#'+h;
 function route(){const m=location.hash.match(/^#\/s\/([^/]+)(?:\/(\d+))?$/);
   if(m){const id=decodeURIComponent(m[1]);if(ST&&ST.id===id&&!$('#reader').hidden)return;openStory(id,m[2]!=null?+m[2]:undefined);return}
+  const mushafPage=location.hash.match(/^#\/mushaf\/page\/(\d+)$/);
+  if(mushafPage){openMushaf(+mushafPage[1]);return}
+  if(location.hash==='#/mushaf'){openMushaf();return}
   const collection=location.hash.match(/^#\/collection\/([^/]+)/);
   if(collection){openCollection(decodeURIComponent(collection[1]));return}
   if(location.hash==='#/settings'){view('settings');scrollTo(0,0)}
-  else if(location.hash==='#/upload'){view('upload');const saved=savedDeveloper();if(saved?.name&&!$('#upName').value)$('#upName').value=saved.name;scrollTo(0,0)}
+  else if(location.hash==='#/upload'){view('upload');const saved=ADMIN||savedDeveloper();if(saved?.name&&!$('#upName').value)$('#upName').value=saved.name;const developer=!!saved?.password;$('#uploadAudience').textContent=developer?'تم التعرف على حساب المطور؛ مشاركتك ستُنشر مباشرة بعد الحفظ.':'أرسل قصة أو رواية مع اسمك وغلاف اختياري. ستظهر في المكتبة بعد مراجعة المطور والموافقة عليها.';$('#upSubmit').textContent=developer?'🚀 نشر مباشرة':'📤 إرسال للمراجعة';scrollTo(0,0)}
   else if(location.hash==='#/create-collection'){view('createCollection');scrollTo(0,0)}
   else if(location.hash==='#/developer'){openDeveloper()}
   else{ST=null;view('home');drawHome();scrollTo(0,0)}}
@@ -908,6 +1057,42 @@ $('#refreshAdmin').onclick=()=>loadAdminData(true).catch(error=>{failStudioOpera
 $('#developerLogout').onclick=()=>{ADMIN=null;LS.removeItem('aq:developer');$('#developerDashboard').hidden=true;$('#developerLogin').hidden=false;$('#developerPassword').value='';toast('تم تسجيل الخروج')};
 $('#directPublishStory').onclick=()=>openDirectStory();
 $('#directPublishCollection').onclick=()=>openDirectCollection();
+let selectedMushafFiles=null;
+$('#mushafChooseFiles').onclick=()=>$('#mushafBulkInput').click();
+$('#mushafBulkInput').onchange=async e=>{
+  const files=[...e.target.files];e.target.value='';
+  if(!files.length)return;
+  const root=files[0].webkitRelativePath.split('/')[0];
+  const contents={};let total=0;
+  try{
+    for(const file of files){
+      let path=file.webkitRelativePath||file.name;
+      if(path.startsWith(`${root}/`))path=path.slice(root.length+1);
+      if(!path.endsWith('.json')&&!path.endsWith('.woff2'))continue;
+      total+=file.size;
+      if(total>3.5*1024*1024)throw new Error('حجم الملفات يتجاوز 3.5 ميجابايت.');
+      contents[path]=path.endsWith('.json')?await file.text():{base64:await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result.split(',')[1]);reader.onerror=()=>reject(reader.error);reader.readAsDataURL(file)})};
+    }
+    if(!contents['index.json'])throw new Error('لم أجد index.json في المجلد المحدد.');
+    const pageCount=Object.keys(contents).filter(path=>/^pages\/\d{3}\.json$/.test(path)).length;
+    if(pageCount!==604)throw new Error(`وجدت ${pageCount} ملف صفحة؛ المطلوب 604 صفحة.`);
+    if(!contents['fonts/AmiriQuran.woff2'])throw new Error('أضف ملف الخط المرخّص fonts/AmiriQuran.woff2 إلى الحزمة.');
+    selectedMushafFiles=contents;
+    $('#mushafBulkStatus').textContent=`تم تجهيز ${Object.keys(contents).length} ملفاً (${(total/1024/1024).toFixed(2)} ميجابايت) في حزمة واحدة.`;
+    $('#mushafPublish').disabled=false;
+  }catch(error){selectedMushafFiles=null;$('#mushafPublish').disabled=true;$('#mushafBulkStatus').textContent=error.message;toast(error.message)}
+};
+$('#mushafPublish').onclick=async()=>{
+  if(!ADMIN||!selectedMushafFiles)return toast('سجّل دخول المطور واختر مجلد حزمة المصحف');
+  const button=$('#mushafPublish');button.disabled=true;
+  try{
+    const result=await studioMutation({action:'publishMushaf',password:ADMIN.password,files:selectedMushafFiles},'جارٍ رفع حزمة المصحف…','تم نشر حزمة المصحف');
+    $('#mushafBulkStatus').textContent=`تم نشر ${result.files} ملفاً في commit واحد.`;
+    selectedMushafFiles=null;MUSHAF_INDEX=null;MUSHAF_CREDITS=null;
+    toast('تم رفع حزمة المصحف في عملية واحدة ✓');
+  }catch(error){console.error('Could not publish Mushaf package:',error);$('#mushafBulkStatus').textContent=error.message||'تعذر رفع الحزمة';toast(error.message||'تعذر رفع الحزمة')}
+  finally{button.disabled=!selectedMushafFiles}
+};
 $('#developerPassword').addEventListener('keydown',e=>{if(e.key==='Enter')$('#developerLoginButton').click()});
 function askToCompleteWish(id){return updateWishStatus(id,'implemented')}
 /* ===== الاستيراد ===== */
@@ -955,6 +1140,11 @@ async function loadDemos(){for(const n of['demo-poetry','demo-prose-ar','demo-en
 document.addEventListener('click',e=>{const t=e.target,g=s=>t.closest(s);
   const studioTab=g('[data-studio-tab]');if(studioTab){openStudioTab(studioTab.dataset.studioTab);return}
   const openStudio=g('[data-open-studio]');if(openStudio){openStudioTab(openStudio.dataset.openStudio);return}
+  const mushafSurah=g('[data-mushaf-surah]');if(mushafSurah){openMushafSurah(mushafSurah.dataset.mushafSurah);return}
+  const mushafAyah=g('[data-qayah]');if(mushafAyah){playMushafAyah(mushafAyah.dataset.qayah);return}
+  const mushafWord=g('.q-word');if(mushafWord){openMushafWord(mushafWord.dataset.qword,mushafWord.dataset.qtext);return}
+  const questionWord=g('[data-question-word]');if(questionWord&&ST&&sh.ui!=null){const unit=U(sh.ui),needle=key(questionWord.dataset.questionWord),index=toks(unit).findIndex(token=>key(token.w)===needle),card=questionWord.closest('[data-question-card]'),range=card?JSON.parse(card.dataset.hl||'[]'):[];openSheet(sh.ui,index>=0?index:range[0]?.[0]??null);return}
+  const questionFlip=g('[data-question-flip]');if(questionFlip){const flipped=questionFlip.classList.toggle('flipped');questionFlip.setAttribute('aria-pressed',String(flipped));const card=questionFlip.closest('[data-question-card]');sh.hl=flipped?JSON.parse(card.dataset.hl||'[]'):null;applyHL();return}
   const summaryToggle=g('[data-summary-toggle]');if(summaryToggle){const summary=$('#storySummary'),expanded=summaryToggle.getAttribute('aria-expanded')==='true';summary.hidden=expanded;summaryToggle.setAttribute('aria-expanded',String(!expanded));summaryToggle.textContent=expanded?'📝 عرض الملخص':'إخفاء الملخص';return}
   const markFilter=g('[data-mark-filter]');if(markFilter){activeMarkColor=activeMarkColor===markFilter.dataset.markFilter?null:markFilter.dataset.markFilter;$$('[data-mark-filter]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.markFilter===activeMarkColor)));document.documentElement.style.setProperty('--active-mark',activeMarkColor||'#7357d5');applyHL();return}
   const unitOpen=g('[data-unit-open]');if(unitOpen){openSheet(+unitOpen.dataset.unitOpen,null);return}
@@ -985,7 +1175,15 @@ document.addEventListener('click',e=>{const t=e.target,g=s=>t.closest(s);
   const d=g('[data-del]');if(d&&confirm('حذف الرواية من الجهاز ده؟')){db('readwrite',x=>x.delete(d.dataset.del)).then(loadLib);return}
   if(!g('.sheet')&&!g('#tune')&&!g('#bTune')&&sh.open&&g('#reader')&&!g('.strip'))closeSheet();
   if(!g('#tune')&&!g('#bTune'))$('#tune').hidden=true});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-question-word],[data-question-flip]')){e.preventDefault();e.stopPropagation();e.target.click()}});
 $('#bMenu').onclick=openDrawer;$('#dX').onclick=$('#scrim').onclick=closeDrawer;$('#bHome').onclick=()=>nav('/');$('#logo').onclick=()=>nav('/');
+$('#mushafBack').onclick=()=>nav('/mushaf');
+$('#mushafPrev').onclick=()=>{if(MUSHAF_PAGE_NUMBER>1)nav(`/mushaf/page/${MUSHAF_PAGE_NUMBER-1}`)};
+$('#mushafNext').onclick=()=>{if(MUSHAF_PAGE_NUMBER<604)nav(`/mushaf/page/${MUSHAF_PAGE_NUMBER+1}`)};
+$('#mushafPageNumber').onchange=e=>nav(`/mushaf/page/${Math.max(1,Math.min(604,+e.target.value||1))}`);
+$('#mushafPageNumber').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();e.target.blur()}};
+$('#mushafWordClose').onclick=()=>$('#mushafWordSheet').classList.remove('open');
+$('#mushafAudio').addEventListener('ended',()=>{$('#mushafAudio').removeAttribute('src')});
 $('#bTune').onclick=()=>$('#tune').hidden=!$('#tune').hidden;$('#shX').onclick=closeSheet;
 $('#bPrev').onclick=()=>{ci--;saveProg();renderReader(0)};$('#bNext').onclick=()=>{ci++;saveProg();renderReader(0)};
 $('#uPrev').onclick=()=>{sh.ui--;sh.wi=null;sh.hl=null;renderSheet()};$('#uNext').onclick=()=>{sh.ui++;sh.wi=null;sh.hl=null;renderSheet()};
@@ -1074,15 +1272,17 @@ $('#upSubmit').onclick=async()=>{
       text.textContent='جارٍ قراءة صورة الغلاف…';
       cover=await optimizeCover(coverFile);
     }
-    const setProgress=(pct)=>{const value=Math.max(pct,3);bar.style.width=value+'%';percent.textContent=value+'%';$('#uploadProgress .upload-progress-track').classList.toggle('waiting',value>=45&&value<100);if(value<45){text.textContent='جارٍ إرسال الملف إلى الخادم…'}else if(value<90){text.textContent='جارٍ حفظه وإرساله للمراجعة…'}else{text.textContent='جارٍ إنهاء الإرسال…'}};
+    const developer=ADMIN||savedDeveloper();
+    const setProgress=(pct)=>{const value=Math.max(pct,3);bar.style.width=value+'%';percent.textContent=value+'%';$('#uploadProgress .upload-progress-track').classList.toggle('waiting',value>=45&&value<100);if(value<45){text.textContent='جارٍ إرسال الملف إلى الخادم…'}else if(value<90){text.textContent=developer?'جارٍ نشر مساهمة المطور مباشرة…':'جارٍ حفظها وإرسالها للمراجعة…'}else{text.textContent='جارٍ إنهاء الإرسال…'}};
     setProgress(8);
     const collectionMode=$('[name=collectionMode]:checked')?.value||'standalone';
     const collection=collectionMode==='existing'?{mode:'existing',id:$('#upCollectionExisting').value}:null;
     if(collectionMode==='existing'&&!collection.id)throw new Error('أنشئ قائمة تشغيل أولاً أو اختر قائمة موجودة');
-    await postLibraryWithProgress({action:'submitStory',title,name,story:selectedUploadStory,cover,collection},setProgress);
-    $('#uploadProgress .upload-progress-track').classList.remove('waiting');bar.style.width='100%';percent.textContent='100%';text.textContent='تم استلام المشاركة ✓';detail.textContent='ستظهر الرواية في المكتبة بعد مراجعتها والموافقة عليها من المطور.';
+    const payload={action:'submitStory',title,name:developer?.name||name,story:selectedUploadStory,cover,collection,...(developer?.password?{password:developer.password}:{})};
+    const submitted=await postLibraryWithProgress(payload,setProgress);
+    $('#uploadProgress .upload-progress-track').classList.remove('waiting');bar.style.width='100%';percent.textContent='100%';text.textContent=submitted.publishedImmediately?'تم النشر مباشرة ✓':'تم استلام المشاركة ✓';detail.textContent=submitted.publishedImmediately?'نُشرت رواية المطور مباشرة وأصبحت متاحة في المكتبة.':'ستظهر الرواية في المكتبة بعد مراجعتها والموافقة عليها من المطور.';
     $('#upName').value='';$('#upCover').value='';selectedUploadStory=null;selectedUploadCovers=[];$('#upSubmit').disabled=true;$('#uploadSelection').textContent='تم إرسال الرواية للمراجعة.';
-    toast('تم إرسال الرواية للمراجعة ✓');
+    toast(submitted.publishedImmediately?'تم نشر مساهمة المطور مباشرة ✓':'تم إرسال الرواية للمراجعة ✓');
   }catch(error){console.error('Could not upload story:',error);$('#uploadProgress .upload-progress-track').classList.remove('waiting');text.textContent='تعذر إكمال الإرسال';detail.textContent=error.message||'حاول مرة أخرى';toast(error.message||'تعذر إرسال الرواية')}
   finally{$('#upSubmit').disabled=false}};
 $('#dlg').onclick=e=>{if(e.target.id==='dlg')$('#dlg').hidden=true};

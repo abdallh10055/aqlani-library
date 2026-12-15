@@ -123,6 +123,197 @@ async function getRepoJson(path, fallback) {
   return file ? JSON.parse(file.text) : fallback;
 }
 
+function upstashConfigured() {
+  return Boolean(process.env.UPSTASH_REDIS_REST_URL && process.env.UPSTASH_REDIS_REST_TOKEN);
+}
+
+async function redisCommand(...command) {
+  if (!upstashConfigured()) return null;
+  const response = await fetch(process.env.UPSTASH_REDIS_REST_URL, {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${process.env.UPSTASH_REDIS_REST_TOKEN}`,
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify(command)
+  });
+  if (!response.ok) throw new Error(`Upstash request failed (${response.status})`);
+  const result = await response.json();
+  if (result.error) throw new Error(`Upstash request failed: ${result.error}`);
+  return result.result;
+}
+
+async function readStoryViews() {
+  if (!upstashConfigured()) return { available: false, views: {} };
+  const values = await redisCommand('ZREVRANGE', 'aqlani:story-views', '0', '-1', 'WITHSCORES');
+  const views = {};
+  for (let index = 0; index < (values || []).length; index += 2) {
+    views[values[index]] = Number(values[index + 1]) || 0;
+  }
+  return { available: true, views };
+}
+
+async function recordStoryView(body) {
+  if (!upstashConfigured()) return { status: 503, error: 'عداد المشاهدات غير مفعّل؛ أضف إعدادات Upstash إلى Vercel' };
+  const id = typeof body.id === 'string' ? body.id : '';
+  if (!id || id.length > 120 || !/^[\p{L}\p{N}-]+$/u.test(id)) {
+    return { status: 400, error: 'معرّف الرواية غير صالح' };
+  }
+  const views = await redisCommand('ZINCRBY', 'aqlani:story-views', '1', id);
+  return { status: 200, views: Number(views) || 0 };
+}
+
+function validateMushafFiles(files) {
+  if (!files || typeof files !== 'object' || Array.isArray(files)) {
+    return { error: 'اختر مجلد المصحف الذي يحتوي على index.json ومجلد pages' };
+  }
+  const entries = Object.entries(files);
+  if (entries.length < 607 || entries.length > 5000) {
+    return { error: 'يجب أن يحتوي المجلد على فهرس المصحف وملفات صفحاته الـ604' };
+  }
+  let totalBytes = 0;
+  const paths = new Set();
+  for (const [path, content] of entries) {
+    const textContent = typeof content === 'string';
+    const fontContent = path === 'fonts/AmiriQuran.woff2'
+      && content && typeof content === 'object'
+      && typeof content.base64 === 'string'
+      && /^(?:[A-Za-z0-9+/]{4})*(?:[A-Za-z0-9+/]{2}==|[A-Za-z0-9+/]{3}=)?$/.test(content.base64);
+    if (!/^(index\.json|credits\.json|pages\/\d{3}\.json|words\/[\p{L}\p{N}:-]+\.json|fonts\/AmiriQuran\.woff2)$/u.test(path)
+      || (!textContent && !fontContent) || path.includes('..')) {
+      return { error: `مسار ملف المصحف غير صالح: ${path}` };
+    }
+    if (paths.has(path)) return { error: `الملف مكرر: ${path}` };
+    paths.add(path);
+    totalBytes += textContent ? Buffer.byteLength(content) : Buffer.from(content.base64, 'base64').length;
+    if (totalBytes > 3.5 * 1024 * 1024) return { error: 'حجم حزمة المصحف يتجاوز الحد المسموح (3.5 ميجابايت)' };
+    if (path.endsWith('.json') && textContent) {
+      try {
+        JSON.parse(content);
+      } catch {
+        return { error: `ملف JSON غير صالح: ${path}` };
+      }
+    }
+  }
+  if (!paths.has('index.json') || !paths.has('credits.json') || !paths.has('fonts/AmiriQuran.woff2')) {
+    return { error: 'يجب أن يحتوي المجلد على index.json وcredits.json وخط AmiriQuran.woff2' };
+  }
+  if (Buffer.byteLength(files['index.json']) > 20 * 1024) return { error: 'فهرس المصحف يجب ألا يتجاوز 20 كيلوبايت' };
+  for (let page = 1; page <= 604; page++) {
+    if (!paths.has(`pages/${String(page).padStart(3, '0')}.json`)) {
+      return { error: `ملف الصفحة ${page} غير موجود` };
+    }
+  }
+  const index = JSON.parse(files['index.json']);
+  const credits = JSON.parse(files['credits.json']);
+  if (!credits || typeof credits !== 'object' || Array.isArray(credits)
+    || !/tanzil/i.test(credits.text?.source || '') || !/cc by 3\.0/i.test(credits.text?.license || '')
+    || !/^https:\/\/.+/i.test(credits.text?.url || '')
+    || !/qul|quranic universal library/i.test(credits.layout?.source || '')
+    || !credits.layout?.license || !/^https:\/\/.+/i.test(credits.layout?.licenseUrl || '')
+    || !/^https:\/\/.+/i.test(credits.layout?.url || '')
+    || !/amiri quran/i.test(credits.font?.source || '') || !/sil ofl 1\.1/i.test(credits.font?.license || '')
+    || !/^https:\/\/.+/i.test(credits.font?.url || '')
+    || !/everyayah/i.test(credits.audio?.source || '') || !/cc by-nc 2\.5 canada/i.test(credits.audio?.license || '')
+    || !/^https:\/\/.+/i.test(credits.audio?.url || '')) {
+    return { error: 'وثّق Tanzil CC BY 3.0 وQUL وخط Amiri Quran SIL OFL 1.1 وEveryAyah CC BY-NC 2.5 Canada وروابط مصادرها في credits.json' };
+  }
+  if (!index || typeof index !== 'object' || Array.isArray(index)
+    || index.pageCount !== 604 || !Array.isArray(index.surahs) || index.surahs.length !== 114
+    || index.surahs.some((surah, position) => !surah || typeof surah !== 'object'
+      || surah.number !== position + 1 || !surah.name || !Number.isInteger(surah.verses)
+      || !Number.isInteger(surah.startPage) || !Number.isInteger(surah.endPage)
+      || surah.startPage < 1 || surah.endPage > 604 || surah.endPage < surah.startPage)) {
+    return { error: 'الفهرس يجب أن يحتوي على السور الـ114 وأرقام صفحاتها الصحيحة' };
+  }
+  for (let page = 1; page <= 604; page++) {
+    const pagePath = `pages/${String(page).padStart(3, '0')}.json`;
+    const pageText = files[pagePath];
+    if (Buffer.byteLength(pageText) > 15 * 1024) return { error: `ملف الصفحة ${page} يتجاوز 15 كيلوبايت` };
+    const data = JSON.parse(pageText);
+    if (!data || typeof data !== 'object' || Array.isArray(data)
+      || data.pageNumber !== page || !Number.isFinite(data.fontSize) || data.fontSize < 12
+      || data.fontSize > 48 || !Array.isArray(data.lines) || !data.lines.length
+      || data.lines.length !== 15 || data.lines.some((line, index) => !line || typeof line !== 'object'
+        || line.lineNumber !== index + 1 || !Array.isArray(line.words) || line.words.some(word => !word || typeof word !== 'object'
+          || typeof word.text !== 'string' || !word.text
+          || !Number.isInteger(word.surah) || !Number.isInteger(word.ayah) || !Number.isInteger(word.word)))) {
+      return { error: `بيانات الصفحة ${page} لا تطابق تنسيق المصحف المطلوب` };
+    }
+  }
+  return { entries, totalBytes };
+}
+
+async function publishMushaf(body) {
+  if (!authorized(body.password)) return { status: 401, error: 'كلمة السر غير صحيحة' };
+  const validated = validateMushafFiles(body.files);
+  if (validated.error) return { status: 400, error: validated.error };
+
+  const refResponse = await fetch(`${API_ROOT}/repos/${REPOSITORY}/git/ref/heads/${BRANCH}`, {
+    headers: githubHeaders()
+  });
+  if (!refResponse.ok) throw new Error(`GitHub branch lookup failed (${refResponse.status})`);
+  const ref = await refResponse.json();
+  const parentResponse = await fetch(`${API_ROOT}/repos/${REPOSITORY}/git/commits/${ref.object.sha}`, {
+    headers: githubHeaders()
+  });
+  if (!parentResponse.ok) throw new Error(`GitHub parent commit lookup failed (${parentResponse.status})`);
+  const parent = await parentResponse.json();
+  const treeResponse = await fetch(`${API_ROOT}/repos/${REPOSITORY}/git/trees/${parent.tree.sha}?recursive=1`, {
+    headers: githubHeaders()
+  });
+  if (!treeResponse.ok) throw new Error(`GitHub tree lookup failed (${treeResponse.status})`);
+  const existingTree = await treeResponse.json();
+  const supplied = new Set(validated.entries.map(([path]) => `mushaf/${path}`));
+  const version = Date.now().toString();
+  const entries = validated.entries.map(([path, content]) => path === 'index.json'
+    ? [path, JSON.stringify({ ...JSON.parse(content), version })]
+    : [path, content]);
+  const tree = await Promise.all(entries.map(async ([path, content]) => {
+    if (typeof content === 'string') {
+      return { path: `mushaf/${path}`, mode: '100644', type: 'blob', content };
+    }
+    const blobResponse = await fetch(`${API_ROOT}/repos/${REPOSITORY}/git/blobs`, {
+      method: 'POST',
+      headers: { ...githubHeaders(), 'Content-Type': 'application/json' },
+      body: JSON.stringify({ content: content.base64, encoding: 'base64' })
+    });
+    if (!blobResponse.ok) throw new Error(`GitHub font upload failed (${blobResponse.status})`);
+    const blob = await blobResponse.json();
+    return { path: `mushaf/${path}`, mode: '100644', type: 'blob', sha: blob.sha };
+  }));
+  for (const item of existingTree.tree || []) {
+    if (item.path.startsWith('mushaf/') && !supplied.has(item.path)) {
+      tree.push({ path: item.path, mode: item.mode, type: item.type, sha: null });
+    }
+  }
+  const createTree = await fetch(`${API_ROOT}/repos/${REPOSITORY}/git/trees`, {
+    method: 'POST',
+    headers: { ...githubHeaders(), 'Content-Type': 'application/json' },
+    body: JSON.stringify({ base_tree: parent.tree.sha, tree })
+  });
+  if (!createTree.ok) throw new Error(`GitHub tree creation failed (${createTree.status})`);
+  const createdTree = await createTree.json();
+  const createCommit = await fetch(`${API_ROOT}/repos/${REPOSITORY}/git/commits`, {
+    method: 'POST',
+    headers: { ...githubHeaders(), 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      message: 'Publish Mushaf content and page layouts',
+      tree: createdTree.sha,
+      parents: [ref.object.sha]
+    })
+  });
+  if (!createCommit.ok) throw new Error(`GitHub commit creation failed (${createCommit.status})`);
+  const commit = await createCommit.json();
+  const updateRef = await fetch(`${API_ROOT}/repos/${REPOSITORY}/git/refs/heads/${BRANCH}`, {
+    method: 'PATCH',
+    headers: { ...githubHeaders(), 'Content-Type': 'application/json' },
+    body: JSON.stringify({ sha: commit.sha, force: false })
+  });
+  if (!updateRef.ok) throw new Error(`GitHub branch update failed (${updateRef.status})`);
+  return { status: 200, ok: true, files: validated.entries.length, bytes: validated.totalBytes, version };
+}
+
 function storyRecord(name, title, story, id, cover) {
   return {
     id,
@@ -185,6 +376,10 @@ async function saveStoryFiles(id, record, storyText, coverBase64, prefix) {
 }
 
 async function submitStory(body) {
+  if (body.password) {
+    if (!authorized(body.password)) return { status: 401, error: 'كلمة مرور المطور غير صحيحة' };
+    return { ...await directPublishStory(body), publishedImmediately: true };
+  }
   const validated = validateStory(body);
   if (validated.error) return { status: validated.status || 400, error: validated.error };
   const { name, title, savedStory, storyText, cover, coverBase64 } = validated;
@@ -242,12 +437,26 @@ async function directPublishStory(body) {
   const validated = validateStory(body);
   if (validated.error) return { status: validated.status || 400, error: validated.error };
   const { name, title, savedStory, storyText, cover, coverBase64 } = validated;
+  const collectionId = body.collection?.id;
+  if (collectionId) {
+    const data = await getRepoJson('data/collections.json', { collections: [] });
+    if (!(data.collections || []).some(item => item.id === collectionId)) {
+      return { status: 400, error: 'القائمة المحددة غير موجودة أو لم تعتمد بعد' };
+    }
+  }
   const id = `${slug(title)}-${randomUUID().slice(0, 8)}`;
   const record = storyRecord(name || 'المطور', title, savedStory, id, cover);
   await saveStoryFiles(id, record, storyText, coverBase64, 'stories');
   await mutateJsonFile('data/uploads.json', `Direct publish story: ${title}`, data => ({
     uploads: [...(data.uploads || []), record]
   }));
+  if (collectionId) {
+    await mutateJsonFile('data/collections.json', `Add developer story to collection: ${title}`, data => ({
+      collections: (data.collections || []).map(collection => collection.id === collectionId
+        ? { ...collection, parts: [...(collection.parts || []), { id, storyId: id, title, titleAr: record.titleAr, author: record.author }] }
+        : collection)
+    }));
+  }
   await mutateJsonFile('data/contributors.json', 'Record developer publication', data => ({
     contributors: [...(data.contributors || []), {
       name: record.uploadedBy,
@@ -301,16 +510,22 @@ function slug(value) {
 }
 
 async function readLibrary() {
-  const [uploadsFile, wishesFile, collectionsFile, storyIndex] = await Promise.all([
+  const viewsPromise = readStoryViews().catch(error => {
+    console.error('Story views are unavailable:', error.message);
+    return { available: false, views: {} };
+  });
+  const [uploadsFile, wishesFile, collectionsFile, storyIndex, viewData] = await Promise.all([
     getRepoJson('data/uploads.json', { uploads: [] }),
     getRepoJson('data/wishes.json', { wishes: [] }),
     getRepoJson('data/collections.json', { collections: [] }),
-    getRepoJson('stories/index.json', { stories: [] })
+    getRepoJson('stories/index.json', { stories: [] }),
+    viewsPromise
   ]);
   const repositoryStories = new Map((storyIndex.stories || []).map(story => [story.id, story]));
   const uploads = (uploadsFile.uploads || []).map(item => ({
     ...item,
     count: item.count || repositoryStories.get(item.id)?.count || 1,
+    views: viewData.views[item.id] || 0,
     coverUrl: item.cover
       ? `${RAW_ROOT}/stories/${encodeURIComponent(item.id)}/${encodeURIComponent(item.cover)}`
       : null
@@ -335,7 +550,13 @@ async function readLibrary() {
       };
     }))
   })));
-  return { stories: uploads, collections, wishes: wishesFile.wishes || [] };
+  return {
+    stories: uploads,
+    collections,
+    wishes: wishesFile.wishes || [],
+    viewsAvailable: viewData.available,
+    storyViews: viewData.views
+  };
 }
 
 async function readPublishedStory(id) {
@@ -630,14 +851,16 @@ module.exports = async function handler(req, res) {
         public: {
           'GET /api/library': 'Published stories, collections, and wishes',
           'POST /api/library {action:"wish",name,title}': 'Submit a wish',
-          'POST /api/library {action:"submitStory",name,title,story,cover?,collection?}': 'Submit a story for moderation',
+          'POST /api/library {action:"submitStory",name,title,story,cover?,collection?,password?}': 'Submit a story for moderation; a valid developer password publishes it immediately',
+          'POST /api/library {action:"viewStory",id}': 'Increment a story view count in Upstash Redis',
           'POST /api/library {action:"submitCollection",title,description,cover}': 'Submit a playlist for moderation'
         },
         developer: [
           'adminLogin', 'adminData', 'approveStory', 'approveCollection',
           'directPublishStory', 'directPublishCollection', 'updateStory',
-          'updateCollection', 'removeStory', 'removeCollection', 'updateWish'
+          'updateCollection', 'removeStory', 'removeCollection', 'updateWish', 'publishMushaf'
         ],
+        viewCountEnvironment: ['UPSTASH_REDIS_REST_URL', 'UPSTASH_REDIS_REST_TOKEN'],
         mcp: '/api/mcp',
         example: 'curl -H "Content-Type: application/json" -d \'{"action":"adminData","password":"..."}\' /api/library'
       });
@@ -666,6 +889,8 @@ module.exports = async function handler(req, res) {
     } else if (body.action === 'adminData') result = await adminData(body);
     else if (body.action === 'submitStory') result = await submitStory(body);
     else if (body.action === 'submitCollection') result = await submitCollection(body);
+    else if (body.action === 'viewStory') result = await recordStoryView(body);
+    else if (body.action === 'publishMushaf') result = await publishMushaf(body);
     else if (body.action === 'directPublishStory') result = await directPublishStory(body);
     else if (body.action === 'directPublishCollection') result = await directPublishCollection(body);
     else if (body.action === 'approveStory') result = await approveStory(body);
