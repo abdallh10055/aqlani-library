@@ -1,0 +1,312 @@
+{
+  "title": "Vocabulary Study Lesson 4.1",
+  "titleAr": "دراسة المفردات - الدرس 4.1",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "دراسة مفردات الدرس الأول من الوحدة الرابعة: المتلازمات اللفظية، التعبيرات والاصطلاحات، فعل + حرف جر، ثم ملاحظات لغوية لكل كلمة (Goes with / Word Family / Don't mix) كما وردت في الكتاب.",
+  "lang": "en",
+  "type": "poetry",
+  "kind": "story",
+  "color": "#168c72",
+  "panels": [
+    "word",
+    "meaning"
+  ],
+  "chapters": [
+    {
+      "title": "Verbal Collocations",
+      "titleAr": "المتلازمات اللفظية",
+      "units": [
+        {
+          "v": [
+            "address a serious problem",
+            "يعالج مشكلة خطيرة"
+          ],
+          "m": "address = يعالج"
+        },
+        {
+          "v": [
+            "follow recommendations",
+            "يتبع توصيات"
+          ],
+          "m": "follow = يتبع"
+        },
+        {
+          "v": [
+            "go down significantly",
+            "ينخفض بشكل ملحوظ"
+          ],
+          "m": "go down = ينخفض"
+        },
+        {
+          "v": [
+            "go bad",
+            "يفسد"
+          ],
+          "m": "go bad = يفسد (للطعام)"
+        },
+        {
+          "v": [
+            "make food labels clearer",
+            "يجعل ملصقات الطعام أوضح"
+          ],
+          "m": "make + مفعول + صفة"
+        },
+        {
+          "v": [
+            "make recommendations",
+            "يُقدّم توصية - يُزكّي"
+          ],
+          "m": "make a recommendation = يقدّم توصية"
+        }
+      ]
+    },
+    {
+      "title": "Expressions & Idioms",
+      "titleAr": "التعبيرات والاصطلاحات",
+      "units": [
+        {
+          "v": [
+            "as a result",
+            "ونتيجة لذلك"
+          ],
+          "m": ""
+        },
+        {
+          "v": [
+            "as a sign of",
+            "كعلامة على"
+          ],
+          "m": ""
+        },
+        {
+          "v": [
+            "based on these findings",
+            "بناءً على هذه النتائج"
+          ],
+          "m": "findings = نتائج البحث"
+        },
+        {
+          "v": [
+            "refrigeration facilities",
+            "منشآت حفظ الطعام بالتبريد"
+          ],
+          "m": "refrigeration = تبريد"
+        },
+        {
+          "v": [
+            "modern supply chain",
+            "سلسلة التوريد الحديثة"
+          ],
+          "m": ""
+        },
+        {
+          "v": [
+            "the difference between",
+            "الفرق بين"
+          ],
+          "m": ""
+        },
+        {
+          "v": [
+            "through education",
+            "من خلال التعليم"
+          ],
+          "m": ""
+        },
+        {
+          "v": [
+            "within a few years",
+            "خلال بضع سنوات"
+          ],
+          "m": "within = خلال"
+        },
+        {
+          "v": [
+            "store food poorly",
+            "يخزن الطعام بطريقة سيئة"
+          ],
+          "m": "poorly = بشكل سيئ"
+        },
+        {
+          "v": [
+            "misunderstand food labels",
+            "يفهم بيانات عبوات الطعام بشكل خاطئ"
+          ],
+          "m": ""
+        }
+      ]
+    },
+    {
+      "title": "Verb + Preposition",
+      "titleAr": "فعل + حرف جر",
+      "units": [
+        {
+          "v": [
+            "be based on",
+            "يعتمد على"
+          ],
+          "m": ""
+        },
+        {
+          "v": [
+            "be required to",
+            "يتطلب منه أن"
+          ],
+          "m": "require = يتطلب"
+        },
+        {
+          "v": [
+            "throw away",
+            "يرمي - يتخلص من"
+          ],
+          "m": "throw (threw - thrown) away"
+        },
+        {
+          "v": [
+            "go down",
+            "ينخفض"
+          ],
+          "m": ""
+        }
+      ]
+    },
+    {
+      "title": "Language Notes & Word Family",
+      "titleAr": "ملاحظات لغوية والعائلة اللغوية",
+      "units": [
+        {
+          "v": [
+            "confusion (n)",
+            "التباس - ارتباك"
+          ],
+          "m": "Goes with: confusion about (التباس بشأن). Word family: confuse (v) يُربك، confused (adj) مُرتبك، confusing (adj) مُربك، confusable (adj) قابل للالتباس. Don't mix: confusion = عدم الفهم الواضح، mistake = خطأ يقع فيه شخص."
+        },
+        {
+          "v": [
+            "generosity (n)",
+            "كرم"
+          ],
+          "m": "Goes with: a sign of generosity (دليل على الكرم). Word family: generous (adj) كريم، generously (adv) بسخاء. Don't mix: generosity = العطاء بكرم، generous = شخص يتصرف بكرم."
+        },
+        {
+          "v": [
+            "leftover (n)",
+            "طعام متبقٍ"
+          ],
+          "m": "Goes with: leftover food (بقايا الطعام). Word family: leftover (adj) متبقٍ. Don't mix: leftover = طعام يبقى بعد الوجبة، waste = طعام يُرمى أو يُستخدم استخداماً سيئاً."
+        },
+        {
+          "v": [
+            "recommendation (n)",
+            "توصية - اقتراح"
+          ],
+          "m": "Goes with: make a recommendation (يُقدّم توصية)، follow a recommendation (يتبع التوصيات). Word family: recommend (v) يوصي، recommended (adj) موصى به. Don't mix: recommendation = إجراء مقترح، finding = نتيجة مستخلصة من المعلومات."
+        },
+        {
+          "v": [
+            "reduce (v)",
+            "يُقلِّل - يَخفض"
+          ],
+          "m": "Goes with: reduce food waste (يُقلِّل هدر الطعام)، reduce the amount of (يُقلِّل كمية). Word family: reduction (n) تقليل - خفض، reduced (adj) مُخفَّض. Don't mix: reduce = يقلل، reuse = يعيد الاستخدام."
+        },
+        {
+          "v": [
+            "significantly (adv)",
+            "بشكل ملحوظ"
+          ],
+          "m": "Goes with: go down significantly (ينخفض بشكل ملحوظ)، increase significantly (يزداد بشكل ملحوظ). Word family: significant (adj) ملحوظ - مهم، significance (n) أهمية. Don't mix: significantly = بشكل ملحوظ، slightly = قليلاً."
+        },
+        {
+          "v": [
+            "storage (n)",
+            "تخزين"
+          ],
+          "m": "Goes with: poor storage (تخزين سيئ)، dry storage (تخزين جاف). Word family: store (v) يخزن، store (n) متجر - مخزن، stored (adj) مُخزَّن. Don't mix: storage = حفظ الطعام بأمان، shortage = نقص."
+        }
+      ]
+    }
+  ],
+  "dictionary": {
+    "address a serious problem": {
+      "m": "يعالج مشكلة خطيرة"
+    },
+    "follow recommendations": {
+      "m": "يتبع توصيات"
+    },
+    "go down significantly": {
+      "m": "ينخفض بشكل ملحوظ"
+    },
+    "go bad": {
+      "m": "يفسد"
+    },
+    "make food labels clearer": {
+      "m": "يجعل ملصقات الطعام أوضح"
+    },
+    "make recommendations": {
+      "m": "يُقدّم توصية - يُزكّي"
+    },
+    "as a result": {
+      "m": "ونتيجة لذلك"
+    },
+    "as a sign of": {
+      "m": "كعلامة على"
+    },
+    "based on these findings": {
+      "m": "بناءً على هذه النتائج"
+    },
+    "refrigeration facilities": {
+      "m": "منشآت حفظ الطعام بالتبريد"
+    },
+    "modern supply chain": {
+      "m": "سلسلة التوريد الحديثة"
+    },
+    "the difference between": {
+      "m": "الفرق بين"
+    },
+    "through education": {
+      "m": "من خلال التعليم"
+    },
+    "within a few years": {
+      "m": "خلال بضع سنوات"
+    },
+    "store food poorly": {
+      "m": "يخزن الطعام بطريقة سيئة"
+    },
+    "misunderstand food labels": {
+      "m": "يفهم بيانات عبوات الطعام بشكل خاطئ"
+    },
+    "be based on": {
+      "m": "يعتمد على"
+    },
+    "be required to": {
+      "m": "يتطلب منه أن"
+    },
+    "throw away": {
+      "m": "يرمي - يتخلص من"
+    },
+    "go down": {
+      "m": "ينخفض"
+    },
+    "confusion (n)": {
+      "m": "التباس - ارتباك"
+    },
+    "generosity (n)": {
+      "m": "كرم"
+    },
+    "leftover (n)": {
+      "m": "طعام متبقٍ"
+    },
+    "recommendation (n)": {
+      "m": "توصية - اقتراح"
+    },
+    "reduce (v)": {
+      "m": "يُقلِّل - يَخفض"
+    },
+    "significantly (adv)": {
+      "m": "بشكل ملحوظ"
+    },
+    "storage (n)": {
+      "m": "تخزين"
+    }
+  }
+}
