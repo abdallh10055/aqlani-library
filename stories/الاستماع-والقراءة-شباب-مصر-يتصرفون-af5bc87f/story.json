@@ -1,0 +1,144 @@
+{
+  "title": "Listening & Reading - Young Egyptians Taking Action",
+  "titleAr": "الاستماع والقراءة - شباب مصر يتصرفون",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "نص القراءة وتدريباته من كتاب المعاصر.",
+  "summary": "نص القراءة وتدريباته من كتاب المعاصر.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Reading Text: Young Egyptians Taking Action for Our Planet",
+      "titleAr": "نص القراءة",
+      "units": [
+        {
+          "t": "Last spring, the Egyptian Youth Environment Network held its annual conference in Cairo. The conference coordinator, Ms. Hana Karim, opened the event by saying that she had never seen so much determination from young Egyptians in all her years of environmental work. She added that the solutions to Egypt’s environmental challenges were already being developed by students and young innovators across the country."
+        },
+        {
+          "t": "One inspiring story came from Omar Taha, an engineering student from Cairo University. He told the audience that his team had designed a low-cost solar water heater that could be installed on ordinary rooftops. He explained that the device could reduce a family’s electricity bill by up to forty percent. When a journalist asked him whether the technology was affordable for lower-income families, Omar replied that the total cost of materials was less than three thousand Egyptian pounds."
+        },
+        {
+          "t": "Another memorable moment came from Farida Mustafa, a sixteen-year-old from Luxor. She said that she had started a Nile clean-up campaign with just five friends and that it had grown to over two hundred volunteers within a year. She warned that the river was changing rapidly and that their generation had a responsibility to protect it. She encouraged everyone to take action, however small, in their local community."
+        },
+        {
+          "t": "As the conference closed, Ms. Karim reminded the delegates that Egypt was specially positioned to lead environmental innovation in Africa. She told the young participants that the decisions their generation made in the coming years would shape the future of the country and the planet."
+        }
+      ]
+    },
+    {
+      "title": "General Exercises on Listening & Reading",
+      "titleAr": "تدريبات على القراءة",
+      "units": [
+        {
+          "t": "Where did the annual conference take place?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Where did the annual conference take place?",
+              "options": [
+                "Luxor",
+                "Cairo",
+                "Alexandria",
+                "Aswan"
+              ],
+              "correctIndex": 1,
+              "answer": "Cairo"
+            }
+          ]
+        },
+        {
+          "t": "Why was the conference significant?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Why was the conference significant?",
+              "options": [
+                "It introduced a new university in Cairo.",
+                "It focused only on electricity prices.",
+                "Young Egyptians were developing practical environmental solutions.",
+                "It announced that all environmental problems had been solved."
+              ],
+              "correctIndex": 2,
+              "answer": "Young Egyptians were developing practical environmental solutions."
+            }
+          ]
+        },
+        {
+          "t": "What main principle is shown by the stories of Omar and Farida?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "What main principle is shown by the stories of Omar and Farida?",
+              "options": [
+                "Young people can make contributions to the environmental work.",
+                "Environmental work should be left only to journalists.",
+                "Technology is more important than protecting rivers.",
+                "Volunteers cannot achieve results without large amounts of money."
+              ],
+              "correctIndex": 0,
+              "answer": "Young people can make contributions to the environmental work."
+            }
+          ]
+        },
+        {
+          "t": "Which headline best suits the passage?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which headline best suits the passage?",
+              "options": [
+                "Young Egyptians Share Environmental Solutions at Cairo Conference.",
+                "University Students Prepare for a Sports Competition for Young People.",
+                "Cairo Families Face Higher Electricity Bills Due to Overuse of Devices.",
+                "Journalists Discuss Travel Plans in Luxor."
+              ],
+              "correctIndex": 0,
+              "answer": "Young Egyptians Share Environmental Solutions at Cairo Conference."
+            }
+          ]
+        },
+        {
+          "t": "Find one detail showing that Farida’s campaign reached people beyond the five friends who started it."
+        },
+        {
+          "t": "Why was Omar’s solar water heater important for ordinary families?"
+        },
+        {
+          "t": "Which example from the conference seems likely to have the greater immediate environmental effect: Omar’s solar water heater or Farida’s Nile clean-up campaign? Give reasons from the passage."
+        },
+        {
+          "t": "Write a short follow-up announcement inviting young people to take one practical environmental action in their local community."
+        },
+        {
+          "t": "Read the information, then decide whether the statement is True (T) or False (F). Justify your answer."
+        },
+        {
+          "t": "1. The conference focused only on adults with long experience in environmental work. (False: it focused on young Egyptians, students and young innovators.)"
+        },
+        {
+          "t": "2. Omar said that the materials for the solar water heater cost less than three hundred Egyptian pounds. (False: he said less than three thousand Egyptian pounds.)"
+        },
+        {
+          "t": "Read the Personal profile, then answer the questions."
+        },
+        {
+          "t": "My neighbours and I usually check the plants along our street every Friday morning. We always remove litter before watering, and we sometimes use compost from fruit and vegetable peelings. The group rarely buys new plastic pots because local cafés donate clean containers. Our routine has made the pavement greener and has encouraged nearby shop owners to care for the small trees."
+        },
+        {
+          "t": "1. Identify two habits the group follows to care for the plants. Explain how one habit supports the environment."
+        },
+        {
+          "t": "2. What effect has the group had on the neighbourhood? Support your answer with details from the profile."
+        }
+      ]
+    }
+  ],
+  "dictionary": {}
+}
