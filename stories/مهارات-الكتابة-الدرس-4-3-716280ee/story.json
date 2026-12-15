@@ -1,0 +1,382 @@
+{
+  "title": "Writing Skills Lesson 4.3",
+  "titleAr": "مهارات الكتابة - الدرس 4.3",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "مهارة الكتابة في الدرس الثالث من الوحدة الرابعة: كتابة المراجعة النقدية (Review) بأجزائها الأربعة وتعبيراتها المفيدة، ثم تدريبات الكتاب ومهامه.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#c0245f",
+  "summary": "ما هي المراجعة النقدية، وأجزاؤها الأربعة (المقدمة، الإيجابيات، السلبيات، الخاتمة) مع التعبيرات المفيدة، ثم 14 سؤالًا و3 مهام كتابة.",
+  "panels": [
+    "translation",
+    "meaning",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "What is a review?",
+      "titleAr": "ما هي المراجعة النقدية؟",
+      "units": [
+        {
+          "t": "A review is a critical evaluation of a subject such as a book, product, service, performance, or piece of writing. Its primary purpose is to provide an informed opinion that helps others decide whether they should engage with that subject or avoid it.",
+          "ar": "المراجعة النقدية تقييم نقدي لموضوع مثل كتاب أو منتج أو خدمة أو عرض أو عمل كتابي. غرضها الأساسي تقديم رأي قائم على المعرفة يساعد الآخرين على تحديد ما إذا كان ينبغي لهم تجربة ذلك الموضوع أو التعامل معه أم تجنبه.",
+          "m": "التعريف: ما هي المراجعة النقدية؟"
+        },
+        {
+          "t": "A review is used to help readers decide whether something is useful, enjoyable, effective, or suitable for them. It gives information, examples, and personal judgement in a balanced and professional way.",
+          "ar": "تستخدم المراجعة لمساعدة القراء على تحديد ما إذا كان الشيء مفيدًا أو ممتعًا أو فعالاً أو مناسبًا لهم. وهي تقدم معلومات وأمثلة وحكمًا شخصيًا بطريقة متوازنة ومهنية.",
+          "m": "الغرض: فيما تُستخدم المراجعة؟"
+        },
+        {
+          "t": "Main parts of a review: Introduction, Positives, Negatives, Conclusion.",
+          "ar": "الأجزاء الرئيسية للمراجعة: المقدمة، الإيجابيات، السلبيات، الخاتمة.",
+          "m": "خريطة الدرس."
+        }
+      ]
+    },
+    {
+      "title": "Main parts of a review",
+      "titleAr": "الأجزاء الرئيسية للمراجعة",
+      "units": [
+        {
+          "t": "Introduction — المقدمة",
+          "ar": "المقدمة: تذكر موضوع المراجعة وتقدم معلومات أساسية عنه، وتوضح الانطباع العام للكاتب في جملة واحدة. الغرض منها تقديم ما تتم مراجعته وتهيئة القارئ لرأي الكاتب. من تعبيراتها: ... is a [type] designed for / At first glance, ... appears to ... / This review looks at ... / Overall, it seems to be ... مثال: At first glance, this learning app appears to be simple, useful, and suitable for teenagers.",
+          "m": "الجزء: Introduction"
+        },
+        {
+          "t": "Positives — الإيجابيات",
+          "ar": "الإيجابيات: تعرض نقاط القوة في الشيء الذي تتم مراجعته، مع أمثلة أو أدلة محددة، وتوضح سبب اعتبار كل نقطة إيجابية. من تعبيراتها: One of its greatest strengths is ... / What makes it particularly impressive is ... / Research has shown that ... / A useful feature is ... / It helps users to ... مثال: One of its greatest strengths is that it helps users access information quickly and stay organized.",
+          "m": "الجزء: Positives"
+        },
+        {
+          "t": "Negatives — السلبيات",
+          "ar": "السلبيات: تناقش نقاط الضعف أو النواقص بإنصاف، ويتجنب الكاتب القسوة الزائدة ويستخدم أسلوبًا متوازنًا ومهنيًا. من تعبيراتها: It is worth noting that ... / However, it is not without its flaws. / On the other hand, ... / A significant drawback is that ... / One limitation is ... مثال: However, it is not without its flaws. Too many notifications can affect users' concentration.",
+          "m": "الجزء: Negatives"
+        },
+        {
+          "t": "Conclusion — الخاتمة",
+          "ar": "الخاتمة: تلخص الحكم العام للكاتب، وتوضح لمن يوصي بالموضوع ولماذا، وتنتهي بجملة أخيرة مؤثرة. من تعبيراتها: Overall, I would recommend ... to ... / In conclusion, ... is suitable for ... / For these reasons, ... / I would not recommend it for ... / It is a good choice for ... مثال: Overall, I would recommend this app to students who want a simple way to organize their study time.",
+          "m": "الجزء: Conclusion"
+        },
+        {
+          "t": "Order matters: introduction, then positive aspects, then negative aspects, then the conclusion.",
+          "ar": "الترتيب مهم: المقدمة، ثم الجوانب الإيجابية، ثم الجوانب السلبية، ثم الخاتمة.",
+          "m": "ملاحظة على البنية."
+        },
+        {
+          "t": "The writer should avoid being too harsh when discussing weaknesses, and should use a balanced, professional tone.",
+          "ar": "على الكاتب أن يتجنب القسوة الزائدة عند مناقشة نقاط الضعف، وأن يستخدم أسلوبًا متوازنًا ومهنيًا.",
+          "m": "ملاحظة على الأسلوب."
+        }
+      ]
+    },
+    {
+      "title": "Exercises on Writing",
+      "titleAr": "تدريبات على الكتابة",
+      "units": [
+        {
+          "t": "What does a review mainly present?",
+          "ar": "المراجعة تقدم حكمًا شخصيًا قائمًا على المعرفة.",
+          "m": "تدريب من الكتاب.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "What does a review mainly present?",
+              "options": [
+                "Complete history of the chosen subject.",
+                "Factual report about the chosen subject.",
+                "Personal judgement of the chosen subject.",
+                "Promotional message for the chosen subject."
+              ],
+              "correctIndex": 2,
+              "answer": "c. Personal judgement of the chosen subject.",
+              "note": "المراجعة تقدم حكمًا شخصيًا قائمًا على المعرفة."
+            }
+          ]
+        },
+        {
+          "t": "What should a good review normally include?",
+          "ar": "المراجعة المتوازنة تجمع نقاط القوة والضعف وتوصية واضحة.",
+          "m": "تدريب من الكتاب.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "What should a good review normally include?",
+              "options": [
+                "Strengths, weaknesses, and a clear recommendation",
+                "Background, dates, and a detailed subject summary",
+                "Prices, features, and a complete technical description",
+                "Titles, names, and every minor subject detail"
+              ],
+              "correctIndex": 0,
+              "answer": "a. Strengths, weaknesses, and a clear recommendation",
+              "note": "المراجعة المتوازنة تجمع نقاط القوة والضعف وتوصية واضحة."
+            }
+          ]
+        },
+        {
+          "t": "What should the introduction of a review do first?",
+          "ar": "المقدمة تذكر الموضوع وتقدم معلومات أساسية.",
+          "m": "تدريب من الكتاب.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "What should the introduction of a review do first?",
+              "options": [
+                "Explain every weakness through several supporting examples",
+                "Give the final judgement and target audience",
+                "Compare all strengths with all limitations",
+                "Name the subject and provide essential background"
+              ],
+              "correctIndex": 3,
+              "answer": "d. Name the subject and provide essential background",
+              "note": "المقدمة تذكر الموضوع وتقدم معلومات أساسية."
+            }
+          ]
+        },
+        {
+          "t": "Which expression introduces a positive aspect?",
+          "ar": "One of its greatest strengths is ... تعبير لعرض نقطة قوة.",
+          "m": "تدريب من الكتاب.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which expression introduces a positive aspect?",
+              "options": [
+                "A significant drawback is that ...",
+                "One of its greatest strengths is ...",
+                "In conclusion, it is suitable for ...",
+                "This review looks closely at ..."
+              ],
+              "correctIndex": 1,
+              "answer": "b. One of its greatest strengths is ...",
+              "note": "One of its greatest strengths is ... تعبير لعرض نقطة قوة."
+            }
+          ]
+        },
+        {
+          "t": "What should the conclusion explain besides who the subject suits?",
+          "ar": "الخاتمة توضح لمن يوصي الكاتب ولماذا.",
+          "m": "تدريب من الكتاب.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "What should the conclusion explain besides who the subject suits?",
+              "options": [
+                "when the writer first discovered it",
+                "where the subject was originally produced",
+                "why the writer recommends it to them",
+                "how the subject was carefully designed"
+              ],
+              "correctIndex": 2,
+              "answer": "c. why the writer recommends it to them",
+              "note": "الخاتمة توضح لمن يوصي الكاتب ولماذا."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence best fits the introduction?",
+          "ar": "جملة انطباع عام مناسبة للمقدمة.",
+          "m": "تدريب من الكتاب.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence best fits the introduction?",
+              "options": [
+                "At first glance, this app appears simple and useful.",
+                "Frequent notifications are a major weakness of this app.",
+                "Research has shown that reminders improve organization.",
+                "Overall, I recommend it to teenage users."
+              ],
+              "correctIndex": 0,
+              "answer": "a. At first glance, this app appears simple and useful.",
+              "note": "جملة انطباع عام مناسبة للمقدمة."
+            }
+          ]
+        },
+        {
+          "t": "What does 'However, it is not without its flaws' introduce?",
+          "ar": "هذا التعبير يفتتح مناقشة نقاط الضعف.",
+          "m": "تدريب من الكتاب.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "What does 'However, it is not without its flaws' introduce?",
+              "options": [
+                "a memorable ending to the whole review",
+                "a detailed example supporting one positive feature",
+                "a brief description of the reviewed subject",
+                "a fair discussion of weaknesses or limitations"
+              ],
+              "correctIndex": 3,
+              "answer": "d. a fair discussion of weaknesses or limitations",
+              "note": "هذا التعبير يفتتح مناقشة نقاط الضعف."
+            }
+          ]
+        },
+        {
+          "t": "Why should positive points include examples or evidence?",
+          "ar": "الأمثلة تثبت أن نقطة القوة حقيقية.",
+          "m": "تدريب من الكتاب.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Why should positive points include examples or evidence?",
+              "options": [
+                "To make the paragraph longer and more detailed",
+                "To show why each strength is genuinely positive",
+                "To avoid expressing the writer's overall judgement",
+                "To replace the writer's opinion with background facts"
+              ],
+              "correctIndex": 1,
+              "answer": "b. To show why each strength is genuinely positive",
+              "note": "الأمثلة تثبت أن نقطة القوة حقيقية."
+            }
+          ]
+        },
+        {
+          "t": "How should a writer discuss weaknesses?",
+          "ar": "الكتاب يطلب أسلوبًا متوازنًا ومهنيًا.",
+          "m": "تدريب من الكتاب.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "How should a writer discuss weaknesses?",
+              "options": [
+                "harsh, critical, and openly dismissive",
+                "uncertain, indirect, and generally unclear",
+                "balanced, fair, and professionally worded",
+                "personal, dramatic, and completely negative"
+              ],
+              "correctIndex": 2,
+              "answer": "c. balanced, fair, and professionally worded",
+              "note": "الكتاب يطلب أسلوبًا متوازنًا ومهنيًا."
+            }
+          ]
+        },
+        {
+          "t": "Which expression is most suitable for a final recommendation?",
+          "ar": "Overall, I would recommend ... تعبير الخاتمة.",
+          "m": "تدريب من الكتاب.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which expression is most suitable for a final recommendation?",
+              "options": [
+                "Overall, I would recommend it to ...",
+                "A useful feature of the app is ...",
+                "It is worth noting that the subject ...",
+                "This review looks carefully at the subject ..."
+              ],
+              "correctIndex": 0,
+              "answer": "a. Overall, I would recommend it to ...",
+              "note": "Overall, I would recommend ... تعبير الخاتمة."
+            }
+          ]
+        },
+        {
+          "t": "Which order correctly organizes the four review parts?",
+          "ar": "الترتيب الصحيح: مقدمة ثم إيجابيات ثم سلبيات ثم خاتمة.",
+          "m": "تدريب من الكتاب.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which order correctly organizes the four review parts?",
+              "options": [
+                "Introduction, conclusion, positive aspects, then negative aspects",
+                "Introduction, positive aspects, negative aspects, conclusion",
+                "Positive aspects, introduction, conclusion, weaknesses",
+                "Negative aspects, positive aspects, introduction, then conclusion"
+              ],
+              "correctIndex": 1,
+              "answer": "b. Introduction, positive aspects, negative aspects, conclusion",
+              "note": "الترتيب الصحيح: مقدمة ثم إيجابيات ثم سلبيات ثم خاتمة."
+            }
+          ]
+        },
+        {
+          "t": "A writer praises several features but gives no examples. What is missing?",
+          "ar": "الناقص هو الأدلة المحددة على نقاط القوة.",
+          "m": "تدريب من الكتاب.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A writer praises several features but gives no examples. What is missing?",
+              "options": [
+                "A memorable final sentence for the whole review",
+                "Essential background information about the subject being reviewed",
+                "A clear statement naming the review's intended audience",
+                "Specific evidence explaining why the strengths are positive"
+              ],
+              "correctIndex": 3,
+              "answer": "d. Specific evidence explaining why the strengths are positive",
+              "note": "الناقص هو الأدلة المحددة على نقاط القوة."
+            }
+          ]
+        },
+        {
+          "t": "A review gives only criticism and no positive points. What does it mainly lack?",
+          "ar": "بدون إيجابيات يفقد الحكم توازنه ومهنيته.",
+          "m": "تدريب من الكتاب.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A review gives only criticism and no positive points. What does it mainly lack?",
+              "options": [
+                "a balanced and professional overall judgement",
+                "a suitable title for the reviewed subject",
+                "a detailed introduction to every minor feature",
+                "a memorable recommendation for a target audience"
+              ],
+              "correctIndex": 0,
+              "answer": "a. a balanced and professional overall judgement",
+              "note": "بدون إيجابيات يفقد الحكم توازنه ومهنيته."
+            }
+          ]
+        },
+        {
+          "t": "A conclusion gives an overall judgement but names no audience. What is missing?",
+          "ar": "الناقص تحديد الجمهور الذي يُوصى له بالموضوع.",
+          "m": "تدريب من الكتاب.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "A conclusion gives an overall judgement but names no audience. What is missing?",
+              "options": [
+                "A summary of the subject's background",
+                "The people the subject is recommended to",
+                "A list of all positive and negative examples",
+                "The evidence supporting the positive points"
+              ],
+              "correctIndex": 1,
+              "answer": "b. The people the subject is recommended to",
+              "note": "الناقص تحديد الجمهور الذي يُوصى له بالموضوع."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Writing tasks",
+      "titleAr": "مهام الكتابة",
+      "units": [
+        {
+          "t": "Task 1: Choose a social media app or digital platform that you have used. Write a text in which you introduce the platform and explain its main purpose. Discuss both its benefits and drawbacks, giving clear examples, and end with an overall judgement and a clear recommendation for the people who may find it suitable. (150-180 words)",
+          "ar": "اختر تطبيق تواصل اجتماعي أو منصة رقمية استخدمتها، وقدّمها واشرح غرضها الأساسي، ثم ناقش فوائدها وعيوبها بأمثلة واضحة، واختم بحكم عام وتوصية واضحة لمن قد تناسبه. نوع النص المناسب: Review.",
+          "m": "مهمة الكتابة الأولى من الكتاب."
+        },
+        {
+          "t": "Task 2: A youth organisation is studying the effects of digital platforms on young people. You have been asked to evaluate a social media app or digital platform of your choice. Write a text with a clear title, introduction, positive findings, negative findings, recommendations, and conclusion. (150-180 words)",
+          "ar": "منظمة شبابية تدرس تأثير المنصات الرقمية على الشباب، وطُلب منك تقييم تطبيق أو منصة تختارها. اكتب نصًا بعنوان واضح ومقدمة ونتائج إيجابية ونتائج سلبية وتوصيات وخاتمة. نوع النص المناسب: Formal report.",
+          "m": "مهمة الكتابة الثانية من الكتاب."
+        },
+        {
+          "t": "Task 3: Some people believe that social media apps make communication and access to information easier. Others argue that they waste time, reduce concentration, and may negatively affect users' well-being. Write a text in which you discuss both views fairly before giving your own opinion. (150-180 words)",
+          "ar": "يرى بعض الناس أن تطبيقات التواصل تسهّل الاتصال والوصول إلى المعلومات، ويرى آخرون أنها تضيع الوقت وتقلل التركيز وقد تؤثر سلبًا في صحة المستخدم. اكتب نصًا تناقش فيه الرأيين بإنصاف قبل أن تعطي رأيك. نوع النص المناسب: Discursive paragraph.",
+          "m": "مهمة الكتابة الثالثة من الكتاب."
+        }
+      ]
+    }
+  ]
+}
