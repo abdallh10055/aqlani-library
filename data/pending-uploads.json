@@ -1,3 +1,22 @@
 {
-  "submissions": []
+  "submissions": [
+    {
+      "id": "كيف-تنقل-وسائل-التواصل-الاجتماعي-الاكتشافات-المصرية-إلى-العا-2fa6068c",
+      "title": "كيف تنقل وسائل التواصل الاجتماعي الاكتشافات المصرية إلى العالم",
+      "titleAr": "كيف تنقل وسائل التواصل الاجتماعي الاكتشافات المصرية إلى العالم",
+      "author": "Ministry of Education",
+      "lang": "en",
+      "type": "prose",
+      "kind": "story",
+      "color": "#2b50e0",
+      "count": 3,
+      "collection": {
+        "mode": "existing",
+        "id": "lesson-4-5-unit-3-تانية-بكالوريا-b536ab29"
+      },
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-15T05:17:33.382Z",
+      "cover": null
+    }
+  ]
 }
