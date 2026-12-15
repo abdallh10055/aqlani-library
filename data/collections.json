@@ -320,7 +320,15 @@
       "cover": "cover.jpg",
       "coverType": "img",
       "createdAt": "2026-12-15T08:33:02.749Z",
-      "parts": []
+      "parts": [
+        {
+          "id": "مفردات-الدرس-5-1-the-climate-crisis-4bb38bb2",
+          "storyId": "مفردات-الدرس-5-1-the-climate-crisis-4bb38bb2",
+          "title": "مفردات الدرس 5.1 - The Climate Crisis",
+          "titleAr": "مفردات الدرس 5.1 - The Climate Crisis",
+          "author": "El-Moasser English - Egyptian Baccalaureate"
+        }
+      ]
     }
   ]
 }
