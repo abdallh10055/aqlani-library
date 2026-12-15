@@ -182,7 +182,15 @@
       "cover": "cover.jpg",
       "coverType": "img",
       "createdAt": "2026-12-15T08:02:44.836Z",
-      "parts": []
+      "parts": [
+        {
+          "id": "مفردات-الدرس-4-2-beyond-the-brand-d16e60a7",
+          "storyId": "مفردات-الدرس-4-2-beyond-the-brand-d16e60a7",
+          "title": "مفردات الدرس 4.2 - Beyond the Brand",
+          "titleAr": "مفردات الدرس 4.2 - Beyond the Brand",
+          "author": "El-Moasser English - Egyptian Baccalaureate"
+        }
+      ]
     },
     {
       "id": "lesson-4-3-unit-4-تانية-بكالوريا-288ce63d",
