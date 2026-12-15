@@ -670,6 +670,21 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-15T08:07:08.002Z",
       "cover": "cover.jpg"
+    },
+    {
+      "id": "الاستماع-والقراءة-الدرس-4-3-7a12fe95",
+      "title": "الاستماع والقراءة - الدرس 4.3",
+      "titleAr": "الاستماع والقراءة - الدرس 4.3",
+      "author": "El-Moasser English - Egyptian Baccalaureate",
+      "lang": "en",
+      "type": "prose",
+      "kind": "story",
+      "color": "#b3541e",
+      "count": 6,
+      "collection": null,
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-15T08:07:28.079Z",
+      "cover": "cover.jpg"
     }
   ]
 }
