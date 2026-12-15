@@ -1,0 +1,954 @@
+{
+  "title": "Vocabulary Lesson 5.1",
+  "titleAr": "مفردات الدرس 5.1 - The Climate Crisis",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "المفردات الرئيسية والمهمة والتعريفات والمرادفات والمتضادات من الصفحات 394 و397–398.",
+  "summary": "المفردات الرئيسية والمهمة والتعريفات والمرادفات والمتضادات من الصفحات 394 و397–398.",
+  "lang": "en",
+  "type": "poetry",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "meaning"
+  ],
+  "chapters": [
+    {
+      "title": "Key Vocabulary",
+      "titleAr": "المفردات الرئيسية",
+      "units": [
+        {
+          "v": [
+            "acidification (n)",
+            "تحمّض - تحميض"
+          ],
+          "m": "تحمّض - تحميض"
+        },
+        {
+          "v": [
+            "alarming (adj)",
+            "مزعج - مقلق"
+          ],
+          "m": "مزعج - مقلق"
+        },
+        {
+          "v": [
+            "alarming rate (n)",
+            "معدل مقلق"
+          ],
+          "m": "معدل مقلق"
+        },
+        {
+          "v": [
+            "biodiversity (n)",
+            "تنوع حيوي"
+          ],
+          "m": "تنوع حيوي"
+        },
+        {
+          "v": [
+            "bleaching (n)",
+            "فقدان اللون وتحوله إلى الأبيض"
+          ],
+          "m": "فقدان اللون وتحوله إلى الأبيض"
+        },
+        {
+          "v": [
+            "consensus (n)",
+            "إجماع / اتفاق عام"
+          ],
+          "m": "إجماع / اتفاق عام"
+        },
+        {
+          "v": [
+            "fertile (adj)",
+            "خصب"
+          ],
+          "m": "خصب"
+        },
+        {
+          "v": [
+            "fraction (n)",
+            "جزء صغير - كسر"
+          ],
+          "m": "جزء صغير - كسر"
+        },
+        {
+          "v": [
+            "hurricane (n)",
+            "إعصار"
+          ],
+          "m": "إعصار"
+        },
+        {
+          "v": [
+            "intensity (n)",
+            "شدة"
+          ],
+          "m": "شدة"
+        },
+        {
+          "v": [
+            "rate (n)",
+            "معدل - نسبة"
+          ],
+          "m": "معدل - نسبة"
+        },
+        {
+          "v": [
+            "threat (n)",
+            "تهديد"
+          ],
+          "m": "تهديد"
+        }
+      ]
+    },
+    {
+      "title": "Important Vocabulary",
+      "titleAr": "مفردات مهمة",
+      "units": [
+        {
+          "v": [
+            "adaptation (n)",
+            "تكيف"
+          ],
+          "m": "تكيف"
+        },
+        {
+          "v": [
+            "agriculture (n)",
+            "الزراعة"
+          ],
+          "m": "الزراعة"
+        },
+        {
+          "v": [
+            "Arctic (n)",
+            "القطب الشمالي"
+          ],
+          "m": "القطب الشمالي"
+        },
+        {
+          "v": [
+            "advocacy (n)",
+            "تأييد"
+          ],
+          "m": "تأييد"
+        },
+        {
+          "v": [
+            "atmosphere (n)",
+            "الغلاف الجوي"
+          ],
+          "m": "الغلاف الجوي"
+        },
+        {
+          "v": [
+            "carbon dioxide (n)",
+            "ثاني أكسيد الكربون"
+          ],
+          "m": "ثاني أكسيد الكربون"
+        },
+        {
+          "v": [
+            "climate crisis (n)",
+            "أزمة المناخ"
+          ],
+          "m": "أزمة المناخ"
+        },
+        {
+          "v": [
+            "climate change (n)",
+            "تغير المناخ"
+          ],
+          "m": "تغير المناخ"
+        },
+        {
+          "v": [
+            "coastal (adj)",
+            "ساحلي"
+          ],
+          "m": "ساحلي"
+        },
+        {
+          "v": [
+            "community (n)",
+            "مجتمع محلي"
+          ],
+          "m": "مجتمع محلي"
+        },
+        {
+          "v": [
+            "consequence (n)",
+            "نتيجة"
+          ],
+          "m": "نتيجة"
+        },
+        {
+          "v": [
+            "contribute (v)",
+            "يساهم"
+          ],
+          "m": "يساهم"
+        },
+        {
+          "v": [
+            "countless (adj)",
+            "لا تعد ولا تحصى"
+          ],
+          "m": "لا تعد ولا تحصى"
+        },
+        {
+          "v": [
+            "crop yields (n)",
+            "إنتاجية المحاصيل"
+          ],
+          "m": "إنتاجية المحاصيل"
+        },
+        {
+          "v": [
+            "damage (v)",
+            "يدمر - يلحق ضررًا"
+          ],
+          "m": "يدمر - يلحق ضررًا"
+        },
+        {
+          "v": [
+            "determine (v)",
+            "يحدد"
+          ],
+          "m": "يحدد"
+        },
+        {
+          "v": [
+            "disaster (n)",
+            "كارثة"
+          ],
+          "m": "كارثة"
+        },
+        {
+          "v": [
+            "disastrous (adj)",
+            "كارثي"
+          ],
+          "m": "كارثي"
+        },
+        {
+          "v": [
+            "drought (n)",
+            "جفاف"
+          ],
+          "m": "جفاف"
+        },
+        {
+          "v": [
+            "economic cost",
+            "تكلفة اقتصادية"
+          ],
+          "m": "تكلفة اقتصادية"
+        },
+        {
+          "v": [
+            "ecosystem (n)",
+            "نظام بيئي"
+          ],
+          "m": "نظام بيئي"
+        },
+        {
+          "v": [
+            "emission (n)",
+            "انبعاث"
+          ],
+          "m": "انبعاث"
+        },
+        {
+          "v": [
+            "extreme (adj)",
+            "شديد - متطرف"
+          ],
+          "m": "شديد - متطرف"
+        },
+        {
+          "v": [
+            "flood (n)",
+            "فيضان"
+          ],
+          "m": "فيضان"
+        },
+        {
+          "v": [
+            "frequent (adj)",
+            "متكرر"
+          ],
+          "m": "متكرر"
+        },
+        {
+          "v": [
+            "generation (n)",
+            "جيل"
+          ],
+          "m": "جيل"
+        },
+        {
+          "v": [
+            "global (adj)",
+            "عالمي"
+          ],
+          "m": "عالمي"
+        },
+        {
+          "v": [
+            "glacier (n)",
+            "نهر جليدي"
+          ],
+          "m": "نهر جليدي"
+        },
+        {
+          "v": [
+            "greenhouse effect (n)",
+            "الاحتباس الحراري"
+          ],
+          "m": "الاحتباس الحراري"
+        },
+        {
+          "v": [
+            "habitat (n)",
+            "موطن طبيعي"
+          ],
+          "m": "موطن طبيعي"
+        },
+        {
+          "v": [
+            "harvest (n)",
+            "محصول"
+          ],
+          "m": "محصول"
+        },
+        {
+          "v": [
+            "ice sheet (n)",
+            "غطاء جليدي"
+          ],
+          "m": "غطاء جليدي"
+        },
+        {
+          "v": [
+            "innovative (adj)",
+            "مبتكر - إبداعي"
+          ],
+          "m": "مبتكر - إبداعي"
+        },
+        {
+          "v": [
+            "insecurity (n)",
+            "انعدام الأمان"
+          ],
+          "m": "انعدام الأمان"
+        },
+        {
+          "v": [
+            "irreversible (adj)",
+            "لا رجعة فيه"
+          ],
+          "m": "لا رجعة فيه"
+        },
+        {
+          "v": [
+            "immediate (adj)",
+            "فوري"
+          ],
+          "m": "فوري"
+        },
+        {
+          "v": [
+            "island nation (n)",
+            "دولة جزرية"
+          ],
+          "m": "دولة جزرية"
+        },
+        {
+          "v": [
+            "low-lying (adj)",
+            "منخفض"
+          ],
+          "m": "منخفض"
+        },
+        {
+          "v": [
+            "mass extinction (n)",
+            "انقراض جماعي"
+          ],
+          "m": "انقراض جماعي"
+        },
+        {
+          "v": [
+            "melt (v)",
+            "يذوب - يذيب"
+          ],
+          "m": "يذوب - يذيب"
+        },
+        {
+          "v": [
+            "narrow (v)",
+            "يضيق"
+          ],
+          "m": "يضيق"
+        },
+        {
+          "v": [
+            "occur (v)",
+            "يحدث"
+          ],
+          "m": "يحدث"
+        },
+        {
+          "v": [
+            "preindustrial (adj)",
+            "قبل عصر الصناعة"
+          ],
+          "m": "قبل عصر الصناعة"
+        },
+        {
+          "v": [
+            "preparedness (n)",
+            "الاستعداد - التأهب"
+          ],
+          "m": "الاستعداد - التأهب"
+        },
+        {
+          "v": [
+            "radiation (n)",
+            "إشعاع"
+          ],
+          "m": "إشعاع"
+        },
+        {
+          "v": [
+            "rainfall pattern (n)",
+            "نمط سقوط المطر"
+          ],
+          "m": "نمط سقوط المطر"
+        },
+        {
+          "v": [
+            "rapid (adj)",
+            "سريع"
+          ],
+          "m": "سريع"
+        },
+        {
+          "v": [
+            "release (v)",
+            "يطلق"
+          ],
+          "m": "يطلق"
+        },
+        {
+          "v": [
+            "scientific (adj)",
+            "علمي"
+          ],
+          "m": "علمي"
+        },
+        {
+          "v": [
+            "sea level (n)",
+            "مستوى سطح البحر"
+          ],
+          "m": "مستوى سطح البحر"
+        },
+        {
+          "v": [
+            "severe (adj)",
+            "شديد"
+          ],
+          "m": "شديد"
+        },
+        {
+          "v": [
+            "shift (v)",
+            "يتغير - ينتقل"
+          ],
+          "m": "يتغير - ينتقل"
+        },
+        {
+          "v": [
+            "solar (adj)",
+            "شمسي"
+          ],
+          "m": "شمسي"
+        },
+        {
+          "v": [
+            "struggle (v)",
+            "يكافح"
+          ],
+          "m": "يكافح"
+        },
+        {
+          "v": [
+            "sustain (v)",
+            "يحافظ على - يستمر في دعم"
+          ],
+          "m": "يحافظ على - يستمر في دعم"
+        },
+        {
+          "v": [
+            "trap (v)",
+            "يحبس - يحتجز"
+          ],
+          "m": "يحبس - يحتجز"
+        },
+        {
+          "v": [
+            "urgent (adj)",
+            "عاجل"
+          ],
+          "m": "عاجل"
+        },
+        {
+          "v": [
+            "wildfire (n)",
+            "حريق غابات"
+          ],
+          "m": "حريق غابات"
+        }
+      ]
+    },
+    {
+      "title": "Definitions",
+      "titleAr": "التعريفات",
+      "units": [
+        {
+          "v": [
+            "acidification",
+            "تحمّض - تحميض"
+          ],
+          "m": "the process of becoming more acidic"
+        },
+        {
+          "v": [
+            "alarming rate",
+            "معدل مقلق"
+          ],
+          "m": "a speed or level that causes worry because it is increasing quickly"
+        },
+        {
+          "v": [
+            "biodiversity",
+            "تنوع حيوي"
+          ],
+          "m": "the variety of plant and animal life"
+        },
+        {
+          "v": [
+            "bleaching",
+            "فقدان اللون وتحوله إلى الأبيض"
+          ],
+          "m": "the process of losing color"
+        },
+        {
+          "v": [
+            "consensus",
+            "إجماع / اتفاق عام"
+          ],
+          "m": "general agreement among a group of people"
+        },
+        {
+          "v": [
+            "fertile",
+            "خصب"
+          ],
+          "m": "able to produce many plants or crops"
+        },
+        {
+          "v": [
+            "fraction",
+            "جزء صغير - كسر"
+          ],
+          "m": "a small part or amount of something"
+        },
+        {
+          "v": [
+            "hurricanes",
+            "إعصار"
+          ],
+          "m": "very strong storms with powerful winds"
+        },
+        {
+          "v": [
+            "intensity",
+            "شدة"
+          ],
+          "m": "the strength or degree of something"
+        }
+      ]
+    },
+    {
+      "title": "Synonyms",
+      "titleAr": "المترادفات",
+      "units": [
+        {
+          "v": [
+            "acidification",
+            "تحمّض - تحميض"
+          ],
+          "m": "increasing acidity, growing acidity"
+        },
+        {
+          "v": [
+            "alarming rate",
+            "معدل مقلق"
+          ],
+          "m": "worrying speed, dangerous rate"
+        },
+        {
+          "v": [
+            "biodiversity",
+            "تنوع حيوي"
+          ],
+          "m": "biological diversity, variety of species"
+        },
+        {
+          "v": [
+            "bleaching",
+            "فقدان اللون وتحوله إلى الأبيض"
+          ],
+          "m": "loss of color, whitening"
+        },
+        {
+          "v": [
+            "consensus",
+            "إجماع / اتفاق عام"
+          ],
+          "m": "agreement, shared view"
+        },
+        {
+          "v": [
+            "fertile",
+            "خصب"
+          ],
+          "m": "productive, rich"
+        },
+        {
+          "v": [
+            "fraction",
+            "جزء صغير - كسر"
+          ],
+          "m": "small part, portion"
+        },
+        {
+          "v": [
+            "hurricane",
+            "إعصار"
+          ],
+          "m": "cyclone, violent storm"
+        },
+        {
+          "v": [
+            "intensity",
+            "شدة"
+          ],
+          "m": "strength, force"
+        }
+      ]
+    },
+    {
+      "title": "Antonyms",
+      "titleAr": "المتضادات",
+      "units": [
+        {
+          "v": [
+            "alarming rate",
+            "معدل مقلق"
+          ],
+          "m": "safe rate, stable rate"
+        },
+        {
+          "v": [
+            "biodiversity",
+            "تنوع حيوي"
+          ],
+          "m": "uniformity, homogeneity"
+        },
+        {
+          "v": [
+            "bleaching",
+            "فقدان اللون وتحوله إلى الأبيض"
+          ],
+          "m": "coloring, pigmentation"
+        },
+        {
+          "v": [
+            "consensus",
+            "إجماع / اتفاق عام"
+          ],
+          "m": "disagreement, dispute"
+        },
+        {
+          "v": [
+            "fertile",
+            "خصب"
+          ],
+          "m": "dry, barren"
+        },
+        {
+          "v": [
+            "fraction",
+            "جزء صغير - كسر"
+          ],
+          "m": "whole"
+        },
+        {
+          "v": [
+            "intensity",
+            "شدة"
+          ],
+          "m": "weakness, mildness"
+        }
+      ]
+    }
+  ],
+  "dictionary": {
+    "acidification (n)": {
+      "m": "تحمّض - تحميض"
+    },
+    "alarming (adj)": {
+      "m": "مزعج - مقلق"
+    },
+    "alarming rate (n)": {
+      "m": "معدل مقلق"
+    },
+    "biodiversity (n)": {
+      "m": "تنوع حيوي"
+    },
+    "bleaching (n)": {
+      "m": "فقدان اللون وتحوله إلى الأبيض"
+    },
+    "consensus (n)": {
+      "m": "إجماع / اتفاق عام"
+    },
+    "fertile (adj)": {
+      "m": "خصب"
+    },
+    "fraction (n)": {
+      "m": "جزء صغير - كسر"
+    },
+    "hurricane (n)": {
+      "m": "إعصار"
+    },
+    "intensity (n)": {
+      "m": "شدة"
+    },
+    "rate (n)": {
+      "m": "معدل - نسبة"
+    },
+    "threat (n)": {
+      "m": "تهديد"
+    },
+    "adaptation (n)": {
+      "m": "تكيف"
+    },
+    "agriculture (n)": {
+      "m": "الزراعة"
+    },
+    "Arctic (n)": {
+      "m": "القطب الشمالي"
+    },
+    "advocacy (n)": {
+      "m": "تأييد"
+    },
+    "atmosphere (n)": {
+      "m": "الغلاف الجوي"
+    },
+    "carbon dioxide (n)": {
+      "m": "ثاني أكسيد الكربون"
+    },
+    "climate crisis (n)": {
+      "m": "أزمة المناخ"
+    },
+    "climate change (n)": {
+      "m": "تغير المناخ"
+    },
+    "coastal (adj)": {
+      "m": "ساحلي"
+    },
+    "community (n)": {
+      "m": "مجتمع محلي"
+    },
+    "consequence (n)": {
+      "m": "نتيجة"
+    },
+    "contribute (v)": {
+      "m": "يساهم"
+    },
+    "countless (adj)": {
+      "m": "لا تعد ولا تحصى"
+    },
+    "crop yields (n)": {
+      "m": "إنتاجية المحاصيل"
+    },
+    "damage (v)": {
+      "m": "يدمر - يلحق ضررًا"
+    },
+    "determine (v)": {
+      "m": "يحدد"
+    },
+    "disaster (n)": {
+      "m": "كارثة"
+    },
+    "disastrous (adj)": {
+      "m": "كارثي"
+    },
+    "drought (n)": {
+      "m": "جفاف"
+    },
+    "economic cost": {
+      "m": "تكلفة اقتصادية"
+    },
+    "ecosystem (n)": {
+      "m": "نظام بيئي"
+    },
+    "emission (n)": {
+      "m": "انبعاث"
+    },
+    "extreme (adj)": {
+      "m": "شديد - متطرف"
+    },
+    "flood (n)": {
+      "m": "فيضان"
+    },
+    "frequent (adj)": {
+      "m": "متكرر"
+    },
+    "generation (n)": {
+      "m": "جيل"
+    },
+    "global (adj)": {
+      "m": "عالمي"
+    },
+    "glacier (n)": {
+      "m": "نهر جليدي"
+    },
+    "greenhouse effect (n)": {
+      "m": "الاحتباس الحراري"
+    },
+    "habitat (n)": {
+      "m": "موطن طبيعي"
+    },
+    "harvest (n)": {
+      "m": "محصول"
+    },
+    "ice sheet (n)": {
+      "m": "غطاء جليدي"
+    },
+    "innovative (adj)": {
+      "m": "مبتكر - إبداعي"
+    },
+    "insecurity (n)": {
+      "m": "انعدام الأمان"
+    },
+    "irreversible (adj)": {
+      "m": "لا رجعة فيه"
+    },
+    "immediate (adj)": {
+      "m": "فوري"
+    },
+    "island nation (n)": {
+      "m": "دولة جزرية"
+    },
+    "low-lying (adj)": {
+      "m": "منخفض"
+    },
+    "mass extinction (n)": {
+      "m": "انقراض جماعي"
+    },
+    "melt (v)": {
+      "m": "يذوب - يذيب"
+    },
+    "narrow (v)": {
+      "m": "يضيق"
+    },
+    "occur (v)": {
+      "m": "يحدث"
+    },
+    "preindustrial (adj)": {
+      "m": "قبل عصر الصناعة"
+    },
+    "preparedness (n)": {
+      "m": "الاستعداد - التأهب"
+    },
+    "radiation (n)": {
+      "m": "إشعاع"
+    },
+    "rainfall pattern (n)": {
+      "m": "نمط سقوط المطر"
+    },
+    "rapid (adj)": {
+      "m": "سريع"
+    },
+    "release (v)": {
+      "m": "يطلق"
+    },
+    "scientific (adj)": {
+      "m": "علمي"
+    },
+    "sea level (n)": {
+      "m": "مستوى سطح البحر"
+    },
+    "severe (adj)": {
+      "m": "شديد"
+    },
+    "shift (v)": {
+      "m": "يتغير - ينتقل"
+    },
+    "solar (adj)": {
+      "m": "شمسي"
+    },
+    "struggle (v)": {
+      "m": "يكافح"
+    },
+    "sustain (v)": {
+      "m": "يحافظ على - يستمر في دعم"
+    },
+    "trap (v)": {
+      "m": "يحبس - يحتجز"
+    },
+    "urgent (adj)": {
+      "m": "عاجل"
+    },
+    "wildfire (n)": {
+      "m": "حريق غابات"
+    },
+    "acidification": {
+      "m": "تحمّض - تحميض"
+    },
+    "alarming rate": {
+      "m": "معدل مقلق"
+    },
+    "biodiversity": {
+      "m": "تنوع حيوي"
+    },
+    "bleaching": {
+      "m": "فقدان اللون وتحوله إلى الأبيض"
+    },
+    "consensus": {
+      "m": "إجماع / اتفاق عام"
+    },
+    "fertile": {
+      "m": "خصب"
+    },
+    "fraction": {
+      "m": "جزء صغير - كسر"
+    },
+    "hurricanes": {
+      "m": "إعصار"
+    },
+    "intensity": {
+      "m": "شدة"
+    },
+    "hurricane": {
+      "m": "إعصار"
+    }
+  }
+}
