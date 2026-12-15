@@ -1,0 +1,1086 @@
+{
+  "title": "Cause and Effect Structures",
+  "titleAr": "الكتابة العملية - السبب والنتيجة",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "قواعد وتدريبات التعبير عن السبب والنتيجة من الصفحات 407–414.",
+  "summary": "قواعد وتدريبات التعبير عن السبب والنتيجة من الصفحات 407–414.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Because of / owing to / due to",
+      "titleAr": "بسبب",
+      "units": [
+        {
+          "t": "Because of / due to / owing to / thanks to + noun, noun phrase, gerund or gerund phrase."
+        },
+        {
+          "t": "Due to the heat, crops failed."
+        },
+        {
+          "t": "Because of rising temperatures, ice is melting."
+        },
+        {
+          "t": "Owing to changing rainfall patterns, crop production is falling."
+        },
+        {
+          "t": "Thanks to your support, I overcame my problems."
+        },
+        {
+          "t": "Because of heavy traffic, I was late for school. = I was late for school because of heavy traffic."
+        },
+        {
+          "t": "✗ Due to the heat was extreme, crops failed. ✓ Due to extreme heat, crops failed."
+        },
+        {
+          "t": "Thanks to is used in a positive context."
+        }
+      ]
+    },
+    {
+      "title": "Because / since / as",
+      "titleAr": "لأن - حيث أن",
+      "units": [
+        {
+          "t": "Because / since / as + subject + verb (full clause)."
+        },
+        {
+          "t": "Because the ice melts, seas rise."
+        },
+        {
+          "t": "Since habitats shift, many species struggle to adapt."
+        },
+        {
+          "t": "As temperatures rise, extreme weather becomes more severe."
+        },
+        {
+          "t": "Because it was raining, we stayed at home. = We stayed at home because it was raining."
+        },
+        {
+          "t": "✗ Because of temperatures rise, storms become stronger. ✓ Because temperatures rise, storms become stronger."
+        },
+        {
+          "t": "He hasn't called me since Ramadan started. = He hasn't called me since Ramadan."
+        }
+      ]
+    },
+    {
+      "title": "As a result / as a consequence",
+      "titleAr": "نتيجة لذلك",
+      "units": [
+        {
+          "t": "Cause sentence. As a result / As a consequence, + effect sentence."
+        },
+        {
+          "t": "Ice sheets are melting. As a result, sea levels are rising."
+        },
+        {
+          "t": "Fossil fuels release carbon dioxide. As a consequence, heat is trapped in the atmosphere."
+        },
+        {
+          "t": "Ice is melting fast. Sea levels are rising as a result."
+        },
+        {
+          "t": "Effect sentence + as a result of / as a consequence of + noun / gerund."
+        },
+        {
+          "t": "Crops failed as a result of extreme heat."
+        },
+        {
+          "t": "Sea levels are rising as a consequence of melting ice."
+        },
+        {
+          "t": "As a result of the ice melting fast, sea levels are rising. = Sea levels are rising as a result of the ice melting fast."
+        },
+        {
+          "t": "Use a comma after as a result or as a consequence at the beginning of the second sentence."
+        }
+      ]
+    },
+    {
+      "title": "Therefore / consequently",
+      "titleAr": "لذلك / ومن ثم",
+      "units": [
+        {
+          "t": "Cause sentence. Therefore / Consequently, + effect sentence."
+        },
+        {
+          "t": "Temperatures are rising. Therefore, action is urgent."
+        },
+        {
+          "t": "Floods destroy harvests. Consequently, food security is threatened."
+        },
+        {
+          "t": "It rained heavily. Therefore, the match was cancelled. = The match was cancelled because it rained heavily."
+        },
+        {
+          "t": "Use a comma after Therefore or Consequently at the start of a new sentence."
+        },
+        {
+          "t": "Cause sentence. That's why + effect sentence. No comma follows That's why."
+        },
+        {
+          "t": "Ice melts. That's why sea levels are rising."
+        }
+      ]
+    },
+    {
+      "title": "So",
+      "titleAr": "لذلك",
+      "units": [
+        {
+          "t": "Cause sentence, so + effect sentence."
+        },
+        {
+          "t": "Temperatures are rising, so ice is melting faster."
+        },
+        {
+          "t": "Rainfall patterns are changing, so crop production is falling."
+        },
+        {
+          "t": "Ice is melting fast, so sea levels are rising."
+        },
+        {
+          "t": "The ice is melting fast. So, sea levels are rising."
+        },
+        {
+          "t": "Ice is melting fast, so sea levels are rising. (result)"
+        },
+        {
+          "t": "We must act now so that future generations can inherit a safe planet. (purpose)"
+        }
+      ]
+    },
+    {
+      "title": "Lead to / result in / cause",
+      "titleAr": "يؤدي إلى",
+      "units": [
+        {
+          "t": "Lead(s) to / result(s) in / cause(s) + noun phrase / gerund phrase."
+        },
+        {
+          "t": "Rising temperature leads to melting ice."
+        },
+        {
+          "t": "Ocean warming results in coral bleaching."
+        },
+        {
+          "t": "Extreme heat causes crop failure."
+        },
+        {
+          "t": "Poor sleep leads to tiredness. = Poor sleep causes tiredness."
+        },
+        {
+          "t": "✗ Rising temperatures lead to ice melts. ✓ Rising temperatures lead to melting ice."
+        }
+      ]
+    },
+    {
+      "title": "Getting Started & Special Cases",
+      "titleAr": "تدريبات البداية والحالات الخاصة",
+      "units": [
+        {
+          "t": "The metro was crowded ............ the rush hour.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The metro was crowded ............ the rush hour.",
+              "options": [
+                "because",
+                "so",
+                "because of",
+                "therefore"
+              ],
+              "correctIndex": 2,
+              "answer": "because of"
+            }
+          ]
+        },
+        {
+          "t": "The metro was crowded ............ it was the rush hour.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The metro was crowded ............ it was the rush hour.",
+              "options": [
+                "because of",
+                "so",
+                "because",
+                "therefore"
+              ],
+              "correctIndex": 2,
+              "answer": "because"
+            }
+          ]
+        },
+        {
+          "t": "............ the temperature was very high, many people avoided walking at noon.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "............ the temperature was very high, many people avoided walking at noon.",
+              "options": [
+                "Because of",
+                "Since",
+                "Due to",
+                "As a result of"
+              ],
+              "correctIndex": 1,
+              "answer": "Since"
+            }
+          ]
+        },
+        {
+          "t": "The electricity went off, ............ the bakery closed early.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The electricity went off, ............ the bakery closed early.",
+              "options": [
+                "because",
+                "due to",
+                "owing to",
+                "so"
+              ],
+              "correctIndex": 3,
+              "answer": "so"
+            }
+          ]
+        },
+        {
+          "t": "The new warning system worked well. ............, fewer drivers entered the flooded road.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The new warning system worked well. ............, fewer drivers entered the flooded road.",
+              "options": [
+                "Because",
+                "As a result",
+                "As a result of",
+                "Because of"
+              ],
+              "correctIndex": 1,
+              "answer": "As a result"
+            }
+          ]
+        },
+        {
+          "t": "............ better street lighting, fewer accidents happened at night.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "............ better street lighting, fewer accidents happened at night.",
+              "options": [
+                "Because",
+                "As a consequence",
+                "Thanks to",
+                "Consequently"
+              ],
+              "correctIndex": 2,
+              "answer": "Thanks to"
+            }
+          ]
+        },
+        {
+          "t": "Plastic waste in drains can ............ street flooding.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Plastic waste in drains can ............ street flooding.",
+              "options": [
+                "because",
+                "cause",
+                "lead to",
+                "b & c"
+              ],
+              "correctIndex": 3,
+              "answer": "b & c"
+            }
+          ]
+        },
+        {
+          "t": "Plastic waste in drains can ............ streets to flood.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Plastic waste in drains can ............ streets to flood.",
+              "options": [
+                "because",
+                "cause",
+                "lead to",
+                "b & c"
+              ],
+              "correctIndex": 1,
+              "answer": "cause"
+            }
+          ]
+        },
+        {
+          "t": "............ the sea became rough, fishing boats stayed in port.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "............ the sea became rough, fishing boats stayed in port.",
+              "options": [
+                "Since",
+                "Because of",
+                "Due to",
+                "As a result of"
+              ],
+              "correctIndex": 0,
+              "answer": "Since"
+            }
+          ]
+        },
+        {
+          "t": "............ the rough sea, fishing boats stayed in port.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "............ the rough sea, fishing boats stayed in port.",
+              "options": [
+                "Since",
+                "Because of",
+                "Due to",
+                "b & c"
+              ],
+              "correctIndex": 3,
+              "answer": "b & c"
+            }
+          ]
+        },
+        {
+          "t": "The factory reduced its smoke. ............, the air nearby became cleaner.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The factory reduced its smoke. ............, the air nearby became cleaner.",
+              "options": [
+                "Therefore",
+                "Due to",
+                "Because",
+                "Because of"
+              ],
+              "correctIndex": 0,
+              "answer": "Therefore"
+            }
+          ]
+        },
+        {
+          "t": "They moved to a cooler room ............ the air conditioner broke down.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "They moved to a cooler room ............ the air conditioner broke down.",
+              "options": [
+                "because of",
+                "due to",
+                "owing to",
+                "because"
+              ],
+              "correctIndex": 3,
+              "answer": "because"
+            }
+          ]
+        },
+        {
+          "t": "They moved patients to a cooler room ............ the broken air conditioner.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "They moved patients to a cooler room ............ the broken air conditioner.",
+              "options": [
+                "because",
+                "because of",
+                "so",
+                "therefore"
+              ],
+              "correctIndex": 1,
+              "answer": "because of"
+            }
+          ]
+        },
+        {
+          "t": "The delivery arrived late ............ heavy traffic on the street.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The delivery arrived late ............ heavy traffic on the street.",
+              "options": [
+                "because",
+                "thanks to",
+                "therefore",
+                "due to"
+              ],
+              "correctIndex": 3,
+              "answer": "due to"
+            }
+          ]
+        },
+        {
+          "t": "Heavy traffic blocked the street, ............ the delivery arrived late.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Heavy traffic blocked the street, ............ the delivery arrived late.",
+              "options": [
+                "because",
+                "so",
+                "owing to",
+                "as a result of"
+              ],
+              "correctIndex": 1,
+              "answer": "so"
+            }
+          ]
+        },
+        {
+          "t": "The online payment failed. ............, several customers paid in cash.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The online payment failed. ............, several customers paid in cash.",
+              "options": [
+                "Consequently",
+                "Due to",
+                "Because of",
+                "Since"
+              ],
+              "correctIndex": 0,
+              "answer": "Consequently"
+            }
+          ]
+        },
+        {
+          "t": "The outdoor area was closed ............ the strong wind damaging the café sign.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The outdoor area was closed ............ the strong wind damaging the café sign.",
+              "options": [
+                "because of",
+                "therefore",
+                "as a consequence",
+                "so"
+              ],
+              "correctIndex": 0,
+              "answer": "because of"
+            }
+          ]
+        },
+        {
+          "t": "............ the phone battery was weak, the driver could not call for help.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "............ the phone battery was weak, the driver could not call for help.",
+              "options": [
+                "Because",
+                "Because of",
+                "So",
+                "Therefore"
+              ],
+              "correctIndex": 0,
+              "answer": "Because"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Check your Understanding",
+      "titleAr": "تحقق من فهمك",
+      "units": [
+        {
+          "t": "Which sentence correctly changes the clause into a noun phrase?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence correctly changes the clause into a noun phrase?",
+              "options": [
+                "Because of the internet was slow, the lesson stopped.",
+                "Due to the internet was slow, the lesson stopped.",
+                "Because of the slow internet, the lesson stopped.",
+                "So the internet was slow, the lesson stopped."
+              ],
+              "correctIndex": 2,
+              "answer": "Because of the slow internet, the lesson stopped."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence keeps the same meaning as: “The tunnel was closed because water filled the road.”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence keeps the same meaning as: “The tunnel was closed because water filled the road.”?",
+              "options": [
+                "Water filled the road because the tunnel was closed.",
+                "Water filled the road, so the tunnel was closed.",
+                "The tunnel was closed, so water filled the road.",
+                "Because the tunnel was closed, water filled the road."
+              ],
+              "correctIndex": 1,
+              "answer": "Water filled the road, so the tunnel was closed."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence correctly and formally shows the result?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence correctly and formally shows the result?",
+              "options": [
+                "The smoke increased because visibility decreased.",
+                "Due to the smoke increased, visibility decreased.",
+                "The smoke increased as a result of visibility decreased.",
+                "The smoke increased. Consequently, visibility decreased."
+              ],
+              "correctIndex": 3,
+              "answer": "The smoke increased. Consequently, visibility decreased."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence uses “thanks to” most appropriately?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence uses “thanks to” most appropriately?",
+              "options": [
+                "Thanks to the gas leak, residents left the building.",
+                "Thanks to the road accident, traffic stopped for hours.",
+                "Thanks to the quick ambulance response, the injured man survived.",
+                "Thanks to the power cut, the surgery was delayed."
+              ],
+              "correctIndex": 2,
+              "answer": "Thanks to the quick ambulance response, the injured man survived."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence correctly uses as a result of?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence correctly uses as a result of?",
+              "options": [
+                "The boats returned as a result of the rough sea.",
+                "The boats returned as a result the rough sea.",
+                "As a result of the sea became rough, the boats returned.",
+                "The boats returned as a result of because the sea was rough."
+              ],
+              "correctIndex": 0,
+              "answer": "The boats returned as a result of the rough sea."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence correctly uses result in?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence correctly uses result in?",
+              "options": [
+                "The blocked drain resulted in street flooding.",
+                "The blocked drain resulted in street flooded.",
+                "The blocked drain resulted in the street was flooded.",
+                "The blocked drain resulted because street flooding."
+              ],
+              "correctIndex": 0,
+              "answer": "The blocked drain resulted in street flooding."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence avoids the common because / so mistake?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence avoids the common because / so mistake?",
+              "options": [
+                "Because the lift broke down, so residents used the stairs.",
+                "Because of the lift broke down, residents used the stairs.",
+                "Because the lift broke down, residents used the stairs.",
+                "Due to the lift broke down, residents used the stairs."
+              ],
+              "correctIndex": 2,
+              "answer": "Because the lift broke down, residents used the stairs."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence shows the correct cause-effect direction?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence shows the correct cause-effect direction?",
+              "options": [
+                "The beach was closed because swimmers were warned.",
+                "The waves were dangerous, so swimmers were warned.",
+                "Swimmers were warned, so the waves became dangerous.",
+                "The waves became dangerous because the beach was closed."
+              ],
+              "correctIndex": 1,
+              "answer": "The waves were dangerous, so swimmers were warned."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence uses “therefore” correctly?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence uses “therefore” correctly?",
+              "options": [
+                "The water was polluted. Therefore people bought bottled water.",
+                "The water was polluted, therefore, people bought bottled water.",
+                "Therefore the water was polluted, people bought bottled water.",
+                "The water was polluted. Therefore, people bought bottled water."
+              ],
+              "correctIndex": 3,
+              "answer": "The water was polluted. Therefore, people bought bottled water."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence is the best rewrite of: “The payment app crashed, so customers could not book tickets.”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence is the best rewrite of: “The payment app crashed, so customers could not book tickets.”?",
+              "options": [
+                "Customers could not book tickets, so the payment app crashed.",
+                "Because customers could not book tickets, the payment app crashed.",
+                "Because the payment app crashed, customers could not book tickets.",
+                "Due to the payment app crashed, customers could not book tickets."
+              ],
+              "correctIndex": 2,
+              "answer": "Because the payment app crashed, customers could not book tickets."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence correctly uses a gerund phrase after a cause preposition?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence correctly uses a gerund phrase after a cause preposition?",
+              "options": [
+                "Due to people burned rubbish, the air became polluted.",
+                "Due to rubbish burn, the air became polluted.",
+                "Due to rubbish burns near the canal, the air became polluted.",
+                "Due to burning rubbish near the canal, the air became polluted."
+              ],
+              "correctIndex": 3,
+              "answer": "Due to burning rubbish near the canal, the air became polluted."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence correctly changes the effect connector into a cause phrase?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence correctly changes the effect connector into a cause phrase?",
+              "options": [
+                "The road was closed as a result the accident.",
+                "The road was closed as a result of the accident happened.",
+                "The road was closed as a result of the accident.",
+                "As a result of the road was closed, the accident happened."
+              ],
+              "correctIndex": 2,
+              "answer": "The road was closed as a result of the accident."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence is grammatically correct and natural?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence is grammatically correct and natural?",
+              "options": [
+                "Because of the clinic was full, patients waited outside.",
+                "Due to the clinic was full, patients waited outside.",
+                "Patients waited outside so the clinic was full.",
+                "Since the clinic was full, patients waited outside."
+              ],
+              "correctIndex": 3,
+              "answer": "Since the clinic was full, patients waited outside."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence best combines these ideas? The driver ignored the warning. He entered the flooded street.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence best combines these ideas? The driver ignored the warning. He entered the flooded street.",
+              "options": [
+                "The driver ignored the warning because he entered the flooded street.",
+                "The driver ignored the warning, so he entered the flooded street.",
+                "Because of the driver ignored the warning, he entered the flooded street.",
+                "Due to he ignored the warning, the driver entered the flooded street."
+              ],
+              "correctIndex": 1,
+              "answer": "The driver ignored the warning, so he entered the flooded street."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence best combines these ideas? The sea level rose. Some coastal homes became unsafe.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence best combines these ideas? The sea level rose. Some coastal homes became unsafe.",
+              "options": [
+                "Some coastal homes became unsafe because the sea level rose as a result.",
+                "The sea level rose because some coastal homes became unsafe.",
+                "Due to the sea level rose, some coastal homes became unsafe.",
+                "The sea level rose. As a consequence, some coastal homes became unsafe."
+              ],
+              "correctIndex": 3,
+              "answer": "The sea level rose. As a consequence, some coastal homes became unsafe."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence correctly uses a cause phrase in the middle?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence correctly uses a cause phrase in the middle?",
+              "options": [
+                "The meeting was delayed because the traffic jam.",
+                "The meeting was delayed due to the traffic was heavy.",
+                "The meeting was delayed because of the traffic jam.",
+                "The meeting was delayed so the traffic jam."
+              ],
+              "correctIndex": 2,
+              "answer": "The meeting was delayed because of the traffic jam."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence is the best formal version of: “The heat was extreme, so some workers started earlier.”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence is the best formal version of: “The heat was extreme, so some workers started earlier.”?",
+              "options": [
+                "The heat was extreme because some workers started earlier.",
+                "The heat was extreme. Therefore, some workers started earlier.",
+                "Due to the heat was extreme, some workers started earlier.",
+                "Some workers started earlier, therefore the heat was extreme."
+              ],
+              "correctIndex": 1,
+              "answer": "The heat was extreme. Therefore, some workers started earlier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Complete the texts",
+      "titleAr": "أكمل النصوص",
+      "units": [
+        {
+          "t": "Last summer, several families in a coastal village faced serious water shortages. (1) ............ (because) the unusually low rainfall, many wells became almost empty. Some farmers lost part of their crops (2) ............ (because) the lack of water. A new community tank was installed (3) ............ (to) donations from local residents. The village has also introduced simple rules (4) ............ (because) families can reduce unnecessary use. Water supplies are more stable now, (5) ............ (because) people feel less worried about the coming summer.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Complete blank (1).",
+              "answer": "Because of"
+            },
+            {
+              "kind": "short-answer",
+              "question": "Complete blank (2).",
+              "answer": "because of"
+            },
+            {
+              "kind": "short-answer",
+              "question": "Complete blank (3).",
+              "answer": "thanks to"
+            },
+            {
+              "kind": "short-answer",
+              "question": "Complete blank (4)."
+            },
+            {
+              "kind": "short-answer",
+              "question": "Complete blank (5).",
+              "answer": "so"
+            }
+          ]
+        },
+        {
+          "t": "Many teenagers keep their phones beside them while studying. (1) ............ (so) notifications appear so often, they may find it difficult to concentrate. Poor concentration can (2) ............ (lead) lower marks and unfinished tasks. Some teenagers switch off their notifications. (3) ............ (Due), they can focus for longer periods. Others place their phones in another room. (4) ............ (result) this simple change, they check messages less frequently. These habits may (5) ............ (result) better sleep and more effective study.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Complete blank (1)."
+            },
+            {
+              "kind": "short-answer",
+              "question": "Complete blank (2).",
+              "answer": "lead to"
+            },
+            {
+              "kind": "short-answer",
+              "question": "Complete blank (3)."
+            },
+            {
+              "kind": "short-answer",
+              "question": "Complete blank (4).",
+              "answer": "As a result of"
+            },
+            {
+              "kind": "short-answer",
+              "question": "Complete blank (5).",
+              "answer": "result in"
+            }
+          ]
+        },
+        {
+          "t": "The temperature rose sharply during the afternoon. (1) ............ (consequence), the football match was delayed until sunset. Several players felt exhausted (2) ............ (result) training in the intense heat. The coach shortened the session. That (3) ............ (do) why the players recovered more quickly. (4) ............ (despite) the weather had become unsafe, the team moved its next practice indoors. Extreme heat can also (5) ............ (result) dehydration, so players should drink water regularly.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Complete blank (1).",
+              "answer": "As a consequence"
+            },
+            {
+              "kind": "short-answer",
+              "question": "Complete blank (2).",
+              "answer": "as a result of"
+            },
+            {
+              "kind": "short-answer",
+              "question": "Complete blank (3)."
+            },
+            {
+              "kind": "short-answer",
+              "question": "Complete blank (4)."
+            },
+            {
+              "kind": "short-answer",
+              "question": "Complete blank (5).",
+              "answer": "result in"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Choose the correct sentence",
+      "titleAr": "اختر الجملة الصحيحة",
+      "units": [
+        {
+          "t": "Choose the correct sentence. (1)",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Choose the correct sentence. (1)",
+              "options": [
+                "Because of the traffic was heavy, the driver arrived late.",
+                "Due to the traffic was heavy, the driver arrived late.",
+                "Because the traffic was heavy, the driver arrived late.",
+                "So the traffic was heavy, the driver arrived late."
+              ],
+              "correctIndex": 2,
+              "answer": "Because the traffic was heavy, the driver arrived late."
+            }
+          ]
+        },
+        {
+          "t": "Choose the correct sentence. (2)",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Choose the correct sentence. (2)",
+              "options": [
+                "The power failed because the market closed early.",
+                "Because the power failed, so the market closed early.",
+                "Due to the power failed, the market closed early.",
+                "The power failed, so the market closed early."
+              ],
+              "correctIndex": 3,
+              "answer": "The power failed, so the market closed early."
+            }
+          ]
+        },
+        {
+          "t": "Choose the correct sentence. (3)",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Choose the correct sentence. (3)",
+              "options": [
+                "The tunnel flooded. Therefore drivers used another road.",
+                "The tunnel flooded. Therefore, drivers used another road.",
+                "Therefore the tunnel flooded, drivers used another road.",
+                "The tunnel flooded because drivers used another road."
+              ],
+              "correctIndex": 1,
+              "answer": "The tunnel flooded. Therefore, drivers used another road."
+            }
+          ]
+        },
+        {
+          "t": "Choose the correct sentence. (4)",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Choose the correct sentence. (4)",
+              "options": [
+                "The lift stopped because of the motor broke down.",
+                "The lift stopped as a result of the motor broke down.",
+                "The lift stopped as a result of a motor problem.",
+                "The lift stopped as a result a motor problem."
+              ],
+              "correctIndex": 2,
+              "answer": "The lift stopped as a result of a motor problem."
+            }
+          ]
+        },
+        {
+          "t": "Choose the correct sentence. (5)",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Choose the correct sentence. (5)",
+              "options": [
+                "Rising temperatures leads to higher electricity use.",
+                "Rising temperatures lead that electricity use increases.",
+                "Rising temperatures lead to electricity use increases.",
+                "Rising temperatures lead to higher electricity use."
+              ],
+              "correctIndex": 3,
+              "answer": "Rising temperatures lead to higher electricity use."
+            }
+          ]
+        },
+        {
+          "t": "Choose the correct sentence. (6)",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Choose the correct sentence. (6)",
+              "options": [
+                "Heavy rainfall resulted to severe flooding in the village.",
+                "Heavy rainfall resulted that the village was severely flooded.",
+                "Heavy rainfall resulted in severe flooding in the village.",
+                "Heavy rainfall resulted in the village flooded severely."
+              ],
+              "correctIndex": 2,
+              "answer": "Heavy rainfall resulted in severe flooding in the village."
+            }
+          ]
+        },
+        {
+          "t": "Choose the correct sentence. (7)",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Choose the correct sentence. (7)",
+              "options": [
+                "Due to the roads were covered with water, buses stopped running.",
+                "Due to the roads being covered with water, buses stopped running.",
+                "Due to the roads covered with water, buses stopped to run.",
+                "Due to the roads were covering with water, buses stopped running."
+              ],
+              "correctIndex": 1,
+              "answer": "Due to the roads being covered with water, buses stopped running."
+            }
+          ]
+        },
+        {
+          "t": "Choose the correct sentence. (8)",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Choose the correct sentence. (8)",
+              "options": [
+                "Poor storage causes that large amounts of food are wasted.",
+                "Poor storage causes large amounts of food waste them.",
+                "Poor storage causes to waste large amounts of food.",
+                "Poor storage causes large amounts of food to be wasted."
+              ],
+              "correctIndex": 3,
+              "answer": "Poor storage causes large amounts of food to be wasted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fill in the blanks",
+      "titleAr": "أكمل الفراغات",
+      "units": [
+        {
+          "t": "Because of, Owing to, Consequently, Since, leads to"
+        },
+        {
+          "t": "............ the industrial revolution, the burning of fossil fuels has increased dramatically.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "............ the industrial revolution, the burning of fossil fuels has increased dramatically.",
+              "answer": "Since"
+            }
+          ]
+        },
+        {
+          "t": "Extreme heat ............ reduced crop yields in many parts of the world.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Extreme heat ............ reduced crop yields in many parts of the world.",
+              "answer": "leads to"
+            }
+          ]
+        },
+        {
+          "t": "............ changing rainfall patterns, many fertile regions are becoming increasingly arid.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "............ changing rainfall patterns, many fertile regions are becoming increasingly arid.",
+              "answer": "Owing to"
+            }
+          ]
+        },
+        {
+          "t": "Habitats are shifting and temperatures are changing. ............, many species struggle to adapt.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Habitats are shifting and temperatures are changing. ............, many species struggle to adapt.",
+              "answer": "Consequently"
+            }
+          ]
+        },
+        {
+          "t": "............ human activity, we are entering the sixth mass extinction event in Earth’s history.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "............ human activity, we are entering the sixth mass extinction event in Earth’s history.",
+              "answer": "Because of"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dictionary": {}
+}
