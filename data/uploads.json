@@ -865,6 +865,21 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-15T08:36:40.620Z",
       "cover": "cover.jpg"
+    },
+    {
+      "id": "مهارات-الكتابة-الفقرة-الجدلية-ea20bf39",
+      "title": "مهارات الكتابة - الفقرة الجدلية",
+      "titleAr": "مهارات الكتابة - الفقرة الجدلية",
+      "author": "El-Moasser English - Egyptian Baccalaureate",
+      "lang": "en",
+      "type": "prose",
+      "kind": "story",
+      "color": "#237664",
+      "count": 7,
+      "collection": null,
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-15T08:38:47.213Z",
+      "cover": "cover.jpg"
     }
   ]
 }
