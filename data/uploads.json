@@ -970,6 +970,21 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-15T08:54:26.553Z",
       "cover": "cover.jpg"
+    },
+    {
+      "id": "مهارات-الكتابة-النشرة-المعلوماتية-479df7ae",
+      "title": "مهارات الكتابة - النشرة المعلوماتية",
+      "titleAr": "مهارات الكتابة - النشرة المعلوماتية",
+      "author": "El-Moasser English - Egyptian Baccalaureate",
+      "lang": "en",
+      "type": "prose",
+      "kind": "story",
+      "color": "#237664",
+      "count": 3,
+      "collection": null,
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-15T08:54:47.575Z",
+      "cover": "cover.jpg"
     }
   ]
 }
