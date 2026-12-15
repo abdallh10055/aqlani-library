@@ -525,7 +525,15 @@
       "cover": "cover.jpg",
       "coverType": "img",
       "createdAt": "2026-12-15T09:43:28.192Z",
-      "parts": []
+      "parts": [
+        {
+          "id": "التقييم-الختامي-للوحدة-الرابعة-119d5e00",
+          "storyId": "التقييم-الختامي-للوحدة-الرابعة-119d5e00",
+          "title": "التقييم الختامي للوحدة الرابعة",
+          "titleAr": "التقييم الختامي للوحدة الرابعة",
+          "author": "El-Moasser English - Egyptian Baccalaureate"
+        }
+      ]
     }
   ]
 }
