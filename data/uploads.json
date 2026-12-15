@@ -775,6 +775,21 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-15T08:22:58.615Z",
       "cover": "cover.jpg"
+    },
+    {
+      "id": "القواعد-المضارع-التام-البسيط-20e9091a",
+      "title": "القواعد - المضارع التام البسيط",
+      "titleAr": "القواعد - المضارع التام البسيط",
+      "author": "El-Moasser English - Egyptian Baccalaureate",
+      "lang": "en",
+      "type": "prose",
+      "kind": "story",
+      "color": "#8a2f2f",
+      "count": 11,
+      "collection": null,
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-15T08:23:22.636Z",
+      "cover": "cover.jpg"
     }
   ]
 }
