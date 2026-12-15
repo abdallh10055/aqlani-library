@@ -1,0 +1,700 @@
+{
+  "title": "Vocabulary - Lessons 5.4 & 5.5",
+  "titleAr": "مفردات الدرس 5.4 و5.5",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "مفردات الوحدة الخامسة (Individual & Collective Actions) وتدريباتها وتعريفاتها ومرادفاتها ومتضاداتها.",
+  "summary": "مفردات الوحدة الخامسة (Individual & Collective Actions) وتدريباتها وتعريفاتها ومرادفاتها ومتضاداتها.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Key Vocabulary",
+      "titleAr": "المفردات الرئيسية",
+      "units": [
+        {
+          "v": [
+            "affordable (adj)",
+            "ميسور التكلفة - في المتناول"
+          ],
+          "m": "ميسور التكلفة - في المتناول"
+        },
+        {
+          "v": [
+            "commitment (n)",
+            "التزام"
+          ],
+          "m": "التزام"
+        },
+        {
+          "v": [
+            "determination (n)",
+            "عزيمة - إصرار"
+          ],
+          "m": "عزيمة - إصرار"
+        },
+        {
+          "v": [
+            "innovation (n)",
+            "ابتكار"
+          ],
+          "m": "ابتكار"
+        },
+        {
+          "v": [
+            "innovator (n)",
+            "مبتكر"
+          ],
+          "m": "مبتكر"
+        },
+        {
+          "v": [
+            "memorable (adj)",
+            "لا يُنسى"
+          ],
+          "m": "لا يُنسى"
+        },
+        {
+          "v": [
+            "participant (n)",
+            "مشارك"
+          ],
+          "m": "مشارك"
+        },
+        {
+          "v": [
+            "positioned (adj)",
+            "مُوضع - مُتمركز"
+          ],
+          "m": "مُوضع - مُتمركز"
+        },
+        {
+          "v": [
+            "rapidly (adv)",
+            "بسرعة"
+          ],
+          "m": "بسرعة"
+        },
+        {
+          "v": [
+            "specially (adv)",
+            "بشكل مميز"
+          ],
+          "m": "بشكل مميز"
+        },
+        {
+          "v": [
+            "specially positioned (adj)",
+            "في موقع مميز"
+          ],
+          "m": "في موقع مميز"
+        }
+      ]
+    },
+    {
+      "title": "Important Vocabulary",
+      "titleAr": "مفردات مهمة",
+      "units": [
+        {
+          "v": [
+            "activism (n)",
+            "نشاط اجتماعي / بيئي"
+          ],
+          "m": "نشاط اجتماعي / بيئي"
+        },
+        {
+          "v": [
+            "advocate (v)",
+            "يدافع عن - يؤيد"
+          ],
+          "m": "يدافع عن - يؤيد"
+        },
+        {
+          "v": [
+            "annual (adj)",
+            "سنوي"
+          ],
+          "m": "سنوي"
+        },
+        {
+          "v": [
+            "annotate (d) (v)",
+            "يعلّق على النص"
+          ],
+          "m": "يعلّق على النص"
+        },
+        {
+          "v": [
+            "audience (n)",
+            "جمهور"
+          ],
+          "m": "جمهور"
+        },
+        {
+          "v": [
+            "campaign (n)",
+            "حملة"
+          ],
+          "m": "حملة"
+        },
+        {
+          "v": [
+            "challenge (n)",
+            "تحدٍ"
+          ],
+          "m": "تحدٍ"
+        },
+        {
+          "v": [
+            "climate crisis (n)",
+            "أزمة المناخ"
+          ],
+          "m": "أزمة المناخ"
+        },
+        {
+          "v": [
+            "collective action (n)",
+            "عمل جماعي"
+          ],
+          "m": "عمل جماعي"
+        },
+        {
+          "v": [
+            "community (n)",
+            "مجتمع محلي"
+          ],
+          "m": "مجتمع محلي"
+        },
+        {
+          "v": [
+            "conference (n)",
+            "مؤتمر"
+          ],
+          "m": "مؤتمر"
+        },
+        {
+          "v": [
+            "coordinator (n)",
+            "منسق"
+          ],
+          "m": "منسق"
+        },
+        {
+          "v": [
+            "delegate (n)",
+            "مندوب - ممثل"
+          ],
+          "m": "مندوب - ممثل"
+        },
+        {
+          "v": [
+            "environmental work (n)",
+            "عمل بيئي"
+          ],
+          "m": "عمل بيئي"
+        },
+        {
+          "v": [
+            "generation (n)",
+            "جيل"
+          ],
+          "m": "جيل"
+        },
+        {
+          "v": [
+            "install(ed) (v)",
+            "يركّب"
+          ],
+          "m": "يركّب"
+        },
+        {
+          "v": [
+            "journalist (n)",
+            "صحفي"
+          ],
+          "m": "صحفي"
+        },
+        {
+          "v": [
+            "low-cost (adj)",
+            "منخفض التكلفة"
+          ],
+          "m": "منخفض التكلفة"
+        },
+        {
+          "v": [
+            "material (n)",
+            "مادة"
+          ],
+          "m": "مادة"
+        },
+        {
+          "v": [
+            "media campaign (n)",
+            "حملة إعلامية"
+          ],
+          "m": "حملة إعلامية"
+        },
+        {
+          "v": [
+            "network (n)",
+            "شبكة"
+          ],
+          "m": "شبكة"
+        },
+        {
+          "v": [
+            "ordinary (adj)",
+            "عادي"
+          ],
+          "m": "عادي"
+        },
+        {
+          "v": [
+            "organize(d) (v)",
+            "ينظم"
+          ],
+          "m": "ينظم"
+        },
+        {
+          "v": [
+            "participant (n)",
+            "مشارك"
+          ],
+          "m": "مشارك"
+        },
+        {
+          "v": [
+            "previous (adj)",
+            "سابق"
+          ],
+          "m": "سابق"
+        },
+        {
+          "v": [
+            "residential workshop (n)",
+            "ورشة إقامة"
+          ],
+          "m": "ورشة إقامة"
+        },
+        {
+          "v": [
+            "rooftop (n)",
+            "سطح منزل"
+          ],
+          "m": "سطح منزل"
+        },
+        {
+          "v": [
+            "solar water heater (n)",
+            "سخان مياه شمسي"
+          ],
+          "m": "سخان مياه شمسي"
+        },
+        {
+          "v": [
+            "summit (n)",
+            "قمة"
+          ],
+          "m": "قمة"
+        },
+        {
+          "v": [
+            "viral speech (n)",
+            "خطاب واسع الانتشار"
+          ],
+          "m": "خطاب واسع الانتشار"
+        },
+        {
+          "v": [
+            "volunteer (n)",
+            "متطوع"
+          ],
+          "m": "متطوع"
+        },
+        {
+          "v": [
+            "youth movement (n)",
+            "حركة شبابية"
+          ],
+          "m": "حركة شبابية"
+        }
+      ]
+    },
+    {
+      "title": "Definitions",
+      "titleAr": "التعريفات",
+      "units": [
+        {
+          "v": [
+            "affordable (adj)",
+            "not too expensive; possible for people to buy"
+          ],
+          "m": "not too expensive; possible for people to buy"
+        },
+        {
+          "v": [
+            "commitment (n)",
+            "loyalty or dedication to a cause"
+          ],
+          "m": "loyalty or dedication to a cause"
+        },
+        {
+          "v": [
+            "determination (n)",
+            "a strong will to do something and not give up"
+          ],
+          "m": "a strong will to do something and not give up"
+        },
+        {
+          "v": [
+            "delegate (n)",
+            "representative"
+          ],
+          "m": "representative"
+        },
+        {
+          "v": [
+            "innovation (n)",
+            "a new idea, method, or invention"
+          ],
+          "m": "a new idea, method, or invention"
+        },
+        {
+          "v": [
+            "innovator (n)",
+            "a person who creates new ideas, methods, or products"
+          ],
+          "m": "a person who creates new ideas, methods, or products"
+        },
+        {
+          "v": [
+            "memorable (adj)",
+            "worth remembering because it is special or important"
+          ],
+          "m": "worth remembering because it is special or important"
+        },
+        {
+          "v": [
+            "participant (n)",
+            "a person who takes part in an activity or event"
+          ],
+          "m": "a person who takes part in an activity or event"
+        },
+        {
+          "v": [
+            "rapidly (adv)",
+            "very quickly"
+          ],
+          "m": "very quickly"
+        },
+        {
+          "v": [
+            "specially positioned (adj)",
+            "very well placed for a particular purpose or role"
+          ],
+          "m": "very well placed for a particular purpose or role"
+        }
+      ]
+    },
+    {
+      "title": "Synonyms",
+      "titleAr": "المترادفات",
+      "units": [
+        {
+          "v": [
+            "affordable",
+            "inexpensive, low-cost, reasonably priced, cheap"
+          ],
+          "m": "inexpensive, low-cost, reasonably priced, cheap"
+        },
+        {
+          "v": [
+            "commitment",
+            "dedication, loyalty, devotion"
+          ],
+          "m": "dedication, loyalty, devotion"
+        },
+        {
+          "v": [
+            "determination",
+            "persistence, strong will, resolve"
+          ],
+          "m": "persistence, strong will, resolve"
+        },
+        {
+          "v": [
+            "innovation",
+            "creativity, new idea"
+          ],
+          "m": "creativity, new idea"
+        },
+        {
+          "v": [
+            "innovator",
+            "creator, inventor, pioneer, originator"
+          ],
+          "m": "creator, inventor, pioneer, originator"
+        },
+        {
+          "v": [
+            "memorable",
+            "unforgettable, remarkable, noteworthy"
+          ],
+          "m": "unforgettable, remarkable, noteworthy"
+        },
+        {
+          "v": [
+            "participant",
+            "member, attendee"
+          ],
+          "m": "member, attendee"
+        },
+        {
+          "v": [
+            "rapidly",
+            "quickly, fast"
+          ],
+          "m": "quickly, fast"
+        },
+        {
+          "v": [
+            "specially positioned",
+            "well-placed, ideally located, strategically positioned"
+          ],
+          "m": "well-placed, ideally located, strategically positioned"
+        }
+      ]
+    },
+    {
+      "title": "Antonyms",
+      "titleAr": "المتضادات",
+      "units": [
+        {
+          "v": [
+            "affordable",
+            "expensive, costly"
+          ],
+          "m": "expensive, costly"
+        },
+        {
+          "v": [
+            "commitment",
+            "indifference, lack of dedication"
+          ],
+          "m": "indifference, lack of dedication"
+        },
+        {
+          "v": [
+            "determination",
+            "hesitation, indecision, irresolution"
+          ],
+          "m": "hesitation, indecision, irresolution"
+        },
+        {
+          "v": [
+            "innovation",
+            "tradition, imitation, stagnation"
+          ],
+          "m": "tradition, imitation, stagnation"
+        },
+        {
+          "v": [
+            "innovator",
+            "imitator, follower"
+          ],
+          "m": "imitator, follower"
+        },
+        {
+          "v": [
+            "memorable",
+            "forgettable, ordinary, unremarkable"
+          ],
+          "m": "forgettable, ordinary, unremarkable"
+        },
+        {
+          "v": [
+            "participant",
+            "non-participant, observer"
+          ],
+          "m": "non-participant, observer"
+        },
+        {
+          "v": [
+            "rapidly",
+            "slowly, gradually"
+          ],
+          "m": "slowly, gradually"
+        },
+        {
+          "v": [
+            "specially positioned",
+            "poorly positioned, badly placed"
+          ],
+          "m": "poorly positioned, badly placed"
+        }
+      ]
+    }
+  ],
+  "dictionary": {
+    "affordable (adj)": {
+      "m": "not too expensive; possible for people to buy"
+    },
+    "commitment (n)": {
+      "m": "loyalty or dedication to a cause"
+    },
+    "determination (n)": {
+      "m": "a strong will to do something and not give up"
+    },
+    "innovation (n)": {
+      "m": "a new idea, method, or invention"
+    },
+    "innovator (n)": {
+      "m": "a person who creates new ideas, methods, or products"
+    },
+    "memorable (adj)": {
+      "m": "worth remembering because it is special or important"
+    },
+    "participant (n)": {
+      "m": "a person who takes part in an activity or event"
+    },
+    "positioned (adj)": {
+      "m": "مُوضع - مُتمركز"
+    },
+    "rapidly (adv)": {
+      "m": "very quickly"
+    },
+    "specially (adv)": {
+      "m": "بشكل مميز"
+    },
+    "specially positioned (adj)": {
+      "m": "very well placed for a particular purpose or role"
+    },
+    "activism (n)": {
+      "m": "نشاط اجتماعي / بيئي"
+    },
+    "advocate (v)": {
+      "m": "يدافع عن - يؤيد"
+    },
+    "annual (adj)": {
+      "m": "سنوي"
+    },
+    "annotate (d) (v)": {
+      "m": "يعلّق على النص"
+    },
+    "audience (n)": {
+      "m": "جمهور"
+    },
+    "campaign (n)": {
+      "m": "حملة"
+    },
+    "challenge (n)": {
+      "m": "تحدٍ"
+    },
+    "climate crisis (n)": {
+      "m": "أزمة المناخ"
+    },
+    "collective action (n)": {
+      "m": "عمل جماعي"
+    },
+    "community (n)": {
+      "m": "مجتمع محلي"
+    },
+    "conference (n)": {
+      "m": "مؤتمر"
+    },
+    "coordinator (n)": {
+      "m": "منسق"
+    },
+    "delegate (n)": {
+      "m": "representative"
+    },
+    "environmental work (n)": {
+      "m": "عمل بيئي"
+    },
+    "generation (n)": {
+      "m": "جيل"
+    },
+    "install(ed) (v)": {
+      "m": "يركّب"
+    },
+    "journalist (n)": {
+      "m": "صحفي"
+    },
+    "low-cost (adj)": {
+      "m": "منخفض التكلفة"
+    },
+    "material (n)": {
+      "m": "مادة"
+    },
+    "media campaign (n)": {
+      "m": "حملة إعلامية"
+    },
+    "network (n)": {
+      "m": "شبكة"
+    },
+    "ordinary (adj)": {
+      "m": "عادي"
+    },
+    "organize(d) (v)": {
+      "m": "ينظم"
+    },
+    "previous (adj)": {
+      "m": "سابق"
+    },
+    "residential workshop (n)": {
+      "m": "ورشة إقامة"
+    },
+    "rooftop (n)": {
+      "m": "سطح منزل"
+    },
+    "solar water heater (n)": {
+      "m": "سخان مياه شمسي"
+    },
+    "summit (n)": {
+      "m": "قمة"
+    },
+    "viral speech (n)": {
+      "m": "خطاب واسع الانتشار"
+    },
+    "volunteer (n)": {
+      "m": "متطوع"
+    },
+    "youth movement (n)": {
+      "m": "حركة شبابية"
+    },
+    "affordable": {
+      "m": "expensive, costly"
+    },
+    "commitment": {
+      "m": "indifference, lack of dedication"
+    },
+    "determination": {
+      "m": "hesitation, indecision, irresolution"
+    },
+    "innovation": {
+      "m": "tradition, imitation, stagnation"
+    },
+    "innovator": {
+      "m": "imitator, follower"
+    },
+    "memorable": {
+      "m": "forgettable, ordinary, unremarkable"
+    },
+    "participant": {
+      "m": "non-participant, observer"
+    },
+    "rapidly": {
+      "m": "slowly, gradually"
+    },
+    "specially positioned": {
+      "m": "poorly positioned, badly placed"
+    }
+  }
+}
