@@ -380,7 +380,15 @@
       "cover": "cover.jpg",
       "coverType": "img",
       "createdAt": "2026-12-15T08:48:34.685Z",
-      "parts": []
+      "parts": [
+        {
+          "id": "دراسة-المفردات-الدرس-5-2-8bc14591",
+          "storyId": "دراسة-المفردات-الدرس-5-2-8bc14591",
+          "title": "دراسة المفردات - الدرس 5.2",
+          "titleAr": "دراسة المفردات - الدرس 5.2",
+          "author": "El-Moasser English - Egyptian Baccalaureate"
+        }
+      ]
     }
   ]
 }
