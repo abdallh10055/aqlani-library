@@ -1,0 +1,731 @@
+{
+  "title": "اختبار الوحدة الخامسة - Summative Assessment",
+  "titleAr": "التقييم الختامي للوحدة الخامسة",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "اختبار الوحدة الخامسة كاملاً من كتاب المعاصر: مفردات وقواعد وقراءة وكتابة (ص 500-504).",
+  "summary": "اختبار الوحدة الخامسة كاملاً من كتاب المعاصر: مفردات وقواعد وقراءة وكتابة (ص 500-504).",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#237664",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "الجزء 1: اختر الإجابة الصحيحة",
+      "titleAr": "الجزء الأول: اختيار الإجابة الصحيحة",
+      "units": [
+        {
+          "t": "“The protected valley contains many kinds of birds, insects, plants, and wild animals, giving it rich biodiversity.” What does “biodiversity” mean in this context?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“The protected valley contains many kinds of birds, insects, plants, and wild animals, giving it rich biodiversity.” What does “biodiversity” mean in this context?",
+              "options": [
+                "the variety of plant and animal life",
+                "the protection of one endangered animal species",
+                "the movement of animals between different places",
+                "the growth of plants in dry conditions"
+              ],
+              "correctIndex": 0,
+              "answer": "the variety of plant and animal life"
+            }
+          ]
+        },
+        {
+          "t": "“After months in strong sunlight, bleaching affected the blue paint of houses, which became pale.” In this sentence, “bleaching” most nearly means ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“After months in strong sunlight, bleaching affected the blue paint of houses, which became pale.” In this sentence, “bleaching” most nearly means ............. .",
+              "options": [
+                "breaking material into several smaller pieces",
+                "covering a surface with a layer of pale dust",
+                "losing color until something becomes noticeably pale",
+                "absorbing water until something becomes completely pale"
+              ],
+              "correctIndex": 2,
+              "answer": "losing color until something becomes noticeably pale"
+            }
+          ]
+        },
+        {
+          "t": "“A powerful hurricane crossed the coast, bringing violent winds, heavy rain, and serious damage to homes.” Which situation best illustrates “hurricane”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“A powerful hurricane crossed the coast, bringing violent winds, heavy rain, and serious damage to homes.” Which situation best illustrates “hurricane”?",
+              "options": [
+                "Thick fog covered the road and reduced drivers’ visibility at dawn.",
+                "A huge tropical storm struck an island with destructive winds and rain.",
+                "A brief sandstorm passed over the village and ended before sunset.",
+                "Continuous rain caused water to collect in several low streets."
+              ],
+              "correctIndex": 1,
+              "answer": "A huge tropical storm struck an island with destructive winds and rain."
+            }
+          ]
+        },
+        {
+          "t": "“Only a small fraction of the town’s waste was recycled; most of it was still sent to landfills.” Which situation demonstrates the meaning of “fraction”?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "“Only a small fraction of the town’s waste was recycled; most of it was still sent to landfills.” Which situation demonstrates the meaning of “fraction”?",
+              "options": [
+                "Half the passengers left the bus at the final stop.",
+                "Every family received the same amount of clean water.",
+                "Most visitors arrived before the museum opened its doors.",
+                "A small part of the collected food remained after the celebration."
+              ],
+              "correctIndex": 3,
+              "answer": "A small part of the collected food remained after the celebration."
+            }
+          ]
+        },
+        {
+          "t": "Several customers paid in cash ............. the online payment failure.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Several customers paid in cash ............. the online payment failure.",
+              "options": [
+                "as a consequence",
+                "as a result of",
+                "so",
+                "consequently"
+              ],
+              "correctIndex": 1,
+              "answer": "as a result of"
+            }
+          ]
+        },
+        {
+          "t": "The strong wind damaged the café sign. ..............., the owner closed the outdoor area.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The strong wind damaged the café sign. ..............., the owner closed the outdoor area.",
+              "options": [
+                "As a result",
+                "Due to",
+                "As a result of",
+                "Because of"
+              ],
+              "correctIndex": 0,
+              "answer": "As a result"
+            }
+          ]
+        },
+        {
+          "t": "The farmers wait until September to collect the ............. from the field.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The farmers wait until September to collect the ............. from the field.",
+              "options": [
+                "emission",
+                "harvest",
+                "glacier",
+                "atmosphere"
+              ],
+              "correctIndex": 1,
+              "answer": "harvest"
+            }
+          ]
+        },
+        {
+          "t": "The Nile, fish, plants and insects form one ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The Nile, fish, plants and insects form one ............. .",
+              "options": [
+                "habitat",
+                "generation",
+                "crop",
+                "ecosystem"
+              ],
+              "correctIndex": 3,
+              "answer": "ecosystem"
+            }
+          ]
+        },
+        {
+          "t": "The Maldives is a low-lying ............. threatened by rising seas.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The Maldives is a low-lying ............. threatened by rising seas.",
+              "options": [
+                "coastal city",
+                "Arctic region",
+                "greenhouse effect",
+                "island nation"
+              ],
+              "correctIndex": 3,
+              "answer": "island nation"
+            }
+          ]
+        },
+        {
+          "t": "The trees beside the Nile are a natural ............. for many birds.",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The trees beside the Nile are a natural ............. for many birds.",
+              "options": [
+                "habitat",
+                "emission",
+                "fraction",
+                "disaster"
+              ],
+              "correctIndex": 0,
+              "answer": "habitat"
+            }
+          ]
+        },
+        {
+          "t": "The report compared today’s heat with temperatures in ............. .",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "The report compared today’s heat with temperatures in ............. .",
+              "options": [
+                "climate crisis",
+                "greenhouse effect",
+                "recorded history",
+                "island nation"
+              ],
+              "correctIndex": 2,
+              "answer": "recorded history"
+            }
+          ]
+        },
+        {
+          "t": "Which sentence provides evidence supporting the opinion that fossil-fuel use should be reduced?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence provides evidence supporting the opinion that fossil-fuel use should be reduced?",
+              "options": [
+                "Burning fossil fuels releases gases that trap heat in the atmosphere.",
+                "Some people believe fossil fuels remain necessary for modern life.",
+                "In conclusion, cleaner energy is important for future generations.",
+                "I strongly believe that fossil-fuel use should be reduced."
+              ],
+              "correctIndex": 0,
+              "answer": "Burning fossil fuels releases gases that trap heat in the atmosphere."
+            }
+          ]
+        },
+        {
+          "t": "Which expression is most suitable for introducing an opposing view?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which expression is most suitable for introducing an opposing view?",
+              "options": [
+                "As a result,",
+                "Some argue that ...",
+                "For example,",
+                "Therefore,"
+              ],
+              "correctIndex": 1,
+              "answer": "Some argue that ..."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence is most suitable as the conclusion of an argumentative paragraph?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence is most suitable as the conclusion of an argumentative paragraph?",
+              "options": [
+                "Another reason is that floods can destroy homes and crops.",
+                "Some people argue that climate change is entirely natural.",
+                "For instance, solar power can reduce harmful emissions.",
+                "Therefore, reducing human emissions is essential for protecting the planet."
+              ],
+              "correctIndex": 3,
+              "answer": "Therefore, reducing human emissions is essential for protecting the planet."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence uses a fact or figure to make a leaflet more convincing?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence uses a fact or figure to make a leaflet more convincing?",
+              "options": [
+                "Solar panels can support cleaner energy use in homes.",
+                "Many local families consider solar power a useful choice.",
+                "Solar energy may reduce monthly costs for some households.",
+                "A survey found 89% of homes suitable for solar panels."
+              ],
+              "correctIndex": 3,
+              "answer": "A survey found 89% of homes suitable for solar panels."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجزء 2: الجملة الصحيحة نحوياً",
+      "titleAr": "الجزء الثاني: الجملة الصحيحة نحوياً",
+      "units": [
+        {
+          "t": "Which sentence is grammatically correct? (1)",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence is grammatically correct? (1)",
+              "options": [
+                "What does Huda have got to submit with her application?",
+                "What has Huda got submit with her application?",
+                "What has Huda got to submit with her application?",
+                "What did Huda got to submit with her application?"
+              ],
+              "correctIndex": 2,
+              "answer": "What has Huda got to submit with her application?"
+            }
+          ]
+        },
+        {
+          "t": "Which sentence is grammatically correct? (2)",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence is grammatically correct? (2)",
+              "options": [
+                "Rami doesn’t have got to work at the family shop this weekend.",
+                "Rami hasn’t got to work at the family shop this weekend.",
+                "Rami hasn’t to got work at the family shop this weekend.",
+                "Rami doesn’t got to work at the family shop this weekend."
+              ],
+              "correctIndex": 1,
+              "answer": "Rami hasn’t got to work at the family shop this weekend."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence is grammatically correct? (3)",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence is grammatically correct? (3)",
+              "options": [
+                "The temperature rose sharply, therefore many crops were damaged.",
+                "The temperature rose sharply therefore, many crops were damaged.",
+                "The temperature rose sharply. Therefore many crops were damaged.",
+                "The temperature rose sharply. Therefore, many crops were damaged."
+              ],
+              "correctIndex": 3,
+              "answer": "The temperature rose sharply. Therefore, many crops were damaged."
+            }
+          ]
+        },
+        {
+          "t": "Which sentence is grammatically correct? (4)",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which sentence is grammatically correct? (4)",
+              "options": [
+                "The factory reduced its emissions so that the air becoming cleaner.",
+                "The factory reduced its emissions so the air to become cleaner.",
+                "The factory installed filters so that harmful gases could be reduced.",
+                "The factory installed filters so that reducing harmful gases."
+              ],
+              "correctIndex": 2,
+              "answer": "The factory installed filters so that harmful gases could be reduced."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجزء 3: نص القراءة - فانيسا ماي",
+      "titleAr": "الجزء الثالث: نص القراءة",
+      "units": [
+        {
+          "t": "Vanessa Mae was already a world-famous musician before she became a teenager. She was born in Singapore in 1978, but when she was four years old, her family moved to London. Vanessa was only five when she started playing the violin. At the age of ten, she made her musical debut when she played with the Royal Orchestra in London. By the age of 13, she had already made three classical CDs. They included the violin concertos of Tchaikovsky and Beethoven. Vanessa was the youngest violinist in the world to record these two masterpieces."
+        },
+        {
+          "t": "Vanessa was keen to experiment with a range of musical styles. She began playing the modern electric violin and released a pop CD called The Violin Player in 1995; this sold more than 3 million copies. She has become famous for her “crossover” style of music which combines classical music with rock and pop. Vanessa has received many awards and has performed at a large number of musical events and venues around the world. Today she is a musical star, equally at home when playing classical violin, or rock and pop music."
+        },
+        {
+          "t": "Which event happened before Vanessa Mae made her musical debut?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which event happened before Vanessa Mae made her musical debut?",
+              "options": [
+                "She received international awards.",
+                "She released a pop CD.",
+                "She moved to London.",
+                "She played electric violin."
+              ],
+              "correctIndex": 2,
+              "answer": "She moved to London."
+            }
+          ]
+        },
+        {
+          "t": "Which statement best summarizes Vanessa Mae’s development?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which statement best summarizes Vanessa Mae’s development?",
+              "options": [
+                "She abandoned classical music.",
+                "She worked in one style.",
+                "She performed only locally.",
+                "She became a crossover musician."
+              ],
+              "correctIndex": 3,
+              "answer": "She became a crossover musician."
+            }
+          ]
+        },
+        {
+          "t": "What quality is shown by Vanessa Mae’s decision to experiment with different musical styles?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "What quality is shown by Vanessa Mae’s decision to experiment with different musical styles?",
+              "options": [
+                "Carelessness",
+                "Passion",
+                "Dishonesty",
+                "Fear"
+              ],
+              "correctIndex": 1,
+              "answer": "Passion"
+            }
+          ]
+        },
+        {
+          "t": "Which title best suits this biography?",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "Which title best suits this biography?",
+              "options": [
+                "Music and Achievement",
+                "A Life in London",
+                "The Royal Orchestra",
+                "A Pop Concert"
+              ],
+              "correctIndex": 0,
+              "answer": "Music and Achievement"
+            }
+          ]
+        },
+        {
+          "t": "Find one detail showing that Vanessa Mae succeeded in more than one musical style.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Find one detail showing that Vanessa Mae succeeded in more than one musical style.",
+              "answer": "She recorded classical CDs and also released the pop CD The Violin Player in 1995, which sold more than 3 million copies."
+            }
+          ]
+        },
+        {
+          "t": "How did one early experience influence Vanessa Mae’s later success?",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "How did one early experience influence Vanessa Mae’s later success?",
+              "answer": "She started playing the violin at five and at ten played with the Royal Orchestra in London, which built the technique and confidence behind her later recordings and crossover career."
+            }
+          ]
+        },
+        {
+          "t": "Was Vanessa Mae’s decision to experiment with modern electric violin justified? Explain.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Was Vanessa Mae’s decision to experiment with modern electric violin justified? Explain.",
+              "answer": "Model answer: yes. The passage shows the experiment led to a pop CD that sold over 3 million copies and to her famous crossover style."
+            }
+          ]
+        },
+        {
+          "t": "Write a short award introduction for Vanessa Mae.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Write a short award introduction for Vanessa Mae.",
+              "answer": "Model answer: born in Singapore in 1978, Vanessa Mae was the youngest violinist in the world to record the Tchaikovsky and Beethoven concertos, and she later created a crossover style that joined classical music with rock and pop."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجزء 4: مقال قصير - سخانات المياه الشمسية",
+      "titleAr": "الجزء الرابع: مقال قصير",
+      "units": [
+        {
+          "t": "Because demand for electricity rises sharply in summer, some homes in Aswan have installed solar water heaters. The panels use strong sunlight to heat water, which can reduce electricity use. Local technicians have begun offering maintenance advice, so families can keep the systems working safely. The change will not solve every energy problem, but it can reduce pressure on the grid."
+        },
+        {
+          "t": "Identify two details about solar water heaters from the article. Explain how one of them may benefit families.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Identify two details about solar water heaters from the article. Explain how one of them may benefit families.",
+              "answer": "Details: the panels use strong sunlight to heat water, and local technicians offer maintenance advice. Heating water with sunlight can reduce a family’s electricity use."
+            }
+          ]
+        },
+        {
+          "t": "Why is maintenance advice important for the success of solar water heaters? Give evidence from the article.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Why is maintenance advice important for the success of solar water heaters? Give evidence from the article.",
+              "answer": "Because advice helps families keep the systems working safely, which is what allows the reduction in electricity use to continue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجزء 5: صح أم خطأ",
+      "titleAr": "الجزء الخامس: صح أم خطأ",
+      "units": [
+        {
+          "t": "During a heatwave, residents were advised to avoid unnecessary outdoor activity at midday. Some families planned errands for the morning or evening, when temperatures were lower."
+        },
+        {
+          "t": "Statement: Planning errands for cooler hours can reduce exposure to midday heat. True or False? Justify your answer.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Statement: Planning errands for cooler hours can reduce exposure to midday heat. True or False? Justify your answer.",
+              "answer": "True. The text says families planned errands for the morning or evening when temperatures were lower, which keeps them out of the midday heat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجزء 6: اشتقاق الكلمات",
+      "titleAr": "الجزء السادس: اشتقاق الكلمات",
+      "units": [
+        {
+          "t": "1. Several ............. (invest) supported the new solar farm.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "1. Several ............. (invest) supported the new solar farm.",
+              "answer": "investors"
+            }
+          ]
+        },
+        {
+          "t": "2. Wind energy is a ............. (renew) source of electricity.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "2. Wind energy is a ............. (renew) source of electricity.",
+              "answer": "renewable"
+            }
+          ]
+        },
+        {
+          "t": "3. The lights worked ............. (intermittent) during the storm, so the hospital used backup power.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "3. The lights worked ............. (intermittent) during the storm, so the hospital used backup power.",
+              "answer": "intermittently"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجزء 7: أكمل النص بالتركيب الصحيح",
+      "titleAr": "الجزء السابع: أكمل النص",
+      "units": [
+        {
+          "t": "Next month, Sama’s family will visit a large museum in Cairo. Her younger brother is recovering from an injury, but he (1) ............. (able / join) them by then. According to the museum rules, all visitors (2) ............. (have / show) their tickets at the entrance. They (3) ............. (must / touch) the ancient objects because doing so is forbidden. Food is available inside, so the family (4) ............. (need / bring) lunch from home. During their previous visit, Sama bought an expensive guidebook before discovering that free copies were provided; she (5) ............. (need / buy) it."
+        },
+        {
+          "t": "(1) able / join",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "(1) able / join",
+              "answer": "will be able to join"
+            }
+          ]
+        },
+        {
+          "t": "(2) have / show",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "(2) have / show",
+              "answer": "have to show"
+            }
+          ]
+        },
+        {
+          "t": "(3) must / touch",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "(3) must / touch",
+              "answer": "must not touch"
+            }
+          ]
+        },
+        {
+          "t": "(4) need / bring",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "(4) need / bring",
+              "answer": "needn’t bring (do not need to bring)"
+            }
+          ]
+        },
+        {
+          "t": "(5) need / buy",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "(5) need / buy",
+              "answer": "needn’t have bought"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجزء 8: ابحث عن الكلمة أو العبارة",
+      "titleAr": "الجزء الثامن: ابحث عن الكلمة",
+      "units": [
+        {
+          "t": "The climate report warned that the sea was changing because of growing acidity. Coral reefs also suffered from whitening after weeks of warm water. Experts showed agreement that the problem was serious. They said that the biological diversity of the reef was decreasing, while storms were gaining strength. Even a small portion of a degree could make the situation worse. Because of this, coastal communities need urgent plans to protect homes, farms and natural habitats before the damage becomes harder to control."
+        },
+        {
+          "t": "1. acidification",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "1. acidification",
+              "answer": "growing acidity"
+            }
+          ]
+        },
+        {
+          "t": "2. biodiversity",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "2. biodiversity",
+              "answer": "biological diversity"
+            }
+          ]
+        },
+        {
+          "t": "3. bleaching",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "3. bleaching",
+              "answer": "whitening"
+            }
+          ]
+        },
+        {
+          "t": "4. consensus",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "4. consensus",
+              "answer": "agreement"
+            }
+          ]
+        },
+        {
+          "t": "5. fraction",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "5. fraction",
+              "answer": "portion"
+            }
+          ]
+        },
+        {
+          "t": "6. intensity",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "6. intensity",
+              "answer": "strength"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجزء 9: أسئلة على رواية The Lost World",
+      "titleAr": "الجزء التاسع: أسئلة الرواية",
+      "units": [
+        {
+          "t": "1. What happens at the pterodactyl swamp, and why are the explorers forced to escape quickly?",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "1. What happens at the pterodactyl swamp, and why are the explorers forced to escape quickly?",
+              "answer": "Model answer: the explorers reach a swamp where pterodactyls attack them, so they have to run for cover before the creatures can harm them."
+            }
+          ]
+        },
+        {
+          "t": "2. Analyze the contrast between the scientists’ excitement and Lord John’s practical response during the pterodactyl encounter.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "2. Analyze the contrast between the scientists’ excitement and Lord John’s practical response during the pterodactyl encounter.",
+              "answer": "Model answer: the scientists are excited because the creatures confirm their theories, while Lord John thinks first about safety and getting the group away, which shows the difference between curiosity and experience in the field."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "الجزء 10: الكتابة",
+      "titleAr": "الجزء العاشر: الكتابة",
+      "units": [
+        {
+          "t": "Write an informational leaflet of about 150-180 words about: “Switching to Solar Energy”. Your leaflet should include: an eye-catching headline, a short introduction, clear subheadings, bullet points, at least two modal verbs, a friendly but informative tone, and a call to action."
+        },
+        {
+          "t": "Plan the leaflet.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "Plan the leaflet.",
+              "answer": "Model answer: headline “Sunlight at Work for Your Home”; short introduction on rising electricity demand; subheadings “Why solar?” and “Getting started”; bullet points on lower bills, maintenance advice and clean energy; modal verbs such as can and should; closing call to action inviting readers to ask a local technician for an assessment."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dictionary": {}
+}
