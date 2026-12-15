@@ -1015,6 +1015,21 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-15T09:28:55.239Z",
       "cover": "cover.jpg"
+    },
+    {
+      "id": "دراسة-المفردات-الدرس-5-3-63be9379",
+      "title": "دراسة المفردات - الدرس 5.3",
+      "titleAr": "دراسة المفردات - الدرس 5.3",
+      "author": "El-Moasser English - Egyptian Baccalaureate",
+      "lang": "en",
+      "type": "prose",
+      "kind": "story",
+      "color": "#237664",
+      "count": 10,
+      "collection": null,
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-15T09:30:00.970Z",
+      "cover": "cover.jpg"
     }
   ]
 }
