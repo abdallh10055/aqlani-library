@@ -565,6 +565,21 @@
       "uploadedBy": "عبدالله قريطم",
       "createdAt": "2026-12-15T07:22:13.841Z",
       "cover": null
+    },
+    {
+      "id": "مفردات-الدرس-4-2-beyond-the-brand-d16e60a7",
+      "title": "مفردات الدرس 4.2 - Beyond the Brand",
+      "titleAr": "مفردات الدرس 4.2 - Beyond the Brand",
+      "author": "El-Moasser English - Egyptian Baccalaureate",
+      "lang": "en",
+      "type": "poetry",
+      "kind": "story",
+      "color": "#2b50e0",
+      "count": 5,
+      "collection": null,
+      "uploadedBy": "عبدالله قريطم",
+      "createdAt": "2026-12-15T08:03:48.695Z",
+      "cover": "cover.jpg"
     }
   ]
 }
