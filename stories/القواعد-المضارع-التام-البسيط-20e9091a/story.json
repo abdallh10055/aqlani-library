@@ -1,0 +1,1503 @@
+{
+  "title": "Grammar: Present Perfect Simple - Lesson 4.4",
+  "titleAr": "القواعد - المضارع التام البسيط",
+  "author": "El-Moasser English - Egyptian Baccalaureate",
+  "description": "التركيز النحوي للدرس 4.4: المضارع التام البسيط (المعلوم والمجهول)، استخداماته، الفرق بينه وبين الماضي البسيط، ملاحظات for وsince وjust وalready وyet، ثم تدريبات الكتاب كاملة.",
+  "lang": "en",
+  "type": "prose",
+  "kind": "story",
+  "color": "#8a2f2f",
+  "summary": "المضارع التام البسيط: التكوين المعلوم والمجهول، الاستخدامات، الفرق مع الماضي البسيط، الخبرات الأولى والمختلفة والأخيرة، for وsince، والتدريبات.",
+  "panels": [
+    "word",
+    "translation",
+    "questions"
+  ],
+  "chapters": [
+    {
+      "title": "Form: active and passive",
+      "titleAr": "التكوين: المعلوم والمجهول",
+      "units": [
+        {
+          "t": "Active: I / You / We / They + have ('ve) + p.p. ... He / She / It + has ('s) + p.p. ...",
+          "ar": "المعلوم: I have watched a film. / Omar has bought some CDs.",
+          "m": "الفاعل + have/has + التصريف الثالث."
+        },
+        {
+          "t": "Passive: Object + have / has + been + p.p. ...",
+          "ar": "المجهول: A film has been watched (by me). / Some CDs have been bought (by Omar).",
+          "m": "المفعول + have/has + been + التصريف الثالث."
+        }
+      ]
+    },
+    {
+      "title": "Uses of the Present Perfect Simple",
+      "titleAr": "استخدامات المضارع التام",
+      "units": [
+        {
+          "t": "1) An action or state that started in the past and has not finished up to now: I have studied English since 2013. (I still study English at present)",
+          "ar": "حدث أو موقف بدأ في الماضي ولم ينته حتى الآن: درست الإنجليزية منذ 2013 (وما زلت أدرسها)."
+        },
+        {
+          "t": "2) An action that happened in the past without mentioning its exact time. a) Experiences: She has worked in this school for years. / I have never played squash.",
+          "ar": "حدث وقع في الماضي دون ذكر وقته: الخبرات والتجارب السابقة."
+        },
+        {
+          "t": "b) An action whose result is clear now: My daughter has learned to speak English. (She can speak English now.) c) Expected events: The train hasn't arrived at the station yet.",
+          "ar": "نتيجة واضحة الآن، أو حدث منتظر لم يحدث بعد."
+        },
+        {
+          "t": "3) An action that happened in the past and has a present effect: I have eaten a lot of food, so I feel very full.",
+          "ar": "حدث في الماضي وله أثر على الحاضر: أكلت كثيرًا فأنا أشعر بالشبع."
+        },
+        {
+          "t": "4) Actions or situations repeated (with extended time expressions): this week / this month / this morning / today / tonight / in the last year. I have drunk two cups of coffee today.",
+          "ar": "أحداث متكررة مع تعبيرات زمنية ممتدة: today / this week / this morning."
+        },
+        {
+          "t": "5) Future: after time linkers, the present perfect can be used instead of the present simple: After my father has left home, I'll ask mum to give me more money.",
+          "ar": "يعبّر عن المستقبل بعد روابط الزمن، ويمكن استخدام المضارع البسيط بدلًا منه."
+        },
+        {
+          "t": "have / has been to = ذهب وعاد. have / has gone to = ذهب ولم يعد بعد.",
+          "ar": "I've been to Paris three times. / Ahmed has gone to the club. You can join him there now."
+        }
+      ]
+    },
+    {
+      "title": "Important Notes",
+      "titleAr": "ملاحظات هامة",
+      "units": [
+        {
+          "t": "Adverbs with the present perfect: just = توي, already = بالفعل, recently / lately = مؤخرًا, yet = حتى الآن (في النفي والاستفهام).",
+          "ar": "I have done the shopping already. / The manager has just left the office. / Ahmed hasn't done his homework yet."
+        },
+        {
+          "t": "for + a period of time: a while, a moment, three minutes, six months, two centuries, a short time, half an hour, ten years, ages, the last ... , two seconds, five days, a decade, a long time, long, as long as I can remember.",
+          "ar": "He's been here for 6 months. / I've had this mobile for 10 years."
+        },
+        {
+          "t": "since + a point in time: (six o'clock), March, yesterday, arrival, death, Monday, summer, last month, his departure, 26th September, 2013, then, her birth.",
+          "ar": "I've lived in this flat since 2015. / Rodayna has lived in this town since her birth."
+        },
+        {
+          "t": "After since, the verb may be past simple or present perfect: I haven't eaten anything since I left home this morning.",
+          "ar": "بعد since يمكن أن يأتي ماضٍ بسيط أو مضارع تام."
+        },
+        {
+          "t": "Since + (ing form + inf.) when the subject of both clauses is the same: She has been very busy since having her second baby.",
+          "ar": "استخدام since + v-ing عندما يكون الفاعل واحدًا."
+        },
+        {
+          "t": "Since is sometimes used to mean ‘because’: He is tired since he has been working all day.",
+          "ar": "أحيانًا تأتي since بمعنى because."
+        },
+        {
+          "t": "Questions: Since when + have/has + subject + p.p. ...? For how long + have/has + subject + p.p. ...? How long ago + did + subject + inf. ...?",
+          "ar": "Since when have you lived in Aswan, Omar? / How long have you lived in Aswan? / How long ago did you live in Aswan, Omar?"
+        }
+      ]
+    },
+    {
+      "title": "Present Perfect vs Past Simple",
+      "titleAr": "المضارع التام والماضي البسيط",
+      "units": [
+        {
+          "t": "1) Present perfect: interest in the result now. Past simple: interest in the action itself. They have lost their money. (They are bankrupt now) / They lost their money.",
+          "ar": "التام يهتم بالنتيجة الآن، والماضي بالحدث نفسه."
+        },
+        {
+          "t": "2) Present perfect: happened in a short recent period. Past simple: happened at a definite time in the past. He has just arrived. / He arrived two hours ago.",
+          "ar": "التام للفترة القصيرة القريبة، والماضي لوقت محدد."
+        },
+        {
+          "t": "3) Present perfect: the change happened. Past simple: the change is impossible now. I haven't met Mohamed Salah. / I didn't meet Naguib Mahfouz.",
+          "ar": "التام لتغيير حدث، والماضي لما يستحيل تغييره."
+        },
+        {
+          "t": "4) Present perfect: happened in a period that has not finished yet. Past simple: the period has finished. It hasn't rained this morning. / It didn't rain this morning.",
+          "ar": "التام لفترة لم تنته، والماضي لفترة انتهت."
+        },
+        {
+          "t": "5) Present perfect: happened or is a permanent habit. Past simple: happened or was a habit that is not permanent. He has been fit. / He was always fit.",
+          "ar": "التام للعادة المستمرة، والماضي لعادة غير مستمرة."
+        },
+        {
+          "t": "6) Present perfect: happened at an unspecified time. Past simple: happened at a specified time. He has travelled to America. / He travelled to America yesterday.",
+          "ar": "التام لزمن غير محدد، والماضي لزمن محدد."
+        }
+      ]
+    },
+    {
+      "title": "Extra Notes: first, different and last experience",
+      "titleAr": "ملاحظات إضافية: الخبرة الأولى والمختلفة والأخيرة",
+      "units": [
+        {
+          "t": "First experience: Subj. + have/has + never + p.p. ... before (now). / This is the first time + subj. + have/has + (ever) + p.p. ... / This is the first time + for + object + to + inf. ...",
+          "ar": "Ahmed has never visited Paris before. / This is the first time Ahmed has ever visited Paris. / This is the first time for Ahmed to visit Paris."
+        },
+        {
+          "t": "A different experience: superlative + subject + have/has + ever + p.p. ... / Subj. + have/has + never + p.p. ... such (a/an) + adj. + noun. / ... never + p.p. ... (a/an) + adj. + noun + like ... / ... never + p.p. ... (a/an) + noun + as + adj. + as ... / ... never + p.p. ... (a/an) + noun + comparative adj. + than ...",
+          "ar": "This is the cleverest student I have ever seen. / I have never seen such a clever student. / I have never seen a student cleverer than this one."
+        },
+        {
+          "t": "Last experience: Subj. + haven't/hasn't + p.p. ... + since / for ... / Subj. + last + past form + in / on / at + past time expression / The last time + subj. + past form + was + in / on / at + past time expression.",
+          "ar": "Zamzam hasn't gone out since Monday. / Zamzam last went shopping on Monday. / The last time Zamzam went shopping was on Monday."
+        },
+        {
+          "t": "Subj. + haven't/hasn't + p.p. ... + since + past simple clause. / Subj. + last + past form + when + past simple clause.",
+          "ar": "Ahmed hasn't met his grandmother since he was in Assuit. / Ahmed last met his grandmother when he was in Assuit."
+        },
+        {
+          "t": "Starting point / duration: Subj. + have/has + p.p. ... + for + period / ... + since + point in time / Subj. + started / began + (to inf. / gerund) + period + ago / It is / has been + period + since + past simple clause.",
+          "ar": "Mohammed has lived in Aswan for 21 years. / ... since 1999. / He started to live in Aswan 21 years ago. / It is 21 years since Mohammed started to live in Aswan."
+        }
+      ]
+    },
+    {
+      "title": "Exercises: Getting Started",
+      "titleAr": "تدريبات: البداية",
+      "units": [
+        {
+          "t": "1. My uncle has stayed abroad ............ years. a. for b. already c. yet d. since",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "1. My uncle has stayed abroad ............ years.",
+              "options": [
+                "for",
+                "already",
+                "yet",
+                "since"
+              ],
+              "correctIndex": 0,
+              "answer": "a. for",
+              "note": "for + مدة زمنية."
+            }
+          ]
+        },
+        {
+          "t": "2. A long time has passed ............ I last saw him. a. when b. because c. since d. until",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "2. A long time has passed ............ I last saw him.",
+              "options": [
+                "when",
+                "because",
+                "since",
+                "until"
+              ],
+              "correctIndex": 2,
+              "answer": "c. since",
+              "note": "since + ماضٍ بسيط."
+            }
+          ]
+        },
+        {
+          "t": "3. I haven't swum in the sea ............ ages. a. when b. for c. ago d. since",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "3. I haven't swum in the sea ............ ages.",
+              "options": [
+                "when",
+                "for",
+                "ago",
+                "since"
+              ],
+              "correctIndex": 1,
+              "answer": "b. for",
+              "note": "for + ages."
+            }
+          ]
+        },
+        {
+          "t": "4. Sorry, the report ............ written yet. a. hasn't b. hasn't been c. hadn't been d. wasn't",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "4. Sorry, the report ............ written yet.",
+              "options": [
+                "hasn't",
+                "hasn't been",
+                "hadn't been",
+                "wasn't"
+              ],
+              "correctIndex": 1,
+              "answer": "b. hasn't been",
+              "note": "المجهول: hasn't been + p.p."
+            }
+          ]
+        },
+        {
+          "t": "5. Hala can't play tennis because she ... her hand. a. hurt b. hurts c. has hurt d. had hurt",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "5. Hala can't play tennis because she ... her hand.",
+              "options": [
+                "hurt",
+                "hurts",
+                "has hurt",
+                "had hurt"
+              ],
+              "correctIndex": 2,
+              "answer": "c. has hurt",
+              "note": "حدث ماضٍ له أثر الآن."
+            }
+          ]
+        },
+        {
+          "t": "6. What ............ since we met at school? a. can you do b. you have done c. are you doing d. have you done",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "6. What ............ since we met at school?",
+              "options": [
+                "can you do",
+                "you have done",
+                "are you doing",
+                "have you done"
+              ],
+              "correctIndex": 3,
+              "answer": "d. have you done",
+              "note": "since + ماضٍ بسيط مع المضارع التام."
+            }
+          ]
+        },
+        {
+          "t": "7. Asmaa ............ half the book since the morning. She is a good reader. a. read b. has been reading c. was reading d. has read",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "7. Asmaa ............ half the book since the morning. She is a good reader.",
+              "options": [
+                "read",
+                "has been reading",
+                "was reading",
+                "has read"
+              ],
+              "correctIndex": 3,
+              "answer": "d. has read",
+              "note": "اكتمل نصف الكتاب: has read."
+            }
+          ]
+        },
+        {
+          "t": "8. Nothing like this has ............ happened to me. a. ever b. never c. since d. yet",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "8. Nothing like this has ............ happened to me.",
+              "options": [
+                "ever",
+                "never",
+                "since",
+                "yet"
+              ],
+              "correctIndex": 0,
+              "answer": "a. ever",
+              "note": "ever مع الاستخدام في الجمل المثبتة."
+            }
+          ]
+        },
+        {
+          "t": "9. He ............ abroad since his graduation in 2000. a. has been to b. has gone to c. went to d. has been",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "9. He ............ abroad since his graduation in 2000.",
+              "options": [
+                "has been to",
+                "has gone to",
+                "went to",
+                "has been"
+              ],
+              "correctIndex": 3,
+              "answer": "d. has been",
+              "note": "has been abroad = يقيم بالخارج."
+            }
+          ]
+        },
+        {
+          "t": "10. I've lived in Qena since I ... a child. a. am b. was c. was being d. had been",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "10. I've lived in Qena since I ... a child.",
+              "options": [
+                "am",
+                "was",
+                "was being",
+                "had been"
+              ],
+              "correctIndex": 1,
+              "answer": "b. was",
+              "note": "since + ماضٍ بسيط."
+            }
+          ]
+        },
+        {
+          "t": "11. I haven't seen him since he ............ a child. a. is b. has been c. been d. was",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "11. I haven't seen him since he ............ a child.",
+              "options": [
+                "is",
+                "has been",
+                "been",
+                "was"
+              ],
+              "correctIndex": 3,
+              "answer": "d. was",
+              "note": "since + was."
+            }
+          ]
+        },
+        {
+          "t": "12. No one has come to see him since he ............ that house. a. was bought b. had bought c. buy d. bought",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "12. No one has come to see him since he ............ that house.",
+              "options": [
+                "was bought",
+                "had bought",
+                "buy",
+                "bought"
+              ],
+              "correctIndex": 3,
+              "answer": "d. bought",
+              "note": "since + ماضٍ بسيط."
+            }
+          ]
+        },
+        {
+          "t": "13. The last time he came to Cairo was ............ 1998. a. since b. when c. for d. in",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "13. The last time he came to Cairo was ............ 1998.",
+              "options": [
+                "since",
+                "when",
+                "for",
+                "in"
+              ],
+              "correctIndex": 3,
+              "answer": "d. in",
+              "note": "in + سنة."
+            }
+          ]
+        },
+        {
+          "t": "14. Since this morning, I ............ three cups of coffee. a. have been drinking b. have drunk c. drink d. drank",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "14. Since this morning, I ............ three cups of coffee.",
+              "options": [
+                "have been drinking",
+                "have drunk",
+                "drink",
+                "drank"
+              ],
+              "correctIndex": 1,
+              "answer": "b. have drunk",
+              "note": "عدد مكتمل: have drunk."
+            }
+          ]
+        },
+        {
+          "t": "15. I can't walk as I ............ my leg. a. have hurt b. am hurting c. hurt d. had hurt",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "15. I can't walk as I ............ my leg.",
+              "options": [
+                "have hurt",
+                "am hurting",
+                "hurt",
+                "had hurt"
+              ],
+              "correctIndex": 0,
+              "answer": "a. have hurt",
+              "note": "أثر حاضر لحدث ماضٍ."
+            }
+          ]
+        },
+        {
+          "t": "16. This is the best film I ............ . a. saw b. have never seen c. am seeing d. have ever seen",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "16. This is the best film I ............ .",
+              "options": [
+                "saw",
+                "have never seen",
+                "am seeing",
+                "have ever seen"
+              ],
+              "correctIndex": 3,
+              "answer": "d. have ever seen",
+              "note": "أفضل فيلم رأيته في حياتي: have ever seen."
+            }
+          ]
+        },
+        {
+          "t": "17. My sister is really happy. She ............ the school maths prize. a. is winning b. wins c. has just won d. just won",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "17. My sister is really happy. She ............ the school maths prize.",
+              "options": [
+                "is winning",
+                "wins",
+                "has just won",
+                "just won"
+              ],
+              "correctIndex": 2,
+              "answer": "c. has just won",
+              "note": "just بين has وp.p."
+            }
+          ]
+        },
+        {
+          "t": "18. He seems very happy. He ............ an important prize. a. has won b. will win c. wins d. won",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "18. He seems very happy. He ............ an important prize.",
+              "options": [
+                "has won",
+                "will win",
+                "wins",
+                "won"
+              ],
+              "correctIndex": 0,
+              "answer": "a. has won",
+              "note": "النتيجة ظاهرة الآن."
+            }
+          ]
+        },
+        {
+          "t": "19. Your mother ............ to the market. Take the shopping bag to the kitchen. a. has been b. was gone c. has gone d. was",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "19. Your mother ............ to the market. Take the shopping bag to the kitchen.",
+              "options": [
+                "has been",
+                "was gone",
+                "has gone",
+                "was"
+              ],
+              "correctIndex": 2,
+              "answer": "c. has gone",
+              "note": "has gone = ذهب ولم يعد."
+            }
+          ]
+        },
+        {
+          "t": "20. Mum has ............ to the market. Let's unpack the shopping and put it away. a. gone b. been going c. been gone d. been",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "20. Mum has ............ to the market. Let's unpack the shopping and put it away.",
+              "options": [
+                "gone",
+                "been going",
+                "been gone",
+                "been"
+              ],
+              "correctIndex": 3,
+              "answer": "d. been",
+              "note": "has been to = ذهب وعاد."
+            }
+          ]
+        },
+        {
+          "t": "21. Father is right to blame me as I ............ my wallet at school. a. had forgotten b. have forgotten c. forgot d. was forgotten",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "21. Father is right to blame me as I ............ my wallet at school.",
+              "options": [
+                "had forgotten",
+                "have forgotten",
+                "forgot",
+                "was forgotten"
+              ],
+              "correctIndex": 1,
+              "answer": "b. have forgotten",
+              "note": "أثر حاضر: نسيت المحفظة."
+            }
+          ]
+        },
+        {
+          "t": "22. Careful consideration ............ to all applications. a. has been given b. gave c. had given d. is giving",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "22. Careful consideration ............ to all applications.",
+              "options": [
+                "has been given",
+                "gave",
+                "had given",
+                "is giving"
+              ],
+              "correctIndex": 0,
+              "answer": "a. has been given",
+              "note": "مجهول في المضارع التام."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exercises: Special Cases",
+      "titleAr": "تدريبات: حالات خاصة",
+      "units": [
+        {
+          "t": "23. I don't think my colleague has ............ been promoted. a. never b. ever c. late d. rare",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "23. I don't think my colleague has ............ been promoted.",
+              "options": [
+                "never",
+                "ever",
+                "late",
+                "rare"
+              ],
+              "correctIndex": 1,
+              "answer": "b. ever",
+              "note": "ever في جملة منفية بمعنى never."
+            }
+          ]
+        },
+        {
+          "t": "24. I haven't traveled out of my home town ............ my birth. a. before b. since c. for d. ever",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "24. I haven't traveled out of my home town ............ my birth.",
+              "options": [
+                "before",
+                "since",
+                "for",
+                "ever"
+              ],
+              "correctIndex": 1,
+              "answer": "b. since",
+              "note": "since + نقطة بداية."
+            }
+          ]
+        },
+        {
+          "t": "25. He has been suffering from a phobia of dogs ............ his childhood. a. when b. as c. since d. for",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "25. He has been suffering from a phobia of dogs ............ his childhood.",
+              "options": [
+                "when",
+                "as",
+                "since",
+                "for"
+              ],
+              "correctIndex": 2,
+              "answer": "c. since",
+              "note": "since + نقطة بداية."
+            }
+          ]
+        },
+        {
+          "t": "26. I haven't seen Salma ............ the last time we were together. a. for b. ago c. since d. yet",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "26. I haven't seen Salma ............ the last time we were together.",
+              "options": [
+                "for",
+                "ago",
+                "since",
+                "yet"
+              ],
+              "correctIndex": 2,
+              "answer": "c. since",
+              "note": "since + جملة ماضية."
+            }
+          ]
+        },
+        {
+          "t": "27. I haven't seen my uncle ............ the last three weeks. a. yet b. since c. ago d. for",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "27. I haven't seen my uncle ............ the last three weeks.",
+              "options": [
+                "yet",
+                "since",
+                "ago",
+                "for"
+              ],
+              "correctIndex": 3,
+              "answer": "d. for",
+              "note": "for + the last three weeks."
+            }
+          ]
+        },
+        {
+          "t": "28. I haven't seen Mr Mohammed ............ the last conference. a. for b. since c. ago d. when",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "28. I haven't seen Mr Mohammed ............ the last conference.",
+              "options": [
+                "for",
+                "since",
+                "ago",
+                "when"
+              ],
+              "correctIndex": 1,
+              "answer": "b. since",
+              "note": "since + نقطة زمنية."
+            }
+          ]
+        },
+        {
+          "t": "29. It's 3 years ............ I last used my digital camera. a. since b. ago c. yet d. already",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "29. It's 3 years ............ I last used my digital camera.",
+              "options": [
+                "since",
+                "ago",
+                "yet",
+                "already"
+              ],
+              "correctIndex": 0,
+              "answer": "a. since",
+              "note": "It is + period + since + ماضٍ بسيط."
+            }
+          ]
+        },
+        {
+          "t": "30. A: Have you watched this film yet? - B: Yes, I ............ it just now. a. watches b. have watched c. watched d. had watched",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "30. A: Have you watched this film yet? - B: Yes, I ............ it just now.",
+              "options": [
+                "watches",
+                "have watched",
+                "watched",
+                "had watched"
+              ],
+              "correctIndex": 2,
+              "answer": "c. watched",
+              "note": "just now مع الماضي البسيط."
+            }
+          ]
+        },
+        {
+          "t": "31. A: Has he sent the email to his friends? - B: Yes, he ............ it yesterday. a. has send b. sent c. will send d. send",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "31. A: Has he sent the email to his friends? - B: Yes, he ............ it yesterday.",
+              "options": [
+                "has send",
+                "sent",
+                "will send",
+                "send"
+              ],
+              "correctIndex": 1,
+              "answer": "b. sent",
+              "note": "yesterday مع الماضي البسيط."
+            }
+          ]
+        },
+        {
+          "t": "32. Hala can't play tennis because that ............ her injured hand. a. hurt b. hurts c. has hurt d. had hurt",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "32. Hala can't play tennis because that ............ her injured hand.",
+              "options": [
+                "hurt",
+                "hurts",
+                "has hurt",
+                "had hurt"
+              ],
+              "correctIndex": 2,
+              "answer": "c. has hurt",
+              "note": "أثر حاضر."
+            }
+          ]
+        },
+        {
+          "t": "33. What have you ............ that you would like to do? a. ever done b. done ever c. never done d. done never",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "33. What have you ............ that you would like to do?",
+              "options": [
+                "ever done",
+                "done ever",
+                "never done",
+                "done never"
+              ],
+              "correctIndex": 0,
+              "answer": "a. ever done",
+              "note": "ever + p.p. بترتيب صحيح."
+            }
+          ]
+        },
+        {
+          "t": "34. What haven't you ............ that you would like to do? a. ever done b. done ever c. never done d. done never",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "34. What haven't you ............ that you would like to do?",
+              "options": [
+                "ever done",
+                "done ever",
+                "never done",
+                "done never"
+              ],
+              "correctIndex": 0,
+              "answer": "a. ever done",
+              "note": "ever بعد haven't."
+            }
+          ]
+        },
+        {
+          "t": "35. There are a lot of interesting places in Egypt that I have ............ . a. never gone to b. never been to c. ever been d. have been",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "35. There are a lot of interesting places in Egypt that I have ............ .",
+              "options": [
+                "never gone to",
+                "never been to",
+                "ever been",
+                "have been"
+              ],
+              "correctIndex": 1,
+              "answer": "b. never been to",
+              "note": "have been to = زرتُ."
+            }
+          ]
+        },
+        {
+          "t": "36. He is very hungry since he ............ nothing for two days. a. has eaten b. hasn't eaten c. didn't eat d. was eating",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "36. He is very hungry since he ............ nothing for two days.",
+              "options": [
+                "has eaten",
+                "hasn't eaten",
+                "didn't eat",
+                "was eating"
+              ],
+              "correctIndex": 0,
+              "answer": "a. has eaten",
+              "note": "since = because، والمقصود أنه أكل لا شيء (has eaten nothing)."
+            }
+          ]
+        },
+        {
+          "t": "37. Adel hasn't contacted me since ............ Cairo. a. left b. leaving c. has left d. leaves",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "37. Adel hasn't contacted me since ............ Cairo.",
+              "options": [
+                "left",
+                "leaving",
+                "has left",
+                "leaves"
+              ],
+              "correctIndex": 1,
+              "answer": "b. leaving",
+              "note": "since + v-ing عندما يتحد الفاعل."
+            }
+          ]
+        },
+        {
+          "t": "38. I haven't seen my friend Amir ............ three years ago. a. for b. in c. since d. when",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "38. I haven't seen my friend Amir ............ three years ago.",
+              "options": [
+                "for",
+                "in",
+                "since",
+                "when"
+              ],
+              "correctIndex": 2,
+              "answer": "c. since",
+              "note": "since + three years ago."
+            }
+          ]
+        },
+        {
+          "t": "39. Has he really completed his education ............? I can't believe it. a. just b. yet c. ever d. already",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "39. Has he really completed his education ............? I can't believe it.",
+              "options": [
+                "just",
+                "yet",
+                "ever",
+                "already"
+              ],
+              "correctIndex": 3,
+              "answer": "d. already",
+              "note": "already في الاستفهام للتعبير عن الدهشة."
+            }
+          ]
+        },
+        {
+          "t": "40. Wow! How wonderful! Have you finished your homework ............? a. yet b. since c. for d. already",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "40. Wow! How wonderful! Have you finished your homework ............?",
+              "options": [
+                "yet",
+                "since",
+                "for",
+                "already"
+              ],
+              "correctIndex": 3,
+              "answer": "d. already",
+              "note": "already للتعبير عن المفاجأة."
+            }
+          ]
+        },
+        {
+          "t": "41. Have you finished all the work ............? That's really amazing! a. yet b. already c. so far d. just",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "41. Have you finished all the work ............? That's really amazing!",
+              "options": [
+                "yet",
+                "already",
+                "so far",
+                "just"
+              ],
+              "correctIndex": 1,
+              "answer": "b. already",
+              "note": "already مع الدهشة."
+            }
+          ]
+        },
+        {
+          "t": "42. Hany has gone on holiday ............ the last two weeks. a. on b. for c. when d. since",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "42. Hany has gone on holiday ............ the last two weeks.",
+              "options": [
+                "on",
+                "for",
+                "when",
+                "since"
+              ],
+              "correctIndex": 1,
+              "answer": "b. for",
+              "note": "for + the last two weeks."
+            }
+          ]
+        },
+        {
+          "t": "43. I have been reading the story you lent me and I ............ it. a. am enjoying b. had enjoyed c. enjoyed d. was enjoying",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "43. I have been reading the story you lent me and I ............ it.",
+              "options": [
+                "am enjoying",
+                "had enjoyed",
+                "enjoyed",
+                "was enjoying"
+              ],
+              "correctIndex": 0,
+              "answer": "a. am enjoying",
+              "note": "الحدث مستمر الآن."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exercises: Check your understanding",
+      "titleAr": "تدريبات: تحقق من فهمك",
+      "units": [
+        {
+          "t": "44. I lived in Cairo in 2018. This means that I ............ there since 2018. a. have lived b. lived c. haven't lived d. won't live",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "44. I lived in Cairo in 2018. This means that I ............ there since 2018.",
+              "options": [
+                "have lived",
+                "lived",
+                "haven't lived",
+                "won't live"
+              ],
+              "correctIndex": 2,
+              "answer": "c. haven't lived",
+              "note": "الماضي البسيط يعني أن الفترة انتهت: لم أعش هناك منذ 2018."
+            }
+          ]
+        },
+        {
+          "t": "45. “My pen friend arrived at Cairo Airport a moment ago.” This means that he ............ . a. has just arrived b. just has arrived c. hasn't arrived d. will arrive soon",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "45. “My pen friend arrived at Cairo Airport a moment ago.” This means that he ............ .",
+              "options": [
+                "has just arrived",
+                "just has arrived",
+                "hasn't arrived",
+                "will arrive soon"
+              ],
+              "correctIndex": 0,
+              "answer": "a. has just arrived",
+              "note": "a moment ago = has just arrived."
+            }
+          ]
+        },
+        {
+          "t": "46. I've lived in Alex for years. That means ............ there up till now. a. I still live b. I've never lived c. I'm planning to live d. I'm not living",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "46. I've lived in Alex for years. That means ............ there up till now.",
+              "options": [
+                "I still live",
+                "I've never lived",
+                "I'm planning to live",
+                "I'm not living"
+              ],
+              "correctIndex": 0,
+              "answer": "a. I still live",
+              "note": "المضارع التام يعني الاستمرار حتى الآن."
+            }
+          ]
+        },
+        {
+          "t": "47. I last met her in 2015. This means that I ............ . a. have met her in 2015 b. haven't met her for 2015 c. have met her since 10 years d. haven't met her since 2015",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "47. I last met her in 2015. This means that I ............ .",
+              "options": [
+                "have met her in 2015",
+                "haven't met her for 2015",
+                "have met her since 10 years",
+                "haven't met her since 2015"
+              ],
+              "correctIndex": 3,
+              "answer": "d. haven't met her since 2015",
+              "note": "last met = haven't met since."
+            }
+          ]
+        },
+        {
+          "t": "48. I haven't met her since we were in the club. This means that I ............ . a. haven't met her in the club before. b. met her when we were in the club. c. am still meeting her in the club d. won't meet her in the club again.",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "48. I haven't met her since we were in the club. This means that I ............ .",
+              "options": [
+                "haven't met her in the club before.",
+                "met her when we were in the club.",
+                "am still meeting her in the club",
+                "won't meet her in the club again."
+              ],
+              "correctIndex": 1,
+              "answer": "b. met her when we were in the club.",
+              "note": "آخر لقاء كان في النادي."
+            }
+          ]
+        },
+        {
+          "t": "49. My father has gone to England for two years. This means that he ............ . a. is in England now b. is back now c. has come back d. won't go there",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "49. My father has gone to England for two years. This means that he ............ .",
+              "options": [
+                "is in England now",
+                "is back now",
+                "has come back",
+                "won't go there"
+              ],
+              "correctIndex": 0,
+              "answer": "a. is in England now",
+              "note": "has gone = ما زال هناك."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exercises: Complete the texts",
+      "titleAr": "تدريبات: أكمل النصوص",
+      "units": [
+        {
+          "t": "A. A community reading festival opened early yesterday and has continued today. Since the event began, the organizers (1) ............ (collect) exactly 420 donated books. Several damaged shelves (2) ............ (repair) by local workers, so they (3) ............ (be) safe to use now. Ahmed cannot eat the cakes on sale because he (4) ............ (eat) a large breakfast and still feels full. The festival is still open this morning, and visitors (5) ............ (buy) more than 200 books today. Yesterday, a well-known writer (6) ............ (give) a talk about reading.",
+          "ar": "نص عن مهرجان قراءة: أكمل بالأزمنة المناسبة.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "(1) collect",
+              "answer": "have collected",
+              "note": "since the event began + نتيجة حتى الآن."
+            },
+            {
+              "kind": "short-answer",
+              "question": "(2) repair",
+              "answer": "have been repaired",
+              "note": "مجهول في المضارع التام."
+            },
+            {
+              "kind": "short-answer",
+              "question": "(3) be",
+              "answer": "are",
+              "note": "حالة الآن."
+            },
+            {
+              "kind": "short-answer",
+              "question": "(4) eat",
+              "answer": "has eaten",
+              "note": "أثر حاضر."
+            },
+            {
+              "kind": "short-answer",
+              "question": "(5) buy",
+              "answer": "have bought",
+              "note": "today."
+            },
+            {
+              "kind": "short-answer",
+              "question": "(6) give",
+              "answer": "gave",
+              "note": "yesterday = ماضٍ بسيط."
+            }
+          ]
+        },
+        {
+          "t": "B. Noha's family is preparing for a journey to Alexandria. Their driver (1) ............ (just arrive), so everyone is carrying the bags outside. Noha (2) ............ (already pack) her camera and travel guide, but her younger brother has not found his hat (3) ............ (lately). Their aunt (4) ............ (recently send) them a list of interesting places to visit. Noha's father is not at home because he (5) ............ (go) to the railway station to collect the tickets; they can meet him there now.",
+          "ar": "نص عن رحلة إلى الإسكندرية.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "(1) just arrive",
+              "answer": "has just arrived",
+              "note": "just بين has وp.p."
+            },
+            {
+              "kind": "short-answer",
+              "question": "(2) already pack",
+              "answer": "has already packed",
+              "note": "already بين has وp.p."
+            },
+            {
+              "kind": "short-answer",
+              "question": "(3) lately",
+              "answer": "lately",
+              "note": "has not found his hat lately."
+            },
+            {
+              "kind": "short-answer",
+              "question": "(4) recently send",
+              "answer": "has recently sent",
+              "note": "recently بين has وp.p."
+            },
+            {
+              "kind": "short-answer",
+              "question": "(5) go",
+              "answer": "has gone",
+              "note": "has gone to = ذهب ولم يعد."
+            }
+          ]
+        },
+        {
+          "t": "C. Rokaya (1) ............ (join) a cultural center several years ago. She (2) ............ (work) there for six years and still enjoys helping with its activities. She has become much more confident since (3) ............ (join) the center. Next week, she will present a program about Egyptian traditions. This is the first time she (4) ............ (ever present) a program to such a large audience. She (5) ............ (last speak) in public at a small event in May. For the past three hours, she (6) ............ (practice) her introduction, and she is still practicing now.",
+          "ar": "نص عن ركاية والمركز الثقافي.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "(1) join",
+              "answer": "joined",
+              "note": "several years ago = ماضٍ بسيط."
+            },
+            {
+              "kind": "short-answer",
+              "question": "(2) work",
+              "answer": "has worked",
+              "note": "for six years وما زالت."
+            },
+            {
+              "kind": "short-answer",
+              "question": "(3) join",
+              "answer": "joining",
+              "note": "since + v-ing."
+            },
+            {
+              "kind": "short-answer",
+              "question": "(4) ever present",
+              "answer": "has ever presented",
+              "note": "This is the first time + present perfect."
+            },
+            {
+              "kind": "short-answer",
+              "question": "(5) last speak",
+              "answer": "last spoke",
+              "note": "last + ماضٍ بسيط."
+            },
+            {
+              "kind": "short-answer",
+              "question": "(6) practice",
+              "answer": "has been practicing",
+              "note": "for the past three hours وما زالت تمارس."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exercises: Choose the correct sentence",
+      "titleAr": "تدريبات: اختر الجملة الصحيحة",
+      "units": [
+        {
+          "t": "1. Only one sentence in the group is grammatically correct. a. She has buy a jacket during the sale. b. She have bought a jacket during the sale. c. She has bought a jacket during the sale. d. She has buying a jacket during the sale.",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "1. Only one sentence in the group is grammatically correct.",
+              "options": [
+                "She has buy a jacket during the sale.",
+                "She have bought a jacket during the sale.",
+                "She has bought a jacket during the sale.",
+                "She has buying a jacket during the sale."
+              ],
+              "correctIndex": 2,
+              "answer": "c. She has bought a jacket during the sale.",
+              "note": "has + p.p."
+            }
+          ]
+        },
+        {
+          "t": "2. a. You have ever fallen for a loss aversion trick? b. Have you ever fall for a loss aversion trick? c. Did you ever have fallen for a loss aversion trick? d. Have you ever fallen for a loss aversion trick?",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "2.",
+              "options": [
+                "You have ever fallen for a loss aversion trick?",
+                "Have you ever fall for a loss aversion trick?",
+                "Did you ever have fallen for a loss aversion trick?",
+                "Have you ever fallen for a loss aversion trick?"
+              ],
+              "correctIndex": 3,
+              "answer": "d. Have you ever fallen for a loss aversion trick?",
+              "note": "الاستفهام: Have + الفاعل + ever + p.p."
+            }
+          ]
+        },
+        {
+          "t": "3. a. Shops have use countdown clocks for years. b. Shops have used countdown clocks for years. c. Shops has used countdown clocks for years. d. Shops have using countdown clocks for years.",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "3.",
+              "options": [
+                "Shops have use countdown clocks for years.",
+                "Shops have used countdown clocks for years.",
+                "Shops has used countdown clocks for years.",
+                "Shops have using countdown clocks for years."
+              ],
+              "correctIndex": 1,
+              "answer": "b. Shops have used countdown clocks for years.",
+              "note": "have + used."
+            }
+          ]
+        },
+        {
+          "t": "4. a. The school website have published three reports today. b. The school website has published three reports today. c. The school website has publish three reports today. d. The school website has been publish three reports today.",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "4.",
+              "options": [
+                "The school website have published three reports today.",
+                "The school website has published three reports today.",
+                "The school website has publish three reports today.",
+                "The school website has been publish three reports today."
+              ],
+              "correctIndex": 1,
+              "answer": "b. The school website has published three reports today.",
+              "note": "مفرد + has + p.p."
+            }
+          ]
+        },
+        {
+          "t": "5. a. The photos have been check by the editor. b. The photos has been checked by the editor. c. The photos have checked by the editor. d. The photos have been checked by the editor.",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "5.",
+              "options": [
+                "The photos have been check by the editor.",
+                "The photos has been checked by the editor.",
+                "The photos have checked by the editor.",
+                "The photos have been checked by the editor."
+              ],
+              "correctIndex": 3,
+              "answer": "d. The photos have been checked by the editor.",
+              "note": "جمع + have been + p.p."
+            }
+          ]
+        },
+        {
+          "t": "6. a. The editor hasn't approved the caption yet. b. The editor hasn't approved the caption already. c. The editor has yet approved the caption. d. The editor hasn't approved the caption ago.",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "6.",
+              "options": [
+                "The editor hasn't approved the caption yet.",
+                "The editor hasn't approved the caption already.",
+                "The editor has yet approved the caption.",
+                "The editor hasn't approved the caption ago."
+              ],
+              "correctIndex": 0,
+              "answer": "a. The editor hasn't approved the caption yet.",
+              "note": "yet في النفي."
+            }
+          ]
+        },
+        {
+          "t": "7. a. The presenter has worked here since three months. b. The presenter has worked here for three months. c. The presenter has worked here for March. d. The presenter has worked here since a long time.",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "7.",
+              "options": [
+                "The presenter has worked here since three months.",
+                "The presenter has worked here for three months.",
+                "The presenter has worked here for March.",
+                "The presenter has worked here since a long time."
+              ],
+              "correctIndex": 1,
+              "answer": "b. The presenter has worked here for three months.",
+              "note": "for + مدة."
+            }
+          ]
+        },
+        {
+          "t": "8. a. This is the first time Mariam has recorded a podcast. b. This is the first time Mariam recorded a podcast. c. This is the first time for Mariam recording a podcast. d. This is the first time Mariam has record a podcast.",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "8.",
+              "options": [
+                "This is the first time Mariam has recorded a podcast.",
+                "This is the first time Mariam recorded a podcast.",
+                "This is the first time for Mariam recording a podcast.",
+                "This is the first time Mariam has record a podcast."
+              ],
+              "correctIndex": 0,
+              "answer": "a. This is the first time Mariam has recorded a podcast.",
+              "note": "This is the first time + present perfect."
+            }
+          ]
+        },
+        {
+          "t": "9. a. This is the clearest headline I have ever written. b. This is the clearer headline I have ever written. c. This is the clearest headline I have ever write. d. This is the clearest headline I has ever written.",
+          "ar": "",
+          "questions": [
+            {
+              "kind": "multiple-choice",
+              "question": "9.",
+              "options": [
+                "This is the clearest headline I have ever written.",
+                "This is the clearer headline I have ever written.",
+                "This is the clearest headline I have ever write.",
+                "This is the clearest headline I has ever written."
+              ],
+              "correctIndex": 0,
+              "answer": "a. This is the clearest headline I have ever written.",
+              "note": "أعلى درجة + have ever + p.p."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exercises: Complete with the present perfect",
+      "titleAr": "تدريبات: أكمل بالمضارع التام",
+      "units": [
+        {
+          "t": "Complete these sentences with the correct present perfect form of the verbs between brackets.",
+          "ar": "أكمل بالمضارع التام الصحيح.",
+          "questions": [
+            {
+              "kind": "short-answer",
+              "question": "1. Researchers ............ (find) that bread waste is very high in Egyptian cities.",
+              "answer": "have found"
+            },
+            {
+              "kind": "short-answer",
+              "question": "2. Some schools in Cairo ............ (already / start) teaching food education.",
+              "answer": "have already started"
+            },
+            {
+              "kind": "short-answer",
+              "question": "3. Food waste ............ (become) a bigger problem since 2000.",
+              "answer": "has become"
+            },
+            {
+              "kind": "short-answer",
+              "question": "4. Many families ............ (change) their shopping habits recently.",
+              "answer": "have changed"
+            },
+            {
+              "kind": "short-answer",
+              "question": "5. This supermarket ............ (sell) less fresh bread this week.",
+              "answer": "has sold"
+            },
+            {
+              "kind": "short-answer",
+              "question": "6. The volunteers ............ (collect) food donations for three months.",
+              "answer": "have collected"
+            },
+            {
+              "kind": "short-answer",
+              "question": "7. The restaurant ............ (not / reduce) its food waste yet.",
+              "answer": "hasn't reduced"
+            },
+            {
+              "kind": "short-answer",
+              "question": "8. The hotel kitchen ............ (just / prepare) a report on wasted meals.",
+              "answer": "has just prepared"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dictionary": {
+    "present perfect": {
+      "m": "المضارع التام"
+    },
+    "have / has + p.p.": {
+      "m": "تركيب المضارع التام"
+    },
+    "has been + p.p.": {
+      "m": "المبني للمجهول في المضارع التام"
+    },
+    "for": {
+      "m": "لمدة"
+    },
+    "since": {
+      "m": "منذ"
+    },
+    "just": {
+      "m": "توي - للتو"
+    },
+    "already": {
+      "m": "بالفعل"
+    },
+    "yet": {
+      "m": "حتى الآن"
+    },
+    "ever": {
+      "m": "في أي وقت"
+    },
+    "never": {
+      "m": "أبدًا"
+    },
+    "recently / lately": {
+      "m": "مؤخرًا"
+    },
+    "have been to": {
+      "m": "ذهب وعاد"
+    },
+    "have gone to": {
+      "m": "ذهب ولم يعد بعد"
+    }
+  }
+}
