@@ -1022,7 +1022,7 @@ async function renderMushafPage(pageNumber){
     let rows=data.lines;
     const wordRows=rows.filter(line=>Array.isArray(line.words));
     const avgWords=wordRows.length?wordRows.reduce((sum,line)=>sum+line.words.length,0)/wordRows.length:0;
-    if(avgWords&&avgWords<5&&wordRows.length>6){
+    if(avgWords&&avgWords<2.4&&wordRows.length>6){
       /* a page with only a handful of words (surah openings) would sit in a corner:
          pair its rows up so the page reads like a mushaf page instead of a list */
       const merged=[];
@@ -1035,13 +1035,13 @@ async function renderMushafPage(pageNumber){
     }
     $('#mushafLines').innerHTML=rows.map(line=>{
       if(line.type==='surah-title')return `<div class="q-surah-title">${esc(line.text)}</div>`;
-      if(line.type==='basmala')return `<div class="q-line" style="font-size:${pageFontSize}px">${esc(line.text)}</div>`;
+      if(line.type==='basmala')return `<div class="q-line" data-fs="${pageFontSize}" style="font-size:${pageFontSize}px">${esc(line.text)}</div>`;
       const words=(line.words||[]).map(word=>{
         const key=`${word.surah}:${word.ayah}:${word.word}`;
         return `<span class="q-word" data-qword="${esc(key)}" data-qtext="${esc(word.text)}">${esc(word.text)}</span>${word.verseEnd?verseRose(word.surah,word.ayah):''}`;
       }).join(' ');
       const justify=(line.words||[]).length>=6?'space-between':'center';
-      return `<div class="q-line" data-qline="${line.lineNumber}" style="font-size:${pageFontSize}px;justify-content:${justify}">${words}</div>`;
+      return `<div class="q-line" data-qline="${line.lineNumber}" data-fs="${pageFontSize}" style="font-size:${pageFontSize}px;justify-content:${justify}">${words}</div>`;
     }).join('');
     $('#mushafPrev').disabled=page===1;$('#mushafNext').disabled=page===604;
     history.replaceState(null,'',`#/mushaf/page/${page}`);
@@ -1067,8 +1067,10 @@ function fitMushafPage(){
   paper.style.transform='';paper.style.width=design+'px';paper.style.height='';
   const lines=[...paper.querySelectorAll('.q-line')];
   const box=paper.querySelector('.q-lines');
-  const base=lines.map(line=>parseFloat(line.style.fontSize)||0);
-  lines.forEach((line,index)=>{if(base[index])line.style.fontSize=base[index]+'px'});
+  lines.forEach(line=>{
+    const base=parseFloat(line.dataset.fs||'')||parseFloat(line.style.fontSize)||0;
+    if(base)line.style.fontSize=base+'px';
+  });
   if(lines.length&&box){
     const content=box.clientWidth;
     const widest=Math.max(...lines.map(line=>{
@@ -1081,7 +1083,7 @@ function fitMushafPage(){
       lines.forEach(line=>line.style.fontSize=(parseFloat(line.style.fontSize)*shrink).toFixed(2)+'px');
     }else if(widest&&widest<content*.88){
       /* a short page keeps its own line breaks and grows instead of sitting in a corner */
-      const grow=Math.min(1.5,content*.94/widest);
+      const grow=Math.min(1.25,content*.94/widest);
       if(grow>1.03)lines.forEach(line=>line.style.fontSize=(parseFloat(line.style.fontSize)*grow).toFixed(2)+'px');
     }
   }
@@ -1090,8 +1092,15 @@ function fitMushafPage(){
   if(!avail)return;
   const designHeight=paper.getBoundingClientRect().height;
   const room=Math.max(300,innerHeight-Math.max(0,fit.getBoundingClientRect().top)-52);
-  const k=Math.min(1,avail/design,designHeight>0?room/designHeight:1);
+  const widthK=Math.min(1,avail/design);
+  const heightK=designHeight>0?room/designHeight:1;
+  /* fit the height when that still leaves a page worth looking at, otherwise keep the width
+     fit and let the page scroll rather than squeeze it into a strip */
+  const k=Math.min(1,Math.max(Math.min(widthK,heightK),widthK*.86));
   paper.style.transform=`scale(${k})`;
+  const paperRect=paper.getBoundingClientRect(),fitRect=fit.getBoundingClientRect();
+  const dx=(fitRect.left+(fitRect.width-paperRect.width)/2)-paperRect.left;
+  paper.style.transform=`translateX(${dx}px) scale(${k})`;
   fit.style.height=(designHeight*k)+'px';
 }
 let mushafFitTimer=null;
