@@ -376,12 +376,13 @@ const show=w=>S.tash?w:w.replace(TASH,'');
 const idb=()=>new Promise((ok,no)=>{const r=indexedDB.open('aqlani2',1);r.onupgradeneeded=()=>r.result.createObjectStore('s',{keyPath:'id'});r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const db=async(m,f)=>{const d=await idb();return new Promise((ok,no)=>{const q=f(d.transaction('s',m).objectStore('s'));q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)})};
 /* ===== الحالة ===== */
-let LIB=[],COLLECTIONS=[],ST=null,ci=0,sh={ui:null,wi:null,tab:null,hl:null,open:false},filt='all',D={},ADMIN=null,activeMarkColor=null,vocabStack=[],VIEW_TRACKING_AVAILABLE=false,MUSHAF_INDEX=null,MUSHAF_CREDITS=null,MUSHAF_PAGE_NUMBER=1,MUSHAF_API_CHAPTERS=null,MUSHAF_API_RESOURCES={},MUSHAF_API_RESOURCE_ERRORS=[],MUSHAF_ACTIVE_SURAH=null,MUSHAF_ACTIVE_VERSES=[],MUSHAF_API_PAGE=1,MUSHAF_REQUEST_ID=0;
+let LIB=[],COLLECTIONS=[],ST=null,ci=0,sh={ui:null,wi:null,tab:null,hl:null,open:false},filt='all',D={},ADMIN=null,activeMarkColor=null,vocabStack=[],VIEW_TRACKING_AVAILABLE=false,MUSHAF_INDEX=null,MUSHAF_CREDITS=null,MUSHAF_STATIC=true,MUSHAF_PAGE_NUMBER=1,MUSHAF_API_CHAPTERS=null,MUSHAF_API_RESOURCES={},MUSHAF_API_RESOURCE_ERRORS=[],MUSHAF_ACTIVE_SURAH=null,MUSHAF_ACTIVE_VERSES=[],MUSHAF_API_PAGE=1,MUSHAF_REQUEST_ID=0;
 const MUSHAF_API_SELECTION={tafsir:'',translation:'',recitation:'',language:'ar'};
 const STORY_CACHE=new Map();
 const MARK_CACHE=new WeakMap();
 const VIEWED_THIS_SESSION=new Set();
 const MUSHAF_WORD_CACHE=new Map();
+const MUSHAF_SURAH_CACHE=new Map();
 let selectedUploadStory=null,selectedUploadCovers=[];
 let speechPreference=jg('aq:speak-pref',null);
 const PRE={word:{label:'الكلمة',kind:'word'},translation:{label:'الترجمة',kind:'text',field:'ar'},meaning:{label:'المعنى',kind:'text',field:'m'},irab:{label:'الإعراب',kind:'tokens',field:'irab'},balagha:{label:'البلاغة',kind:'tags',field:'balagha'},questions:{label:'الأسئلة',icon:'❓',kind:'questions',field:'questions'},vocabulary:{label:'Vocabulary',icon:'📚',kind:'vocabulary'},vocabularyStudy:{label:'Vocabulary Study',icon:'🧠',kind:'vocabularyStudy'}};
@@ -724,6 +725,7 @@ function qfControlsMarkup(){
   return `<label>التفسير<select data-qf-control="tafsir">${options('tafsirs',MUSHAF_API_SELECTION.tafsir,'اختر التفسير')}</select></label><label>ترجمة الآيات<select data-qf-control="translation">${options('translations',MUSHAF_API_SELECTION.translation,'بدون ترجمة')}</select></label><label>القارئ<select data-qf-control="recitation">${options('recitations',MUSHAF_API_SELECTION.recitation,'بدون صوت')}</select></label><label>لغة معاني الكلمات<select data-qf-control="language">${['ar:العربية','en:English','id:Bahasa Indonesia'].map(item=>{const [code,name]=item.split(':');return `<option value="${code}"${MUSHAF_API_SELECTION.language===code?' selected':''}>${name}</option>`}).join('')}</select></label>${errors}`;
 }
 function setMushafControls(){
+  if(MUSHAF_STATIC)return;
   document.querySelectorAll('#mushafIndexControls,#mushafSurahControls').forEach(element=>element.innerHTML=qfControlsMarkup())
 }
 function mushafChapterTitle(chapter){
@@ -731,28 +733,37 @@ function mushafChapterTitle(chapter){
 }
 async function loadMushafCatalog(){
   if(MUSHAF_API_CHAPTERS)return;
-  const chapters=await mushafApi('chapters');
-  if(!Array.isArray(chapters.chapters)||chapters.chapters.length!==114
-    ||chapters.chapters.some((chapter,index)=>chapter.id!==index+1||!Number.isInteger(chapter.verses_count)))throw new Error('لم يُرجع مصدر المصحف فهرس السور الـ114 كاملاً.');
-  MUSHAF_API_CHAPTERS=chapters.chapters;
-  const resourceTypes=['tafsirs','translations','recitations'];
-  const results=await Promise.allSettled(resourceTypes.map(type=>mushafApi('resources',{type,language:'ar'})));
-  MUSHAF_API_RESOURCE_ERRORS=[];
-  results.forEach((result,index)=>{
-    if(result.status==='fulfilled')MUSHAF_API_RESOURCES[resourceTypes[index]]=result.value;
-    else{MUSHAF_API_RESOURCE_ERRORS.push(resourceTypes[index]);console.error(`Could not load Quran Foundation ${resourceTypes[index]} resources:`,result.reason)}
-  });
-  const tafsirs=resourceItems('tafsirs');
-  const defaultTafsir=tafsirs.find(item=>/jalalayn|الجلالين/i.test(resourceName(item)))
-    ||tafsirs.find(item=>/arabic|العربية/i.test(item.language_name||''));
-  const translations=resourceItems('translations');
-  const defaultTranslation=translations.find(item=>/^ar$/i.test(item.iso_code||item.language_code||'')
-    ||/arabic|العربية/i.test(item.language_name||''));
-  const recitations=resourceItems('recitations');
-  const defaultRecitation=recitations.find(item=>/alafasy|العفاسي|مشاري/i.test(resourceName(item)))||recitations[0];
-  MUSHAF_API_SELECTION.tafsir=defaultTafsir?.id||'';
-  MUSHAF_API_SELECTION.translation=defaultTranslation?.id||'';
-  MUSHAF_API_SELECTION.recitation=defaultRecitation?.id||'';
+  try{
+    const chapters=await mushafApi('chapters');
+    if(!Array.isArray(chapters.chapters)||chapters.chapters.length!==114
+      ||chapters.chapters.some((chapter,index)=>chapter.id!==index+1||!Number.isInteger(chapter.verses_count)))throw new Error('لم يُرجع مصدر المصحف فهرس السور الـ114 كاملاً.');
+    MUSHAF_API_CHAPTERS=chapters.chapters;
+    const resourceTypes=['tafsirs','translations','recitations'];
+    const results=await Promise.allSettled(resourceTypes.map(type=>mushafApi('resources',{type,language:'ar'})));
+    MUSHAF_API_RESOURCE_ERRORS=[];
+    results.forEach((result,index)=>{
+      if(result.status==='fulfilled')MUSHAF_API_RESOURCES[resourceTypes[index]]=result.value;
+      else{MUSHAF_API_RESOURCE_ERRORS.push(resourceTypes[index]);console.error(`Could not load Quran Foundation ${resourceTypes[index]} resources:`,result.reason)}
+    });
+    const tafsirs=resourceItems('tafsirs');
+    const defaultTafsir=tafsirs.find(item=>/jalalayn|الجلالين/i.test(resourceName(item)))
+      ||tafsirs.find(item=>/arabic|العربية/i.test(item.language_name||''));
+    const translations=resourceItems('translations');
+    const defaultTranslation=translations.find(item=>/^ar$/i.test(item.iso_code||item.language_code||'')
+      ||/arabic|العربية/i.test(item.language_name||''));
+    const recitations=resourceItems('recitations');
+    const defaultRecitation=recitations.find(item=>/alafasy|العفاسي|مشاري/i.test(resourceName(item)))||recitations[0];
+    MUSHAF_API_SELECTION.tafsir=defaultTafsir?.id||'';
+    MUSHAF_API_SELECTION.translation=defaultTranslation?.id||'';
+    MUSHAF_API_SELECTION.recitation=defaultRecitation?.id||'';
+    MUSHAF_STATIC=false;
+  }catch(error){
+    console.warn('Quran Foundation unavailable; using the local Mushaf package.',error);
+    const index=await loadMushafIndex();
+    MUSHAF_STATIC=true;
+    MUSHAF_API_RESOURCE_ERRORS=[];
+    MUSHAF_API_CHAPTERS=index.surahs.map(surah=>({id:surah.number,name_arabic:surah.name,verses_count:surah.verses,revelation_place:surah.revelation,translated_name:{name:surah.nameAr||''},startPage:surah.startPage}));
+  }
 }
 async function openMushaf(pageNumber,surahNumber,apiPage=1){
   view('mushaf');
@@ -773,9 +784,15 @@ async function openMushaf(pageNumber,surahNumber,apiPage=1){
 function renderMushafIndex(){
   $('#mushafIndex').hidden=false;$('#mushafPageView').hidden=true;$('#mushafSurahView').hidden=true;
   MUSHAF_ACTIVE_SURAH=null;
-  const controls=`<div id="mushafIndexControls" class="qf-controls"></div>`;
-  const chapters=`<div class="q-home">${MUSHAF_API_CHAPTERS.map(chapter=>`<button class="q-index" type="button" data-qf-surah="${chapter.id}"><b>${chapter.id}</b><span><strong>${esc(mushafChapterTitle(chapter))}</strong><small style="display:block;color:var(--soft)">${esc(chapter.translated_name?.name||'')} · ${chapter.verses_count} آية · ${esc(chapter.revelation_place||'')}</small></span></button>`).join('')}</div>`;
-  $('#mushafIndexContent').innerHTML=`${controls}${chapters}<p class="note">النص والتجويد والترجمة والتفسير والصوت تُحمّل عند فتح السورة من Quran Foundation. راجع مصدر كل تفسير أو ترجمة قبل إعادة نشرها.</p>`;
+  const controls=MUSHAF_STATIC?'':'<div id="mushafIndexControls" class="qf-controls"></div>';
+  const chapters=`<div class="q-home">${MUSHAF_API_CHAPTERS.map(chapter=>{
+    const start=MUSHAF_INDEX?.surahs.find(item=>item.number===chapter.id)?.startPage;
+    return `<div class="q-index-wrap"><button class="q-index" type="button" data-qf-surah="${chapter.id}"><b>${chapter.id}</b><span><strong>${esc(mushafChapterTitle(chapter))}</strong><small style="display:block;color:var(--soft)">${esc(chapter.revelation_place||'')} · ${chapter.verses_count} آية${start?` · صفحة ${arabicNumber(start)}`:''}</small></span></button><a class="btn" href="#/mushaf/surah/${chapter.id}" style="padding:4px 10px;font-size:13px;align-self:center">الآيات والتفسير</a></div>`;
+  }).join('')}</div>`;
+  const note=MUSHAF_STATIC
+    ? 'النص العثماني من تنزيل، والإعراب والتفسير من مصادر تراثية موثقة، والتلاوة من EveryAyah. اضغط السورة لفتح صفحتها في المصحف، أو «الآيات والتفسير» لقراءتها آية آية.'
+    : 'النص والتجويد والترجمة والتفسير والصوت تُحمّل عند فتح السورة من Quran Foundation. راجع مصدر كل تفسير أو ترجمة قبل إعادة نشرها.';
+  $('#mushafIndexContent').innerHTML=`${controls}${chapters}<p class="note">${note}</p>`;
   setMushafControls()
 }
 async function renderMushafSurah(surahNumber,page=1){
@@ -783,9 +800,36 @@ async function renderMushafSurah(surahNumber,page=1){
   if(!chapter)throw new Error('السورة المطلوبة غير موجودة في الفهرس.');
   MUSHAF_ACTIVE_SURAH=chapter.id;MUSHAF_API_PAGE=Math.max(1,+page||1);
   $('#mushafIndex').hidden=true;$('#mushafPageView').hidden=true;$('#mushafSurahView').hidden=false;
-  $('#mushafSurahControls').innerHTML=qfControlsMarkup();
-  $('#qfSurahHeader').innerHTML=`${esc(mushafChapterTitle(chapter))}<small>${esc(chapter.translated_name?.name||'')} · ${chapter.verses_count} آية · ${esc(chapter.revelation_place||'')}</small>`;
+  $('#mushafSurahControls').innerHTML=MUSHAF_STATIC?'':qfControlsMarkup();
+  $('#qfSurahHeader').innerHTML=`${esc(mushafChapterTitle(chapter))}<small>${esc(chapter.revelation_place||'')} · ${chapter.verses_count} آية</small>`;
+  if(MUSHAF_STATIC)return renderStaticSurah(chapter);
   await loadQfVerses()
+}
+async function loadStaticSurahFile(surahNumber){
+  if(!MUSHAF_SURAH_CACHE.has(surahNumber)){
+    const response=await fetch(`mushaf/surahs/${String(surahNumber).padStart(3,'0')}.json`);
+    if(!response.ok)throw new Error(`تعذر تحميل بيانات السورة (HTTP ${response.status})`);
+    MUSHAF_SURAH_CACHE.set(surahNumber,await response.json());
+  }
+  return MUSHAF_SURAH_CACHE.get(surahNumber)
+}
+async function renderStaticSurah(chapter){
+  const tajweedKey=document.querySelector('.qf-tajweed-key');if(tajweedKey)tajweedKey.hidden=true;
+  const perPage=20,totalPages=Math.max(1,Math.ceil(chapter.verses_count/perPage));
+  MUSHAF_API_PAGE=Math.min(Math.max(1,MUSHAF_API_PAGE),totalPages);
+  $('#qfVerses').innerHTML='<p class="note">جارٍ تحميل الآيات…</p>';
+  const data=await loadStaticSurahFile(chapter.id);
+  const from=(MUSHAF_API_PAGE-1)*perPage,to=Math.min(chapter.verses_count,from+perPage);
+  const html=data.ayahs.slice(from,to).map(ayah=>{
+    const words=ayah.text.split(' ').map((word,index)=>`<span class="q-word" data-qword="${chapter.id}:${ayah.n}:${index+1}" data-qtext="${esc(word)}">${esc(word)}</span>`).join(' ');
+    return `<span class="qf-verse">${words}${verseRose(chapter.id,ayah.n)}</span> `
+  }).join('');
+  $('#qfVerses').innerHTML=`<div class="q-lines" style="display:block;text-align:justify;font-family:'Amiri Quran','Amiri',serif">${html}</div>`;
+  $('#mushafSurahPageBadge').textContent=`${arabicNumber(MUSHAF_API_PAGE)} / ${arabicNumber(totalPages)}`;
+  $('#mushafSurahPrev').disabled=MUSHAF_API_PAGE<=1;
+  $('#mushafSurahNext').disabled=MUSHAF_API_PAGE>=totalPages;
+  $('#qfPageRange').textContent=`الآيات ${arabicNumber(from+1)}–${arabicNumber(to)}`;
+  history.replaceState(null,'',`#/mushaf/surah/${chapter.id}/${MUSHAF_API_PAGE}`)
 }
 function safeQuranMarkup(source){
   const parsed=new DOMParser().parseFromString(`<body>${String(source||'')}</body>`,'text/html');
@@ -866,6 +910,8 @@ async function renderMushafPage(pageNumber){
     const header=data.surahHeader;
     $('#mushafSurahTitle').hidden=!header;
     if(header)$('#mushafSurahTitle').innerHTML=`${esc(header.name)}<small>${esc(header.revelation||'')} · ${header.verses} آية · ترتيبها ${header.order}</small>`;
+    const lineChars=line=>Array.isArray(line.words)?line.words.reduce((sum,word)=>sum+String(word.text||'').length,0):0;
+    const maxChars=Math.max(1,...data.lines.map(lineChars));
     $('#mushafLines').innerHTML=data.lines.map(line=>{
       if(line.type==='surah-title')return `<div class="q-surah-title">${esc(line.text)}</div>`;
       if(line.type==='basmala')return `<div class="q-line" style="font-size:${pageFontSize}px">${esc(line.text)}</div>`;
@@ -873,7 +919,8 @@ async function renderMushafPage(pageNumber){
         const key=`${word.surah}:${word.ayah}:${word.word}`;
         return `<span class="q-word" data-qword="${esc(key)}" data-qtext="${esc(word.text)}">${esc(word.text)}</span>${word.verseEnd?verseRose(word.surah,word.ayah):''}`;
       }).join(' ');
-      return `<div class="q-line" data-qline="${line.lineNumber}" style="font-size:${pageFontSize}px">${words}</div>`;
+      const justify=(line.words||[]).length>=6?'space-between':'center';
+      return `<div class="q-line" data-qline="${line.lineNumber}" style="font-size:${pageFontSize}px;justify-content:${justify}">${words}</div>`;
     }).join('');
     $('#mushafPrev').disabled=page===1;$('#mushafNext').disabled=page===604;
     history.replaceState(null,'',`#/mushaf/page/${page}`);
@@ -890,7 +937,7 @@ function openMushafSurah(number){
   if(surah)location.hash=`#/mushaf/page/${surah.startPage}`;
 }
 function playMushafAyah(value){
-  const [surah,ayah]=value.split(':').map(Number),audio=$('#mushafAudio'),reciter=$('#mushafReciter').value;
+  const [surah,ayah]=value.split(':').map(Number),audio=$('#mushafAudio'),reciter=$('#mushafReciter')?.value||'Alafasy_128kbps';
   const qfVerse=MUSHAF_ACTIVE_VERSES.find(verse=>verse.verse_key===value);
   const qfAudio=typeof qfVerse?.audio==='string'?qfVerse.audio:qfVerse?.audio?.url;
   if(qfVerse&&!/^https:\/\//i.test(qfAudio||'')){toast('لا يتوفر ملف صوتي لهذه الآية من القارئ المحدد');return}
@@ -906,14 +953,37 @@ async function openMushafWord(key,text){
   try{
     let data=MUSHAF_WORD_CACHE.get(key);
     if(!data){
-      const response=await fetch(`mushaf/words/${encodeURIComponent(key)}.json?v=${encodeURIComponent(MUSHAF_INDEX.version||'1')}`);
-      if(response.status===404){$('#mushafWordDetails').innerHTML='<p class="note">لا تتوفر بيانات موثقة لهذه الكلمة بعد.</p>';return}
-      if(!response.ok)throw new Error(`تعذر تحميل شرح الكلمة (HTTP ${response.status})`);
-      data=await response.json();MUSHAF_WORD_CACHE.set(key,data);
+      if(MUSHAF_STATIC){
+        const [surah,ayah,word]=key.split(':').map(Number);
+        const file=await loadStaticSurahFile(surah);
+        const verse=file.ayahs.find(item=>item.n===ayah);
+        data=verse?mushafWordSections(verse,word):{sections:[]};
+      }else{
+        const response=await fetch(`mushaf/words/${encodeURIComponent(key)}.json?v=${encodeURIComponent(MUSHAF_INDEX.version||'1')}`);
+        if(response.status===404){$('#mushafWordDetails').innerHTML='<p class="note">لا تتوفر بيانات موثقة لهذه الكلمة بعد.</p>';return}
+        if(!response.ok)throw new Error(`تعذر تحميل شرح الكلمة (HTTP ${response.status})`);
+        data=await response.json();
+      }
+      MUSHAF_WORD_CACHE.set(key,data);
     }
     const sections=Array.isArray(data.sections)?data.sections:[];
     $('#mushafWordDetails').innerHTML=sections.length?sections.map(section=>`<article class="q-source"><b>${esc(section.title)}</b><p>${esc(section.text)}</p><small>المصدر: ${esc(section.source)}${section.reference?` · ${esc(section.reference)}`:''}</small></article>`).join(''):'<p class="note">لا توجد بيانات موثقة متاحة لهذه الكلمة.</p>';
   }catch(error){console.error('Could not load Quran word data:',error);$('#mushafWordDetails').innerHTML=`<p class="note" role="alert">${esc(error.message)}</p>`}
+}
+function mushafWordSections(verse,index){
+  const sections=[];
+  const word=(verse.words||{})[index];
+  if(word){
+    const parts=[word.m||'',word.pos?`النوع: ${word.pos}`:'',word.root?`الجذر: ${word.root}`:'',word.n?String(word.n):''].filter(Boolean);
+    if(parts.length)sections.push({title:'المعنى والصرف',text:parts.join(' · '),source:'التبيان لابن الهائم وتذكرة الأريب لابن الجوزي عبر quranpedia.net · المدونة القرآنية corpus.quran.com',reference:`الآية ${verse.n} · الكلمة ${index}`});
+  }
+  for(const item of verse.irab||[]){
+    const range=Array.isArray(item.i)?item.i:[item.i,item.i];
+    if(index>=range[0]&&index<=range[1]&&item.t)sections.push({title:'الإعراب',text:item.t,source:'إعراب القرآن لابن النحاس',reference:`الآية ${verse.n}`});
+  }
+  for(const item of verse.tafsir||[])if(item.text)sections.push({title:item.source||'التفسير',text:item.text,source:item.source||'تفسير',reference:`الآية ${verse.n}`});
+  for(const item of verse.asbab||[])if(item.text)sections.push({title:'أسباب النزول',text:item.text,source:item.source||'أسباب النزول للواحدي',reference:`الآية ${verse.n}`});
+  return {sections}
 }
 async function recordStoryView(id){
   const sessionKey=`aq:viewed:${id}`;
