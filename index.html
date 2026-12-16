@@ -303,11 +303,7 @@ body.ms-full header.top{display:none}
 </main>
 <main id="mushaf" class="wrap" hidden>
  <section id="mushafIndex" class="q-reader"><header class="hero"><h1>المصحف</h1><p>قراءة القرآن مع التلاوة والتفاسير ومعاني الكلمات من مصادرها.</p></header><div id="mushafIndexContent"><p class="note">جارٍ تحميل فهرس السور…</p></div></section>
- <section id="mushafSurahView" class="q-reader" hidden>
-  <div class="q-toolbar"><button class="btn" id="mushafSurahBack">☰ فهرس السور</button><button class="btn" id="mushafSurahPrev" aria-label="الآيات السابقة">السابق</button><span id="mushafSurahPageBadge" class="q-page-num">١</span><button class="btn" id="mushafSurahNext" aria-label="الآيات التالية">التالي</button></div>
-  <div id="mushafSurahControls" class="qf-controls"></div>
-  <article class="q-paper"><header class="q-surah-title" id="qfSurahHeader"></header><div class="q-lines"><div class="qf-verse-flow" id="qfVerses"></div></div><footer class="q-page-footer"><span id="qfPageRange"></span><a href="https://api-docs.quran.foundation/docs/quickstart" target="_blank" rel="noopener">Quran Foundation API</a></footer></article>
- </section>
+ <section id="mushafSurahView" class="q-reader" hidden></section>
  <section id="mushafPageView" hidden>
   <header class="ms-bar"><a class="ms-ib" href="#/mushaf" aria-label="فهرس السور">☰</a><div class="ms-title"><b id="mushafBarSurah">المصحف</b><small id="mushafBarMeta">—</small></div><span class="ms-badge" id="mushafPageBadge">١</span></header>
   <div class="ms-nav">
@@ -907,10 +903,10 @@ function renderMushafIndex(){
   const controls=MUSHAF_STATIC?'':'<div id="mushafIndexControls" class="qf-controls"></div>';
   const chapters=`<div class="q-home">${MUSHAF_API_CHAPTERS.map(chapter=>{
     const start=MUSHAF_INDEX?.surahs.find(item=>item.number===chapter.id)?.startPage;
-    return `<div class="q-index-wrap"><button class="q-index" type="button" data-qf-surah="${chapter.id}"><b>${chapter.id}</b><span><strong>${esc(mushafChapterTitle(chapter))}</strong><small style="display:block;color:var(--soft)">${esc(chapter.revelation_place||'')} · ${chapter.verses_count} آية${start?` · صفحة ${arabicNumber(start)}`:''}</small></span></button><a class="btn" href="#/mushaf/surah/${chapter.id}" style="padding:4px 10px;font-size:13px;align-self:center">الآيات والتفسير</a></div>`;
+    return `<div class="q-index-wrap"><button class="q-index" type="button" data-qf-surah="${chapter.id}"><b>${chapter.id}</b><span><strong>${esc(mushafChapterTitle(chapter))}</strong><small style="display:block;color:var(--soft)">${esc(chapter.revelation_place||'')} · ${chapter.verses_count} آية${start?` · صفحة ${arabicNumber(start)}`:''}</small></span></button><button class="btn" type="button" data-qf-surah="${chapter.id}" style="padding:4px 10px;font-size:13px;align-self:center">افتح الصفحة</button></div>`;
   }).join('')}</div>`;
   const note=MUSHAF_STATIC
-    ? 'النص العثماني من تنزيل، والإعراب والتفسير من مصادر تراثية موثقة، والتلاوة من EveryAyah. اضغط السورة لفتح صفحتها في المصحف، أو «الآيات والتفسير» لقراءتها آية آية.'
+    ? 'النص العثماني من تنزيل، والإعراب والتفسير من مصادر تراثية موثقة، والتلاوة من EveryAyah. اضغط السورة لفتح صفحتها في المصحف، ثم اضغط أي كلمة أو رقم آية لقراءتها وتفسيرها.'
     : 'النص والتجويد والترجمة والتفسير والصوت تُحمّل عند فتح السورة من Quran Foundation. راجع مصدر كل تفسير أو ترجمة قبل إعادة نشرها.';
   $('#mushafIndexContent').innerHTML=`${controls}${chapters}<p class="note">${note}</p>`;
   setMushafControls()
@@ -1345,6 +1341,16 @@ async function loadMushafTafsir(source,surah){
   return data;
 }
 const MUSHAF_GRAMMAR_CACHE=new Map();
+const MUSHAF_GLOSS_CACHE=new Map();
+async function loadMushafGloss(surah){
+  const key=String(surah);
+  if(MUSHAF_GLOSS_CACHE.has(key))return MUSHAF_GLOSS_CACHE.get(key);
+  const response=await fetch(`mushaf/gloss/${String(surah).padStart(3,'0')}.json?v=${encodeURIComponent(MUSHAF_INDEX?.version||'1')}`);
+  if(!response.ok)throw new Error(`تعذر تحميل معاني الكلمات (HTTP ${response.status})`);
+  const data=await response.json();
+  MUSHAF_GLOSS_CACHE.set(key,data);
+  return data;
+}
 async function loadMushafGrammar(surah){
   const key=String(surah);
   if(MUSHAF_GRAMMAR_CACHE.has(key))return MUSHAF_GRAMMAR_CACHE.get(key);
@@ -1377,6 +1383,10 @@ async function openMushafWord(key,text){
     const grammar=await loadMushafGrammar(surah);
     MS.grammar=grammar?.[String(ayah)]||null;
   }catch(error){console.error('Could not load word grammar:',error);MS.grammar=null}
+  try{
+    const gloss=await loadMushafGloss(surah);
+    MS.gloss=gloss||null;
+  }catch(error){console.error('Could not load word glosses:',error);MS.gloss=null}
   renderMushafSheet();
 }
 async function renderMushafSheet(){
@@ -1403,7 +1413,9 @@ function mushafWordTab(){
   const word=(verse.words||{})[MS.wi]||null;
   const grammar=mushafWordGrammar(MS.wi);
   const parts=[];
+  const english=grammar?.q?(MS.gloss?.[String(MS.ayah)]||[])[grammar.q-1]||'':'';
   if(word?.m)parts.push(msBlock('المعنى','التبيان لابن الهائم وتذكرة الأريب لابن الجوزي — quranpedia.net',`<p class="ms-text">${msText(word.m)}</p>`));
+  else if(english)parts.push(msBlock('المعنى','معنى الكلمة كلمة بكلمة — Quran.com (بالإنجليزية)',`<p class="ms-text ms-en" dir="ltr">${msEsc(english)}</p>`));
   parts.push(msBlock('النحو والصرف','المدونة القرآنية للقرآن الكريم — corpus.quran.com',grammar?msGrammarGrid(grammar):'<p class="ms-empty">لا يتوفر تحليل صرفي لهذه الكلمة.</p>'));
   parts.push(`<div class="ms-words-nav"><button type="button" class="ms-btn" data-mword="-1"${MS.wi<=1?' disabled':''}>‹ السابقة</button><button type="button" class="ms-mini" data-mwordplay="1">▶ تلاوة الكلمة</button><button type="button" class="ms-btn" data-mword="1"${MS.wi>=MS.wordCount?' disabled':''}>التالية ›</button></div>`);
   return `${mushafAyahRef()}${parts.join('')}`;
@@ -1527,7 +1539,15 @@ function route(){const m=location.hash.match(/^#\/s\/([^/]+)(?:\/(\d+))?$/);
   const mushafPage=location.hash.match(/^#\/mushaf\/page\/(\d+)$/);
   if(mushafPage){openMushaf(+mushafPage[1]);return}
   const mushafSurah=location.hash.match(/^#\/mushaf\/surah\/(\d+)(?:\/(\d+))?$/);
-  if(mushafSurah){openMushaf(null,+mushafSurah[1],+(mushafSurah[2]||1));return}
+  if(mushafSurah){
+    const target=+mushafSurah[1];
+    (async()=>{
+      try{await loadMushafIndex()}catch(error){console.error('Could not load mushaf index:',error)}
+      const info=mushafSurahInfo(target);
+      nav(info?`/mushaf/page/${info.startPage}`:'/mushaf');
+    })();
+    return;
+  }
   if(location.hash==='#/mushaf'){openMushaf();return}
   const collection=location.hash.match(/^#\/collection\/([^/]+)/);
   if(collection){openCollection(decodeURIComponent(collection[1]));return}
@@ -1827,9 +1847,8 @@ async function loadDemos(){for(const n of['demo-poetry','demo-prose-ar','demo-en
 document.addEventListener('click',e=>{const t=e.target,g=s=>t.closest(s);
   const studioTab=g('[data-studio-tab]');if(studioTab){openStudioTab(studioTab.dataset.studioTab);return}
   const openStudio=g('[data-open-studio]');if(openStudio){openStudioTab(openStudio.dataset.openStudio);return}
-  const qfSurah=g('[data-qf-surah]');if(qfSurah){nav(`/mushaf/surah/${qfSurah.dataset.qfSurah}/1`);return}
+  const qfSurah=g('[data-qf-surah]');if(qfSurah){openMushafSurah(qfSurah.dataset.qfSurah);return}
   const qfVerse=g('[data-qf-details]');if(qfVerse){openQfVerseDetails(qfVerse.dataset.qfDetails);return}
-  const mushafSurah=g('[data-mushaf-surah]');if(mushafSurah){openMushafSurah(mushafSurah.dataset.mushafSurah);return}
   const mushafAyah=g('[data-qayah]');if(mushafAyah){playMushafAyah(mushafAyah.dataset.qayah);return}
   const mTab=g('[data-mtab]');if(mTab){MS.tab=mTab.dataset.mtab;syncMushafTabs();renderMushafSheet();return}
   const mTabInner=g('[data-mtabi]');if(mTabInner){MS.inner=mTabInner.dataset.mtabi;renderMushafSheet();return}
@@ -1878,15 +1897,13 @@ document.addEventListener('change',e=>{
   if(!Object.hasOwn(MUSHAF_API_SELECTION,key))return;
   MUSHAF_API_SELECTION[key]=control.value;
   document.querySelectorAll(`[data-qf-control="${key}"]`).forEach(item=>{item.value=control.value});
-  if(MUSHAF_ACTIVE_SURAH)loadQfVerses()
+  if(MUSHAF_ACTIVE_SURAH&&$('#qfVerses'))loadQfVerses()
 });
 document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-question-word],[data-question-flip]')){e.preventDefault();e.stopPropagation();e.target.click()}});
 $('#bMenu').onclick=openDrawer;$('#dX').onclick=$('#scrim').onclick=closeDrawer;$('#bHome').onclick=()=>nav('/');$('#logo').onclick=()=>nav('/');
-$('#mushafSurahBack').onclick=()=>nav('/mushaf');
 $('#mushafPrev').onclick=()=>{if(MUSHAF_PAGE_NUMBER>1)nav(`/mushaf/page/${MUSHAF_PAGE_NUMBER-1}`)};
 $('#mushafNext').onclick=()=>{if(MUSHAF_PAGE_NUMBER<604)nav(`/mushaf/page/${MUSHAF_PAGE_NUMBER+1}`)};
-$('#mushafSurahPrev').onclick=()=>{if(MUSHAF_API_PAGE>1)nav(`/mushaf/surah/${MUSHAF_ACTIVE_SURAH}/${MUSHAF_API_PAGE-1}`)};
-$('#mushafSurahNext').onclick=()=>nav(`/mushaf/surah/${MUSHAF_ACTIVE_SURAH}/${MUSHAF_API_PAGE+1}`);
+
 $('#mushafPageNumber').onchange=e=>{const digits=String(e.target.value||'').replace(/[٠-٩]/g,d=>String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)));const page=Math.max(1,Math.min(604,+digits||1));e.target.value=arabicNumber(page);nav(`/mushaf/page/${page}`)};
 $('#mushafPageNumber').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();e.target.blur()}};
 $('#mushafWordClose').onclick=closeMushafSheets;

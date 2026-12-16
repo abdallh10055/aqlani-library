@@ -125,6 +125,12 @@
    "source": "من عمل مكتبة عقلاني",
    "url": "https://aqlani-library.vercel.app",
    "license": "عمل أصلي"
+  },
+  {
+   "layer": "معاني الكلمات كلمة بكلمة",
+   "source": "Quran.com word-by-word",
+   "url": "https://quran.com/",
+   "license": "بيانات من Quran Foundation"
   }
  ],
  "translation": {
@@ -140,5 +146,12 @@
   "license": "من عمل المكتبة (SVG أصلي) — لا قيود على إعادة الاستخدام داخل المشروع",
   "licenseUrl": "https://aqlani-library.vercel.app",
   "note": "رُسم الإطار وزخارف الأركان وورود الآيات كـSVG داخل index.html، ولم يُنسخ من أي تطبيق آخر."
+ },
+ "wordGloss": {
+  "source": "معاني الكلمات كلمة بكلمة — Quran.com Content API (كلمة مقابل كلمة لكل المصحف)",
+  "url": "https://api.quran.com/api/v4",
+  "license": "بيانات من Quran Foundation — راجع شروط الاستخدام",
+  "licenseUrl": "https://quran.com/",
+  "note": "معنى لكل كلمة من كلمات المصحف (٧٧٤٢٩ كلمة) في mushaf/gloss، ملف لكل سورة، مرقّم بترتيب كلمات الآية. يُعرض بالعربية حين يوجد معنى عربي في حزمة غريب القرآن، وإلا يُعرض المعنى الإنجليزي لنفس الكلمة."
  }
 }
