@@ -131,6 +131,12 @@
    "source": "Quran.com word-by-word",
    "url": "https://quran.com/",
    "license": "بيانات من Quran Foundation"
+  },
+  {
+   "layer": "معاني الجذور",
+   "source": "المفردات للراغب والصحاح والمحكم وغيرها",
+   "url": "https://github.com/AhmedSaadi0/quran-words",
+   "license": "نصوص تراثية"
   }
  ],
  "translation": {
@@ -153,5 +159,12 @@
   "license": "بيانات من Quran Foundation — راجع شروط الاستخدام",
   "licenseUrl": "https://quran.com/",
   "note": "معنى لكل كلمة من كلمات المصحف (٧٧٤٢٩ كلمة) في mushaf/gloss، ملف لكل سورة، مرقّم بترتيب كلمات الآية. يُعرض بالعربية حين يوجد معنى عربي في حزمة غريب القرآن، وإلا يُعرض المعنى الإنجليزي لنفس الكلمة."
+ },
+ "rootGloss": {
+  "source": "معاني الجذور من المعاجم الكلاسيكية: المفردات في غريب القرآن للراغب الأصفهاني، الصحاح للجوهري، المحكم لابن سيده، لسان العرب، أساس البلاغة، تاج العروس، كتاب العين",
+  "url": "https://github.com/AhmedSaadi0/quran-words",
+  "license": "نصوص تراثية (ملك عام) — البيانات مستخرجة عبر قاعدة quran-words المفتوحة (MIT)",
+  "licenseUrl": "https://github.com/AhmedSaadi0/quran-words/blob/main/LICENSE",
+  "note": "أول جملة من مدخل الجذر في المعجم، بلا تصرف في لفظها، تُعرض للكلمة التي لا يوجد لها معنى مفرد في حزمة غريب القرآن، ويُذكر اسم المعجم معها. في mushaf/corpus مع كل كلمة."
  }
 }

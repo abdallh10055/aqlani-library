@@ -204,6 +204,7 @@ body.ms-full header.top{display:none}
 #mushaf .ms-text{margin:0;font-size:17px;line-height:1.95;color:var(--m-ink)}
 #mushaf .ms-text.ms-en{direction:ltr;text-align:left;font-family:Georgia,"Times New Roman",serif;font-size:16px;line-height:1.85;color:var(--m-ink2)}
 #mushaf .ms-gloss-en{margin:0;padding:11px 12px;border:1px solid var(--m-line);border-radius:12px;background:#fffef9;text-align:center;direction:ltr;font:600 17px/1.6 Georgia,"Times New Roman",serif;color:var(--m-ink)}
+#mushaf .ms-gloss-en.is-sub{margin:6px 0 0;padding:6px 0 0;border:0;border-radius:0;background:none;text-align:start;font:600 13px/1.7 "Noto Sans Arabic",sans-serif;color:var(--m-muted)}
 #mushaf .ms-prose{display:flex;flex-direction:column;gap:13px}
 #mushaf .ms-p{margin:0;font-size:16px;line-height:1.95;color:var(--m-ink)}
 #mushaf .ms-note{margin:0;padding-inline-start:10px;border-inline-start:2px solid var(--m-line);font-size:12.5px;line-height:1.9;color:var(--m-muted)}
@@ -1415,7 +1416,9 @@ function mushafWordTab(){
   const grammar=mushafWordGrammar(MS.wi);
   const parts=[];
   const english=grammar?.q?(MS.gloss?.[String(MS.ayah)]||[])[grammar.q-1]||'':'';
-  if(word?.m)parts.push(msBlock('المعنى','التبيان لابن الهائم وتذكرة الأريب لابن الجوزي — quranpedia.net',`<p class="ms-text">${msText(word.m)}</p>`));
+  const englishLine=english?`<p class="ms-gloss-en is-sub" dir="ltr">${msEsc(english)}</p>`:'';
+  if(word?.m)parts.push(msBlock('المعنى','التبيان لابن الهائم وتذكرة الأريب لابن الجوزي — quranpedia.net',`<p class="ms-text">${msText(word.m)}</p>${englishLine}`));
+  else if(grammar?.rg)parts.push(msBlock('المعنى',`معنى الجذر «${grammar.r||''}» — ${grammar.rs||''}`,`<p class="ms-text">${msText(grammar.rg)}</p>${englishLine}`));
   else if(english)parts.push(msBlock('المعنى','معنى الكلمة كلمة بكلمة — Quran.com (بالإنجليزية)',`<p class="ms-gloss-en">${msEsc(english)}</p>`));
   parts.push(msBlock('النحو والصرف','المدونة القرآنية للقرآن الكريم — corpus.quran.com',grammar?msGrammarGrid(grammar):'<p class="ms-empty">لا يتوفر تحليل صرفي لهذه الكلمة.</p>'));
   parts.push(`<div class="ms-words-nav"><button type="button" class="ms-btn" data-mword="-1"${MS.wi<=1?' disabled':''}>‹ السابقة</button><button type="button" class="ms-mini" data-mwordplay="1">▶ تلاوة الكلمة</button><button type="button" class="ms-btn" data-mword="1"${MS.wi>=MS.wordCount?' disabled':''}>التالية ›</button></div>`);
