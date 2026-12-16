@@ -166,5 +166,19 @@
   "license": "نصوص تراثية (ملك عام) — البيانات مستخرجة عبر قاعدة quran-words المفتوحة (MIT)",
   "licenseUrl": "https://github.com/AhmedSaadi0/quran-words/blob/main/LICENSE",
   "note": "أول جملة من مدخل الجذر في المعجم، بلا تصرف في لفظها، تُعرض للكلمة التي لا يوجد لها معنى مفرد في حزمة غريب القرآن، ويُذكر اسم المعجم معها. في mushaf/corpus مع كل كلمة."
+ },
+ "index": {
+  "source": "Tanzil Quran metadata — بدايات الأجزاء والأحزاب والأرباع",
+  "url": "https://tanzil.net/res/text/metadata/quran-data.js",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "note": "حدود الأجزاء الـ٣٠ والأحزاب الـ٦٠ والأرباع الـ٢٤٠ من بيانات تنزيل، وأرقام الصفحات من مطابقة الآية برقم صفحتها في هذه الحزمة (تطابقت ٦٠٤ من ٦٠٤ صفحة)."
+ },
+ "offline": {
+  "source": "Service worker وعميل التخزين من عملنا داخل هذا الموقع",
+  "url": "https://aqlani-library.vercel.app/sw.js",
+  "license": "لا يوجد ترخيص خارجي",
+  "licenseUrl": "",
+  "note": "لا يُخزَّن أي ملف على خادمنا للعمل بدون إنترنت؛ التخزين في متصفح القارئ نفسه عبر Cache Storage."
  }
 }

@@ -1,0 +1,17 @@
+{
+  "name": "مكتبة عقلاني",
+  "short_name": "عقلاني",
+  "description": "قراءة القرآن مع التفسير والإعراب والتجويد ومعاني الكلمات، مع فهرس السور والأجزاء والأحزاب والأرباع، وبحث في الآيات، وعمل بدون إنترنت.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/#/mushaf",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f1e4",
+  "theme_color": "#a8863f",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
