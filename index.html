@@ -1486,7 +1486,7 @@ function mushafWordTab(){
 async function mushafAyahTab(){
   const verse=MS.verse;
   if(!verse)return '<p class="ms-empty">تعذر تحميل الآية.</p>';
-  const inner=[['tafsir','تفسير'],['irab','إعراب'],['tajwid','تجويد'],['translation','ترجمة'],['asbab','أسباب النزول']];
+  const inner=[['tafsir','تفسير'],['irab','إعراب'],['tajwid','تجويد'],['translation','ترجمة'],['asbab','النزول']];
   const innerBar=`<div class="ms-inner" role="tablist">${inner.map(([id,label])=>`<button type="button" role="tab" data-mtabi="${id}" aria-selected="${MS.inner===id}" class="${MS.inner===id?'is-on':''}">${label}</button>`).join('')}</div>`;
   const card=`<div class="ms-ayah-card"><p class="ms-ayah">${esc(verse.text)}</p><div class="ms-ayah-actions"><button type="button" class="ms-mini" data-mplay="1">▶ تلاوة</button><span>${esc(mushafSurahInfo(MS.surah)?.name||'')} · ${arabicNumber(MS.ayah)}</span></div></div>`;
   const picker=MS.inner==='tafsir'?`<label class="ms-pick"><span>المفسِّر</span><select data-mpick>${MUSHAF_MUFASSIRS.map(item=>`<option value="${item.id}"${MS.mufassir===item.id?' selected':''}>${item.full}</option>`).join('')}</select></label>`:'';
