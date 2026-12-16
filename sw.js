@@ -76,16 +76,16 @@ self.addEventListener('fetch', event => {
 async function cacheFirst(request, cacheName) {
   const cache = await caches.open(cacheName);
   const key = keyFor(request.url);
-  const hit = await cache.match(key);
+  /* files precached with the shell (mushaf/index.json, fihris, credits, font) answer from there */
+  const hit = (await cache.match(key)) || (await caches.open(SHELL_CACHE)).match(key);
   if (hit) return hit;
   try {
     const response = await fetch(request);
     if (response && (response.ok || response.type === 'opaque')) await cache.put(key, response.clone());
     return response;
   } catch (error) {
-    const shell = await caches.match('/');
-    if (shell) return shell;
-    return new Response('{"error":"offline"}', { status: 503, headers: { 'Content-Type': 'application/json' } });
+    /* a data file that was never downloaded must fail as a data error, never as the app shell */
+    return new Response('{"error":"offline","cached":false}', { status: 503, statusText: 'Offline', headers: { 'Content-Type': 'application/json' } });
   }
 }
 
