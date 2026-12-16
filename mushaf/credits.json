@@ -28,11 +28,11 @@
   "note": "روابط صوتية فقط، لا ملفات صوت في المستودع؛ الاستخدام غير تجاري."
  },
  "wordData": {
-  "source": "المدونة القرآنية — corpus.quran.com (عبر quranpedia.net)",
-  "url": "https://corpus.quran.com/",
+  "source": "المدونة القرآنية للقرآن الكريم — Quranic Arabic Corpus، المورفولوجيا الإصدار ٠٫٤ (حقوق ٢٠١١ Kais Dukes)",
+  "url": "https://corpus.quran.com/download",
   "license": "GNU GPL",
   "licenseUrl": "https://www.gnu.org/licenses/gpl-3.0.html",
-  "note": "نوع الكلمة وجذرها ووزنها الصرفي."
+  "note": "لكل كلمة: نوعها وحالتها الإعرابية وجذرها ومادتها وصيغتها، في mushaf/corpus (ملف لكل سورة). الملف الأصلي لم يُعدّل ولم يُرفع للمستودع؛ النسخة المشتقة تحتفظ بإشعار الحقوق. المصدر مصرّح باستخدامه في أي موقع بشرط ذكر المصدر والرابط إلى corpus.quran.com."
  },
  "wordMeanings": {
   "source": "التبيان في تفسير غريب القرآن لابن الهائم، وتذكرة الأريب في تفسير الغريب لابن الجوزي (عبر quranpedia.net)",
@@ -74,8 +74,8 @@
   },
   {
    "layer": "الصرف ونوع الكلمة",
-   "source": "corpus.quran.com",
-   "url": "https://corpus.quran.com/",
+   "source": "Quranic Arabic Corpus (corpus.quran.com)",
+   "url": "https://corpus.quran.com/download",
    "license": "GNU GPL"
   },
   {

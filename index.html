@@ -203,6 +203,24 @@ body.ms-full header.top{display:none}
 #mushaf .ms-block{display:flex;flex-direction:column;gap:10px}
 #mushaf .ms-text{margin:0;font-size:17px;line-height:1.95;color:var(--m-ink)}
 #mushaf .ms-text.ms-en{direction:ltr;text-align:left;font-family:Georgia,"Times New Roman",serif;font-size:16px;line-height:1.85;color:var(--m-ink2)}
+#mushaf .ms-prose{display:flex;flex-direction:column;gap:13px}
+#mushaf .ms-p{margin:0;font-size:16px;line-height:1.95;color:var(--m-ink)}
+#mushaf .ms-note{margin:0;padding-inline-start:10px;border-inline-start:2px solid var(--m-line);font-size:12.5px;line-height:1.9;color:var(--m-muted)}
+#mushaf .ms-clip{position:relative;max-height:var(--ms-h,300px);overflow:hidden}
+#mushaf .ms-clip.is-open{max-height:none;overflow:visible}
+#mushaf .ms-clip:not(.is-open):after{content:"";position:absolute;inset-inline:0;bottom:0;height:58px;background:linear-gradient(180deg,rgba(255,253,248,0),var(--m-surface))}
+#mushaf .ms-more{align-self:flex-start;padding:8px 16px;border-radius:999px;border:1px solid var(--m-line);background:var(--m-surface);color:var(--m-gold);font:600 12.5px/1 "Noto Sans Arabic",sans-serif}
+#mushaf .ms-gram{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#mushaf .ms-gram div{padding:8px 10px;border:1px solid var(--m-line);border-radius:11px;background:#fffef9}
+#mushaf .ms-gram span{display:block;font:600 10.5px/1.4 "Noto Sans Arabic",sans-serif;color:var(--m-muted)}
+#mushaf .ms-gram b{display:block;margin-top:2px;font:600 14px/1.55 "Noto Sans Arabic",sans-serif;color:var(--m-ink)}
+#mushaf .ms-rows{display:flex;flex-direction:column}
+#mushaf .ms-parse-row{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:baseline;padding:6px 2px;border-bottom:1px solid var(--m-line2)}
+#mushaf .ms-parse-row:last-child{border-bottom:0}
+#mushaf .ms-parse-w{font:400 18px/1.7 "Amiri Quran","Amiri",serif;color:var(--m-ink)}
+#mushaf .ms-parse-a{font:600 12.5px/1.6 "Noto Sans Arabic",sans-serif;color:var(--m-ink2);text-align:end}
+#mushaf .ms-words-nav{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center}
+#mushaf .ms-btn[disabled]{opacity:.42}
 #mushaf .ms-empty{margin:0;padding:14px;border:1px dashed var(--m-line);border-radius:12px;color:var(--m-muted);font-size:14px;text-align:center}
 #mushaf .ms-ayah-card{padding:16px 14px 12px;border:1px solid var(--m-gold2);border-radius:14px;background:linear-gradient(180deg,#fffdf7,#fbf5e6)}
 #mushaf .ms-ayah{margin:0;font:400 21px/2.15 "Amiri Quran","Amiri",serif;text-align:center;color:var(--m-ink)}
@@ -1160,6 +1178,26 @@ function playMushafAyah(value){
   audio.load();
   audio.play().catch(error=>{console.error('Could not play Quran recitation:',error);toast('تعذر تشغيل التلاوة؛ تحقق من اتصال الإنترنت')});
 }
+function mushafStepWord(step){
+  const verse=MS.verse;
+  if(!verse)return;
+  const tokens=mushafAyahTokens(verse.text);
+  const at=tokens.findIndex(item=>item.index===MS.wi);
+  const next=tokens[at+step];
+  if(!next)return;
+  MS.wi=next.index;
+  $('#mushafWord').textContent=next.text;
+  renderMushafSheet();
+}
+function playMushafWord(){
+  const grammar=mushafWordGrammar(MS.wi),audio=$('#mushafAudio');
+  if(!grammar?.q){playMushafAyah(`${MS.surah}:${MS.ayah}`);return}
+  const name=`${String(MS.surah).padStart(3,'0')}_${String(MS.ayah).padStart(3,'0')}_${String(grammar.q).padStart(3,'0')}`;
+  audio.pause();
+  audio.src=`https://audio.qurancdn.com/wbw/${name}.mp3`;
+  audio.load();
+  audio.play().catch(error=>{console.error('Could not play word audio:',error);toast('تعذر تشغيل تلاوة الكلمة؛ تحقق من اتصال الإنترنت')});
+}
 /* ===== شيت الكلمة: كلمة / آية / صفحة / سورة ===== */
 const MUSHAF_TAFSIR_CACHE=new Map();
 const MUSHAF_MUFASSIRS=[{id:'094',full:'تفسير البغوي — معالم التنزيل'},{id:'016',full:'التفسير الميسر'}];
@@ -1168,6 +1206,134 @@ let MUSHAF_SHEET_TOKEN=0;
 const msEsc=value=>esc(String(value??''));
 const msText=value=>msEsc(value).replace(/\n/g,'<br>');
 const msBlock=(label,source,html)=>`<section class="ms-sec"><h3 class="ms-label">${esc(label)}</h3>${source?`<p class="ms-src">${esc(source)}</p>`:''}<div class="ms-block">${html}</div></section>`;
+const msClamped=(html,lines=9)=>`<div class="ms-clip" style="--ms-h:${Math.round(lines*31.2)}px">${html}</div><button type="button" class="ms-more" data-mmore aria-expanded="false" hidden>المزيد</button>`;
+const msClampedRows=(html,lines,rows)=>`<div class="ms-rows" data-mrows="${lines}" data-count="${rows}">${html}</div><button type="button" class="ms-more" data-mmore aria-expanded="false" hidden>المزيد</button>`;
+const MS_PAUSE=/^[\u0610-\u061A\u06D6-\u06ED\u08D3-\u08FF\u0640]+$/;
+function mushafAyahTokens(text){
+  const tokens=[];
+  String(text||'').split(/\s+/).filter(Boolean).forEach((token,position)=>{
+    if(MS_PAUSE.test(token))return;
+    tokens.push({text:token,index:position+1});
+  });
+  return tokens;
+}
+const MS_IRAB_STRIP=/[\u0610-\u061A\u064B-\u065F\u0670\u0671\u06D6-\u06ED\u08D3-\u08FF\u0640]/g;
+const msBare=value=>String(value||'').replace(/\u0670/g,'ا').replace(MS_IRAB_STRIP,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/[«»﴿﴾\[\](){}]/g,'').replace(/\s+/g,'');
+const msBareLoose=value=>String(value||'').replace(/[\u0610-\u061A\u064B-\u065F\u0670\u0671\u06D6-\u06ED\u08D3-\u08FF\u0640]/g,'').replace(/[أإآٱا]/g,'').replace(/[ىي]/g,'ي').replace(/[«»﴿﴾\[\](){}،؛.:]/g,'').replace(/\s+/g,'');
+const MS_IRAB_BIO=/(ترجمته في|بغية الوعاة|طبقات الزبيدي|لسان الميزان|تذكرة الحفاظ|معجم الأدباء|غاية النهاية|تاريخ بغداد|\(ت\s*[٠-٩]|انظر الكتاب|انظر معاني|انظر الإنصاف|انظر المحتسب|الشاهد من|الشاهد ل|ديوانه|وانظر |صنّف|أخذ علمه|نزل بغداد|إمام الكوفيين|خزانة الأدب|شرح شواهد|المؤتلف والمختلف)/;
+const MS_IRAB_NARR=/^(?:و)?(?:قال|حكى|روى|ذكر|أخبرنا|حدثنا|قرأ|عن)/;
+const MS_IRAB_NAME=/^[\u0621-\u064A]+\s+بن\s/;
+const MS_IRAB_KEEP=/(في موضع|في محل|مبتدأ|ابتداء|خبر|فاعل|مفعول|نعت|صفة|مجرور|منصوب|مرفوع|مجزوم|بدل|عطف|معطوف|حال|تمييز|مضاف|ظرف|استئناف|جواب|شرط|توكيد|ضمير|اسم|فعل|حرف|مصدر|نائب|جار|معرفة|نكرة|مبني|معرب|إعراب|أعرب|إضافة|كناية|صلة|موصول|مضمر|مظهر|عائد|اللام|الباء|الكاف|الهمزة|الفاء|الواو|حذف|أثبت|تقديره|نصب|جرّ|رفع|بناء)/;
+const MS_IRAB_BASMALA='بسماللهالرحمنالرحيم';
+function msIrabParse(raw,verseText){
+  const ayah=msBareLoose(verseText);
+  const kept=[];
+  for(const piece of String(raw||'').split(/(?=\([٠-٩]{1,3}\))/)){
+    const probe=msBareLoose(piece).slice(0,16);
+    if(probe&&ayah.startsWith(probe))continue;
+    for(const sentence of msSentences(piece)){
+      const bare=sentence.replace(/^\([٠-٩]{1,3}\)\s*/,'').trim();
+      if(!bare)continue;
+      if(/^[،؛.:]/.test(bare))continue;
+      if((bare.match(/[٠-٩]+\s*\/\s*[٠-٩]+/g)||[]).length>=2)continue;
+      if(/(?:^|\s)ترجمته في/.test(bare))continue;
+      if(/^انظر\s|^ينظر\s|^\[/.test(bare))continue;
+      if(MS_IRAB_BIO.test(bare))continue;
+      if(MS_IRAB_NARR.test(bare))continue;
+      if(MS_IRAB_NAME.test(bare))continue;
+      if(/…$/.test(bare))continue;
+      if(msBareLoose(bare).startsWith(MS_IRAB_BASMALA)&&bare.length<60)continue;
+      if(!MS_IRAB_KEEP.test(bare))continue;
+      kept.push(bare);
+    }
+  }
+  return kept;
+}
+const MS_VERB_FORM={I:'ثلاثي مجرد',II:'مزيد بحرف',III:'مزيد بحرف',IV:'مزيد بحرف',V:'مزيد بحرفين',VI:'مزيد بحرفين',VII:'مزيد بثلاثة أحرف',VIII:'مزيد بثلاثة أحرف',IX:'مزيد بثلاثة أحرف',X:'مزيد بثلاثة أحرف',XI:'مزيد بأربعة أحرف',XII:'مزيد بأربعة أحرف'};
+const mushafWordGrammar=wi=>(MS.grammar||{})[String(wi)]||null;
+function msGrammarGrid(grammar){
+  const surface=msBare($('#mushafWord')?.textContent||'');
+  const rows=[['النوع',[grammar.p,grammar.d,grammar.x].filter(Boolean).join(' · ')]];
+  if(grammar.c||grammar.m)rows.push([grammar.a?'الحالة':'الإعراب',grammar.c||grammar.m]);
+  if(grammar.a)rows.push(['الزمن',[grammar.a,grammar.v].filter(Boolean).join(' · ')]);
+  if(grammar.f)rows.push(['الصيغة',MS_VERB_FORM[grammar.f]?`${MS_VERB_FORM[grammar.f]} (${grammar.f})`:`(${grammar.f})`]);
+  if(grammar.s)rows.push(['التعريف',grammar.s]);
+  if(grammar.n)rows.push(['العدد',grammar.n]);
+  if(grammar.g)rows.push(['الجنس',grammar.g]);
+  if(grammar.e)rows.push(['الشخص',grammar.e]);
+  if(grammar.r)rows.push(['الجذر',grammar.r]);
+  if(grammar.l&&msBare(grammar.l)!==surface)rows.push(['المادة',grammar.l]);
+  return `<div class="ms-gram">${rows.map(([label,value])=>`<div><span>${esc(label)}</span><b>${esc(value)}</b></div>`).join('')}</div>`;
+}
+function mushafAyahParse(){
+  const verse=MS.verse;
+  if(!verse||!MS.grammar)return {html:'',extra:0};
+  const rows=mushafAyahTokens(verse.text).map(token=>{
+    const grammar=mushafWordGrammar(token.index);
+    if(!grammar)return '';
+    const analysis=[grammar.p,grammar.d,grammar.x,grammar.c||grammar.m,grammar.a].filter(Boolean).join(' · ');
+    return `<div class="ms-parse-row"><span class="ms-parse-w">${esc(token.text)}</span><span class="ms-parse-a">${esc(analysis)}</span></div>`;
+  }).filter(Boolean);
+  return {html:rows.join(''),rows:rows.length};
+}
+const msIsNote=text=>/(?:^|\s)ترجمته في/.test(text)||/^انظر\s/.test(text)||/^ينظر\s/.test(text)||/^الشاهد/.test(text)||/^ديوانه/.test(text)||/^رواه\s/.test(text)||/^أخرجه\s/.test(text)||/^ذكره\s/.test(text)||/\(ت\s*[٠-٩]/.test(text)||/^\[/.test(text);
+function msSentences(text){
+  const pieces=[];let buffer='';
+  for(const ch of text){buffer+=ch;if('.؟!؛…'.includes(ch)){const piece=buffer.trim();if(piece)pieces.push(piece);buffer=''}}
+  if(buffer.trim())pieces.push(buffer.trim());
+  const out=[];let paragraph='';
+  for(const piece of pieces){paragraph=paragraph?`${paragraph} ${piece}`:piece;if(paragraph.length>=130){out.push(paragraph);paragraph=''}}
+  if(paragraph)out.push(paragraph);
+  return out;
+}
+function msParagraphs(raw){
+  const blocks=[];
+  for(const line of String(raw||'').split(/\n+/)){
+    const pieces=line.split(/(\([٠-٩]{1,3}\))/);
+    let kind='body',text=pieces[0]||'';
+    const flush=()=>{const value=text.trim();if(value)blocks.push({kind,text:value})};
+    for(let i=1;i<pieces.length;i+=2){
+      flush();
+      const rest=(pieces[i+1]||'').trim();
+      kind=msIsNote(rest)?'note':'body';
+      text=`${pieces[i]} ${rest}`;
+    }
+    flush();
+  }
+  const out=[];
+  for(const block of blocks){
+    if(block.kind==='note'){out.push(block);continue}
+    for(const sentence of msSentences(block.text))out.push({kind:'body',text:sentence});
+  }
+  return out;
+}
+function msProse(raw){
+  const paragraphs=msParagraphs(raw);
+  if(!paragraphs.length)return '';
+  return `<div class="ms-prose">${paragraphs.map(item=>`<p class="${item.kind==='note'?'ms-note':'ms-p'}">${msText(item.text)}</p>`).join('')}</div>`;
+}
+function applyMushafClamps(){
+  document.querySelectorAll('#mushafSheetBody .ms-clip').forEach(clip=>{
+    const more=clip.nextElementSibling;
+    if(!more||!more.hasAttribute('data-mmore'))return;
+    const overflowing=clip.scrollHeight-clip.clientHeight>12;
+    more.hidden=!overflowing;
+    if(!overflowing)more.textContent='المزيد';
+  });
+  document.querySelectorAll('#mushafSheetBody .ms-rows').forEach(box=>{
+    const more=box.nextElementSibling;
+    if(!more||!more.hasAttribute('data-mmore'))return;
+    const limit=+box.dataset.mrows||6;
+    const rows=[...box.children];
+    rows.forEach((row,index)=>{
+      row.classList.toggle('is-extra',index>=limit);
+      row.hidden=index>=limit;
+    });
+    box.classList.remove('is-open');
+    more.hidden=rows.length<=limit;
+    more.textContent='المزيد';
+  });
+}
 const mushafSurahInfo=n=>MUSHAF_INDEX?.surahs?.find(item=>item.number===+n)||null;
 async function loadMushafTafsir(source,surah){
   const key=`${source}:${surah}`;
@@ -1176,6 +1342,16 @@ async function loadMushafTafsir(source,surah){
   if(!response.ok)throw new Error(`تعذر تحميل التفسير (HTTP ${response.status})`);
   const data=await response.json();
   MUSHAF_TAFSIR_CACHE.set(key,data);
+  return data;
+}
+const MUSHAF_GRAMMAR_CACHE=new Map();
+async function loadMushafGrammar(surah){
+  const key=String(surah);
+  if(MUSHAF_GRAMMAR_CACHE.has(key))return MUSHAF_GRAMMAR_CACHE.get(key);
+  const response=await fetch(`mushaf/corpus/${String(surah).padStart(3,'0')}.json?v=${encodeURIComponent(MUSHAF_INDEX?.version||'1')}`);
+  if(!response.ok)throw new Error(`تعذر تحميل التحليل الصرفي (HTTP ${response.status})`);
+  const data=await response.json();
+  MUSHAF_GRAMMAR_CACHE.set(key,data);
   return data;
 }
 function syncMushafTabs(){
@@ -1195,7 +1371,12 @@ async function openMushafWord(key,text){
   try{
     const file=await loadStaticSurahFile(surah);
     MS.verse=file.ayahs.find(item=>item.n===ayah)||null;
+    MS.wordCount=MS.verse?mushafAyahTokens(MS.verse.text).length:0;
   }catch(error){console.error('Could not load verse data:',error)}
+  try{
+    const grammar=await loadMushafGrammar(surah);
+    MS.grammar=grammar?.[String(ayah)]||null;
+  }catch(error){console.error('Could not load word grammar:',error);MS.grammar=null}
   renderMushafSheet();
 }
 async function renderMushafSheet(){
@@ -1206,7 +1387,7 @@ async function renderMushafSheet(){
   if(!render)return;
   try{
     const html=await render();
-    if(token===MUSHAF_SHEET_TOKEN)body.innerHTML=html;
+    if(token===MUSHAF_SHEET_TOKEN){body.innerHTML=html;applyMushafClamps()}
   }catch(error){
     console.error('Could not render mushaf sheet:',error);
     if(token===MUSHAF_SHEET_TOKEN)body.innerHTML=`<p class="ms-empty" role="alert">${msEsc(error.message)}</p>`;
@@ -1220,14 +1401,11 @@ function mushafWordTab(){
   const verse=MS.verse;
   if(!verse)return '<p class="ms-empty">تعذر تحميل بيانات الآية.</p>';
   const word=(verse.words||{})[MS.wi]||null;
+  const grammar=mushafWordGrammar(MS.wi);
   const parts=[];
   if(word?.m)parts.push(msBlock('المعنى','التبيان لابن الهائم وتذكرة الأريب لابن الجوزي — quranpedia.net',`<p class="ms-text">${msText(word.m)}</p>`));
-  const morph=[word?.pos?`النوع: ${word.pos}`:'',word?.root?`الجذر: ${word.root}`:''].filter(Boolean).join(' · ');
-  if(morph)parts.push(msBlock('الصرف','المدونة القرآنية — corpus.quran.com',`<p class="ms-text">${msEsc(morph)}</p>`));
-  const irab=(verse.irab||[]).filter(item=>{const range=Array.isArray(item.i)?item.i:[item.i,item.i];return item.t&&MS.wi>=range[0]&&MS.wi<=range[1]});
-  if(irab.length)parts.push(msBlock('إعراب الآية','إعراب القرآن لابن النحاس — quranpedia.net',irab.map(item=>`<p class="ms-text">${msText(item.t)}</p>`).join('')));
-  if(!word?.m)parts.unshift('<p class="ms-empty">لا يتوفر معنى مفرد لهذه الكلمة في الحزمة؛ إعراب الآية أدناه يوضح موقعها.</p>');
-  if(!parts.length)parts.push('<p class="ms-empty">لا تتوفر بيانات موثقة لهذه الكلمة.</p>');
+  parts.push(msBlock('النحو والصرف','المدونة القرآنية للقرآن الكريم — corpus.quran.com',grammar?msGrammarGrid(grammar):'<p class="ms-empty">لا يتوفر تحليل صرفي لهذه الكلمة.</p>'));
+  parts.push(`<div class="ms-words-nav"><button type="button" class="ms-btn" data-mword="-1"${MS.wi<=1?' disabled':''}>‹ السابقة</button><button type="button" class="ms-mini" data-mwordplay="1">▶ تلاوة الكلمة</button><button type="button" class="ms-btn" data-mword="1"${MS.wi>=MS.wordCount?' disabled':''}>التالية ›</button></div>`);
   return `${mushafAyahRef()}${parts.join('')}`;
 }
 async function mushafAyahTab(){
@@ -1241,17 +1419,22 @@ async function mushafAyahTab(){
   if(MS.inner==='tafsir'){
     const data=await loadMushafTafsir(MS.mufassir,MS.surah);
     const text=data?.[String(MS.ayah)]||'';
-    section=text?msBlock(MUSHAF_MUFASSIRS.find(item=>item.id===MS.mufassir)?.full||'التفسير','Quran.com — content API',`<p class="ms-text">${msText(text)}</p>`):'<p class="ms-empty">لا يتوفر تفسير لهذه الآية في هذا المصدر.</p>';
+    section=text?msBlock(MUSHAF_MUFASSIRS.find(item=>item.id===MS.mufassir)?.full||'التفسير','Quran.com — content API',msClamped(msProse(text))):'<p class="ms-empty">لا يتوفر تفسير لهذه الآية في هذا المصدر.</p>';
   }else if(MS.inner==='irab'){
     const items=(verse.irab||[]).filter(item=>item.t);
-    section=items.length?msBlock('إعراب الآية','إعراب القرآن لابن النحاس — quranpedia.net',items.map(item=>`<p class="ms-text">${msText(item.t)}</p>`).join('')):'<p class="ms-empty">لا يتوفر إعراب لهذه الآية.</p>';
+    const parse=mushafAyahParse();
+    const commentary=msIrabParse(items.map(item=>item.t).join('\n'),verse.text);
+    const blocks=[];
+    if(parse.html)blocks.push(msBlock('إعراب الآية','المدونة القرآنية للقرآن الكريم — corpus.quran.com',msClampedRows(parse.html,6,parse.rows)));
+    if(commentary.join(' ').length>=80)blocks.push(msBlock('شرح الإعراب','إعراب القرآن لابن النحاس — quranpedia.net · مختصر',msClamped(msProse(commentary.join('\n')),6)));
+    section=blocks.length?blocks.join(''):'<p class="ms-empty">لا يتوفر إعراب لهذه الآية.</p>';
   }else if(MS.inner==='translation'){
     const data=await loadMushafTafsir('en',MS.surah);
     const text=data?.[String(MS.ayah)]||'';
     section=text?msBlock('الترجمة الإنجليزية','Saheeh International — عبر Quran.com',`<p class="ms-text ms-en" dir="ltr">${msEsc(text)}</p>`):'<p class="ms-empty">لا تتوفر ترجمة لهذه الآية.</p>';
   }else{
     const items=(verse.asbab||[]).filter(item=>item.text);
-    section=items.length?msBlock('أسباب النزول',items[0].source||'أسباب النزول للواحدي',items.map(item=>`<p class="ms-text">${msText(item.text)}</p>`).join('')):'<p class="ms-empty">لم يذكر الواحدي سبباً لنزول هذه الآية.</p>';
+    section=items.length?msBlock('أسباب النزول',items[0].source||'أسباب النزول للواحدي',msClamped(msProse(items.map(item=>item.text).join('\n')))):'<p class="ms-empty">لم يذكر الواحدي سبباً لنزول هذه الآية.</p>';
   }
   return `${card}${innerBar}${picker}${section}`;
 }
@@ -1650,6 +1833,9 @@ document.addEventListener('click',e=>{const t=e.target,g=s=>t.closest(s);
   const mushafAyah=g('[data-qayah]');if(mushafAyah){playMushafAyah(mushafAyah.dataset.qayah);return}
   const mTab=g('[data-mtab]');if(mTab){MS.tab=mTab.dataset.mtab;syncMushafTabs();renderMushafSheet();return}
   const mTabInner=g('[data-mtabi]');if(mTabInner){MS.inner=mTabInner.dataset.mtabi;renderMushafSheet();return}
+  const mWord=g('[data-mword]');if(mWord){mushafStepWord(+mWord.dataset.mword);return}
+  const mWordPlay=g('[data-mwordplay]');if(mWordPlay){playMushafWord();return}
+  const mMore=g('[data-mmore]');if(mMore){const rows=mMore.parentElement.querySelector('.ms-rows');if(rows){const open=rows.classList.toggle('is-open');rows.querySelectorAll('.is-extra').forEach(row=>row.hidden=!open);mMore.textContent=open?'أقل':'المزيد';mMore.setAttribute('aria-expanded',String(open))}else{const clip=mMore.parentElement.querySelector('.ms-clip');if(clip){const open=clip.classList.toggle('is-open');mMore.textContent=open?'أقل':'المزيد';mMore.setAttribute('aria-expanded',String(open))}}return}
   const mPlay=g('[data-mplay]');if(mPlay){playMushafAyah(`${MS.surah}:${MS.ayah}`);return}
   const mPage=g('[data-mpage]');if(mPage){const target=MUSHAF_PAGE_NUMBER+ +mPage.dataset.mpage;if(target>=1&&target<=604)nav(`/mushaf/page/${target}`);return}
   const mushafWord=g('.q-word');if(mushafWord){openMushafWord(mushafWord.dataset.qword,mushafWord.dataset.qtext);return}
@@ -1704,7 +1890,7 @@ $('#mushafSurahNext').onclick=()=>nav(`/mushaf/surah/${MUSHAF_ACTIVE_SURAH}/${MU
 $('#mushafPageNumber').onchange=e=>{const digits=String(e.target.value||'').replace(/[٠-٩]/g,d=>String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)));const page=Math.max(1,Math.min(604,+digits||1));e.target.value=arabicNumber(page);nav(`/mushaf/page/${page}`)};
 $('#mushafPageNumber').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();e.target.blur()}};
 $('#mushafWordClose').onclick=closeMushafSheets;
-$('#mushafWordPlay').onclick=()=>playMushafAyah(`${MS.surah}:${MS.ayah}`);
+$('#mushafWordPlay').onclick=()=>MS.tab==='word'?playMushafWord():playMushafAyah(`${MS.surah}:${MS.ayah}`);
 document.addEventListener('change',event=>{
   const pick=event.target.closest('[data-mpick]');if(pick){MS.mufassir=pick.value;renderMushafSheet();return}
   const reciter=event.target.closest('[data-mreciter]');if(reciter){MS.reciter=reciter.value}
