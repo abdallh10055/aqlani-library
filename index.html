@@ -170,7 +170,7 @@ body.ms-full header.top{display:none}
 #mushaf .q-surah-title:after{inset-inline-end:13px}
 #mushaf .q-surah-title small{display:block;font:11px/1.7 "Noto Sans Arabic",sans-serif;color:var(--m-muted)}
 #mushaf .q-lines{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;min-height:46vh;gap:7px}
-#mushaf .q-line{display:flex;align-items:baseline;justify-content:center;flex-wrap:nowrap;white-space:nowrap;direction:rtl;text-align:center;line-height:2.05;overflow:visible}
+#mushaf .q-line{display:flex;align-items:baseline;justify-content:center;flex-wrap:nowrap;gap:.22em;white-space:nowrap;direction:rtl;text-align:center;line-height:2.05;overflow:visible}
 #mushaf .q-line>*{flex:0 0 auto}
 #mushaf .q-word{font:inherit;color:var(--m-ink);cursor:pointer;border-radius:4px;transition:background .12s}
 #mushaf .q-word:active{background:#f0e2bb}
@@ -997,6 +997,71 @@ const arabicNumber=value=>String(value).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[
 function verseRose(surah,ayah){
   return `<button class="q-rose" type="button" data-qayah="${surah}:${ayah}" aria-label="تشغيل تلاوة الآية ${ayah} من سورة ${surah}"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 24 11 33 7 29 16 38 20 29 24 33 33 24 29 20 38 16 29 7 33 11 24 2 20 11 16 7 7 16 11Z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>${arabicNumber(ayah)}</span></button>`
 }
+const MUSHAF_MUQATTAAT=new Set(['الم','المص','المر','الر','كهيعص','طه','طسم','طس','يس','ص','حم','عسق','حمعسق','ق','ن']);
+const mushafBare=text=>String(text||'')
+  .replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640\u06E1]/g,'')
+  .replace(/[\u0671\u0623\u0625\u0622]/g,'\u0627')
+  .replace(/\s+/g,'');
+const mushafWordHtml=word=>`<span class="q-word" data-qword="${esc(`${word.surah}:${word.ayah}:${word.word}`)}" data-qtext="${esc(word.text)}">${esc(word.text)}</span>${word.verseEnd?verseRose(word.surah,word.ayah):''}`;
+/* the page files carry rows of two or three words, so the rows are not mushaf lines.
+   take the page's words in order and flow them into full-width lines measured at the
+   design width; nothing crosses a page boundary. the basmala and a muqatta'at such as
+   آم keep their own centred line. */
+async function mushafPageMarkup(data,fallbackFont){
+  const paper=document.getElementById('mushafPaper');
+  if(paper)paper.style.width='536px';
+  try{await document.fonts.load('400 24px "Amiri Quran"');await document.fonts.ready}catch(error){}
+  const box=document.getElementById('mushafLines');
+  const content=(box&&box.clientWidth)||484;
+  const canvas=document.createElement('canvas');
+  const ctx=canvas.getContext('2d');
+  const measure=(text,size)=>{ctx.font=`400 ${size}px "Amiri Quran","Amiri",serif`;return ctx.measureText(text).width};
+  const blocks=[];
+  let flow=[];
+  const flushFlow=()=>{if(flow.length){blocks.push({type:'flow',items:flow});flow=[]}};
+  for(const line of data.lines){
+    if(line.type==='surah-title'){flushFlow();blocks.push({type:'title',text:line.text});continue}
+    if(line.type==='basmala'){flushFlow();blocks.push({type:'basmala',text:line.text});continue}
+    for(const word of line.words||[]){
+      const bare=mushafBare(word.text);
+      if(word.word===1&&MUSHAF_MUQATTAAT.has(bare)){flushFlow();blocks.push({type:'muqattaat',word});continue}
+      flow.push(word);
+    }
+  }
+  flushFlow();
+  const pack=size=>{
+    const space=measure(' ',size);
+    const rose=1.5*size+6;
+    const rows=[];
+    for(const block of blocks){
+      if(block.type!=='flow'){rows.push({special:block});continue}
+      let items=[],width=0;
+      for(const word of block.items){
+        const wordWidth=measure(word.text,size)+(word.verseEnd?rose:0);
+        const add=items.length?wordWidth+space:wordWidth;
+        if(items.length&&width+add>content){rows.push({items,width});items=[word];width=wordWidth}
+        else{items.push(word);width+=add}
+      }
+      if(items.length)rows.push({items,width});
+    }
+    return rows;
+  };
+  let size=Math.min(30,Math.max(16,fallbackFont||22));
+  let rows=pack(size);
+  while(rows.length>15&&size>13){size-=1;rows=pack(size)}
+  while(rows.length<15&&size<30){const bigger=pack(size+1);if(bigger.length>15)break;size+=1;rows=bigger}
+  return rows.map((row,index)=>{
+    if(row.special){
+      const block=row.special;
+      if(block.type==='title')return `<div class="q-surah-title">${esc(block.text)}</div>`;
+      const text=block.type==='basmala'?esc(block.text):mushafWordHtml(block.word);
+      return `<div class="q-line" data-fs="${size}" style="font-size:${size}px;justify-content:center">${text}</div>`;
+    }
+    const isLast=index===rows.length-1;
+    const justify=isLast&&row.width<content*.6?'center':'space-between';
+    return `<div class="q-line" data-fs="${size}" style="font-size:${size}px;justify-content:${justify}">${row.items.map(mushafWordHtml).join('')}</div>`;
+  }).join('');
+}
 async function renderMushafPage(pageNumber){
   const page=Math.max(1,Math.min(604,Math.floor(+pageNumber||1)));
   $('#mushafPageNumber').value=arabicNumber(page);
@@ -1019,30 +1084,7 @@ async function renderMushafPage(pageNumber){
     const header=data.surahHeader;
     $('#mushafSurahTitle').hidden=!header;
     if(header)$('#mushafSurahTitle').innerHTML=`${esc(header.name)}<small>${esc(header.revelation||'')} · ${arabicNumber(header.verses)} آية · ترتيبها ${arabicNumber(header.order)}</small>`;
-    let rows=data.lines;
-    const wordRows=rows.filter(line=>Array.isArray(line.words));
-    const avgWords=wordRows.length?wordRows.reduce((sum,line)=>sum+line.words.length,0)/wordRows.length:0;
-    if(avgWords&&avgWords<2.4&&wordRows.length>6){
-      /* a page with only a handful of words (surah openings) would sit in a corner:
-         pair its rows up so the page reads like a mushaf page instead of a list */
-      const merged=[];
-      for(let index=0;index<wordRows.length;index+=2){
-        const first=wordRows[index],second=wordRows[index+1];
-        merged.push({...first,words:second?first.words.concat(second.words):first.words});
-      }
-      const other=rows.filter(line=>!Array.isArray(line.words));
-      rows=[...other,...merged];
-    }
-    $('#mushafLines').innerHTML=rows.map(line=>{
-      if(line.type==='surah-title')return `<div class="q-surah-title">${esc(line.text)}</div>`;
-      if(line.type==='basmala')return `<div class="q-line" data-fs="${pageFontSize}" style="font-size:${pageFontSize}px">${esc(line.text)}</div>`;
-      const words=(line.words||[]).map(word=>{
-        const key=`${word.surah}:${word.ayah}:${word.word}`;
-        return `<span class="q-word" data-qword="${esc(key)}" data-qtext="${esc(word.text)}">${esc(word.text)}</span>${word.verseEnd?verseRose(word.surah,word.ayah):''}`;
-      }).join(' ');
-      const justify=(line.words||[]).length>=6?'space-between':'center';
-      return `<div class="q-line" data-qline="${line.lineNumber}" data-fs="${pageFontSize}" style="font-size:${pageFontSize}px;justify-content:${justify}">${words}</div>`;
-    }).join('');
+    $('#mushafLines').innerHTML=await mushafPageMarkup(data,pageFontSize);
     $('#mushafPrev').disabled=page===1;$('#mushafNext').disabled=page===604;
     history.replaceState(null,'',`#/mushaf/page/${page}`);
     fitMushafPage();
@@ -1081,10 +1123,6 @@ function fitMushafPage(){
     if(widest>content*.995){
       const shrink=content*.995/widest;
       lines.forEach(line=>line.style.fontSize=(parseFloat(line.style.fontSize)*shrink).toFixed(2)+'px');
-    }else if(widest&&widest<content*.88){
-      /* a short page keeps its own line breaks and grows instead of sitting in a corner */
-      const grow=Math.min(1.25,content*.94/widest);
-      if(grow>1.03)lines.forEach(line=>line.style.fontSize=(parseFloat(line.style.fontSize)*grow).toFixed(2)+'px');
     }
   }
   const styles=getComputedStyle(fit);
