@@ -1,0 +1,117 @@
+{
+ "text": {
+  "source": "Tanzil.net — النص القرآني العثماني برواية حفص",
+  "url": "https://tanzil.net/",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "note": "النص منقول حرفياً دون تغيير كما يشترط تنزيل، مع علامات الوقف."
+ },
+ "layout": {
+  "source": "مكتبة عقلاني — تخطيط الصفحات مبني على أرقام صفحات مصحف المدينة من بيانات تنزيل",
+  "url": "https://tanzil.net/res/text/metadata/quran-data.js",
+  "license": "CC BY 3.0 (بيانات أرقام الصفحات والأجزاء من تنزيل)",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "note": "فواصل الصفحات والأجزاء (٦٠٤ صفحة، ٣٠ جزءاً) من بيانات تنزيل؛ توزيع الكلمات على الأسطر الـ١٥ من عملنا، ولم نستخدم تخطيط QUL."
+ },
+ "font": {
+  "source": "Amiri Quran — Khaled Hosny / aliftype",
+  "url": "https://github.com/aliftype/amiri",
+  "license": "SIL OFL 1.1",
+  "licenseUrl": "https://openfontlicense.org/open-font-license-official-text/",
+  "note": "الملف fonts/AmiriQuran.woff2 مع نص الترخيص في fonts/OFL.txt."
+ },
+ "audio": {
+  "source": "EveryAyah.com — تلاوة مشاري راشد العفاسي",
+  "url": "https://everyayah.com/",
+  "license": "CC BY-NC 2.5 Canada",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc/2.5/ca/",
+  "note": "روابط صوتية فقط، لا ملفات صوت في المستودع؛ الاستخدام غير تجاري."
+ },
+ "wordData": {
+  "source": "المدونة القرآنية — corpus.quran.com (عبر quranpedia.net)",
+  "url": "https://corpus.quran.com/",
+  "license": "GNU GPL",
+  "licenseUrl": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "note": "نوع الكلمة وجذرها ووزنها الصرفي."
+ },
+ "wordMeanings": {
+  "source": "التبيان في تفسير غريب القرآن لابن الهائم، وتذكرة الأريب في تفسير الغريب لابن الجوزي (عبر quranpedia.net)",
+  "url": "https://quranpedia.net/",
+  "license": "نصوص تراثية — البيانات من quranpedia.net",
+  "licenseUrl": "https://quranpedia.net/"
+ },
+ "irab": {
+  "source": "إعراب القرآن لابن النحاس (ت ٣٣٨هـ) — عبر quranpedia.net",
+  "url": "https://quranpedia.net/",
+  "license": "نص تراثي — البيانات من quranpedia.net",
+  "licenseUrl": "https://quranpedia.net/"
+ },
+ "tafsir": {
+  "source": "تفسير البغوي (معالم التنزيل)، تفسير الجلالين، تفسير ابن كثير — عبر quranpedia.net",
+  "url": "https://quranpedia.net/",
+  "license": "نصوص تراثية — البيانات من quranpedia.net",
+  "licenseUrl": "https://quranpedia.net/"
+ },
+ "asbab": {
+  "source": "أسباب نزول القرآن للواحدي — عبر quranpedia.net",
+  "url": "https://quranpedia.net/",
+  "license": "نص تراثي — البيانات من quranpedia.net",
+  "licenseUrl": "https://quranpedia.net/"
+ },
+ "sources": [
+  {
+   "layer": "النص العثماني",
+   "source": "Tanzil.net",
+   "url": "https://tanzil.net/",
+   "license": "CC BY 3.0"
+  },
+  {
+   "layer": "أرقام الصفحات والأجزاء",
+   "source": "Tanzil.net Quran Metadata",
+   "url": "https://tanzil.net/res/text/metadata/quran-data.js",
+   "license": "CC BY 3.0"
+  },
+  {
+   "layer": "الصرف ونوع الكلمة",
+   "source": "corpus.quran.com",
+   "url": "https://corpus.quran.com/",
+   "license": "GNU GPL"
+  },
+  {
+   "layer": "معاني الكلمات",
+   "source": "ابن الهائم وابن الجوزي عبر quranpedia.net",
+   "url": "https://quranpedia.net/",
+   "license": "نصوص تراثية"
+  },
+  {
+   "layer": "الإعراب",
+   "source": "إعراب القرآن لابن النحاس عبر quranpedia.net",
+   "url": "https://quranpedia.net/",
+   "license": "نص تراثي"
+  },
+  {
+   "layer": "التفسير",
+   "source": "البغوي والجلالين وابن كثير عبر quranpedia.net",
+   "url": "https://quranpedia.net/",
+   "license": "نصوص تراثية"
+  },
+  {
+   "layer": "أسباب النزول",
+   "source": "الواحدي عبر quranpedia.net",
+   "url": "https://quranpedia.net/",
+   "license": "نص تراثي"
+  },
+  {
+   "layer": "الخط",
+   "source": "Amiri Quran",
+   "url": "https://github.com/aliftype/amiri",
+   "license": "SIL OFL 1.1"
+  },
+  {
+   "layer": "التلاوة",
+   "source": "EveryAyah.com",
+   "url": "https://everyayah.com/",
+   "license": "CC BY-NC 2.5 Canada"
+  }
+ ]
+}
