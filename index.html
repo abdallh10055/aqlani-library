@@ -326,6 +326,12 @@ body.ms-full #mushafPageView[hidden]{display:none}
 #mushaf .ms-off-list b.no{color:var(--m-muted)}
 #mushaf .ms-off-note{margin:10px 0 0;color:var(--m-muted);font:400 11.5px/1.7 "Noto Sans Arabic",sans-serif}
 #msOfflineSheet .q-sheet-body{padding:12px 14px 22px}
+#msOfflineSheet .btn{padding:9px 13px;border-radius:11px;border:1px solid var(--m-line);background:var(--m-bg);color:var(--m-ink);font:700 13px/1.4 "Noto Sans Arabic",sans-serif}
+#msOfflineSheet .btn.p{background:var(--m-gold);border-color:var(--m-gold);color:#fffdf7}
+#msOfflineSheet .btn.d{color:#8c2f2f;border-color:color-mix(in srgb,#8c2f2f 35%,var(--m-line));background:var(--m-bg)}
+#msOfflineSheet .q-sheet-head{border-bottom:1px solid var(--m-line)}
+#msOfflineSheet .q-sheet-label{color:var(--m-ink);font-weight:800}
+#msOfflineSheet .q-x{background:var(--m-bg);border:1px solid var(--m-line);color:var(--m-ink)}
 </style></head><body>
 <div class="prog"><i id="pbar"></i></div>
 <header class="top">
@@ -2209,6 +2215,10 @@ function msOfflineMarkup(){
   const record=msOfflineRecord();
   return `<p class="ms-off-note" style="margin:0 0 10px">${online?'متصل بالإنترنت. نزّل ما تحتاجه ليعمل بعد قطع الاتصال.':'بدون اتصال — كل ما هنا يعمل من النسخة المحفوظة على الجهاز.'}</p>
   ${msInstallMarkup()}
+  <div class="ms-off-progress" id="msOffProgress" ${MS_DL?'':'hidden'}>
+    <div class="ms-off-track"><i id="msOffBar" style="width:${MS_DL&&MS_DL.total?Math.round(MS_DL.done/MS_DL.total*100):0}%"></i></div>
+    <small id="msOffProgressText">${MS_DL?`${arabicNumber(MS_DL.done)} / ${arabicNumber(MS_DL.total)} ملف · ${msFmtBytes(MS_DL.bytes)}`:'—'}</small>
+  </div>
   <div class="ms-off-card">
     <div class="ms-off-head"><b>هذه الصفحة</b><span id="msOffPageState">…</span></div>
     <p>الصفحة ${arabicNumber(page)} مع نصها وتفسيرها وإعرابها وتجويدها ومعاني كلماتها.</p>
@@ -2223,10 +2233,6 @@ function msOfflineMarkup(){
     <div class="ms-off-head"><b>التلاوة</b><span>${esc(msReciterName(MS.reciter))}</span></div>
     <p>صوت الآيات من EveryAyah، آية آية. الصفحة نحو ١–٢ ميجابايت، والسورة حسب طولها (${esc(surahName)}: ${arabicNumber(surahAyahs)} آية ≈ ${msFmtBytes(surahAyahs*150*1024)}).</p>
     <div class="ms-off-actions"><button type="button" class="btn" data-msoff="audio-surah">تحميل تلاوة ${esc(surahName)}</button></div>
-  </div>
-  <div class="ms-off-progress" id="msOffProgress" ${MS_DL?'':'hidden'}>
-    <div class="ms-off-track"><i id="msOffBar" style="width:${MS_DL&&MS_DL.total?Math.round(MS_DL.done/MS_DL.total*100):0}%"></i></div>
-    <small id="msOffProgressText">${MS_DL?`${arabicNumber(MS_DL.done)} / ${arabicNumber(MS_DL.total)} ملف · ${msFmtBytes(MS_DL.bytes)}`:'—'}</small>
   </div>
   <div class="ms-off-list" id="msOffList">
     <div><span>الصفحات</span><b class="no" id="msOffPages">…</b></div>
@@ -2290,8 +2296,9 @@ async function msRunDownload(job){
   if(MS_DL){toast('فيه تحميل شغال بالفعل، استنى يخلص');return}
   MS_DL={id:job.id,done:0,total:job.urls.length,bytes:0,failed:0,label:job.label};
   if(!$('#msOfflineSheet')?.classList.contains('open'))openMsOffline();
-  msUpdateProgress();
   renderMsOffline();
+  msUpdateProgress();
+  setTimeout(()=>$('#msOffProgress')?.scrollIntoView({block:'nearest',behavior:'smooth'}),80);
   try{
     const result=await msPost({type:'DOWNLOAD',id:job.id,urls:job.urls,cache:job.cache||'data'},progress=>{
       MS_DL.done=progress.done;MS_DL.total=progress.total;MS_DL.bytes=progress.bytes;MS_DL.failed=progress.failed||0;

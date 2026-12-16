@@ -206,35 +206,48 @@ async function runDownload(data, reply) {
   const isMedia = data.cache === 'media';
   const cache = await caches.open(isMedia ? MEDIA_CACHE : DATA_CACHE);
   let done = 0, bytes = 0, failed = 0;
-  const failedUrls = [];
+  let failedUrls = [];
   const total = urls.length;
   const send = force => reply({ type: 'PROGRESS', id, done, total, bytes, failed, force: Boolean(force) });
   send(true);
 
-  const queue = urls.slice();
-  const worker = async () => {
-    while (queue.length && !cancelled.has(id)) {
-      const url = queue.shift();
-      const key = keyFor(url);
-      try {
-        const already = await cache.match(key);
-        if (!already) {
-          const request = new Request(url, { mode: isMedia ? 'cors' : 'same-origin', credentials: 'same-origin', cache: 'default' });
-          const response = await fetch(request);
-          if (!response || (!response.ok && response.type !== 'opaque')) throw new Error('HTTP ' + (response && response.status));
-          const blob = await response.clone().blob();
-          bytes += blob.size;
-          await cache.put(key, response);
-        }
-      } catch (error) {
-        failed += 1;
-        failedUrls.push(url);
-      }
-      done += 1;
-      if (done % 3 === 0 || done === total) send();
+  const attempt = async url => {
+    const key = keyFor(url);
+    try {
+      const already = await cache.match(key);
+      if (already) return true;
+      const request = new Request(url, { mode: isMedia ? 'cors' : 'same-origin', credentials: 'same-origin', cache: 'default' });
+      const response = await fetch(request);
+      if (!response || (!response.ok && response.type !== 'opaque')) throw new Error('HTTP ' + (response && response.status));
+      const blob = await response.clone().blob();
+      await cache.put(key, response);
+      bytes += blob.size;
+      return true;
+    } catch (error) {
+      return false;
     }
   };
-  await Promise.all([worker(), worker(), worker(), worker(), worker(), worker()]);
+  const pass = async (list, workers) => {
+    const queue = list.slice();
+    const retry = [];
+    const worker = async () => {
+      while (queue.length && !cancelled.has(id)) {
+        const url = queue.shift();
+        const ok = await attempt(url);
+        if (!ok) { retry.push(url); failed += 1; failedUrls.push(url); }
+        done += 1;
+        if (done % 3 === 0 || done === total) send();
+      }
+    };
+    await Promise.all(Array.from({ length: workers }, worker));
+    return retry;
+  };
+  let retry = await pass(urls, 6);
+  if (retry.length && !cancelled.has(id)) {
+    /* one more try for whatever failed the first time, two at a time */
+    failed = 0; failedUrls = [];
+    retry = await pass(retry, 2);
+  }
   if (cancelled.has(id)) { cancelled.delete(id); reply({ type: 'CANCELED', id, done, total }); return; }
   reply({ type: 'DONE', id, done, total, bytes, failed, failedUrls: failedUrls.slice(0, 20) });
 }
