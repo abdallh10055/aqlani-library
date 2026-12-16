@@ -3,8 +3,32 @@
   "outputDirectory": ".",
   "cleanUrls": true,
   "headers": [
-    { "source": "/stories/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }] },
-    { "source": "/mushaf/index.json", "headers": [{ "key": "Cache-Control", "value": "public, max-age=300, stale-while-revalidate=600" }] },
-    { "source": "/mushaf/(pages|words|fonts)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
+    {
+      "source": "/stories/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/mushaf/index.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, stale-while-revalidate=600"
+        }
+      ]
+    },
+    {
+      "source": "/mushaf/(pages|words|fonts|tafsir|surahs)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
   ]
 }

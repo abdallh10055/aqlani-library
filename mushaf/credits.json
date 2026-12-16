@@ -47,10 +47,11 @@
   "licenseUrl": "https://quranpedia.net/"
  },
  "tafsir": {
-  "source": "تفسير البغوي (معالم التنزيل)، تفسير الجلالين، تفسير ابن كثير — عبر quranpedia.net",
-  "url": "https://quranpedia.net/",
-  "license": "نصوص تراثية — البيانات من quranpedia.net",
-  "licenseUrl": "https://quranpedia.net/"
+  "source": "تفسير البغوي (معالم التنزيل) والتفسير الميسر — عبر Quran.com Content API",
+  "url": "https://api.quran.com/api/v4",
+  "license": "نصوص تراثية — البيانات من Quran.com (Quran Foundation)",
+  "licenseUrl": "https://quran.com/",
+  "note": "تفسير مفصول لكل آية على حدة، كامل بلا اختصار، في mushaf/tafsir/094 (البغوي) وmushaf/tafsir/016 (الميسر). يُحمّل ملف السورة عند الحاجة."
  },
  "asbab": {
   "source": "أسباب نزول القرآن للواحدي — عبر quranpedia.net",
@@ -91,8 +92,8 @@
   },
   {
    "layer": "التفسير",
-   "source": "البغوي والجلالين وابن كثير عبر quranpedia.net",
-   "url": "https://quranpedia.net/",
+   "source": "البغوي والميسر عبر Quran.com",
+   "url": "https://quran.com/",
    "license": "نصوص تراثية"
   },
   {
@@ -112,6 +113,32 @@
    "source": "EveryAyah.com",
    "url": "https://everyayah.com/",
    "license": "CC BY-NC 2.5 Canada"
+  },
+  {
+   "layer": "ترجمة المعاني",
+   "source": "Saheeh International عبر Quran.com",
+   "url": "https://quran.com/",
+   "license": "نص مترجم"
+  },
+  {
+   "layer": "إطار الصفحة والورود",
+   "source": "من عمل مكتبة عقلاني",
+   "url": "https://aqlani-library.vercel.app",
+   "license": "عمل أصلي"
   }
- ]
+ ],
+ "translation": {
+  "source": "الترجمة الإنجليزية — Saheeh International عبر Quran.com",
+  "url": "https://quran.com/",
+  "license": "نص مترجم — البيانات من Quran.com",
+  "licenseUrl": "https://quran.com/",
+  "note": "ترجمة معاني الآيات بالإنجليزية، آية بآية، في mushaf/tafsir/en."
+ },
+ "ornament": {
+  "source": "إطار الصفحة وورود أرقام الآيات — من عمل مكتبة عقلاني",
+  "url": "https://aqlani-library.vercel.app",
+  "license": "من عمل المكتبة (SVG أصلي) — لا قيود على إعادة الاستخدام داخل المشروع",
+  "licenseUrl": "https://aqlani-library.vercel.app",
+  "note": "رُسم الإطار وزخارف الأركان وورود الآيات كـSVG داخل index.html، ولم يُنسخ من أي تطبيق آخر."
+ }
 }
