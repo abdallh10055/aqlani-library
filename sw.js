@@ -4,11 +4,10 @@
    for it, the per-ayah recitation from EveryAyah.
    Same-origin mushaf files are keyed without their ?v= cache-buster so a
    downloaded file answers the app's versioned request. */
-const VERSION = 'aqlani-v3';
+const VERSION = 'aqlani-v4';
 const SHELL_CACHE = VERSION + '-shell';
 const DATA_CACHE = VERSION + '-data';
-const MEDIA_CACHE = VERSION + '-media';
-const KEEP = [SHELL_CACHE, DATA_CACHE, MEDIA_CACHE];
+const KEEP = [SHELL_CACHE, DATA_CACHE];
 
 const SHELL = [
   '/',
@@ -20,8 +19,6 @@ const SHELL = [
   '/mushaf/credits.json',
   '/mushaf/fonts/AmiriQuran.woff2'
 ];
-
-const MEDIA_HOSTS = ['everyayah.com', 'audio.qurancdn.com', 'verses.quran.com'];
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
@@ -73,9 +70,7 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  if (MEDIA_HOSTS.some(host => url.hostname === host || url.hostname.endsWith('.' + host))) {
-    event.respondWith(mediaResponse(request));
-  }
+  /* recitation streams straight from its CDN: never cached, never offline */
 });
 
 async function cacheFirst(request, cacheName) {
@@ -131,41 +126,6 @@ async function staleWhileRevalidate(request, cacheName) {
   return hit || network || new Response('', { status: 503 });
 }
 
-async function mediaResponse(request) {
-  const cache = await caches.open(MEDIA_CACHE);
-  const hit = await cache.match(request.url);
-  if (hit) return withRange(hit, request);
-  try {
-    const response = await fetch(request);
-    if (response && response.ok && response.status === 200) await cache.put(request.url, response.clone());
-    return response;
-  } catch (error) {
-    return new Response('', { status: 504 });
-  }
-}
-
-async function withRange(response, request) {
-  const range = request.headers.get('range');
-  if (!range) return response;
-  const buffer = await response.clone().arrayBuffer();
-  const match = /bytes=(\d*)-(\d*)/.exec(range);
-  if (!match) return response;
-  const start = match[1] ? Number(match[1]) : 0;
-  const end = match[2] ? Math.min(Number(match[2]), buffer.byteLength - 1) : buffer.byteLength - 1;
-  if (start >= buffer.byteLength) return new Response('', { status: 416, headers: { 'Content-Range': 'bytes */' + buffer.byteLength } });
-  const slice = buffer.slice(start, end + 1);
-  return new Response(slice, {
-    status: 206,
-    statusText: 'Partial Content',
-    headers: {
-      'Content-Type': response.headers.get('content-type') || 'audio/mpeg',
-      'Content-Range': `bytes ${start}-${end}/${buffer.byteLength}`,
-      'Content-Length': String(slice.byteLength),
-      'Accept-Ranges': 'bytes'
-    }
-  });
-}
-
 /* ---------- download jobs driven by the page ---------- */
 const cancelled = new Set();
 
@@ -185,8 +145,7 @@ async function probe(urls) {
   const out = [];
   for (const url of urls) {
     const key = keyFor(url);
-    const cacheName = MEDIA_HOSTS.some(host => new URL(url, self.location.href).hostname.endsWith(host)) ? MEDIA_CACHE : (new URL(url, self.location.href).origin === self.location.origin && key.includes('/mushaf/') ? DATA_CACHE : SHELL_CACHE);
-    const cache = await caches.open(cacheName);
+    const cache = await caches.open(DATA_CACHE);
     let hit = await cache.match(key);
     if (!hit) { const shell = await caches.open(SHELL_CACHE); hit = await shell.match(key); }
     out.push(Boolean(hit));
@@ -197,14 +156,12 @@ async function probe(urls) {
 async function clearDownloads(keepShell) {
   if (!keepShell) await caches.delete(SHELL_CACHE);
   await caches.delete(DATA_CACHE);
-  await caches.delete(MEDIA_CACHE);
 }
 
 async function runDownload(data, reply) {
   const id = data.id;
   const urls = Array.from(new Set(data.urls || []));
-  const isMedia = data.cache === 'media';
-  const cache = await caches.open(isMedia ? MEDIA_CACHE : DATA_CACHE);
+  const cache = await caches.open(DATA_CACHE);
   let done = 0, bytes = 0, failed = 0;
   let failedUrls = [];
   const total = urls.length;
@@ -216,7 +173,7 @@ async function runDownload(data, reply) {
     try {
       const already = await cache.match(key);
       if (already) return true;
-      const request = new Request(url, { mode: isMedia ? 'cors' : 'same-origin', credentials: 'same-origin', cache: 'default' });
+      const request = new Request(url, { mode: 'same-origin', credentials: 'same-origin', cache: 'default' });
       const response = await fetch(request);
       if (!response || (!response.ok && response.type !== 'opaque')) throw new Error('HTTP ' + (response && response.status));
       const blob = await response.clone().blob();
