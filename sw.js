@@ -77,7 +77,8 @@ async function cacheFirst(request, cacheName) {
   const cache = await caches.open(cacheName);
   const key = keyFor(request.url);
   /* files precached with the shell (mushaf/index.json, fihris, credits, font) answer from there */
-  const hit = (await cache.match(key)) || (await caches.open(SHELL_CACHE)).match(key);
+  let hit = await cache.match(key);
+  if (!hit) { const shell = await caches.open(SHELL_CACHE); hit = await shell.match(key); }
   if (hit) return hit;
   try {
     const response = await fetch(request);

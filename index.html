@@ -1192,6 +1192,10 @@ async function renderMushafPage(pageNumber){
     $('#mushafPrev').disabled=page===1;$('#mushafNext').disabled=page===604;
     history.replaceState(null,'',`#/mushaf/page/${page}`);
     fitMushafPage();
+    /* a cold start renders before the webfont and the stage have settled: fit again */
+    setTimeout(fitMushafPage,120);
+    setTimeout(fitMushafPage,420);
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>fitMushafPage()).catch(()=>{});
     msFlushPendingAyah();
   }catch(error){
     console.error('Could not load Mushaf page:',error);
@@ -1240,7 +1244,7 @@ function fitMushafPage(){
   }
   const styles=getComputedStyle(fit);
   const avail=fit.clientWidth-(parseFloat(styles.paddingInlineStart||styles.paddingLeft)||0)-(parseFloat(styles.paddingInlineEnd||styles.paddingRight)||0);
-  if(!avail)return;
+  if(!avail){requestAnimationFrame(fitMushafPage);return}
   const designHeight=paper.getBoundingClientRect().height;
   const room=Math.max(300,innerHeight-6);
   const widthK=Math.min(1,avail/design);
