@@ -543,7 +543,15 @@
       "cover": "cover.jpg",
       "coverType": "img",
       "createdAt": "2027-01-01T14:18:22.585Z",
-      "parts": []
+      "parts": [
+        {
+          "id": "ai-10x-acceleration-in-2027-63521511",
+          "storyId": "ai-10x-acceleration-in-2027-63521511",
+          "title": "AI 10X acceleration in 2027",
+          "titleAr": "تسارع الذكاء الاصطناعي بعشرة أضعاف في 2027",
+          "author": "Elad Gil (@eladgil)"
+        }
+      ]
     }
   ]
 }
